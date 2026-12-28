@@ -30,6 +30,9 @@ class SuppressionImageTest {
 
     private static boolean toolkitPret;
 
+    /** Référence forte : sans elle, le ramasse-miettes peut détruire le moteur en plein chargement. */
+    private static WebEngine moteurEnCours;
+
     @BeforeAll
     static void demarreJavaFX() {
         try {
@@ -54,6 +57,7 @@ class SuppressionImageTest {
         Platform.runLater(() -> {
             try {
                 WebEngine moteur = new WebEngine();
+                moteurEnCours = moteur;
                 moteur.getLoadWorker().stateProperty().addListener((obs, ancien, etat) -> {
                     if (etat == Worker.State.SUCCEEDED) {
                         try {
