@@ -5978,7 +5978,8 @@ function panovisu(iNumPano) {
 
                 reseauxSociauxTaille = parseFloat(XMLReseauxSociaux.attr('taille')) || reseauxSociauxTaille;
                 strReseauxSociauxTwitter = XMLReseauxSociaux.attr('twitter') || strReseauxSociauxTwitter;
-                strReseauxSociauxFacebook = XMLReseauxSociaux.attr('facebook') || strReseauxSociauxFacebook;
+                // L'éditeur écrit « meta » ; les visites plus anciennes ont « facebook ».
+                strReseauxSociauxFacebook = XMLReseauxSociaux.attr('meta') || XMLReseauxSociaux.attr('facebook') || strReseauxSociauxFacebook;
                 strReseauxSociauxEmail = XMLReseauxSociaux.attr('email') || strReseauxSociauxEmail;
                 /*
                  * Bouton de masquage

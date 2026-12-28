@@ -3500,11 +3500,9 @@ public class EditeurPanovisu extends Application {
                     + "                    return false;\n"
                     + "                });\n"
                     + "                $(\".reseauSocial-fb\").on(\"click\", function() {\n"
-                    + "                    url=\"http://www.facebook.com/sharer.php?s=100&p[url]=\" + encodeURIComponent(document.location.href)\n"
-                    + "                            + \"&p[images][0]=\" + encodeURIComponent(document.location.href + \""
-                    + strFPano1 + "\")\n"
-                    + "                            + \"&p[title]=\" + encodeURIComponent(\"" + strTitreVis + "\")\n"
-                    + "                            + \"&p[summary]=\" + encodeURIComponent(\"Une page créée avec panoVisu Editeur : 100% Libre 100% HTML5\");\n"
+                    // Facebook ignore les anciens paramètres p[...] : le titre et l'image viennent
+                    // des balises og: de la page.
+                    + "                    url=\"https://www.facebook.com/sharer/sharer.php?u=\" + encodeURIComponent(document.location.href);\n"
                     + "                    window.open(url);\n"
                     + "                    return false;\n"
                     + "                });\n"
@@ -13350,7 +13348,8 @@ public class EditeurPanovisu extends Application {
         SeparatorMenuItem sepMenu1 = new SeparatorMenuItem();
         mnuProjet.getItems().add(sepMenu1);
         mniFermerProjet = new MenuItem(rbLocalisation.getString("quitterApplication"));
-        mniFermerProjet.setAccelerator(new KeyCodeCombination(KeyCode.A, KeyCombination.SHORTCUT_DOWN));
+        // Ctrl+Q et non Ctrl+A, déjà pris par « Ajouter Panoramiques ».
+        mniFermerProjet.setAccelerator(new KeyCodeCombination(KeyCode.Q, KeyCombination.SHORTCUT_DOWN));
         mnuProjet.getItems().add(mniFermerProjet);
         /*
          * Menu affichage

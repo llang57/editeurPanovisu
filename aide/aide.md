@@ -102,7 +102,7 @@ Ce menu gère les fichiers de projet (`.pvu`). Un projet contient toute la confi
 - **Enregistrer le Projet** (Ctrl+S) : enregistre les modifications en cours.
 - **Enregistrer le Projet Sous...** (Ctrl+Shift+S) : enregistre sous un autre nom ou à un autre endroit, pratique pour créer une variante.
 - **Projets récents** : rouvre l'un des dix derniers projets.
-- **Quitter l'application** : ferme PanoVisu.
+- **Quitter l'application** (Ctrl+Q) : ferme PanoVisu.
 
 ### Menu Affichage
 
