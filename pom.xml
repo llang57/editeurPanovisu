@@ -309,6 +309,19 @@
         </resources>
 
         <plugins>
+            <!-- sourceDirectory vaut src, donc src/test en fait partie : sans cette exclusion,
+                 Javadoc lit aussi les tests et échoue, JUnit (portée test) étant absent de son
+                 classpath. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.11.2</version>
+                <configuration>
+                    <sourceFileExcludes>
+                        <sourceFileExclude>test/**</sourceFileExclude>
+                    </sourceFileExcludes>
+                </configuration>
+            </plugin>
             <!-- Build Number Incrementer - Désactivé sur CI (GitHub Actions) -->
             <!-- Plugin exec-maven-plugin déplacé dans les profils OS-spécifiques -->
 

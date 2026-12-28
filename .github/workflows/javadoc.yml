@@ -5,6 +5,7 @@ on:
     branches: [ master ]
     paths:
       - 'src/**/*.java'
+      - 'pom.xml'
       - '.github/workflows/javadoc.yml'
   workflow_dispatch:
 
