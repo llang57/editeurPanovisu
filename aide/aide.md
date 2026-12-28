@@ -424,11 +424,20 @@ Choisissez le style, la couleur, la position et l'espacement des boutons, puis l
 - la **barre de zoom** ;
 - la **barre d'outils**, avec les boutons *Plein Ecran*, *Autorotation* et *Mode Souris*.
 
+**Mode souris au démarrage** fixe le mode de déplacement à l'ouverture de la visite :
+
+- **Classique** : maintenez le clic et déplacez la souris pour faire tourner la vue. Plus la souris s'éloigne du point de départ, plus la rotation est rapide ; elle continue tant que le bouton reste enfoncé.
+- **StreetView** : maintenez le clic pour « attraper » l'image, qui suit exactement le geste et s'arrête avec lui, comme dans Google Street View.
+
+Le visiteur change de mode avec le bouton *Mode Souris* ; son choix est conservé d'un panoramique à l'autre. Sans barre, il garde le mode choisi ici : le réglage reste donc modifiable même si la barre est masquée. Sur écran tactile, la visite démarre toujours en mode StreetView.
+
 ### Barre de Navigation Personnalisée
 
 ![Rubrique Barre de Navigation Personnalisée](images/barrePersonnalisee.jpg)
 
 Elle remplace la barre classique par une barre que vous dessinez vous-même : l'activer désactive l'autre. Créez-la avec le bouton *Editer* ou avec le menu Outils (Ctrl+B), puis choisissez-la ici et réglez sa position, sa taille, celle des icônes et son opacité.
+
+**Mode souris au démarrage** est le même réglage que dans la barre classique : le modifier dans une rubrique le modifie dans l'autre.
 
 ### Plan
 
