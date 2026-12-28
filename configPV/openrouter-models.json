@@ -4,8 +4,8 @@
   "timeoutSeconds": 30,
   "models": [
     {
-      "id": "anthropic/claude-sonnet-5",
-      "displayName": "Claude Sonnet 5",
+      "id": "anthropic/claude-sonnet-5.6",
+      "displayName": "Claude Sonnet 5.6",
       "description": "Recommande - meilleur equilibre qualite/cout - env. 0.60 centime par description",
       "price": 2.0,
       "quality": 5,
@@ -13,19 +13,19 @@
       "enabled": true
     },
     {
-      "id": "anthropic/claude-opus-5",
-      "displayName": "Claude Opus 5",
-      "description": "Qualite maximale - env. 1.50 centime par description",
-      "price": 5.0,
+      "id": "anthropic/claude-opus-5.6",
+      "displayName": "Claude Opus 5.6",
+      "description": "Qualite maximale - env. 1.20 centime par description",
+      "price": 4.0,
       "quality": 5,
       "priority": 2,
       "enabled": true
     },
     {
-      "id": "anthropic/claude-haiku-4.5",
-      "displayName": "Claude Haiku 4.5",
-      "description": "Rapide, redaction soignee - env. 0.30 centime par description",
-      "price": 1.0,
+      "id": "anthropic/claude-haiku-5.5",
+      "displayName": "Claude Haiku 5.5",
+      "description": "Rapide, redaction soignee - env. 0.03 centime par description",
+      "price": 0.1,
       "quality": 4,
       "priority": 3,
       "enabled": true
@@ -33,17 +33,17 @@
     {
       "id": "google/gemini-3.8-flash",
       "displayName": "Gemini 3.8 Flash",
-      "description": "Generation Google recente - env. 0.22 centime par description",
-      "price": 0.75,
+      "description": "Generation Google recente - env. 0.25 centime par description",
+      "price": 0.825,
       "quality": 4,
       "priority": 4,
       "enabled": true
     },
     {
-      "id": "openai/gpt-5.6-luna",
-      "displayName": "GPT-5.6 Luna",
-      "description": "Generation OpenAI recente - env. 0.07 centime par description",
-      "price": 0.2,
+      "id": "openai/gpt-6-luna",
+      "displayName": "GPT-6 Luna",
+      "description": "Generation OpenAI recente - env. 0.03 centime par description",
+      "price": 0.1,
       "quality": 4,
       "priority": 5,
       "enabled": true
@@ -76,10 +76,10 @@
       "enabled": true
     },
     {
-      "id": "mistralai/mistral-small-3.2-24b-instruct",
-      "displayName": "Mistral Small 3.2",
+      "id": "mistralai/mistral-5-flash",
+      "displayName": "Mistral 5 Flash",
       "description": "Bon francais, tres economique - env. 0.02 centime par description",
-      "price": 0.075,
+      "price": 0.084,
       "quality": 3,
       "priority": 9,
       "enabled": true
@@ -87,8 +87,8 @@
     {
       "id": "mistralai/mistral-nemo",
       "displayName": "Mistral Nemo",
-      "description": "Le moins cher du catalogue - env. 0.00 centime par description",
-      "price": 0.019,
+      "description": "Le moins cher du catalogue - env. 0.01 centime par description",
+      "price": 0.029,
       "quality": 3,
       "priority": 10,
       "enabled": true
