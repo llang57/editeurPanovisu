@@ -1,0 +1,359 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu:  Fichier source de src/editeurpanovisu/ArchiveProjet.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('ArchiveProjet_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">ArchiveProjet.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="ArchiveProjet_8java.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>editeurpanovisu;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.io.IOException;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.io.InputStream;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.nio.charset.StandardCharsets;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> java.nio.file.Files;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> java.nio.file.InvalidPathException;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> java.nio.file.Path;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> java.nio.file.StandardCopyOption;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> java.util.ArrayList;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> java.util.Comparator;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> java.util.HashMap;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> java.util.HashSet;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">import</span> java.util.LinkedHashMap;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">import</span> java.util.List;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">import</span> java.util.Locale;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">import</span> java.util.Map;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">import</span> java.util.Set;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">import</span> java.util.TreeSet;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">import</span> java.util.regex.Pattern;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">import</span> java.util.stream.Stream;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">import</span> java.util.zip.Deflater;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">import</span> java.util.zip.ZipEntry;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">import</span> java.util.zip.ZipFile;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">import</span> java.util.zip.ZipOutputStream;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html">   33</a></span><span class="keyword">final</span> <span class="keyword">class </span><a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#aef2eeaa9899bb3484b1df0e47b47f8cc">ArchiveProjet</a> {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a9fe3fd25c65f76f724b0a94832d31488">   36</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keyword">final</span> Pattern <a class="code hl_variable" href="classediteurpanovisu_1_1ArchiveProjet.html#a9fe3fd25c65f76f724b0a94832d31488">INTERDITS</a> = Pattern.compile(<span class="stringliteral">&quot;[\\[\\];#=|&lt;&gt;]&quot;</span>);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#ac93db574bb981e2c48a8438d94f1027f">   37</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keyword">final</span> Pattern <a class="code hl_variable" href="classediteurpanovisu_1_1ArchiveProjet.html#ac93db574bb981e2c48a8438d94f1027f">FACE_CUBE</a> = Pattern.compile(<span class="stringliteral">&quot;(.*_)[fbudrl]&quot;</span>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="foldopen" id="foldopen00040" data-start="{" data-end="}">
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">   40</a></span>    record <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">Contenu</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> texte, <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map&lt;String, Path&gt;</a> fichiers, Set&lt;String&gt; introuvables) {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    }</div>
+</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="foldopen" id="foldopen00043" data-start="{" data-end="}">
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#aef2eeaa9899bb3484b1df0e47b47f8cc">   43</a></span>    <span class="keyword">private</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#aef2eeaa9899bb3484b1df0e47b47f8cc">ArchiveProjet</a>() {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a6b3d0b5ba8b8dcb5853bbb2d16fdbed9">   47</a></span>    <span class="keyword">static</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">Contenu</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a6b3d0b5ba8b8dcb5853bbb2d16fdbed9">prepare</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> texte) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map&lt;String, Path&gt;</a> fichiers = <span class="keyword">new</span> LinkedHashMap&lt;&gt;();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        Set&lt;String&gt; introuvables = <span class="keyword">new</span> TreeSet&lt;&gt;();</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        Set&lt;String&gt; pris = <span class="keyword">new</span> HashSet&lt;&gt;();</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map&lt;String, String&gt;</a> dejaPlaces = <span class="keyword">new</span> HashMap&lt;&gt;();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> relatif = <a class="code hl_class" href="classediteurpanovisu_1_1ReferencesProjet.html">ReferencesProjet</a>.<a class="code hl_function" href="classediteurpanovisu_1_1ReferencesProjet.html#afa26bd478e0316db4f30ea97b0f30ac5">transforme</a>(texte, (categorie, chemin)</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>                -&gt; dejaPlaces.computeIfAbsent(categorie + <span class="charliteral">&#39;\n&#39;</span> + chemin, cle -&gt; {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>                    Path fichier;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>                    try {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>                        fichier = Path.of(chemin).toAbsolutePath().normalize();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                    } catch (InvalidPathException ex) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>                        introuvables.add(chemin);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>                        <span class="keywordflow">return</span> chemin;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>                    }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                    <span class="keywordflow">if</span> (!Files.isRegularFile(fichier)) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                        introuvables.add(chemin);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                        return chemin;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                    }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                    List&lt;Path&gt; groupe = <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a73d9540a47c1618695ed7baf6256a7cd">avecCompagnons</a>(categorie, fichier);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                    <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> dossier = <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051">dossierLibre</a>(categorie, groupe, pris);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                    <span class="keywordflow">for</span> (<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> membre : groupe) {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> entree = dossier + <span class="stringliteral">&quot;/&quot;</span> + membre.getFileName();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                        pris.add(entree.toLowerCase(Locale.ROOT));</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                        fichiers.put(entree, membre);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                    }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                    <span class="keywordflow">return</span> dossier + <span class="stringliteral">&quot;/&quot;</span> + fichier.getFileName();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>                }));</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">Contenu</a>(relatif, fichiers, introuvables);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    }</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="foldopen" id="foldopen00078" data-start="{" data-end="}">
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a73d9540a47c1618695ed7baf6256a7cd">   78</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> List&lt;Path&gt; <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a73d9540a47c1618695ed7baf6256a7cd">avecCompagnons</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> categorie, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> fichier) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = fichier.getFileName().toString();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <span class="keywordtype">int</span> point = nom.lastIndexOf(<span class="charliteral">&#39;.&#39;</span>);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> base = point &lt; 0 ? nom : nom.substring(0, point);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> extension = point &lt; 0 ? <span class="stringliteral">&quot;&quot;</span> : nom.substring(point);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        List&lt;String&gt; noms = <span class="keyword">new</span> ArrayList&lt;&gt;();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keywordflow">if</span> (categorie.equals(<a class="code hl_class" href="classediteurpanovisu_1_1ReferencesProjet.html">ReferencesProjet</a>.<a class="code hl_variable" href="classediteurpanovisu_1_1ReferencesProjet.html#a9e948a4b5c2a42b6c660bbdfd7695ec9">PANOS</a>)) {</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            noms.add(base + <span class="stringliteral">&quot;Vignette.jpg&quot;</span>);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            var face = <a class="code hl_variable" href="classediteurpanovisu_1_1ArchiveProjet.html#ac93db574bb981e2c48a8438d94f1027f">FACE_CUBE</a>.matcher(base);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            <span class="keywordflow">if</span> (face.matches()) {</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>                <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> suffixe : List.of(<span class="stringliteral">&quot;f&quot;</span>, <span class="stringliteral">&quot;b&quot;</span>, <span class="stringliteral">&quot;u&quot;</span>, <span class="stringliteral">&quot;d&quot;</span>, <span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;l&quot;</span>)) {</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>                    noms.add(face.group(1) + suffixe + extension);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>                }</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            }</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (categorie.equals(<a class="code hl_class" href="classediteurpanovisu_1_1ReferencesProjet.html">ReferencesProjet</a>.<a class="code hl_variable" href="classediteurpanovisu_1_1ReferencesProjet.html#a25c730b2901b3479cc0b504873118cf0">BARRE</a>)) {</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>            noms.add(base + <span class="stringliteral">&quot;.shp&quot;</span>);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>        }</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        List&lt;Path&gt; groupe = <span class="keyword">new</span> ArrayList&lt;&gt;(List.of(fichier));</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> compagnon : noms) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> voisin = fichier.resolveSibling(compagnon);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>            <span class="keywordflow">if</span> (!compagnon.equals(nom) &amp;&amp; Files.isRegularFile(voisin)) {</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>                groupe.add(voisin);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>            }</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        }</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        <span class="keywordflow">return</span> groupe;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    }</div>
+</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
+<div class="foldopen" id="foldopen00106" data-start="{" data-end="}">
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051">  106</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051">dossierLibre</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> categorie, List&lt;Path&gt; groupe, Set&lt;String&gt; pris) {</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> = 1;; <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>++) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>            <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> dossier = <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> == 1 ? categorie : categorie + <span class="stringliteral">&quot;/&quot;</span> + <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            <span class="keywordflow">if</span> (groupe.stream().noneMatch(</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                    <a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a> -&gt; pris.contains((dossier + <span class="stringliteral">&quot;/&quot;</span> + <a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a>.getFileName()).toLowerCase(Locale.ROOT)))) {</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>                <span class="keywordflow">return</span> dossier;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>            }</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        }</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    }</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
+<div class="foldopen" id="foldopen00121" data-start="{" data-end="}">
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a72e62a9fab9b93e3e3f99d9c8c884e52">  121</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a72e62a9fab9b93e3e3f99d9c8c884e52">exporte</a>(<a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">Contenu</a> contenu, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nomPvu, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossierIcones, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> zip) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>        <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> provisoire = Files.createTempFile(zip.toAbsolutePath().getParent(), <span class="stringliteral">&quot;export&quot;</span>, <span class="stringliteral">&quot;.part&quot;</span>);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>            <span class="keywordflow">try</span> (ZipOutputStream sortie = <span class="keyword">new</span> ZipOutputStream(Files.newOutputStream(provisoire))) {</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>                <span class="comment">// Les images sont déjà compressées : le niveau rapide suffit.</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>                sortie.setLevel(Deflater.BEST_SPEED);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>                sortie.putNextEntry(<span class="keyword">new</span> ZipEntry(nomPvu));</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>                sortie.write(contenu.texte().getBytes(StandardCharsets.UTF_8));</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>                sortie.closeEntry();</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>                <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>.Entry&lt;<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a>&gt; fichier : contenu.fichiers().entrySet()) {</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>                    <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#abb587e1e2618dbe6e08f710d9020162b">ajoute</a>(sortie, fichier.getKey(), fichier.getValue());</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>                }</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>                <span class="keywordflow">try</span> (Stream&lt;Path&gt; icones = Files.walk(dossierIcones)) {</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>                    <span class="keywordflow">for</span> (<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> icone : icones.filter(Files::isRegularFile).toList()) {</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>                        <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#abb587e1e2618dbe6e08f710d9020162b">ajoute</a>(sortie, dossierIcones.relativize(icone).toString().replace(<span class="charliteral">&#39;\\&#39;</span>, <span class="charliteral">&#39;/&#39;</span>), icone);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>                    }</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>                }</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            }</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>            Files.move(provisoire, zip, StandardCopyOption.REPLACE_EXISTING);</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>        } <span class="keywordflow">finally</span> {</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>            Files.deleteIfExists(provisoire);</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        }</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    }</div>
+</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span> </div>
+<div class="foldopen" id="foldopen00145" data-start="{" data-end="}">
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#abb587e1e2618dbe6e08f710d9020162b">  145</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#abb587e1e2618dbe6e08f710d9020162b">ajoute</a>(ZipOutputStream sortie, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> entree, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> fichier) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        sortie.putNextEntry(<span class="keyword">new</span> ZipEntry(entree));</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        Files.copy(fichier, sortie);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>        sortie.closeEntry();</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    }</div>
+</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="foldopen" id="foldopen00151" data-start="{" data-end="}">
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a8d78170985bfbd2b265e973543e2b616">  151</a></span>    <span class="keyword">static</span> <span class="keywordtype">boolean</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a8d78170985bfbd2b265e973543e2b616">cheminUtilisable</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier) {</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        <span class="keywordflow">return</span> !<a class="code hl_variable" href="classediteurpanovisu_1_1ArchiveProjet.html#a9fe3fd25c65f76f724b0a94832d31488">INTERDITS</a>.matcher(dossier.toAbsolutePath().toString()).find();</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    }</div>
+</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span></div>
+<div class="foldopen" id="foldopen00161" data-start="{" data-end="}">
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#ab805ce98bf640214bb9a0c55e427c295">  161</a></span>    <span class="keyword">static</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ab805ce98bf640214bb9a0c55e427c295">importe</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> zip, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> parent) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>        <span class="keywordflow">try</span> (var archive = <span class="keyword">new</span> ZipFile(zip.toFile())) {</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>            <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier = <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d">nouveauDossier</a>(zip, parent);</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>            <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map&lt;Path, ZipEntry&gt;</a> cibles = <span class="keyword">new</span> LinkedHashMap&lt;&gt;();</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>            List&lt;Path&gt; projets = <span class="keyword">new</span> ArrayList&lt;&gt;();</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>            <span class="keywordflow">for</span> (ZipEntry entree : archive.stream().filter(<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a> -&gt; !<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.isDirectory()).toList()) {</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>                <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a> = <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>(dossier, entree.getName());</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>                cibles.put(<a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>, entree);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>                <span class="keywordflow">if</span> (entree.getName().toLowerCase(Locale.ROOT).endsWith(<span class="stringliteral">&quot;.pvu&quot;</span>)) {</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>                    projets.add(<a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>);</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>                }</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>            }</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>            <span class="keywordflow">if</span> (projets.size() != 1) {</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(zip.getFileName() + <span class="stringliteral">&quot; : &quot;</span> + projets.size() + <span class="stringliteral">&quot; .pvu&quot;</span>);</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>            }</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>            Files.createDirectory(dossier);</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>            <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>                <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>.Entry&lt;<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a>, ZipEntry&gt; <a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a> : cibles.entrySet()) {</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>                    Files.createDirectories(<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.getKey().getParent());</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>                    <span class="keywordflow">try</span> (InputStream entree = archive.getInputStream(<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.getValue())) {</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>                        Files.copy(entree, <a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.getKey());</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>                    }</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>                }</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>            } <span class="keywordflow">catch</span> (IOException | RuntimeException ex) {</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>                <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a2485d68fcf9ddaa59405c38ac2610f42">supprime</a>(dossier);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>                <span class="keywordflow">throw</span> ex;</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>            }</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>            <span class="keywordflow">return</span> projets.get(0);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>        }</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    }</div>
+</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span> </div>
+<div class="foldopen" id="foldopen00192" data-start="{" data-end="}">
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">  192</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>            <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a> = dossier.resolve(nom).normalize();</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>.startsWith(dossier) &amp;&amp; !<a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>.equals(dossier)) {</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">cible</a>;</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>            }</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>        } <span class="keywordflow">catch</span> (InvalidPathException ex) {</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>            <span class="comment">// Refusé ci-dessous, comme un chemin qui sort du dossier.</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>        }</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>        <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(nom);</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    }</div>
+</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span> </div>
+<div class="foldopen" id="foldopen00204" data-start="{" data-end="}">
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d">  204</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d">nouveauDossier</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> zip, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> parent) {</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = <a class="code hl_variable" href="classediteurpanovisu_1_1ArchiveProjet.html#a9fe3fd25c65f76f724b0a94832d31488">INTERDITS</a>.matcher(zip.getFileName().toString().replaceFirst(<span class="stringliteral">&quot;(?i)\\.zip$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>))</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>                .replaceAll(<span class="stringliteral">&quot;_&quot;</span>).replaceFirst(<span class="stringliteral">&quot;[. ]+$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>        <span class="keywordflow">if</span> (nom.isBlank()) {</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>            nom = <span class="stringliteral">&quot;projet&quot;</span>;</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>        }</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>        <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> base = parent.toAbsolutePath().normalize();</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>        <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier = base.resolve(nom);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> = 2; Files.exists(dossier); <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>++) {</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>            dossier = base.resolve(nom + <span class="stringliteral">&quot;-&quot;</span> + <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>        }</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>        <span class="keywordflow">return</span> dossier;</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    }</div>
+</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span></div>
+<div class="foldopen" id="foldopen00219" data-start="{" data-end="}">
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1ArchiveProjet.html#a2485d68fcf9ddaa59405c38ac2610f42">  219</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1ArchiveProjet.html#a2485d68fcf9ddaa59405c38ac2610f42">supprime</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>        <span class="keywordflow">try</span> (Stream&lt;Path&gt; contenu = Files.walk(dossier)) {</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>            <span class="keywordflow">for</span> (<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> chemin : contenu.sorted(Comparator.reverseOrder()).toList()) {</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>                Files.delete(chemin);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>            }</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        }</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    }</div>
+</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>}</div>
+</div>
+<div class="ttc" id="aOpenLayers_8js_html_a4ca754488880c6622cdd0e257fe5f5ea"><div class="ttname"><a href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></div><div class="ttdeci">OpenLayers String</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00059">OpenLayers.js:59</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_aa8a59085f9fc9a3b74d2e1e2281b3b06"><div class="ttname"><a href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a></div><div class="ttdeci">OpenLayers Map</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00159">OpenLayers.js:159</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_ad5a69a22a09c1158b06b6f2c53bf04f1"><div class="ttname"><a href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a></div><div class="ttdeci">function f</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00159">OpenLayers.js:159</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a2485d68fcf9ddaa59405c38ac2610f42"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a2485d68fcf9ddaa59405c38ac2610f42">editeurpanovisu.ArchiveProjet.supprime</a></div><div class="ttdeci">static void supprime(Path dossier)</div><div class="ttdoc">Efface un dossier créé par l&#39;éditeur : import interrompu ou icônes provisoires.</div><div class="ttdef"><b>Definition</b> <a href="#l00219">ArchiveProjet.java:219</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a6b3d0b5ba8b8dcb5853bbb2d16fdbed9"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a6b3d0b5ba8b8dcb5853bbb2d16fdbed9">editeurpanovisu.ArchiveProjet.prepare</a></div><div class="ttdeci">static Contenu prepare(String texte)</div><div class="ttdef"><b>Definition</b> <a href="#l00047">ArchiveProjet.java:47</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a72e62a9fab9b93e3e3f99d9c8c884e52"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a72e62a9fab9b93e3e3f99d9c8c884e52">editeurpanovisu.ArchiveProjet.exporte</a></div><div class="ttdeci">static void exporte(Contenu contenu, String nomPvu, Path dossierIcones, Path zip)</div><div class="ttdoc">Écrit le ZIP ; un ZIP existant n&#39;est remplacé qu&#39;une fois le nouveau complet.</div><div class="ttdef"><b>Definition</b> <a href="#l00121">ArchiveProjet.java:121</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a73d9540a47c1618695ed7baf6256a7cd"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a73d9540a47c1618695ed7baf6256a7cd">editeurpanovisu.ArchiveProjet.avecCompagnons</a></div><div class="ttdeci">static List&lt; Path &gt; avecCompagnons(String categorie, Path fichier)</div><div class="ttdoc">Fichiers que l&#39;éditeur lit à côté du fichier cité, sans qu&#39;ils figurent dans le projet.</div><div class="ttdef"><b>Definition</b> <a href="#l00078">ArchiveProjet.java:78</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a828721be71872f5f2c6f0dd8c2f68d5d"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d">editeurpanovisu.ArchiveProjet.nouveauDossier</a></div><div class="ttdeci">static Path nouveauDossier(Path zip, Path parent)</div><div class="ttdef"><b>Definition</b> <a href="#l00204">ArchiveProjet.java:204</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a8d78170985bfbd2b265e973543e2b616"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a8d78170985bfbd2b265e973543e2b616">editeurpanovisu.ArchiveProjet.cheminUtilisable</a></div><div class="ttdeci">static boolean cheminUtilisable(Path dossier)</div><div class="ttdef"><b>Definition</b> <a href="#l00151">ArchiveProjet.java:151</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_a9fe3fd25c65f76f724b0a94832d31488"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#a9fe3fd25c65f76f724b0a94832d31488">editeurpanovisu.ArchiveProjet.INTERDITS</a></div><div class="ttdeci">static final Pattern INTERDITS</div><div class="ttdoc">Séparateurs du format .pvu : un dossier qui en contient rendrait le projet illisible.</div><div class="ttdef"><b>Definition</b> <a href="#l00036">ArchiveProjet.java:36</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_ab50cdf337ac7a00e25ebdf775229a561"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#ab50cdf337ac7a00e25ebdf775229a561">editeurpanovisu.ArchiveProjet.Contenu</a></div><div class="ttdeci">record Contenu(String texte, Map&lt; String, Path &gt; fichiers, Set&lt; String &gt; introuvables)</div><div class="ttdoc">Texte du projet aux chemins relatifs, fichiers à placer dans le ZIP et fichiers absents du disque.</div><div class="ttdef"><b>Definition</b> <a href="#l00040">ArchiveProjet.java:40</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_ab805ce98bf640214bb9a0c55e427c295"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#ab805ce98bf640214bb9a0c55e427c295">editeurpanovisu.ArchiveProjet.importe</a></div><div class="ttdeci">static Path importe(Path zip, Path parent)</div><div class="ttdoc">Extrait le projet dans un nouveau sous-dossier, qui porte le nom du ZIP.</div><div class="ttdef"><b>Definition</b> <a href="#l00161">ArchiveProjet.java:161</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_abb587e1e2618dbe6e08f710d9020162b"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#abb587e1e2618dbe6e08f710d9020162b">editeurpanovisu.ArchiveProjet.ajoute</a></div><div class="ttdeci">static void ajoute(ZipOutputStream sortie, String entree, Path fichier)</div><div class="ttdef"><b>Definition</b> <a href="#l00145">ArchiveProjet.java:145</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_ac93db574bb981e2c48a8438d94f1027f"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#ac93db574bb981e2c48a8438d94f1027f">editeurpanovisu.ArchiveProjet.FACE_CUBE</a></div><div class="ttdeci">static final Pattern FACE_CUBE</div><div class="ttdef"><b>Definition</b> <a href="#l00037">ArchiveProjet.java:37</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_ae0b87ac192373694b13cd07a4275f4eb"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#ae0b87ac192373694b13cd07a4275f4eb">editeurpanovisu.ArchiveProjet.cible</a></div><div class="ttdeci">static Path cible(Path dossier, String nom)</div><div class="ttdef"><b>Definition</b> <a href="#l00192">ArchiveProjet.java:192</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_ae2961114ba13894906be2827e7a7c051"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051">editeurpanovisu.ArchiveProjet.dossierLibre</a></div><div class="ttdeci">static String dossierLibre(String categorie, List&lt; Path &gt; groupe, Set&lt; String &gt; pris)</div><div class="ttdoc">« images », puis « images/2 »… : les homonymes gardent leur nom, que d&#39;autres champs citent aussi.</div><div class="ttdef"><b>Definition</b> <a href="#l00106">ArchiveProjet.java:106</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ArchiveProjet_html_aef2eeaa9899bb3484b1df0e47b47f8cc"><div class="ttname"><a href="classediteurpanovisu_1_1ArchiveProjet.html#aef2eeaa9899bb3484b1df0e47b47f8cc">editeurpanovisu.ArchiveProjet.ArchiveProjet</a></div><div class="ttdeci">ArchiveProjet()</div><div class="ttdef"><b>Definition</b> <a href="#l00043">ArchiveProjet.java:43</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ReferencesProjet_html"><div class="ttname"><a href="classediteurpanovisu_1_1ReferencesProjet.html">editeurpanovisu.ReferencesProjet</a></div><div class="ttdoc">Chemins des fichiers cités dans le texte d&#39;un projet .pvu : relatifs dans le fichier,...</div><div class="ttdef"><b>Definition</b> <a href="ReferencesProjet_8java_source.html#l00024">ReferencesProjet.java:24</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ReferencesProjet_html_a25c730b2901b3479cc0b504873118cf0"><div class="ttname"><a href="classediteurpanovisu_1_1ReferencesProjet.html#a25c730b2901b3479cc0b504873118cf0">editeurpanovisu.ReferencesProjet.BARRE</a></div><div class="ttdeci">static final String BARRE</div><div class="ttdef"><b>Definition</b> <a href="ReferencesProjet_8java_source.html#l00028">ReferencesProjet.java:28</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ReferencesProjet_html_a9e948a4b5c2a42b6c660bbdfd7695ec9"><div class="ttname"><a href="classediteurpanovisu_1_1ReferencesProjet.html#a9e948a4b5c2a42b6c660bbdfd7695ec9">editeurpanovisu.ReferencesProjet.PANOS</a></div><div class="ttdeci">static final String PANOS</div><div class="ttdef"><b>Definition</b> <a href="ReferencesProjet_8java_source.html#l00026">ReferencesProjet.java:26</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1ReferencesProjet_html_afa26bd478e0316db4f30ea97b0f30ac5"><div class="ttname"><a href="classediteurpanovisu_1_1ReferencesProjet.html#afa26bd478e0316db4f30ea97b0f30ac5">editeurpanovisu.ReferencesProjet.transforme</a></div><div class="ttdeci">static String transforme(String texte, BinaryOperator&lt; String &gt; conversion)</div><div class="ttdoc">Remplace chaque chemin du projet.</div><div class="ttdef"><b>Definition</b> <a href="ReferencesProjet_8java_source.html#l00073">ReferencesProjet.java:73</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_a73aff07b65d7c0b09ccf6b4c4f1b7a9d"><div class="ttname"><a href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a></div><div class="ttdeci">function i(t, e)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_ab5902775854a8b8440bcd25e0fe1c120"><div class="ttname"><a href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a></div><div class="ttdeci">var e</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_a930e3162b7618d0d27ee5b4e543a58b8"><div class="ttname"><a href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a></div><div class="ttdeci">THREE Path</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00625">three.min1.js:625</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="ArchiveProjet_8java.html">ArchiveProjet.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

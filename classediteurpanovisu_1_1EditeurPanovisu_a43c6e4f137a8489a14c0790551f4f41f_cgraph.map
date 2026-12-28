@@ -1,22 +1,16 @@
 <map id="editeurpanovisu.EditeurPanovisu.panoChoixRegard" name="editeurpanovisu.EditeurPanovisu.panoChoixRegard">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,188,276,233"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab8da99461ff612be4471f67b7bab6107" title="Affiche la croix représentant le point de vue." alt="" coords="324,171,631,199"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,198,311,197,306,199,277,203"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,119,276,163"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab8da99461ff612be4471f67b7bab6107" title="Affiche la croix représentant le point de vue." alt="" coords="324,102,631,130"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,128,311,128,306,129,277,133"/>
 <area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af28f960b49fa3c90fdf1550b88acca3d" title="Retourne la valeur de iPanoActuel." alt="" coords="679,5,942,50"/>
-<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="178,185,244,149,323,116,409,90,498,69,666,43,661,45,499,75,411,95,325,121,246,154,181,190"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="681,75,940,119"/>
-<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="214,185,323,157,501,127,668,109,664,111,502,133,324,162,216,190"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1Panoramique.html#a1d2d3cb23e85cf4c7d6c2ac7883a3b22" title="Définit la valeur de lookAtX." alt="" coords="691,213,930,258"/>
-<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="276,213,676,228,674,233,276,218"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1Panoramique.html#abd93678c8d855f04fa98579dd53f53ca" title="Définit la valeur de lookAtY." alt="" coords="691,283,930,327"/>
-<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="276,227,677,284,674,288,276,232"/>
-<area shape="rect" id="Node000008" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="791,351,830,379"/>
-<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="189,231,253,258,324,282,454,313,583,336,779,362,773,362,582,341,453,319,323,288,251,263,189,236"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acb237199b624fc6c6ad099c990a71ebe" title="Retourne la valeur de iDecalageMac." alt="" coords="679,144,942,189"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="631,174,666,174,661,175,632,179"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="496,169,573,116,624,86,678,60,699,54,694,56,680,65,627,91,576,121,499,173"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="532,168,678,129,711,123,706,125,680,134,534,173"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="573,197,678,215,673,215,573,202"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="509,197,586,231,680,268,705,278,700,278,678,273,584,236,508,202"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="493,197,569,265,622,305,680,337,729,353,778,363,773,363,728,358,678,342,619,309,565,270,491,202"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="214,116,323,88,499,58,666,40,661,42,500,64,324,93,216,121"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="681,144,940,189"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="276,143,666,158,664,163,276,149"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="791,212,830,240"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="276,156,324,162,777,220,775,225,323,168,276,161"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acb237199b624fc6c6ad099c990a71ebe" title="Retourne la valeur de iDecalageMac." alt="" coords="679,75,942,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="631,104,666,105,661,106,632,110"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="532,99,678,60,706,55,711,54,680,65,534,104"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="573,127,668,144,663,144,573,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="508,127,585,163,680,198,730,211,779,222,773,222,729,216,678,204,583,168,507,133"/>
 </map>

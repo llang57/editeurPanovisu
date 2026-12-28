@@ -6,6 +6,7 @@ var hierarchy =
       [ "editeurpanovisu.DocumentationDialog.TestApp", "classediteurpanovisu_1_1DocumentationDialog_1_1TestApp.html", null ],
       [ "editeurpanovisu.EditeurPanovisu", "classediteurpanovisu_1_1EditeurPanovisu.html", null ]
     ] ],
+    [ "editeurpanovisu.ArchiveProjet", "classediteurpanovisu_1_1ArchiveProjet.html", null ],
     [ "AttributeProvider", null, [
       [ "editeurpanovisu.MarkdownViewer.CustomAttributeProvider", "classediteurpanovisu_1_1MarkdownViewer_1_1CustomAttributeProvider.html", null ]
     ] ],
@@ -91,6 +92,7 @@ var hierarchy =
     [ "editeurpanovisu.PrevisualiserConversionDialog", "classediteurpanovisu_1_1PrevisualiserConversionDialog.html", null ],
     [ "editeurpanovisu.ReadWriteImage", "classediteurpanovisu_1_1ReadWriteImage.html", null ],
     [ "editeurpanovisu.RedimensionnementImagesDialogController", "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html", null ],
+    [ "editeurpanovisu.ReferencesProjet", "classediteurpanovisu_1_1ReferencesProjet.html", null ],
     [ "Region", null, [
       [ "editeurpanovisu.NavigateurCarte", "classediteurpanovisu_1_1NavigateurCarte.html", null ],
       [ "editeurpanovisu.NavigateurCarteGluon", "classediteurpanovisu_1_1NavigateurCarteGluon.html", null ],

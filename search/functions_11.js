@@ -16,5 +16,6 @@ var searchData=
   ['nomsimportes_13',['nomsImportes',['../classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52',1,'editeurpanovisu::BibliothequeIcones']]],
   ['normalise_14',['normalise',['../classediteurpanovisu_1_1VerificationDescription.html#ae6ac57023133266f7c46306c5cb5b25e',1,'editeurpanovisu::VerificationDescription']]],
   ['normaliserenrgb_15',['normaliserEnRGB',['../classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a6bda189e213cef5787b129e80098b066',1,'editeurpanovisu::RedimensionnementImagesDialogController']]],
-  ['numberproperty_16',['numberProperty',['../classediteurpanovisu_1_1BigDecimalField.html#a2ddb75ec2e1d79bb0a984366df7f3f43',1,'editeurpanovisu::BigDecimalField']]]
+  ['nouveaudossier_16',['nouveauDossier',['../classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d',1,'editeurpanovisu::ArchiveProjet']]],
+  ['numberproperty_17',['numberProperty',['../classediteurpanovisu_1_1BigDecimalField.html#a2ddb75ec2e1d79bb0a984366df7f3f43',1,'editeurpanovisu::BigDecimalField']]]
 ];

@@ -1,9 +1,7 @@
 <map id="editeurpanovisu.EditeurPanovisu.afficheNord" name="editeurpanovisu.EditeurPanovisu.afficheNord">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,83,319,111"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,48,319,76"/>
 <area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af28f960b49fa3c90fdf1550b88acca3d" title="Retourne la valeur de iPanoActuel." alt="" coords="367,5,630,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,80,375,52,370,55,234,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="302,45,354,42,349,43,303,51"/>
 <area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="369,75,628,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="319,94,356,97,350,97,319,100"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1Panoramique.html#aa4edf5910b97074efc61f361c0f6215c" title="Définit la valeur de zeroNord." alt="" coords="379,144,618,189"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="233,109,375,140,370,141,233,114"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="302,74,356,82,351,82,302,79"/>
 </map>

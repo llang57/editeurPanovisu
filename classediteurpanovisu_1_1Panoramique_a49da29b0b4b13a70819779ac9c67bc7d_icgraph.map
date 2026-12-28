@@ -1,13 +1,12 @@
 <map id="editeurpanovisu.Panoramique.setAfficheTitre" name="editeurpanovisu.Panoramique.setAfficheTitre">
-<area shape="rect" id="Node000001" title="Définit la valeur de afficheTitre." alt="" coords="2676,489,2915,534"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="2349,459,2628,503"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2658,498,2628,498,2628,492,2663,498"/>
+<area shape="rect" id="Node000001" title="Définit la valeur de afficheTitre." alt="" coords="2676,464,2915,509"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="2349,464,2628,509"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2658,486,2628,489,2628,484,2663,486"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="2537,449,2520,445,2488,443,2459,445,2441,449,2434,455,2435,465,2431,462,2429,454,2439,445,2458,439,2488,437,2521,440,2543,449"/>
 <area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="2042,519,2301,563"/>
-<area shape="poly" id="edge37_Node000001_Node000003" title=" " alt="" coords="2658,518,2301,538,2301,532,2664,518"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="2537,443,2520,440,2488,437,2459,439,2441,444,2434,450,2435,460,2431,457,2429,448,2439,439,2458,434,2488,432,2521,434,2543,444"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="2355,506,2293,521,2293,515,2349,507"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="2343,512,2301,521,2301,516,2338,512"/>
 <area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1075,176,1334,221"/>
-<area shape="poly" id="edge32_Node000002_Node000017" title=" " alt="" coords="2366,456,1309,224,1310,219,2371,454"/>
+<area shape="poly" id="edge32_Node000002_Node000017" title=" " alt="" coords="2368,461,1307,224,1308,219,2372,459"/>
 <area shape="poly" id="edge31_Node000003_Node000003" title=" " alt="" coords="2222,503,2204,500,2171,497,2142,499,2123,504,2115,510,2117,520,2113,517,2110,508,2121,499,2141,494,2172,492,2205,494,2227,504"/>
 <area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="714,579,991,623"/>
 <area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="2056,566,1995,578,1857,592,1716,602,1439,612,1188,613,992,609,991,604,1188,607,1438,607,1716,596,1856,587,1994,573,2050,567"/>

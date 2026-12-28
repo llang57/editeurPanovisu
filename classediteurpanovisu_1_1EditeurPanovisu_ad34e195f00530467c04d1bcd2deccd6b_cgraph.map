@@ -1,0 +1,13 @@
+<map id="editeurpanovisu.EditeurPanovisu.lanceTache" name="editeurpanovisu.EditeurPanovisu.lanceTache">
+<area shape="rect" id="Node000001" title="Exécute un travail long hors du fil JavaFX, l&#39;interface étant bloquée derrière le panneau d&#39;attente." alt="" coords="5,72,279,117"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae6f4277cb1b253d444da01179a3a871a" title=" " alt="" coords="327,16,609,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="258,69,381,47,376,49,260,74"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#afd0112376a411f4405f2c04fb495186a" title=" " alt="" coords="327,72,609,117"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="279,92,314,94,308,95,279,97"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a660a9c92c4f4c2ebffb0a21e939c567d" title=" " alt="" coords="449,140,487,168"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="264,115,327,126,436,148,431,149,326,132,264,120"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acf3c0ed89979b5a30e1b6e215cc87c07" title="Retourne la valeur de stPrincipal." alt="" coords="657,5,916,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="609,27,644,29,639,29,610,32"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a824a3ddcb1f84384771fbaab6febfc4c" title="Retourne la valeur de apAttends." alt="" coords="657,75,916,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="609,93,644,96,639,96,609,98"/>
+</map>

@@ -1,6 +1,6 @@
 <map id="editeurpanovisu.GestionnaireInterfaceController.videIconesManquantes" name="editeurpanovisu.GestionnaireInterfaceController.videIconesManquantes">
 <area shape="rect" id="Node000001" title="Rend les noms signalés depuis le dernier appel, puis les oublie." alt="" coords="2678,507,2974,551"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a7d3186d0dee5f4d1f5bdb957850a55dc" title=" " alt="" coords="2349,536,2630,581"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a04b2f1a0a59bd979fed11b0e0f35b382" title=" " alt="" coords="2349,536,2630,581"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2665,543,2631,549,2630,543,2660,543"/>
 <area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aaa73f77d9d07da212aa225445df0e801" title="Avant l&#39;analyse du projet : ses icônes importées ailleurs rejoignent la bibliothèque." alt="" coords="2005,433,2301,478"/>
 <area shape="poly" id="edge33_Node000001_Node000018" title=" " alt="" coords="2660,511,2301,474,2301,469,2665,511"/>

@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.EditeurPanovisu.placeLegende" name="editeurpanovisu.EditeurPanovisu.placeLegende">
+<area shape="rect" id="Node000001" title="En bas de la partie visible de la zone, qui peut dépasser de la fenêtre, et jamais sur le panoramique..." alt="" coords="634,5,907,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a3efa1918ee5ceb529aca4fbd6d66650b" title="Légende sous le panoramique : une rangée de repères, une rangée de gestes, ancrées en bas de la zone." alt="" coords="320,5,586,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="616,28,586,30,586,25,621,28"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,5,272,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,28,272,30,272,25,307,28"/>
+</map>

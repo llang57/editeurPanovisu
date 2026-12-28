@@ -1,0 +1,10 @@
+<map id="editeurpanovisu.ReferencesProjet.transformePage" name="editeurpanovisu.ReferencesProjet.transformePage">
+<area shape="rect" id="Node000001" title="Le chemin d&#39;une image est écrit deux fois : ligne « imagePath: » et attribut src du texte." alt="" coords="5,26,209,71"/>
+<area shape="rect" id="Node000002" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="508,5,546,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,23,256,11,313,6,358,6,460,11,495,16,490,16,460,16,358,11,314,12,257,16,192,28"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ReferencesProjet.html#aa2aee47875169ce8b1c02c8e22407bec" title=" " alt="" coords="257,26,460,71"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,46,244,48,238,49,210,51"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ReferencesProjet.html#a19ce326b306c34f72c1f152db4f5c70b" title=" " alt="" coords="257,96,460,140"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="191,69,263,90,258,91,191,74"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="460,28,495,25,490,26,461,33"/>
+</map>

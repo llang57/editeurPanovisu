@@ -1,0 +1,20 @@
+<map id="editeurpanovisu.ReferencesProjet.transforme" name="editeurpanovisu.ReferencesProjet.transforme">
+<area shape="rect" id="Node000001" title="Remplace chaque chemin du projet." alt="" coords="5,105,209,150"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ReferencesProjet.html#ad704d0945ac4182a9356ebbedf2913ae" title=" " alt="" coords="257,5,460,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,102,256,60,276,54,272,57,258,65,159,107"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ReferencesProjet.html#a2c010203bc5545aeee0f239ab04b88c1" title=" " alt="" coords="257,75,460,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,113,243,110,239,112,210,118"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ReferencesProjet.html#aa2aee47875169ce8b1c02c8e22407bec" title=" " alt="" coords="508,135,711,179"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="209,131,494,148,491,152,209,136"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1ReferencesProjet.html#a7f7ec728218a7a58147e1771bad4ee6b" title="Le chemin d&#39;une image est écrit deux fois : ligne « imagePath: » et attribut src du texte." alt="" coords="257,195,460,239"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="172,148,281,188,276,190,172,153"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="590,48,629,76"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="460,39,578,57,573,58,461,44"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="460,80,578,66,573,68,461,86"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="759,174,798,202"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="712,173,746,181,741,182,712,178"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="454,191,496,184,501,183,455,197"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="460,207,746,189,741,191,460,213"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1ReferencesProjet.html#a19ce326b306c34f72c1f152db4f5c70b" title=" " alt="" coords="508,255,711,299"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="455,237,501,251,496,250,455,243"/>
+</map>

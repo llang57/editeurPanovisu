@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.EditeurPanovisu.dossierDeDepart" name="editeurpanovisu.EditeurPanovisu.dossierDeDepart">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,291,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adfb911b90e69db0dcb4332ab5832f2b5" title="Retourne la valeur de strCurrentDir." alt="" coords="339,5,598,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="291,44,326,43,321,44,291,50"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a633d80c4c08c7214d0f45e9132e94cb5" title="Retourne la valeur de strRepertoireProjet." alt="" coords="339,75,598,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="291,75,326,81,320,81,291,80"/>
+</map>

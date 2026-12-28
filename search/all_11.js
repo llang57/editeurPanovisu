@@ -62,12 +62,13 @@ var searchData=
   ['not_59',['NOT',['../OpenLayers_8js.html#a3f5706bc9c938e656714d13fdb1bce9b',1,'OpenLayers.js']]],
   ['not_5fequal_5fto_60',['NOT_EQUAL_TO',['../OpenLayers_8js.html#a25e1510fd309e6950be61fa55170e36f',1,'OpenLayers.js']]],
   ['notoriete_61',['NOTORIETE',['../classediteurpanovisu_1_1VerificationDescription.html#a16ec742e6a264f572fe50f3ab79c6efb',1,'editeurpanovisu::VerificationDescription']]],
-  ['nt_62',['nt',['../leaflet_8js.html#ab556410cc726ec92dfaa07495255d7f7',1,'leaflet.js']]],
-  ['nulltransform_63',['nullTransform',['../OpenLayers_8js.html#aabb32370b5dcfc8c343949ca808f94b4',1,'OpenLayers.js']]],
-  ['num_5fctx_64',['NUM_CTX',['../classediteurpanovisu_1_1OllamaService.html#a6cc771f8afaca0d97f8498d9e00f0f8f',1,'editeurpanovisu::OllamaService']]],
-  ['num_5fpredict_65',['NUM_PREDICT',['../classediteurpanovisu_1_1OllamaService.html#aebb77bc3ea466d87bac11f8748f51c74',1,'editeurpanovisu::OllamaService']]],
-  ['number_66',['Number',['../OpenLayers_8js.html#a18d400f3cb88fa087a97642bc8da34ee',1,'OpenLayers.js']]],
-  ['number_67',['number',['../classediteurpanovisu_1_1BigDecimalField.html#a69567cef5ea8fd74d8413751df2110e9',1,'editeurpanovisu::BigDecimalField']]],
-  ['numberproperty_68',['numberProperty',['../classediteurpanovisu_1_1BigDecimalField.html#a2ddb75ec2e1d79bb0a984366df7f3f43',1,'editeurpanovisu::BigDecimalField']]],
-  ['numeropano_69',['numeroPano',['../panovisuInit_8js.html#aeae7be9074369b212399a97e8bae295d',1,'panovisuInit.js']]]
+  ['nouveaudossier_62',['nouveauDossier',['../classediteurpanovisu_1_1ArchiveProjet.html#a828721be71872f5f2c6f0dd8c2f68d5d',1,'editeurpanovisu::ArchiveProjet']]],
+  ['nt_63',['nt',['../leaflet_8js.html#ab556410cc726ec92dfaa07495255d7f7',1,'leaflet.js']]],
+  ['nulltransform_64',['nullTransform',['../OpenLayers_8js.html#aabb32370b5dcfc8c343949ca808f94b4',1,'OpenLayers.js']]],
+  ['num_5fctx_65',['NUM_CTX',['../classediteurpanovisu_1_1OllamaService.html#a6cc771f8afaca0d97f8498d9e00f0f8f',1,'editeurpanovisu::OllamaService']]],
+  ['num_5fpredict_66',['NUM_PREDICT',['../classediteurpanovisu_1_1OllamaService.html#aebb77bc3ea466d87bac11f8748f51c74',1,'editeurpanovisu::OllamaService']]],
+  ['number_67',['Number',['../OpenLayers_8js.html#a18d400f3cb88fa087a97642bc8da34ee',1,'OpenLayers.js']]],
+  ['number_68',['number',['../classediteurpanovisu_1_1BigDecimalField.html#a69567cef5ea8fd74d8413751df2110e9',1,'editeurpanovisu::BigDecimalField']]],
+  ['numberproperty_69',['numberProperty',['../classediteurpanovisu_1_1BigDecimalField.html#a2ddb75ec2e1d79bb0a984366df7f3f43',1,'editeurpanovisu::BigDecimalField']]],
+  ['numeropano_70',['numeroPano',['../panovisuInit_8js.html#aeae7be9074369b212399a97e8bae295d',1,'panovisuInit.js']]]
 ];

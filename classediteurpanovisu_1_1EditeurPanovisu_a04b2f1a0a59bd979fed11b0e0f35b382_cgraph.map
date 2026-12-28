@@ -1,0 +1,11 @@
+<map id="editeurpanovisu.EditeurPanovisu.avertitElementsManquants" name="editeurpanovisu.EditeurPanovisu.avertitElementsManquants">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,65,287,110"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae6f4277cb1b253d444da01179a3a871a" title=" " alt="" coords="342,14,624,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,62,334,50,384,44,379,45,335,56,271,67"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab6bd2381116e3cc68f9ba3e5b3aee587" title="Une liste trop longue ferait sortir les boutons de l&#39;écran." alt="" coords="350,65,616,110"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="287,85,337,87,332,88,287,90"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a22daba276184dbbea2c0ba639a30d938" title="Rend les noms signalés depuis le dernier appel, puis les oublie." alt="" coords="335,135,631,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="258,108,359,131,354,131,258,113"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acf3c0ed89979b5a30e1b6e215cc87c07" title="Retourne la valeur de stPrincipal." alt="" coords="679,5,938,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="624,25,666,27,661,28,625,30"/>
+</map>

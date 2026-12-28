@@ -1,5 +1,5 @@
 <map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,14,64,42"/>
-<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1DocumentationDialog.html" title="Dialogue pour afficher la documentation au format Markdown." alt="" coords="112,5,342,50"/>
-<area shape="poly" id="edge17_Node000000_Node000001" title=" " alt="" coords="79,25,114,27,109,28,79,30"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,58,33"/>
+<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1GrilleIcones.html" title="Grille d&#39;icônes cliquables, à laquelle on peut ajouter une icône après sa création." alt="" coords="106,5,313,33"/>
+<area shape="poly" id="edge13_Node000000_Node000001" title=" " alt="" coords="73,17,108,19,103,20,74,22"/>
 </map>
