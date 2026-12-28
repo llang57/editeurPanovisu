@@ -2,6 +2,41 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Current State (2026-12-28)
+
+**v3.4.21 is released** (tag on `c46adaf2`, build 3752; Windows, macOS and Linux files published). It contains
+#13 (icon import), #19 (movable projects, ZIP export/import), the redesigned toolbar and legend, and the fix for
+hotspot colours lost in the generated tour. The older `feat/*` branches are merged; nothing is in progress.
+
+Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
+
+| # | Request | Status |
+|---|---------|--------|
+| 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies to PhotoDidacte (Jorge) drafted on 2026-12-28 for the maintainer to post: check the discussions |
+| 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
+| **15** | **PDF hotspot** | **Next, design not started** |
+| 14 | Custom page header and footer | After #15 |
+
+**#15, first analysis.** Show a PDF the way an HTML page is shown: pick the file, copy it into the tour, choose
+left / centre / right. The HTML hotspot already opens an `<iframe>` with a width and a position (`afficheHTML` in
+`panovisu.js`, model `HotspotHTML`), so a PDF could be a third kind of content next to the internal page and the
+external URL. The PDF must also follow the project (`ReferencesProjet`, `ArchiveProjet`). Open decision: phones,
+Android above all, often display a PDF badly in a frame. Suggested: add an "open the PDF" button first, rather
+than embed a full viewer.
+
+**#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
+Larger and riskier: the panorama fills the page today, so full screen, phones and the placement of the bars,
+compass and thumbnails all need checking. Open decision: keep or hide the bands in full screen and on phones.
+Some sites refuse to be framed.
+
+**How we work.** The maintainer writes in French; answer in French. For a feature: a short design to approve, saved
+in `docs/superpowers/specs/`, a plan in `docs/superpowers/plans/`, a `feat/...` branch, then the maintainer tests the
+application before the merge into master. Ask before pushing or tagging.
+
+**On a new machine**, create `api-keys.properties` from its template: it is not in git.
+
+Update this section when a request is finished or a version is released.
+
 ## Build Commands
 
 ```bash
@@ -54,7 +89,7 @@ fails on any current build.
 
 Maven's `initialize` phase runs `increment-build.ps1` (profile `windows`) or `increment-build.sh`
 (profile `unix`) — selected automatically by OS family. The script:
-- Reads / increments `build.num` (currently ~3748)
+- Reads / increments `build.num` (3752 at v3.4.21)
 - Rewrites `build.numero=` in `src/editeurpanovisu/i18n/PanoVisu.properties`
 - Rewrites `Application.buildnumber=` in `src/project.properties`
 
@@ -73,6 +108,15 @@ When bumping the version, update these 4 files — everything else resolves the 
 
 `build-installer.ps1` and `create-linux-portable.sh` detect the JAR name via glob. The release workflow
 reads the GitHub release body from `RELEASE_NOTES_vX.Y.Z.md`, so create that file before tagging.
+
+Then push master and an annotated tag (`git tag -a vX.Y.Z -m "EditeurPanovisu vX.Y.Z"`): the tag starts
+`build-release.yml`, which builds and publishes everything. The release notes are in French, for users.
+
+If the interface changed, redo the matching screenshots in `aide/images/` (light blue theme
+`MINIMALISTE_BLEU_CLAIR`), which `aide/aide.md` shows in the F1 help.
+
+**Line endings and encodings**: sources are CRLF in the working tree. `PanoVisu.properties` has a BOM and is stored with
+CRLF in git; `PanoVisu_fr.properties` is ASCII with `\uXXXX` escapes. Check `git diff --stat` after a scripted edit.
 
 ## Project Layout Quirks
 
@@ -133,6 +177,14 @@ side, or previously saved projects break.
 **File paths are relative on disk, absolute in memory.** `ReferencesProjet` rewrites them in the project text:
 `ecrit()` just before saving, `lit()` just before parsing. Files outside the project folder stay absolute. Any new
 field that holds a user file path must be added to its patterns, otherwise it breaks when the project is moved.
+Versions up to 3.4.20 cannot find the images of a project saved with relative paths.
+
+**Moving a project.** `ArchiveProjet` writes and reads the project ZIP (*Exporter / Importer le projet*), which is not
+the ZIP of the published tour. `BibliothequeIcones` manages imported icons: they stay available to every project, and a
+copy is saved in `icones/` next to the `.pvu`.
+
+**Hotspot icons are rebuilt after the whole file is parsed** (`reconstruireIconesHotspots()`). Doing it earlier lost the
+custom colours in the generated tour when the project was the first one opened.
 
 ### Export pipeline (editor → published visit)
 
@@ -253,13 +305,12 @@ mvn test -Dtest=OrdrePanoramiqueDimensionTest   # one class
 classes into the shipped JAR. The `default-compile` execution therefore excludes `test/**`. Change
 one without the other and tests either fail to compile or get shipped.
 
-Current tests, both covering the issue #16 regression (list height must equal a whole number of
-*imposed* rows):
+76 tests at v3.4.21. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
+`ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
-| Test | Needs a display? |
-|------|------------------|
-| `editeurpanovisu.OrdrePanoramiqueDimensionTest` | no — pure arithmetic, runs in CI |
-| `editeurpanovisu.OrdrePanoramiqueRenduTest` | yes — starts the JavaFX toolkit. `linux-ci.yml` runs the suite under `xvfb-run -a`, so it **executes** in CI; it still degrades to skipped (via `assumeTrue`) on any environment without a display, rather than failing |
+These start the JavaFX toolkit and need a display: `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
+`IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
+`xvfb-run -a`, so they **execute** in CI; without a display they degrade to skipped (via `assumeTrue`) rather than fail.
 
 Keep that fallback: `linux-ci.yml` treats a test failure as fatal, so a UI-dependent test must
 degrade to skipped — never fail — if the virtual display is ever unavailable.
@@ -276,7 +327,7 @@ degrade to skipped — never fail — if the virtual display is ever unavailable
 
 | Workflow | Trigger | Does |
 |----------|---------|------|
-| `build-release.yml` | tag push / manual | Windows installer via `build-installer.ps1`, Linux portable archive |
+| `build-release.yml` | tag push / manual | Windows installer via `build-installer.ps1`, macOS DMG, Linux portable archive, then the GitHub release |
 | `linux-ci.yml` | push / PR | compile + package on Ubuntu with Intel OpenCL installed |
 | `pr-check.yml` | PR | quick `mvn clean compile`; test step is explicitly non-blocking |
 | `javadoc.yml` / `docs.yml` / `pages.yml` | push | Javadoc and Doxygen → GitHub Pages |
