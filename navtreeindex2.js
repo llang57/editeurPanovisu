@@ -1,5 +1,7 @@
 var NAVTREEINDEX2 =
 {
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html":[2,0,0,9],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a019215c86c72f1b676b692b72323a458":[1,0,0,9,19],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a019215c86c72f1b676b692b72323a458":[2,0,0,9,19],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a0575029a4641dbea377f1b0ecd6484b6":[1,0,0,9,47],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a0575029a4641dbea377f1b0ecd6484b6":[2,0,0,9,47],
@@ -247,7 +249,5 @@ var NAVTREEINDEX2 =
 "classediteurpanovisu_1_1DocumentationDialog.html#a9ededbc3aa138a02bca1f793a400263e":[2,0,0,12,13],
 "classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1":[1,0,0,12,3],
 "classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1":[2,0,0,12,3],
-"classediteurpanovisu_1_1DocumentationDialog.html#aa277278a9d2d851a6db938e0a845c57d":[1,0,0,12,10],
-"classediteurpanovisu_1_1DocumentationDialog.html#aa277278a9d2d851a6db938e0a845c57d":[2,0,0,12,10],
-"classediteurpanovisu_1_1DocumentationDialog.html#abfa02fd578e35a253fa3015754a8edab":[1,0,0,12,11]
+"classediteurpanovisu_1_1DocumentationDialog.html#aa277278a9d2d851a6db938e0a845c57d":[1,0,0,12,10]
 };

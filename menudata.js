@@ -26,7 +26,10 @@ var menudata={children:[
 {text:"Page principale",url:"index.html"},
 {text:"Pages associées",url:"pages.html"},
 {text:"Paquetages",url:"namespaces.html",children:[
-{text:"Liste des paquetages",url:"namespaces.html"}]},
+{text:"Liste des paquetages",url:"namespaces.html"},
+{text:"Membres de paquetage",url:"namespacemembers.html",children:[
+{text:"Tout",url:"namespacemembers.html"},
+{text:"Fonctions",url:"namespacemembers_func.html"}]}]},
 {text:"Classes",url:"annotated.html",children:[
 {text:"Liste des classes",url:"annotated.html"},
 {text:"Index des classes",url:"classes.html"},

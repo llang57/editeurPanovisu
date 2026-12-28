@@ -1,5 +1,9 @@
 var NAVTREEINDEX27 =
 {
+"classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#aebb56a827870dcd2b3621002217d4ade":[2,0,0,60,78],
+"classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#aed1e4d51da4f14c268b1ee2a70f96738":[1,0,0,60,5],
+"classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#aed1e4d51da4f14c268b1ee2a70f96738":[2,0,0,60,5],
+"classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#aee58ee4afe4c10c9d0ef98f2d26ca223":[1,0,0,60,75],
 "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#aee58ee4afe4c10c9d0ef98f2d26ca223":[2,0,0,60,75],
 "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#af0a75754baa6132123bad0be7bb0eb9b":[1,0,0,60,40],
 "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#af0a75754baa6132123bad0be7bb0eb9b":[2,0,0,60,40],
@@ -245,9 +249,5 @@ var NAVTREEINDEX27 =
 "classediteurpanovisu_1_1gpu_1_1GPUManager.html#ab9275a8ae387b50294debd8f0ab02d3c":[2,0,0,1,1,12],
 "classediteurpanovisu_1_1gpu_1_1GPUManager.html#abbeb3526be42f3e1f3086f72b1b114e5":[1,0,0,1,1,9],
 "classediteurpanovisu_1_1gpu_1_1GPUManager.html#abbeb3526be42f3e1f3086f72b1b114e5":[2,0,0,1,1,9],
-"classediteurpanovisu_1_1gpu_1_1GPUManager.html#acec4668b6b0870b949646583af37fe44":[1,0,0,1,1,8],
-"classediteurpanovisu_1_1gpu_1_1GPUManager.html#acec4668b6b0870b949646583af37fe44":[2,0,0,1,1,8],
-"classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad0545dc80ef79028c427345f48ffb330":[1,0,0,1,1,7],
-"classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad0545dc80ef79028c427345f48ffb330":[2,0,0,1,1,7],
-"classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad1ab06b39d7fbce4e248268e06f4de28":[1,0,0,1,1,4]
+"classediteurpanovisu_1_1gpu_1_1GPUManager.html#acec4668b6b0870b949646583af37fe44":[1,0,0,1,1,8]
 };

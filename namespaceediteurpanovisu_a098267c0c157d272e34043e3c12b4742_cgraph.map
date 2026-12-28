@@ -1,0 +1,8 @@
+<map id="editeurpanovisu.PlacementPanneau" name="editeurpanovisu.PlacementPanneau">
+<area shape="rect" id="Node000001" title="Place un panneau de taille fixe dans la zone visible : centré, et réduit s&#39;il ne tient pas." alt="" coords="5,29,205,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="72,28,71,19,77,10,88,5,105,3,123,5,135,13,130,14,121,10,105,8,90,10,80,14,77,21,78,30"/>
+<area shape="rect" id="Node000002" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="253,11,291,39"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="205,33,240,30,234,31,206,38"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="253,63,291,91"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="205,64,240,72,234,72,205,70"/>
+</map>

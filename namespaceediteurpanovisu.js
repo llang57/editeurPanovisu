@@ -61,5 +61,6 @@ var namespaceediteurpanovisu =
     [ "TransformationsPanoramiqueGPU", "classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html", "classediteurpanovisu_1_1TransformationsPanoramiqueGPU" ],
     [ "VerificationDescription", "classediteurpanovisu_1_1VerificationDescription.html", "classediteurpanovisu_1_1VerificationDescription" ],
     [ "VisualiseurImagesPanoramiques", "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html", "classediteurpanovisu_1_1VisualiseurImagesPanoramiques" ],
-    [ "ZoneTelecommande", "classediteurpanovisu_1_1ZoneTelecommande.html", "classediteurpanovisu_1_1ZoneTelecommande" ]
+    [ "ZoneTelecommande", "classediteurpanovisu_1_1ZoneTelecommande.html", "classediteurpanovisu_1_1ZoneTelecommande" ],
+    [ "PlacementPanneau", "namespaceediteurpanovisu.html#a098267c0c157d272e34043e3c12b4742", null ]
 ];

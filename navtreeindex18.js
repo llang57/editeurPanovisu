@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"classediteurpanovisu_1_1HotspotHTML.html#a1f6bb1898c2abd7f3e9e1d398d7ae378":[2,0,0,24,7],
+"classediteurpanovisu_1_1HotspotHTML.html#a221f55d0424591e6326727fc5cc6f8e0":[1,0,0,24,29],
+"classediteurpanovisu_1_1HotspotHTML.html#a221f55d0424591e6326727fc5cc6f8e0":[2,0,0,24,29],
+"classediteurpanovisu_1_1HotspotHTML.html#a272f795edfe29d8a93483e2cac46ec60":[1,0,0,24,45],
 "classediteurpanovisu_1_1HotspotHTML.html#a272f795edfe29d8a93483e2cac46ec60":[2,0,0,24,45],
 "classediteurpanovisu_1_1HotspotHTML.html#a27560af6aa74b968490f068a1a980598":[1,0,0,24,53],
 "classediteurpanovisu_1_1HotspotHTML.html#a27560af6aa74b968490f068a1a980598":[2,0,0,24,53],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "classediteurpanovisu_1_1HuggingFaceClient.html#ae1fed5c04dd4e895c2b5d7a6eca84346":[2,0,0,26,2],
 "classediteurpanovisu_1_1ImageEditeurHTML.html":[1,0,0,27],
 "classediteurpanovisu_1_1ImageEditeurHTML.html":[2,0,0,27],
-"classediteurpanovisu_1_1ImageEditeurHTML.html#a67a09b520fbbbce9985a8ee631991e36":[1,0,0,27,2],
-"classediteurpanovisu_1_1ImageEditeurHTML.html#a67a09b520fbbbce9985a8ee631991e36":[2,0,0,27,2],
-"classediteurpanovisu_1_1ImageEditeurHTML.html#ac5a2cb097e8ab585f6ba88a54d50de29":[1,0,0,27,0],
-"classediteurpanovisu_1_1ImageEditeurHTML.html#ac5a2cb097e8ab585f6ba88a54d50de29":[2,0,0,27,0],
-"classediteurpanovisu_1_1ImageEditeurHTML.html#aeb4365677a1bc2f6d815bf09e14eeda6":[1,0,0,27,3]
+"classediteurpanovisu_1_1ImageEditeurHTML.html#a67a09b520fbbbce9985a8ee631991e36":[1,0,0,27,2]
 };

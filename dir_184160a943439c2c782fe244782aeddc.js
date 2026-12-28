@@ -49,6 +49,7 @@ var dir_184160a943439c2c782fe244782aeddc =
     [ "PanoramicCube.java", "PanoramicCube_8java.html", "PanoramicCube_8java" ],
     [ "Panoramique.java", "Panoramique_8java.html", "Panoramique_8java" ],
     [ "PanoramiqueCellule.java", "PanoramiqueCellule_8java.html", "PanoramiqueCellule_8java" ],
+    [ "PlacementPanneau.java", "PlacementPanneau_8java.html", "PlacementPanneau_8java" ],
     [ "Plan.java", "Plan_8java.html", "Plan_8java" ],
     [ "PopUpDialogController.java", "PopUpDialogController_8java.html", "PopUpDialogController_8java" ],
     [ "PositionImage.java", "PositionImage_8java.html", "PositionImage_8java" ],

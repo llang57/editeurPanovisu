@@ -1,0 +1,12 @@
+<map id="editeurpanovisu.EditeurPanovisu.affichePanneauCentre" name="editeurpanovisu.EditeurPanovisu.affichePanneauCentre">
+<area shape="rect" id="Node000001" title="Affiche un panneau au centre de la partie visible du panoramique, réduit s&#39;il n&#39;y tient pas." alt="" coords="5,52,288,97"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab06447aa93b79a9f40b52f86d4b209d9" title="Retourne la valeur de scnPrincipale." alt="" coords="336,5,595,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,51,323,48,317,50,289,56"/>
+<area shape="rect" id="Node000003" href="$namespaceediteurpanovisu.html#a098267c0c157d272e34043e3c12b4742" title="Place un panneau de taille fixe dans la zone visible : centré, et réduit s&#39;il ne tient pas." alt="" coords="366,99,565,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="288,92,353,104,348,105,288,98"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="428,97,426,89,433,80,446,74,465,72,486,74,501,83,495,83,485,80,465,77,447,79,436,84,431,90,432,100"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="643,80,681,108"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="565,105,625,99,630,99,566,110"/>
+<area shape="rect" id="Node000005" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="643,132,681,160"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="566,131,630,142,625,142,565,137"/>
+</map>

@@ -1,5 +1,9 @@
 var NAVTREEINDEX22 =
 {
+"classediteurpanovisu_1_1NavigateurPanoramique.html#a769dc8927a14277ddb28d4ff451eab03":[2,0,0,41,68],
+"classediteurpanovisu_1_1NavigateurPanoramique.html#a799231ed263e28fb7da548be99703bcb":[1,0,0,41,76],
+"classediteurpanovisu_1_1NavigateurPanoramique.html#a799231ed263e28fb7da548be99703bcb":[2,0,0,41,76],
+"classediteurpanovisu_1_1NavigateurPanoramique.html#a7be8ffea5d96a3f3a40b6b28f9c13c19":[1,0,0,41,71],
 "classediteurpanovisu_1_1NavigateurPanoramique.html#a7be8ffea5d96a3f3a40b6b28f9c13c19":[2,0,0,41,71],
 "classediteurpanovisu_1_1NavigateurPanoramique.html#a7f9706e7cb80c5af87269ca510433d6f":[1,0,0,41,106],
 "classediteurpanovisu_1_1NavigateurPanoramique.html#a7f9706e7cb80c5af87269ca510433d6f":[2,0,0,41,106],
@@ -245,9 +249,5 @@ var NAVTREEINDEX22 =
 "classediteurpanovisu_1_1OpenRouterClient.html#ac7fd7c4015b053e374c0d96eaa006384":[2,0,0,43,13],
 "classediteurpanovisu_1_1OpenRouterClient.html#acbf09f1edb45b096d73fe68cabb87bae":[1,0,0,43,10],
 "classediteurpanovisu_1_1OpenRouterClient.html#acbf09f1edb45b096d73fe68cabb87bae":[2,0,0,43,10],
-"classediteurpanovisu_1_1OpenRouterClient.html#ace2ecd68c42b6fa90c7b720cc14015f5":[1,0,0,43,9],
-"classediteurpanovisu_1_1OpenRouterClient.html#ace2ecd68c42b6fa90c7b720cc14015f5":[2,0,0,43,9],
-"classediteurpanovisu_1_1OpenRouterClient.html#ad0e45a62c406dae1c0e9aa17e1fe335f":[1,0,0,43,12],
-"classediteurpanovisu_1_1OpenRouterClient.html#ad0e45a62c406dae1c0e9aa17e1fe335f":[2,0,0,43,12],
-"classediteurpanovisu_1_1OpenRouterClient.html#afc0b65a3f751c1e019e6bca38353aa98":[1,0,0,43,14]
+"classediteurpanovisu_1_1OpenRouterClient.html#ace2ecd68c42b6fa90c7b720cc14015f5":[1,0,0,43,9]
 };

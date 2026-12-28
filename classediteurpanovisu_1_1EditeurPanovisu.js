@@ -10,6 +10,7 @@ var classediteurpanovisu_1_1EditeurPanovisu =
     [ "afficheInfoPano", "classediteurpanovisu_1_1EditeurPanovisu.html#aae3d07384fde6846379a9b2fd7c0991d", null ],
     [ "afficheLoupe", "classediteurpanovisu_1_1EditeurPanovisu.html#ac15b97818e50e056675a4ffe815fa508", null ],
     [ "afficheNord", "classediteurpanovisu_1_1EditeurPanovisu.html#ab864e10eedd3d8aa6abdba8ad1fd1d17", null ],
+    [ "affichePanneauCentre", "classediteurpanovisu_1_1EditeurPanovisu.html#a8db312ca0478e0612eb02fbc9bf81cb3", null ],
     [ "affichePanoChoisit", "classediteurpanovisu_1_1EditeurPanovisu.html#abbfba9b403a76c61f1339e5be3dad32b", null ],
     [ "affichePoV", "classediteurpanovisu_1_1EditeurPanovisu.html#ab8da99461ff612be4471f67b7bab6107", null ],
     [ "afficherDialogueModelesIA", "classediteurpanovisu_1_1EditeurPanovisu.html#a4df12e1056d68b35c71f0c88d6b7a24d", null ],
