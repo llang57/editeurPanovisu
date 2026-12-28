@@ -7343,6 +7343,7 @@ public class GestionnaireInterfaceController {
         cpCouleurMasques.setValue(couleurMasque);
         cpCouleurHotspotsPanoramique.setValue(couleurHotspots);
         cpCouleurHotspotsPhoto.setValue(couleurHotspotsPhoto);
+        cpCouleurHotspotsHTML.setValue(couleurHotspotsHTML);
         slTailleHotspotsPanoramique.setValue(getiTailleHotspotsPanoramique());
         slTailleHotspotsImage.setValue(getiTailleHotspotsImage());
         slTailleHotspotsHTML.setValue(getiTailleHotspotsHTML());
@@ -10053,14 +10054,14 @@ public class GestionnaireInterfaceController {
         grilleBoussole = creeGrille(TypeIcone.BOUSSOLE, 4, 60, 50, strListeBoussoles, this::choisitBoussole);
         Button btnImporteBoussole = creeBoutonImport(TypeIcone.BOUSSOLE, grilleBoussole, this::choisitBoussole);
         btnImporteBoussole.setLayoutX(largeur - 110);
-        btnImporteBoussole.setLayoutY(36);
+        btnImporteBoussole.setLayoutY(46);
         ScrollPane spBoussoles = new ScrollPane(grilleBoussole);
         spBoussoles.setLayoutX(80);
-        spBoussoles.setLayoutY(66);
+        spBoussoles.setLayoutY(80);
         spBoussoles.setPrefSize(270, 134); // deux lignes visibles, les six boussoles livrées
         spBoussoles.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
         apBouss1.getChildren().addAll(btnImporteBoussole, spBoussoles);
-        yHS = 205;
+        yHS = 219;
         Label lblPositBoussole = new Label(rbLocalisation.getString("interface.choixPositBoussole"));
         lblPositBoussole.setLayoutX(10);
         lblPositBoussole.setLayoutY(yHS);

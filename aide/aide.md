@@ -387,6 +387,7 @@ Trois rubriques séparées donnent à chaque type de hotspot sa propre apparence
 ![Rubrique Hotspot HTML](images/hotspotsHtml.jpg)
 
 - Choisissez une **icône** dans la liste, puis sa **couleur** et sa **taille**.
+- **Importer...** ajoute votre propre icône, au format PNG ou GIF. Elle reste disponible dans tous vos projets. À l'enregistrement, une copie est placée dans le dossier `icones`, à côté du fichier du projet : gardez les deux ensemble si vous déplacez le projet.
 - **Type d'animation** : aucune (*none*), pulsation, rotation, rebond, balancement, lueur, etc. L'aperçu de l'icône montre l'effet.
 - **Agrandissement au survol** : l'icône grossit sous le pointeur.
 - **Appliquer à tous** : applique ces réglages aux hotspots déjà créés.
@@ -465,6 +466,8 @@ Affiche une carte géographique dans la visite. Elle demande une connexion à In
 ![Rubrique Boussole](images/boussole.jpg)
 
 Choisissez un modèle, sa position, sa taille et son opacité. Avec **Aiguille Mobile**, c'est l'aiguille qui tourne avec le regard ; sans cette option, c'est le cadran.
+
+**Importer...** ajoute votre propre boussole, au format PNG. Utilisez une image carrée à fond transparent, avec le nord en haut.
 
 La boussole n'est juste que si vous avez indiqué le nord de chaque panoramique, par **Shift+clic droit** dans l'onglet *Visite*.
 

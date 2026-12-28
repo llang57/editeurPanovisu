@@ -42,9 +42,13 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
+import java.util.EnumMap;
+import java.util.Map;
 import java.util.Optional;
 import java.util.Properties;
 import java.util.ResourceBundle;
+import java.util.Set;
+import java.util.TreeSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import javafx.animation.KeyFrame;
@@ -2291,6 +2295,9 @@ public class EditeurPanovisu extends Application {
             }
             copieRepertoire(getStrRepertAppli() + File.separator + "panovisu/images/boussoles",
                     fileBoussoleRepert.getAbsolutePath());
+            copieFichierRepertoire(
+                    fichierIcone(TypeIcone.BOUSSOLE, getGestionnaireInterface().getStrImageBoussole()).getAbsolutePath(),
+                    fileBoussoleRepert.getAbsolutePath());
             File filePlanRepert = new File(getStrRepertTemp() + "/panovisu/images/plan");
             if (!filePlanRepert.exists()) {
                 filePlanRepert.mkdirs();
@@ -2412,7 +2419,7 @@ public class EditeurPanovisu extends Application {
                         fileHotspotsRepert.getAbsolutePath() + File.separator + "hotspot.png",
                         false, 0.f);
             } else {
-                copieFichierRepertoire(getStrRepertAppli() + "/theme/hotspots" + File.separator + strNomfichierHS,
+                copieFichierRepertoire(fichierIcone(TypeIcone.PANORAMIQUE, strNomfichierHS).getAbsolutePath(),
                         fileHotspotsRepert.getAbsolutePath() + File.separator);
             }
 
@@ -2423,7 +2430,7 @@ public class EditeurPanovisu extends Application {
                         fileHotspotsRepert.getAbsolutePath() + File.separator + "hotspotImage.png",
                         false, 0.f);
             } else {
-                copieFichierRepertoire(getStrRepertAppli() + "/theme/photos" + File.separator + strNomfichierHSImage,
+                copieFichierRepertoire(fichierIcone(TypeIcone.PHOTO, strNomfichierHSImage).getAbsolutePath(),
                         fileHotspotsRepert.getAbsolutePath() + File.separator);
             }
             if (!strTypeHSHTML.equals("gif")) {
@@ -2433,7 +2440,7 @@ public class EditeurPanovisu extends Application {
                         fileHotspotsRepert.getAbsolutePath() + File.separator + "hotspotHTML.png",
                         false, 0.f);
             } else {
-                copieFichierRepertoire(getStrRepertAppli() + "/theme/html" + File.separator + strNomfichierHSHTML,
+                copieFichierRepertoire(fichierIcone(TypeIcone.HTML, strNomfichierHSHTML).getAbsolutePath(),
                         fileHotspotsRepert.getAbsolutePath() + File.separator);
             }
 
@@ -4554,6 +4561,7 @@ public class EditeurPanovisu extends Application {
                     }
                     @SuppressWarnings("rawtypes")
                     Task taskAnalysePVU;
+                    recupereIconesProjet();
                     taskAnalysePVU = tskAnalyseFichierPVU(strTexte);
                     Thread thrAnalysePVU = new Thread(taskAnalysePVU);
                     thrAnalysePVU.setDaemon(true);
@@ -4730,6 +4738,7 @@ public class EditeurPanovisu extends Application {
                     }
                     @SuppressWarnings("rawtypes")
                     Task taskAnalysePVU;
+                    recupereIconesProjet();
                     taskAnalysePVU = tskAnalyseFichierPVU(strTexte);
                     Thread thrAnalysePVU = new Thread(taskAnalysePVU);
                     thrAnalysePVU.setDaemon(true);
@@ -4741,6 +4750,74 @@ public class EditeurPanovisu extends Application {
                 }
             }
         }
+    }
+
+    /** Noms des icônes dont dépend le projet : modèle d'interface et hotspots personnalisés. */
+    private static Map<TypeIcone, Set<String>> iconesUtilisees() {
+        Map<TypeIcone, Set<String>> noms = new EnumMap<>(TypeIcone.class);
+        for (TypeIcone type : TypeIcone.values()) {
+            noms.put(type, new TreeSet<>());
+        }
+        noms.get(TypeIcone.PANORAMIQUE).add(getGestionnaireInterface().getStrStyleHotSpots());
+        noms.get(TypeIcone.PHOTO).add(getGestionnaireInterface().getStrStyleHotSpotImages());
+        noms.get(TypeIcone.HTML).add(getGestionnaireInterface().getStrStyleHotSpotHTML());
+        noms.get(TypeIcone.BOUSSOLE).add(getGestionnaireInterface().getStrImageBoussole());
+        for (int i = 0; i < getiNombrePanoramiques(); i++) {
+            Panoramique pano = getPanoramiquesProjet()[i];
+            for (int j = 0; j < pano.getNombreHotspots(); j++) {
+                ajouteNom(noms.get(TypeIcone.PANORAMIQUE), pano.getHotspot(j).getStrNomIconeSource());
+            }
+            for (int j = 0; j < pano.getNombreHotspotImage(); j++) {
+                ajouteNom(noms.get(TypeIcone.PHOTO), pano.getHotspotImage(j).getStrNomIconeSource());
+            }
+            for (int j = 0; j < pano.getNombreHotspotHTML(); j++) {
+                ajouteNom(noms.get(TypeIcone.HTML), pano.getHotspotHTML(j).getStrNomIconeSource());
+            }
+        }
+        return noms;
+    }
+
+    private static void ajouteNom(Set<String> noms, String nom) {
+        if (nom != null && !nom.isEmpty()) {
+            noms.add(nom);
+        }
+    }
+
+    /** Avant l'analyse du projet : ses icônes importées ailleurs rejoignent la bibliothèque. */
+    private static void recupereIconesProjet() {
+        GestionnaireInterfaceController.videIconesManquantes();
+        try {
+            GestionnaireInterfaceController.getBibliothequeIcones()
+                    .recupereDuProjet(fileProjet.getAbsoluteFile().getParentFile().toPath());
+        } catch (IOException ex) {
+            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.WARNING, null, ex);
+        }
+    }
+
+    private static void avertitIconesManquantes() {
+        Set<String> noms = GestionnaireInterfaceController.videIconesManquantes();
+        if (!noms.isEmpty()) {
+            Alert alerte = new Alert(AlertType.WARNING);
+            alerte.initOwner(getStPrincipal());
+            alerte.setHeaderText(null);
+            alerte.setContentText(rbLocalisation.getString("main.iconesManquantes") + "\n\n"
+                    + String.join("\n", new TreeSet<>(noms)));
+            alerte.showAndWait();
+        }
+    }
+
+    /** Icône d'un hotspot ; si elle manque, elle est signalée et remplacée par celle par défaut. */
+    private static File fichierIcone(TypeIcone type, String nom) {
+        BibliothequeIcones icones = GestionnaireInterfaceController.getBibliothequeIcones();
+        if (nom != null && !nom.isEmpty() && icones.trouve(type, nom).isEmpty()) {
+            GestionnaireInterfaceController.signaleIconeManquante(nom);
+        }
+        return icones.trouveOuDefaut(type, nom).toFile();
+    }
+
+    private static TypeIcone typeDe(Object hotspot) {
+        return hotspot instanceof HotspotImage ? TypeIcone.PHOTO
+                : hotspot instanceof HotspotHTML ? TypeIcone.HTML : TypeIcone.PANORAMIQUE;
     }
 
     /**
@@ -4934,6 +5011,16 @@ public class EditeurPanovisu extends Application {
         OutputStreamWriter oswFichierPVU = new OutputStreamWriter(new FileOutputStream(fileProjet), "UTF-8");
         try (BufferedWriter bwFichierPVU = new BufferedWriter(oswFichierPVU)) {
             bwFichierPVU.write(strContenuFichier);
+        }
+        try {
+            GestionnaireInterfaceController.getBibliothequeIcones()
+                    .copieVersProjet(fileProjet.getAbsoluteFile().getParentFile().toPath(), iconesUtilisees());
+        } catch (IOException ex) {
+            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.WARNING, null, ex);
+            Alert alerteIcones = new Alert(AlertType.WARNING);
+            alerteIcones.setHeaderText(null);
+            alerteIcones.setContentText(rbLocalisation.getString("main.iconesNonCopiees"));
+            alerteIcones.showAndWait();
         }
         Alert alert = new Alert(AlertType.INFORMATION);
         alert.setTitle(rbLocalisation.getString("main.dialog.sauveProjet"));
@@ -5647,7 +5734,7 @@ public class EditeurPanovisu extends Application {
                                         HS.setStrCouleurPerso(strValeur[1].replace("&pv", ";"));
                                         break;
                                     case "nomIconeSource":
-                                        HS.setStrNomIconeSource(strValeur[1]);
+                                        HS.setStrNomIconeSource(strValeur[1].trim());
                                         break;
                                 }
                             }
@@ -5786,7 +5873,7 @@ public class EditeurPanovisu extends Application {
                                         HS.setStrCouleurPerso(strValeur[1].replace("&pv", ";"));
                                         break;
                                     case "nomIconeSource":
-                                        HS.setStrNomIconeSource(strValeur[1]);
+                                        HS.setStrNomIconeSource(strValeur[1].trim());
                                         break;
                                 }
                             }
@@ -5904,7 +5991,7 @@ public class EditeurPanovisu extends Application {
                                         HS.setStrCouleurPerso(strValeur[1].replace("&pv", ";"));
                                         break;
                                     case "nomIconeSource":
-                                        HS.setStrNomIconeSource(strValeur[1]);
+                                        HS.setStrNomIconeSource(strValeur[1].trim());
                                         break;
 
                                 }
@@ -6270,7 +6357,9 @@ public class EditeurPanovisu extends Application {
                     apParametresVisite.setMinHeight(120 + apListePanoTriable.getPrefHeight() + 20);
                     apParametresVisite.setMaxHeight(120 + apListePanoTriable.getPrefHeight() + 20);
                 }
+                getGestionnaireInterface().rafraichitIconesImportees();
                 getGestionnaireInterface().rafraichit();
+                Platform.runLater(EditeurPanovisu::avertitIconesManquantes);
 
                 // Vérifier que la liste n'est pas vide avant d'accéder aux éléments
                 if (!ordPano.getStrPanos().isEmpty()) {
@@ -7423,13 +7512,18 @@ public class EditeurPanovisu extends Application {
             System.out.println("  - couleurPerso: " + couleurPerso);
 
             // Déterminer quelle icône utiliser
-            String nomFichierIcone = (nomIconeSource != null && !nomIconeSource.isEmpty()) ? nomIconeSource
-                    : nomFichierIconeDefaut;
+            String nomFichierIcone = nomIconeSource;
+            if (nomFichierIcone == null || nomFichierIcone.isBlank()) {
+                // Le modèle d'interface est lu après les panoramiques : son icône n'est pas encore connue ici.
+                nomFichierIcone = hotspot instanceof HotSpot ? nomFichierIconeDefaut : "";
+            }
+            if (nomFichierIcone.isBlank()) {
+                return;
+            }
             System.out.println("  - nomFichierIcone utilisé: " + nomFichierIcone);
 
             // Charger l'icône source
-            File fileIcone = new File(getStrRepertAppli() + File.separator + "theme" + File.separator + "hotspots"
-                    + File.separator + nomFichierIcone);
+            File fileIcone = fichierIcone(typeDe(hotspot), nomFichierIcone);
             if (!fileIcone.exists()) {
                 System.err.println("⚠️ Fichier icône introuvable: " + fileIcone.getAbsolutePath());
                 return;
@@ -7645,8 +7739,7 @@ public class EditeurPanovisu extends Application {
                     System.out.println("  - strNomfichierHS: " + strNomfichierHS);
                     System.out.println("  - nomIconeAUtiliser: " + nomIconeAUtiliser);
 
-                    File fileIconeDefaut = new File(getStrRepertAppli() + File.separator + "theme" + File.separator
-                            + "hotspots" + File.separator + nomIconeAUtiliser);
+                    File fileIconeDefaut = fichierIcone(TypeIcone.PANORAMIQUE, nomIconeAUtiliser);
                     if (fileIconeDefaut.exists() && !strTypeHS.equals("gif")) {
                         Image imgDefaut = new Image("file:" + fileIconeDefaut.getAbsolutePath());
 
@@ -7803,8 +7896,7 @@ public class EditeurPanovisu extends Application {
             } else {
                 // Afficher l'icône par défaut
                 try {
-                    File fileIconeDefaut = new File(getStrRepertAppli() + File.separator + "theme" + File.separator
-                            + "hotspots" + File.separator + strNomfichierHS);
+                    File fileIconeDefaut = fichierIcone(TypeIcone.PANORAMIQUE, strNomfichierHS);
                     if (fileIconeDefaut.exists()) {
                         ivIconeActuelle.setImage(new Image("file:" + fileIconeDefaut.getAbsolutePath()));
                     }
@@ -7924,8 +8016,7 @@ public class EditeurPanovisu extends Application {
             // Si toujours pas d'image, charger l'image par défaut
             if (imgHotspotOriginal == null && strTypeHotspot != null && !strTypeHotspot.equals("gif")) {
                 try {
-                    File fileHotspot = new File(getStrRepertAppli() + File.separator + "theme" + File.separator
-                            + "hotspots" + File.separator + strNomHotspot);
+                    File fileHotspot = fichierIcone(TypeIcone.PANORAMIQUE, strNomHotspot);
                     if (fileHotspot.exists()) {
                         Image imgTemp = new Image("file:" + fileHotspot.getAbsolutePath());
                         // Vérifier que l'image est valide
@@ -8083,7 +8174,15 @@ public class EditeurPanovisu extends Application {
                         }
 
                         // Charger l'image
-                        Image imgChoisie = new Image("file:" + fileChoisi.getAbsolutePath());
+                        // Une icône livrée garde son nom ; toute autre est importée pour être retrouvée à la réouverture.
+                        BibliothequeIcones icones = GestionnaireInterfaceController.getBibliothequeIcones();
+                        java.nio.file.Path choisie = fileChoisi.toPath().toAbsolutePath();
+                        String nomFichierSource = icones.trouve(TypeIcone.PANORAMIQUE, fileChoisi.getName())
+                                .filter(f -> f.toAbsolutePath().equals(choisie)).isPresent()
+                                        ? fileChoisi.getName()
+                                        : icones.importe(TypeIcone.PANORAMIQUE, choisie);
+                        Image imgChoisie = new Image(
+                                icones.trouveOuDefaut(TypeIcone.PANORAMIQUE, nomFichierSource).toUri().toString());
                         System.out.println("Image chargée: " + imgChoisie.getWidth() + "x" + imgChoisie.getHeight());
 
                         // IMPORTANT: Stocker l'image source dans le hotspot
@@ -8091,7 +8190,6 @@ public class EditeurPanovisu extends Application {
                         System.out.println("Image source stockée dans le hotspot #" + iNumHotspot);
 
                         // Stocker le nom du fichier source original (sans chemin complet)
-                        String nomFichierSource = fileChoisi.getName();
                         getPanoramiquesProjet()[iNumPano].getHotspot(iNumHotspot)
                                 .setStrNomIconeSource(nomFichierSource);
                         System.out.println("Nom fichier source stocké: " + nomFichierSource);
@@ -8144,6 +8242,11 @@ public class EditeurPanovisu extends Application {
                     } catch (Exception ex) {
                         System.err.println("ERREUR lors du traitement de l'icône: ");
                         ex.printStackTrace();
+                        Alert alerteIcone = new Alert(AlertType.ERROR);
+                        alerteIcone.initOwner(getStPrincipal());
+                        alerteIcone.setHeaderText(null);
+                        alerteIcone.setContentText(rbLocalisation.getString("interface.importerIconeErreur"));
+                        alerteIcone.showAndWait();
                     }
                 }
             });
@@ -8322,8 +8425,7 @@ public class EditeurPanovisu extends Application {
             Image imgHotspotImageOriginal = null;
             if (strTypeHotspotImage != null && !strTypeHotspotImage.equals("gif")) {
                 try {
-                    File fileHotspotImage = new File(getStrRepertAppli() + File.separator + "theme" + File.separator
-                            + "hotspots" + File.separator + strNomHotspotImage);
+                    File fileHotspotImage = fichierIcone(TypeIcone.PHOTO, strNomHotspotImage);
                     if (fileHotspotImage.exists()) {
                         imgHotspotImageOriginal = new Image("file:" + fileHotspotImage.getAbsolutePath());
                     }
@@ -8577,8 +8679,7 @@ public class EditeurPanovisu extends Application {
             Image imgHotspotHTMLOriginal = null;
             if (strTypeHotspotHTML != null && !strTypeHotspotHTML.equals("gif")) {
                 try {
-                    File fileHotspotHTML = new File(getStrRepertAppli() + File.separator + "theme" + File.separator
-                            + "hotspots" + File.separator + strNomHotspotHTML);
+                    File fileHotspotHTML = fichierIcone(TypeIcone.HTML, strNomHotspotHTML);
                     if (fileHotspotHTML.exists()) {
                         imgHotspotHTMLOriginal = new Image("file:" + fileHotspotHTML.getAbsolutePath());
                     }
@@ -11913,6 +12014,7 @@ public class EditeurPanovisu extends Application {
                 getGestionnaireInterface().setTemplate(strListTemplate);
                 boolean bSauve = isbDejaSauve();
                 getGestionnaireInterface().afficheTemplate();
+                avertitIconesManquantes();
                 setbDejaSauve(bSauve);
                 if (bSauve) {
                     getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", ""));
