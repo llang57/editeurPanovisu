@@ -1,5 +1,8 @@
 <map id="editeurpanovisu.EditeurPanovisu.setLocale" name="editeurpanovisu.EditeurPanovisu.setLocale">
-<area shape="rect" id="Node000001" title="Définit la valeur de locale." alt="" coords="308,5,567,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adf3136c7d8546e073ebf626494bd9b58" title=" " alt="" coords="5,5,260,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="295,28,260,28,260,23,295,23"/>
+<area shape="rect" id="Node000001" title="Définit la valeur de locale." alt="" coords="621,5,879,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,5,272,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="603,23,573,25,320,25,272,26,272,21,320,20,573,20,608,23"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adf3136c7d8546e073ebf626494bd9b58" title=" " alt="" coords="320,35,573,79"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="608,41,574,47,573,42,603,42"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="301,44,272,43,272,38,307,43"/>
 </map>

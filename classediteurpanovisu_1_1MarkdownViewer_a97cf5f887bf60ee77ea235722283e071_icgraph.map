@@ -1,5 +1,14 @@
 <map id="editeurpanovisu.MarkdownViewer.MarkdownViewer" name="editeurpanovisu.MarkdownViewer.MarkdownViewer">
-<area shape="rect" id="Node000001" title="Constructeur avec support des extensions GFM (GitHub Flavored Markdown)" alt="" coords="252,5,451,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1MarkdownViewer.html#a6a08acdfb7fcb27bbb308ce0487da36d" title="Exemple d&#39;utilisation." alt="" coords="5,5,204,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,28,204,28,204,23,238,23"/>
+<area shape="rect" id="Node000001" title="Constructeur avec support des extensions GFM (GitHub Flavored Markdown)." alt="" coords="763,40,962,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1MarkdownViewer.html#a5823f5194e7e655cfdff1325fe7b59a9" title="Charge les polices personnalisées pour le WebView Wingdings doit être chargée explicitement car WebVi..." alt="" coords="514,5,712,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="745,56,712,53,712,48,751,55"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1MarkdownViewer.html#a7dd9cb34e8163f5e8849b594d2e0d7ec" title="Retourne l&#39;URL de la police Wingdings pour @font&#45;face CSS." alt="" coords="510,75,715,119"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="745,79,716,85,715,80,750,78"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1MarkdownViewer.html#a6a08acdfb7fcb27bbb308ce0487da36d" title="Exemple d&#39;utilisation." alt="" coords="514,144,712,189"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="805,91,716,134,685,146,684,141,714,129,800,93"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="727,32,765,40,760,40,727,37"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1MarkdownViewer.html#af174733239ea1569baee494ad3b0e77c" title="Génère le CSS @font&#45;face pour charger Wingdings dans le WebView." alt="" coords="261,75,462,119"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="492,97,463,100,462,94,497,97"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1MarkdownViewer.html#a6174fefac84f4ff02188525f02b64dc3" title="Enveloppe le HTML dans une structure complète avec CSS et URL de base." alt="" coords="5,75,213,119"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="243,98,214,100,213,94,248,96"/>
 </map>

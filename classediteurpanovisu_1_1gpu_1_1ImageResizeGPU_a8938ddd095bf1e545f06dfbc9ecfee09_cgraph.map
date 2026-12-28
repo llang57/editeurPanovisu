@@ -1,58 +1,36 @@
 <map id="editeurpanovisu.gpu.ImageResizeGPU.resizeGPU" name="editeurpanovisu.gpu.ImageResizeGPU.resizeGPU">
-<area shape="rect" id="Node000001" title="Redimensionnement via GPU OpenCL." alt="" coords="5,540,205,580"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a18787250db43d608a12770317d82f13f" title="Convertit un ByteBuffer OpenCL (format RGBA) en Image JavaFX." alt="" coords="277,661,497,701"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,578,189,613,254,647,276,655,274,660,252,652,186,618,132,583"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1905,294,1944,319"/>
-<area shape="poly" id="edge34_Node000001_Node000003" title=" " alt="" coords="104,540,110,462,118,408,131,348,149,286,175,226,208,169,251,120,306,75,357,44,407,25,457,15,510,11,567,12,702,15,1347,15,1499,8,1563,4,1623,4,1680,11,1737,28,1796,59,1859,106,1877,125,1891,146,1911,194,1921,241,1925,280,1920,281,1916,242,1906,195,1886,149,1873,128,1856,110,1793,63,1735,33,1679,16,1623,9,1564,9,1499,13,1347,20,702,20,567,17,510,16,458,20,408,30,359,49,309,79,255,123,213,172,179,228,154,288,136,350,123,409,115,462,110,540"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a9efed67c5ab186019b0222610507a48f" title="Calcule la taille optimale du local work size pour le GPU Pour les très grandes images,..." alt="" coords="266,134,509,189"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="111,539,130,488,160,418,201,340,251,266,289,228,330,195,333,199,293,232,255,270,205,343,165,420,135,490,116,541"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="569,169,837,209"/>
-<area shape="poly" id="edge17_Node000001_Node000007" title=" " alt="" coords="116,538,168,457,207,409,252,366,292,337,334,311,425,267,514,234,594,210,596,216,516,239,427,272,337,316,295,341,255,370,211,413,172,460,120,541"/>
-<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#aa4dd384566854de3efd63a9397ad0f9e" title="Récupère la file de commandes OpenCL." alt="" coords="253,725,521,765"/>
-<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="122,579,175,645,212,681,255,711,268,718,265,723,252,716,209,685,171,649,118,582"/>
-<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#af6b7c94329ec7306bbc48a3524b8e8a0" title="Récupère le contexte OpenCL." alt="" coords="569,540,837,580"/>
-<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="206,557,556,557,556,563,206,563"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#af5094b97f55ac2ef762873e642caa7c8" title="Convertit une Image JavaFX en ByteBuffer pour OpenCL (format RGBA)" alt="" coords="277,597,498,637"/>
-<area shape="poly" id="edge18_Node000001_Node000015" title=" " alt="" coords="205,578,275,592,274,597,204,583"/>
-<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a70a13e24789d5c6150c606cd077b5137" title="Initialise les kernels OpenCL (compilation à la demande)" alt="" coords="287,380,488,420"/>
-<area shape="poly" id="edge22_Node000001_Node000016" title=" " alt="" coords="141,538,338,425,341,429,143,542"/>
-<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a752164a6622addc5ebd518baf4f9cab7" title="Vérifie si un GPU est disponible." alt="" coords="258,789,517,829"/>
-<area shape="poly" id="edge33_Node000001_Node000022" title=" " alt="" coords="117,580,136,621,165,675,205,729,229,754,255,775,264,781,261,785,252,780,225,758,201,733,160,678,131,624,112,582"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="488,699,523,711,547,727,556,734,570,740,634,758,689,769,738,774,785,775,883,770,1007,765,1347,765,1504,764,1570,760,1631,749,1687,730,1742,701,1797,659,1855,601,1868,581,1879,552,1898,477,1910,397,1918,333,1923,333,1916,397,1903,478,1884,554,1873,584,1859,604,1801,663,1745,705,1689,735,1632,754,1571,765,1505,770,1347,771,1007,771,883,775,785,780,738,779,688,774,633,763,568,745,554,739,544,731,520,716,486,704"/>
-<area shape="rect" id="Node000004" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="684,655,723,681"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="497,674,670,667,671,672,497,680"/>
-<area shape="rect" id="Node000005" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="684,705,723,730"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="498,691,671,711,670,717,497,697"/>
-<area shape="poly" id="edge14_Node000006_Node000003" title=" " alt="" coords="509,150,844,128,1266,109,1469,105,1647,108,1782,120,1828,129,1859,142,1875,155,1888,171,1907,208,1918,247,1924,280,1919,280,1913,248,1902,210,1884,174,1871,159,1856,146,1827,134,1781,125,1647,113,1469,110,1266,114,844,133,509,155"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="509,170,556,174,555,179,509,175"/>
-<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#ab9275a8ae387b50294debd8f0ab02d3c" title="Récupère la taille maximale d&#39;un workgroup." alt="" coords="569,55,837,95"/>
-<area shape="poly" id="edge13_Node000006_Node000012" title=" " alt="" coords="487,131,615,96,617,101,489,137"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)" alt="" coords="885,185,1132,225"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="838,194,872,196,872,201,837,199"/>
-<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="1180,203,1511,229"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1133,207,1167,208,1166,213,1132,212"/>
-<area shape="poly" id="edge9_Node000009_Node000003" title=" " alt="" coords="1437,201,1528,195,1635,196,1692,201,1749,210,1805,224,1859,243,1885,260,1907,281,1903,285,1882,264,1856,248,1803,229,1748,215,1691,206,1635,201,1528,200,1437,206"/>
-<area shape="rect" id="Node000010" href="$leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="1689,157,1727,182"/>
-<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="1444,201,1675,171,1675,176,1445,206"/>
-<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="1559,257,1857,297"/>
-<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="1422,226,1576,252,1575,258,1421,231"/>
-<area shape="poly" id="edge12_Node000011_Node000003" title=" " alt="" coords="1856,295,1892,300,1892,305,1855,300"/>
-<area shape="poly" id="edge19_Node000015_Node000003" title=" " alt="" coords="498,615,1007,615,1347,615,1431,613,1503,606,1566,593,1623,573,1677,547,1732,512,1856,414,1874,395,1889,374,1911,331,1916,334,1894,376,1878,399,1859,418,1735,516,1679,551,1625,578,1567,598,1504,611,1431,618,1347,620,1007,620,498,620"/>
-<area shape="poly" id="edge20_Node000015_Node000004" title=" " alt="" coords="499,633,671,660,670,666,498,638"/>
-<area shape="poly" id="edge21_Node000015_Node000005" title=" " alt="" coords="494,635,523,647,538,658,547,669,556,680,571,690,622,707,671,714,670,719,621,712,568,695,553,684,543,673,534,662,520,652,492,640"/>
-<area shape="poly" id="edge27_Node000016_Node000003" title=" " alt="" coords="487,383,520,371,534,362,543,352,553,342,569,334,641,326,789,320,1212,312,1857,307,1891,306,1891,311,1857,312,1212,317,789,325,641,331,570,339,556,346,547,356,537,366,523,376,489,388"/>
-<area shape="poly" id="edge26_Node000016_Node000007" title=" " alt="" coords="424,378,472,346,519,304,534,281,541,260,549,240,568,219,575,214,578,218,571,224,554,242,546,262,539,284,523,307,475,350,427,382"/>
-<area shape="poly" id="edge24_Node000016_Node000014" title=" " alt="" coords="413,418,480,472,524,501,570,526,589,533,587,538,568,531,521,506,477,476,409,422"/>
-<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a72203897c4dfe0e31d015a6f5ebdcbab" title="Détermine les options de compilation OpenCL appropriées selon la version Pour Clover (OpenCL 1...." alt="" coords="569,412,837,452"/>
-<area shape="poly" id="edge23_Node000016_Node000017" title=" " alt="" coords="489,408,556,415,555,420,488,413"/>
-<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a70047c6b01da4afd29934b79a0120b46" title="Récupère le device OpenCL." alt="" coords="569,233,837,273"/>
-<area shape="poly" id="edge25_Node000016_Node000018" title=" " alt="" coords="416,378,484,334,568,290,607,275,609,280,570,295,487,339,419,382"/>
-<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a588fbb00f7d95388ff3f2fe88f7e2d87" title="Charge le kernel de redimensionnement bicubique." alt="" coords="589,348,817,388"/>
-<area shape="poly" id="edge28_Node000016_Node000019" title=" " alt="" coords="488,387,576,378,576,384,489,393"/>
-<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#aab2e17ecd14e3e0984001381a3fb6d5a" title="Charge le kernel de redimensionnement Lanczos3." alt="" coords="589,476,817,516"/>
-<area shape="poly" id="edge31_Node000016_Node000021" title=" " alt="" coords="442,418,570,462,601,470,599,475,569,467,440,423"/>
-<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="895,365,1123,405"/>
-<area shape="poly" id="edge29_Node000019_Node000020" title=" " alt="" coords="818,372,881,376,881,381,817,377"/>
-<area shape="poly" id="edge30_Node000020_Node000003" title=" " alt="" coords="1123,398,1273,411,1362,414,1458,414,1558,408,1660,397,1760,378,1856,351,1879,340,1898,326,1901,331,1881,345,1858,356,1761,383,1660,402,1559,414,1458,419,1362,419,1272,416,1123,404"/>
-<area shape="poly" id="edge32_Node000021_Node000020" title=" " alt="" coords="797,474,836,462,900,436,956,409,959,414,902,441,838,467,799,479"/>
+<area shape="rect" id="Node000001" title="Redimensionnement via GPU OpenCL." alt="" coords="5,152,205,197"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a18787250db43d608a12770317d82f13f" title="Convertit un ByteBuffer OpenCL (format RGBA) en Image JavaFX." alt="" coords="264,75,483,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,149,252,129,281,123,276,126,253,134,186,154"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a9efed67c5ab186019b0222610507a48f" title="Calcule la taille optimale du local work size pour le GPU Pour les très grandes images,..." alt="" coords="253,144,494,205"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="204,172,240,173,235,176,206,177"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="542,211,809,255"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="172,195,253,214,393,229,529,236,524,237,393,235,252,220,172,200"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#af5094b97f55ac2ef762873e642caa7c8" title="Convertit une Image JavaFX en ByteBuffer pour OpenCL (format RGBA)." alt="" coords="263,5,484,50"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="128,150,182,104,216,81,251,60,268,54,264,58,254,65,219,85,186,109,132,153"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a70a13e24789d5c6150c606cd077b5137" title="Initialise les kernels OpenCL (compilation à la demande)." alt="" coords="273,280,474,325"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="140,194,194,227,254,259,287,274,282,275,252,263,191,231,140,200"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="656,79,695,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="483,93,643,92,638,94,484,98"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="656,19,695,47"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="481,72,644,39,639,41,483,77"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="494,195,545,207,540,208,495,200"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)." alt="" coords="857,211,1104,255"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="810,230,845,233,839,233,810,236"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="1152,219,1482,247"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1104,230,1139,233,1134,233,1104,236"/>
+<area shape="rect" id="Node000009" href="$leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="1659,188,1698,216"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1482,216,1647,205,1641,205,1483,222"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="1530,240,1827,285"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1482,244,1517,249,1512,249,1483,249"/>
+<area shape="poly" id="edge12_Node000011_Node000003" title=" " alt="" coords="480,48,644,85,639,87,480,53"/>
+<area shape="poly" id="edge13_Node000011_Node000004" title=" " alt="" coords="484,27,644,31,639,33,485,32"/>
+<area shape="poly" id="edge15_Node000012_Node000006" title=" " alt="" coords="473,277,563,259,558,260,475,282"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a588fbb00f7d95388ff3f2fe88f7e2d87" title="Charge le kernel de redimensionnement bicubique." alt="" coords="562,280,789,325"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="474,300,549,302,544,303,474,305"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#aab2e17ecd14e3e0984001381a3fb6d5a" title="Charge le kernel de redimensionnement Lanczos3." alt="" coords="562,349,789,394"/>
+<area shape="poly" id="edge18_Node000012_Node000015" title=" " alt="" coords="474,323,563,345,558,345,474,328"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="867,315,1094,359"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="790,313,854,322,849,322,790,318"/>
+<area shape="poly" id="edge19_Node000015_Node000014" title=" " alt="" coords="790,356,849,352,854,351,790,361"/>
 </map>

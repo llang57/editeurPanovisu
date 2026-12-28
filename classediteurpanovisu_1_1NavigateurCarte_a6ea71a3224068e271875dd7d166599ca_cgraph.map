@@ -1,5 +1,5 @@
 <map id="editeurpanovisu.NavigateurCarte.setOnMapReady" name="editeurpanovisu.NavigateurCarte.setOnMapReady">
-<area shape="rect" id="Node000001" title="Définit un callback à exécuter quand la carte est chargée et prête." alt="" coords="5,5,208,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="256,13,295,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,23,243,23,243,28,208,28"/>
+<area shape="rect" id="Node000001" title="Définit un callback à exécuter quand la carte est chargée et prête." alt="" coords="5,5,208,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurCarte.html#ac4abfa0b8cebaaa717398c9dc48f5bc0" title="Indique si la carte est prête (initialisée)." alt="" coords="256,5,458,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,25,243,27,238,28,208,30"/>
 </map>

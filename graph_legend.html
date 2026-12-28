@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Légende du graphe</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('graph_legend.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('graph_legend.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -95,40 +94,39 @@ $(document).ready(function(){initNavTree('graph_legend.html',''); initResizable(
 <div class="contents">
 <p>Cette page explique comment interpréter les graphes générés par doxygen.</p>
 <p>Considérez l'exemple suivant : </p><div class="fragment"><div class="line"><span class="comment">/*! Classe invisible à cause d&#39;une troncature */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Invisible</a> { };</div>
+<div class="line"><span class="keyword">class </span>Invisible { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe tronquée, la relation d&#39;héritage est masquée */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Truncated</a> : <span class="keyword">public</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Invisible</a> { };</div>
+<div class="line"><span class="keyword">class </span>Truncated : <span class="keyword">public</span> Invisible { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe non documentée avec des commentaires Doxygen */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Undocumented</a> { };</div>
+<div class="line"><span class="keyword">class </span>Undocumented { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe dérivée par héritage public */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">PublicBase</a> : <span class="keyword">public</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Truncated</a> { };</div>
+<div class="line"><span class="keyword">class </span>PublicBase : <span class="keyword">public</span> Truncated { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Un modèle de classe */</span></div>
-<div class="line"><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt; <span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Templ</a> { };</div>
+<div class="line"><span class="keyword">template</span>&lt;<span class="keyword">class</span> T&gt; <span class="keyword">class </span>Templ { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe dérivée par héritage protégé */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">ProtectedBase</a> { };</div>
+<div class="line"><span class="keyword">class </span>ProtectedBase { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe dérivée par héritage privé */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">PrivateBase</a> { };</div>
+<div class="line"><span class="keyword">class </span>PrivateBase { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Classe utilisée par la classe dérivée */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Used</a> { };</div>
+<div class="line"><span class="keyword">class </span>Used { };</div>
 <div class="line"><span class="comment"></span> </div>
 <div class="line"><span class="comment">/*! Super-classe qui hérite de plusieurs autres classes */</span></div>
-<div class="line"><span class="keyword">class </span><a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Inherited</a> : <span class="keyword">public</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">PublicBase</a>,</div>
-<div class="line">                  <span class="keyword">protected</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">ProtectedBase</a>,</div>
-<div class="line">                  <span class="keyword">private</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">PrivateBase</a>,</div>
-<div class="line">                  <span class="keyword">public</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Undocumented</a>,</div>
-<div class="line">                  <span class="keyword">public</span> <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Templ</a>&lt;int&gt;</div>
+<div class="line"><span class="keyword">class </span>Inherited : <span class="keyword">public</span> PublicBase,</div>
+<div class="line">                  <span class="keyword">protected</span> ProtectedBase,</div>
+<div class="line">                  <span class="keyword">private</span> PrivateBase,</div>
+<div class="line">                  <span class="keyword">public</span> Undocumented,</div>
+<div class="line">                  <span class="keyword">public</span> Templ&lt;int&gt;</div>
 <div class="line">{</div>
 <div class="line">  <span class="keyword">private</span>:</div>
-<div class="line">    <a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Used</a> *<a class="code hl_function" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">m_usedClass</a>;</div>
+<div class="line">    Used *m_usedClass;</div>
 <div class="line">};</div>
-<div class="ttc" id="aleaflet_8js_html_a2ecc0b03b1eaf4f1ca537029a6f89ac0"><div class="ttname"><a href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">k</a></div><div class="ttdeci">function k(t, e, i, n)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 </div><!-- fragment --><p> Cela aboutira au graphe suivant :</p>
 <center><img src="graph_legend.png" alt="" class="inline"/></center><p>Les rectangles du graphe ci-dessus ont la signification suivante : </p>
 <ul>
@@ -156,10 +154,11 @@ Une flèche jaune en pointillés indique une relation entre un modèle d'instanc
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

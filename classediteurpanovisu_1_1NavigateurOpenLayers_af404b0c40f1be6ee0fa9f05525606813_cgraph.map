@@ -1,10 +1,32 @@
 <map id="editeurpanovisu.NavigateurOpenLayers.afficheNavigateurOpenLayer" name="editeurpanovisu.NavigateurOpenLayers.afficheNavigateurOpenLayer">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,32,295,72"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="607,43,645,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,29,296,15,380,5,470,4,515,9,559,18,597,34,595,39,558,23,515,14,470,10,381,11,297,21,226,35"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurCarte.html#a2a4620d2b0d62aef80e48e934b720efc" title="Récupère les coordonnées actuelles du centre de la carte." alt="" coords="349,32,552,72"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="295,49,336,49,336,55,295,55"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html#a1c060dfcff179c760b9938736c26a944" title=" " alt="" coords="343,96,559,136"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="245,70,344,91,343,96,244,75"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="522,93,558,82,593,68,595,72,560,87,524,99"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,352,294,397"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="89,351,87,342,97,333,118,327,150,325,184,328,206,336,201,338,183,333,149,331,119,333,100,337,92,343,94,351"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#adf2d54b3b45e42b74e4a2c03c127f272" title=" " alt="" coords="370,75,575,119"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="160,350,186,304,226,244,278,182,308,154,340,129,357,122,354,126,343,134,311,158,282,186,230,247,191,306,165,353"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#aeb49f718893af2f18f8257016553fcbe" title=" " alt="" coords="371,144,574,189"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="167,350,238,275,287,234,340,199,359,192,355,195,343,203,290,238,242,279,172,353"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ace45cc2beca666c0ea36f2242baec5c1" title=" " alt="" coords="364,5,580,50"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="156,350,178,292,216,213,241,171,270,131,303,93,340,60,352,54,349,58,343,64,307,97,274,134,245,174,221,216,183,294,161,352"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a8d6d4e45a0f089f06cc9848f50a72ab0" title=" " alt="" coords="371,213,574,258"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="185,350,256,308,341,268,363,262,359,265,343,273,258,313,188,353"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#aee932fc8cff396e2a055d1438b1fbfc0" title="Retourne la valeur de apChoixCartographie." alt="" coords="342,283,603,327"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="256,349,352,329,348,333,258,354"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#aff535647e7161b76d1b327217f5f4f54" title="Retourne la valeur de marqueur." alt="" coords="371,352,574,397"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="293,372,358,373,353,376,295,377"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a800edb761c167b2aadf06ed98005c29c" title="Retourne la valeur de strCartoActive." alt="" coords="364,421,581,466"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="256,395,353,416,348,419,258,400"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ac41328e99e584dc1dc87b990c1cdbbd3" title=" " alt="" coords="371,491,574,535"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="186,394,258,436,343,476,363,485,358,486,341,481,256,440,187,400"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ac041a65afe2f58ff24f467c3498ecdc4" title="Définit la valeur de marqueur." alt="" coords="371,560,574,605"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="170,395,242,469,290,510,343,545,359,555,354,555,340,550,287,515,238,473,169,400"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#aa14a6d6905bf0bf6861223b2a1e397bd" title="Définit la valeur de strCartoActive." alt="" coords="364,629,580,674"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="162,394,191,442,230,502,282,563,311,591,343,615,353,623,348,622,340,619,308,595,278,567,226,505,186,445,162,400"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html#a1c060dfcff179c760b9938736c26a944" title=" " alt="" coords="365,699,580,743"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="159,395,183,455,221,533,245,574,274,615,307,652,343,684,353,693,348,692,340,688,303,656,270,618,241,577,216,536,178,457,158,400"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html#af33141f53510962ac8c8bf3973ce8ed9" title="Retourne la valeur de latitude." alt="" coords="651,5,866,50"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="566,72,651,53,647,56,569,76"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html#a7f94a4bb132e0a244fccb8f29ff4688a" title="Retourne la valeur de longitude." alt="" coords="651,75,866,119"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="574,95,638,96,633,98,576,99"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="580,25,638,26,633,29,582,30"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="567,48,651,70,646,71,568,53"/>
 </map>

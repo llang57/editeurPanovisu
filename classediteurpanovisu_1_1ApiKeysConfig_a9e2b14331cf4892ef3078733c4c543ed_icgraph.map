@@ -1,5 +1,8 @@
 <map id="editeurpanovisu.ApiKeysConfig.getLocationIQApiKey" name="editeurpanovisu.ApiKeysConfig.getLocationIQApiKey">
-<area shape="rect" id="Node000001" title="Récupère la clé API LocationIQ." alt="" coords="304,5,553,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ApiKeysConfig.html#a904967c4ca879709082fd0b58c115562" title="Vérifie si une clé API LocationIQ est configurée." alt="" coords="5,5,256,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="290,28,256,28,256,23,290,23"/>
+<area shape="rect" id="Node000001" title="Récupère la clé API LocationIQ." alt="" coords="554,36,802,81"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ApiKeysConfig.html#a904967c4ca879709082fd0b58c115562" title="Vérifie si une clé API LocationIQ est configurée." alt="" coords="256,5,506,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="536,44,506,43,506,38,541,44"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurCarte.html#add60fa1d1b3a4a15cddc4715fc5ee85d" title=" " alt="" coords="5,36,208,81"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="536,62,506,65,256,65,208,64,208,59,256,60,506,60,541,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="237,44,208,50,208,44,243,43"/>
 </map>

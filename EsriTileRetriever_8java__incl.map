@@ -1,5 +1,9 @@
 <map id="src/editeurpanovisu/EsriTileRetriever.java" name="src/editeurpanovisu/EsriTileRetriever.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="20,5,185,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,200,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,105,79,100,79,100,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="224,5,389,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,200,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="255,50,150,94,148,89,250,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="224,98,389,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="308,48,309,84,304,81,305,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="413,98,587,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="358,48,458,92,452,92,357,53"/>
 </map>

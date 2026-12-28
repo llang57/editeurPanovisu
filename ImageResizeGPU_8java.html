@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/gpu/ImageResizeGPU.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('ImageResizeGPU_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('ImageResizeGPU_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,44 +89,74 @@ $(document).ready(function(){initNavTree('ImageResizeGPU_8java.html',''); initRe
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier ImageResizeGPU.java</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>import static;</code><br />
+<div class="textblock"><code>import org.jocl.CL.*;</code><br />
+<code>import org.jocl.*;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.PixelReader;</code><br />
+<code>import javafx.scene.image.PixelWriter;</code><br />
+<code>import javafx.scene.image.WritableImage;</code><br />
+<code>import javafx.application.Platform;</code><br />
+<code>import javafx.embed.swing.SwingFXUtils;</code><br />
+<code>import java.awt.image.BufferedImage;</code><br />
+<code>import java.nio.ByteBuffer;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de ImageResizeGPU.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="ImageResizeGPU_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2gpu_2ImageResizeGPU_8java" alt=""/></div>
+<div class="center"><img src="ImageResizeGPU_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2gpu_2ImageResizeGPU_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2gpu_2ImageResizeGPU_8java" id="asrc_2editeurpanovisu_2gpu_2ImageResizeGPU_8java">
-<area shape="rect" title=" " alt="" coords="5,5,204,45"/>
-<area shape="rect" title=" " alt="" coords="75,93,134,119"/>
-<area shape="poly" title=" " alt="" coords="107,46,107,79,102,79,102,46"/>
+<area shape="rect" title=" " alt="" coords="764,5,961,50"/>
+<area shape="rect" title=" " alt="" coords="5,106,106,134"/>
+<area shape="poly" title=" " alt="" coords="760,31,634,39,472,51,295,71,119,101,105,104,103,99,118,95,294,65,472,45,633,34,766,31"/>
+<area shape="rect" title=" " alt="" coords="130,106,210,134"/>
+<area shape="poly" title=" " alt="" coords="760,32,652,40,516,51,368,71,223,101,213,103,212,98,222,95,367,66,515,46,651,34,766,31"/>
+<area shape="rect" title=" " alt="" coords="234,106,429,134"/>
+<area shape="poly" title=" " alt="" coords="766,44,441,101,413,106,412,101,440,95,760,45"/>
+<area shape="rect" title=" " alt="" coords="453,98,637,143"/>
+<area shape="poly" title=" " alt="" coords="789,50,636,96,635,91,784,51"/>
+<area shape="rect" title=" " alt="" coords="661,98,845,143"/>
+<area shape="poly" title=" " alt="" coords="839,49,792,90,789,86,834,51"/>
+<area shape="rect" title=" " alt="" coords="869,98,1077,143"/>
+<area shape="poly" title=" " alt="" coords="889,48,937,89,932,87,888,53"/>
+<area shape="rect" title=" " alt="" coords="1102,106,1300,134"/>
+<area shape="poly" title=" " alt="" coords="944,48,1139,102,1134,102,943,53"/>
+<area shape="rect" title=" " alt="" coords="1324,98,1520,143"/>
+<area shape="poly" title=" " alt="" coords="962,41,1312,98,1306,98,961,46"/>
+<area shape="rect" title=" " alt="" coords="1544,106,1767,134"/>
+<area shape="poly" title=" " alt="" coords="961,34,1221,59,1533,95,1571,104,1566,103,1532,101,1220,64,961,40"/>
+<area shape="rect" title=" " alt="" coords="1790,106,1937,134"/>
+<area shape="poly" title=" " alt="" coords="961,28,1119,34,1323,46,1550,66,1779,95,1804,103,1799,102,1778,101,1550,71,1322,51,1119,40,961,34"/>
 </map>
 </div>
 </div>
 <p><a href="ImageResizeGPU_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html">editeurpanovisu.gpu.ImageResizeGPU</a></td></tr>
+<tr class="memitem:editeurpanovisu_2Egpu_2EImageResizeGPU" id="r_editeurpanovisu_2Egpu_2EImageResizeGPU"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html">editeurpanovisu.gpu.ImageResizeGPU</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classe pour le redimensionnement d'images accéléré par GPU via OpenCL.  <a href="classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu_1_1gpu" id="r_namespaceediteurpanovisu_1_1gpu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1gpu.html">editeurpanovisu.gpu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2Egpu" id="r_editeurpanovisu_2Egpu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1gpu.html">editeurpanovisu.gpu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="dir_45066f7f1e87bdd07a478d3de556d949.html">gpu</a></li><li class="navelem"><a class="el" href="ImageResizeGPU_8java.html">ImageResizeGPU.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="dir_45066f7f1e87bdd07a478d3de556d949.html">gpu</a></li><li class="navelem"><a href="ImageResizeGPU_8java.html">ImageResizeGPU.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

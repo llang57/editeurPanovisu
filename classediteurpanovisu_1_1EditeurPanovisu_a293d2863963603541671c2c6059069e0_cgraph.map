@@ -1,5 +1,5 @@
 <map id="editeurpanovisu.EditeurPanovisu.main" name="editeurpanovisu.EditeurPanovisu.main">
-<area shape="rect" id="Node000001" title="Point d&#39;entrée principal de l&#39;application." alt="" coords="5,5,277,31"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="325,5,364,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="278,15,312,15,312,21,278,21"/>
+<area shape="rect" id="Node000001" title="Point d&#39;entrée principal de l&#39;application." alt="" coords="5,14,277,42"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aa8b7981b725d2e6f2d661fc5d66ec879" title="Définit la valeur de strSystemeExploitation." alt="" coords="325,5,583,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="277,25,312,28,307,28,277,30"/>
 </map>

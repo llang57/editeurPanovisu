@@ -1,27 +1,43 @@
 <map id="editeurpanovisu.EditeurPanovisu.creeVignettesHS" name="editeurpanovisu.EditeurPanovisu.creeVignettesHS">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,312,272,352"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1Panoramique.html#ab34130d2e38e5d05e9eab0acf1b0c0d1" title=" " alt="" coords="331,5,573,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,311,168,260,205,193,255,123,285,90,318,62,340,49,343,53,322,66,289,94,259,126,209,196,173,263,150,313"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="632,42,671,67"/>
-<area shape="poly" id="edge9_Node000001_Node000003" title=" " alt="" coords="147,310,171,267,209,210,258,153,287,127,319,106,343,95,377,86,461,71,618,54,619,60,461,76,378,91,345,100,321,110,290,131,262,157,213,213,176,269,152,313"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1Panoramique.html#ad249ba5871b57cafbc2f07843c903293" title="Retourne la valeur de imgVisuPanoramique." alt="" coords="331,120,573,160"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="155,310,221,241,268,202,319,170,334,162,337,167,321,174,271,207,225,245,159,314"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adcf74104f9692923e2231e2eda044c61" title="Retourne la valeur de iNombrePanoramiques." alt="" coords="320,184,584,224"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="171,309,238,271,319,234,343,225,345,230,321,238,240,276,173,314"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1Panoramique.html#a10fc372ca29d83635a36fac8b2953108" title="Retourne la valeur de nombreHotspots." alt="" coords="331,248,573,288"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="237,309,340,288,341,293,238,315"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="322,312,582,352"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="272,329,308,329,308,335,272,335"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1HotSpot.html#ab01097260b0771e8dec113040188ce8c" title="Retourne le nom du fichier XML du panorama cible." alt="" coords="348,376,556,416"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="238,349,341,371,340,376,237,355"/>
-<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1Panoramique.html#abc0b53319df2e5e52027b696d6ae407f" title="Retourne la valeur de nomFichier." alt="" coords="331,440,573,480"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="173,350,240,388,321,426,345,434,343,439,319,430,238,393,171,355"/>
-<area shape="rect" id="Node000010" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="433,505,471,530"/>
-<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="158,351,225,420,270,458,321,490,372,506,419,513,419,519,370,511,319,494,267,463,221,424,155,354"/>
-<area shape="rect" id="Node000011" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="632,583,671,609"/>
-<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="153,351,178,392,215,444,264,496,292,519,321,539,345,549,379,558,462,573,619,591,618,596,461,579,377,563,344,554,319,544,288,524,260,500,211,447,174,395,149,354"/>
-<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1HotSpot.html#ac9bf7ec45f37edcc5982d3cc20f80c53" title="Définit l&#39;image de prévisualisation du hotspot." alt="" coords="349,605,555,645"/>
-<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="151,351,174,399,211,462,261,528,290,558,322,584,344,597,341,602,318,589,286,562,257,532,207,465,170,402,146,354"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="573,41,619,47,618,53,572,46"/>
-<area shape="poly" id="edge13_Node000012_Node000011" title=" " alt="" coords="555,607,618,598,619,603,556,613"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,496,272,541"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#af23e608af147fdf5bcd7fcf02feb4859" title="Affiche le panorama dans un conteneur AnchorPane." alt="" coords="350,29,552,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,495,153,417,183,306,206,246,236,187,273,132,318,84,338,72,335,77,321,88,277,135,241,190,211,248,188,307,158,418,145,496"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a9c05b327d22fa782a29986367dc2506b" title="Capture une image de l&#39;écran du panorama pour les hotspots." alt="" coords="345,99,558,143"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="142,495,159,428,192,335,215,286,244,237,278,193,318,154,333,145,329,150,321,158,282,196,248,240,220,288,197,337,164,429,147,496"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1Panoramique.html#ab34130d2e38e5d05e9eab0acf1b0c0d1" title=" " alt="" coords="331,168,572,213"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="145,495,167,441,204,369,254,294,284,260,318,230,339,218,336,222,321,234,288,264,258,298,208,372,172,443,150,496"/>
+<area shape="rect" id="Node000005" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="756,207,795,235"/>
+<area shape="poly" id="edge11_Node000001_Node000005" title=" " alt="" coords="147,494,170,446,207,385,256,323,286,296,318,273,354,259,402,247,522,231,646,223,743,220,738,223,646,228,523,237,403,253,355,264,321,278,289,300,260,327,211,388,175,449,152,496"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1Panoramique.html#ad249ba5871b57cafbc2f07843c903293" title="Retourne la valeur de imgVisuPanoramique." alt="" coords="331,288,572,333"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="155,494,221,419,267,378,318,343,333,337,329,341,321,347,270,382,225,423,159,497"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adcf74104f9692923e2231e2eda044c61" title="Retourne la valeur de iNombrePanoramiques." alt="" coords="320,357,583,402"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="171,494,238,452,319,412,340,406,336,409,321,417,241,457,175,497"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1Panoramique.html#a10fc372ca29d83635a36fac8b2953108" title="Retourne la valeur de nombreHotspots." alt="" coords="331,427,572,471"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="241,493,335,473,331,477,244,498"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="322,496,581,541"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="271,516,308,517,304,520,274,521"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1Panoramique.html#abc0b53319df2e5e52027b696d6ae407f" title="Retourne la valeur de nomFichier." alt="" coords="331,565,572,610"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="242,539,335,560,330,563,243,544"/>
+<area shape="rect" id="Node000011" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="432,634,471,662"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="171,538,239,580,279,602,321,620,371,634,419,643,414,645,369,639,319,625,277,607,236,585,172,544"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a15ada4dcb8abe6b45fd6d9580d7e63a1" title="Définit le champ de vision (Field of View)." alt="" coords="350,685,552,730"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="159,538,228,604,273,640,321,671,338,680,333,681,318,675,269,645,225,608,160,544"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a4cb41dcbfa1c0cd74ec0bdb9a1dedb98" title="Définit l&#39;image panoramique à afficher." alt="" coords="323,755,580,799"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="151,538,179,583,216,637,264,693,292,718,321,740,331,747,325,748,318,745,288,722,260,697,212,640,174,586,152,544"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1HotSpot.html#ac9bf7ec45f37edcc5982d3cc20f80c53" title="Définit l&#39;image de prévisualisation du hotspot." alt="" coords="348,824,554,869"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="147,538,171,595,206,669,229,707,256,745,287,780,321,810,337,821,331,821,318,814,283,783,252,748,225,710,202,671,166,598,147,544"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a850d5027fc5c33767a982d5e45c019a7" title="Définit la latitude de la vue panoramique." alt="" coords="350,893,552,938"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="145,538,164,607,197,699,220,748,248,796,282,841,321,879,338,892,333,892,318,883,278,844,244,799,215,751,192,701,159,609,144,544"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a4c5bdde216bba18d216a8c90fc08d58b" title="Définit la longitude de la vue panoramique." alt="" coords="350,963,552,1007"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="143,539,158,619,188,729,211,789,241,847,277,901,321,948,339,963,334,962,318,952,273,905,236,850,206,791,183,731,153,620,142,544"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="392,29,391,19,401,10,421,5,451,3,485,5,506,13,501,15,484,10,451,8,422,10,403,15,396,21,398,29"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="571,199,743,217,739,219,573,204"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#ad21961adb0b1d9ddaea56be891a99e3a" title="Retourne le champ de vision maximum autorisé" alt="" coords="674,616,877,661"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="552,683,662,662,657,664,554,689"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a54d8f24c8bff3f701e5d5871b1a723b4" title="Retourne le champ de vision minimum autorisé" alt="" coords="674,685,877,730"/>
+<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="553,705,661,707,656,708,554,710"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#af5088888a72767f70d7253c1bbad01c9" title="Définit l&#39;image panoramique à afficher." alt="" coords="656,755,896,799"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="579,774,642,776,637,778,580,780"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#ac0c12faf96b617fb9bb0b7015c5a58a7" title="Définit le nom du fichier image panoramique." alt="" coords="631,824,920,869"/>
+<area shape="poly" id="edge18_Node000015_Node000017" title=" " alt="" coords="559,797,656,820,650,821,559,803"/>
 </map>

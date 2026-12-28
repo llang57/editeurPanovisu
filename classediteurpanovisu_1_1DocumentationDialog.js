@@ -1,7 +1,7 @@
 var classediteurpanovisu_1_1DocumentationDialog =
 [
-    [ "DocumentItem", "classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html", "classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem" ],
     [ "DocumentType", "enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html", "enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType" ],
+    [ "DocumentItem", "classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html", "classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem" ],
     [ "TestApp", "classediteurpanovisu_1_1DocumentationDialog_1_1TestApp.html", "classediteurpanovisu_1_1DocumentationDialog_1_1TestApp" ],
     [ "DocumentationDialog", "classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1", null ],
     [ "afficher", "classediteurpanovisu_1_1DocumentationDialog.html#ae1f4b9b024ee12bb8cef3394076ea24c", null ],

@@ -1,10 +1,30 @@
 <map id="editeurpanovisu.EditeurPanovisu.choixZone" name="editeurpanovisu.EditeurPanovisu.choixZone">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,312,81"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="484,5,523,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,53,470,20,471,25,246,59"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="695,85,733,111"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="313,74,647,91,681,93,680,99,647,97,312,79"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ZoneTelecommande.html#a03a62159ad9225abda2eb0bcccda7aaf" title=" " alt="" coords="360,106,647,146"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="236,79,370,101,369,106,235,84"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="646,104,681,100,682,105,647,110"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,203,312,231"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a29d4d3ebbb92f066b5e8218cac9fb791" title=" " alt="" coords="362,75,644,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,200,359,148,443,123,438,126,361,153,220,205"/>
+<area shape="rect" id="Node000005" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="819,143,858,171"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="230,200,359,180,488,168,615,161,806,157,801,158,615,166,488,173,360,185,232,205"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1ZoneTelecommande.html#a957b162f5d5a34f7521b0f79c77a37c8" title="Retourne la valeur de strNomZone." alt="" coords="360,403,647,447"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="173,229,247,305,301,350,361,388,376,397,370,396,358,393,298,354,244,309,171,234"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a9c8325680f840f88620058af793ed111" title=" " alt="" coords="378,264,628,309"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="231,229,376,259,372,262,231,234"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a6f18f6928e4c9edd8bbca32548e92a8e" title=" " alt="" coords="378,195,628,239"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="311,214,365,216,360,218,313,220"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aa6a068055ee9e2838ba26048a57ac8a6" title=" " alt="" coords="378,333,628,378"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="183,229,261,273,361,319,384,328,379,328,359,323,259,277,183,234"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="377,121,361,129,268,164,192,198,189,193,266,159,359,124,381,119"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ZoneTelecommande.html#a0f64c648f9559ce62bcc2c7f911e152b" title="Retourne la valeur de strCoordonneesZone." alt="" coords="695,75,982,119"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="644,94,682,96,677,98,645,100"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ZoneTelecommande.html#a5891adda23405e784b8f56effcb6b004" title="Retourne la valeur de strTypeZone." alt="" coords="695,5,982,50"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="614,71,715,53,710,55,616,77"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="630,117,695,129,807,151,801,152,695,134,630,123"/>
+<area shape="rect" id="Node000008" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="819,299,858,327"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="629,294,807,310,802,311,629,299"/>
+<area shape="rect" id="Node000009" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="819,247,858,275"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="629,274,807,263,802,264,629,280"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="628,192,807,162,802,164,630,197"/>
+<area shape="poly" id="edge13_Node000010_Node000008" title=" " alt="" coords="617,237,648,249,673,267,682,276,696,284,752,301,806,311,801,311,751,306,694,289,679,280,669,271,646,254,617,243"/>
+<area shape="poly" id="edge14_Node000010_Node000009" title=" " alt="" coords="629,231,807,256,802,257,629,236"/>
+<area shape="poly" id="edge16_Node000011_Node000008" title=" " alt="" coords="629,337,807,317,802,318,629,342"/>
+<area shape="poly" id="edge17_Node000011_Node000009" title=" " alt="" coords="616,330,646,319,669,302,694,285,751,268,807,263,801,264,752,274,696,290,672,306,648,323,617,335"/>
 </map>

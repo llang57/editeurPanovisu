@@ -1,13 +1,9 @@
 <map id="editeurpanovisu.VerificationDescription.chercheNomsPropres" name="editeurpanovisu.VerificationDescription.chercheNomsPropres">
-<area shape="rect" id="Node000001" title="Signale les noms propres absents du contexte fourni au modèle." alt="" coords="5,63,244,103"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="544,98,583,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,60,231,33,315,10,361,4,408,4,454,10,497,25,515,37,530,52,552,84,548,87,526,55,511,41,495,30,452,15,408,9,362,9,316,16,233,38,167,65"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="375,41,413,66"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,67,361,54,361,59,244,72"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1VerificationDescription.html#ae6ac57023133266f7c46306c5cb5b25e" title="Retire les accents et passe en minuscules, pour comparer un texte au contexte." alt="" coords="292,91,496,131"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="244,92,278,96,278,101,244,98"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1VerificationDescription.html#a75819d7c96e76ce6650043d848d91c4d" title="Un énoncé signalé dans une description." alt="" coords="292,155,496,195"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="181,100,293,140,316,148,314,153,291,145,179,105"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="496,108,530,108,530,113,496,113"/>
-<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="462,152,495,140,531,124,533,129,497,145,464,157"/>
+<area shape="rect" id="Node000001" title="Signale les noms propres absents du contexte fourni au modèle." alt="" coords="5,57,243,102"/>
+<area shape="rect" id="Node000002" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="373,5,412,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,54,360,25,355,28,228,59"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1VerificationDescription.html#ae6ac57023133266f7c46306c5cb5b25e" title="Retire les accents et passe en minuscules, pour comparer un texte au contexte." alt="" coords="291,57,494,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,77,277,79,272,80,243,82"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1VerificationDescription.html#a75819d7c96e76ce6650043d848d91c4d" title="Un énoncé signalé dans une description." alt="" coords="291,126,494,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="214,100,291,121,286,122,213,105"/>
 </map>

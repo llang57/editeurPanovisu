@@ -1,13 +1,17 @@
 <map id="editeurpanovisu.OrdrePanoramique.ajouteNouveauxPanos" name="editeurpanovisu.OrdrePanoramique.ajouteNouveauxPanos">
-<area shape="rect" id="Node000001" title="Ajoute les nouveaux panoramiques à la liste." alt="" coords="5,113,303,153"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c" title="Dimensionne la liste et son conteneur en fonction du nombre réel d&#39;éléments affichés." alt="" coords="351,56,691,96"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="282,111,378,96,379,101,283,116"/>
-<area shape="rect" id="Node000004" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1093,70,1132,95"/>
-<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="303,124,691,105,1045,84,1079,82,1079,87,1045,89,691,111,303,130"/>
-<area shape="rect" id="Node000005" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="501,171,540,197"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="300,151,488,177,487,182,299,156"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1" title="Calcule la hauteur du cadre de la liste pour un nombre d&#39;éléments donné." alt="" coords="739,5,1045,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="667,53,731,45,731,50,668,59"/>
-<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="691,75,1080,80,1080,85,691,81"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="975,43,1046,61,1081,71,1079,76,1045,67,973,48"/>
+<area shape="rect" id="Node000001" title="Ajoute les nouveaux panoramiques à la liste." alt="" coords="5,160,302,205"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c" title="Dimensionne la liste et son conteneur en fonction du nombre réel d&#39;éléments affichés." alt="" coords="350,5,689,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,158,256,108,301,82,349,60,372,54,368,56,351,65,304,87,258,112,186,162"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="500,74,539,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="209,157,276,133,349,110,421,96,487,90,482,92,422,102,350,116,277,138,212,162"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1PanoramiqueCellule.html#a5197a61ac2c8a575a88a7205a3827788" title=" " alt="" coords="412,125,627,170"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="301,166,399,158,394,160,303,171"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1PanoramiqueCellule.html#a66dca565b3713687c8d34f97013ef83a" title="Définit la valeur de iNumPano." alt="" coords="412,195,627,239"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="302,194,399,205,394,206,302,199"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1PanoramiqueCellule.html#ad9195089981021670fbc734ad202a8dc" title=" " alt="" coords="408,264,631,309"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="213,203,350,249,395,262,389,263,349,254,212,208"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1PanoramiqueCellule.html#a9399b6003010f4a490aba9b6dbbde7e2" title=" " alt="" coords="386,333,652,378"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="180,202,254,261,301,292,351,319,374,330,369,329,349,323,298,297,251,266,179,207"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1" title="Calcule la hauteur du cadre de la liste pour un nombre d&#39;éléments donné." alt="" coords="737,5,1042,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="689,25,724,27,718,28,690,30"/>
 </map>

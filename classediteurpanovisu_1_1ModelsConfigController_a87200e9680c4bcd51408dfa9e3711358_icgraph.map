@@ -1,0 +1,12 @@
+<map id="editeurpanovisu.ModelsConfigController.closeWindow" name="editeurpanovisu.ModelsConfigController.closeWindow">
+<area shape="rect" id="Node000001" title="Fermer la fenêtre." alt="" coords="804,40,1023,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a1b4158d7b65381a9a302275ff375a6ca" title="Annuler et fermer." alt="" coords="538,5,756,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="786,46,757,45,757,39,791,46"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ModelsConfigController.html#a543f9fb77b6241a42b25752dea8ad7b3" title="Sauvegarder et fermer." alt="" coords="538,75,756,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="791,78,757,85,757,80,786,79"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a05f6913e316d05fa0def8094170771a2" title="Configuration des actions des boutons." alt="" coords="272,40,490,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="520,44,491,51,490,45,525,44"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,40,224,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="253,63,224,65,224,60,259,62"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="520,81,490,79,491,74,525,81"/>
+</map>

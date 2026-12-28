@@ -1,5 +1,4 @@
 <map id="editeurpanovisu.Panoramique.Panoramique" name="editeurpanovisu.Panoramique.Panoramique">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,225,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="273,13,312,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,23,259,23,259,28,226,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,225,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="73,28,72,19,79,10,93,5,115,3,139,5,154,14,149,14,137,10,115,8,95,10,82,15,77,21,78,30"/>
 </map>

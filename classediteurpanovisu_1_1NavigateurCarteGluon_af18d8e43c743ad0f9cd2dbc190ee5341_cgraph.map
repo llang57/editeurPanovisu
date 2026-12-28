@@ -1,5 +1,5 @@
 <map id="editeurpanovisu.NavigateurCarteGluon.choixZoom" name="editeurpanovisu.NavigateurCarteGluon.choixZoom">
-<area shape="rect" id="Node000001" title="Définit le niveau de zoom." alt="" coords="5,5,208,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="256,13,295,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,23,243,23,243,28,208,28"/>
+<area shape="rect" id="Node000001" title="Définit le niveau de zoom." alt="" coords="5,5,208,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a550a7fc12fb8b19e05c58a529f134dd9" title="Initialise réellement le JMapViewer (appelé la première fois qu&#39;on affiche la carte)." alt="" coords="256,5,458,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,25,243,27,238,28,208,30"/>
 </map>

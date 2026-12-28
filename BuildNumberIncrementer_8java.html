@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/BuildNumberIncrementer.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('BuildNumberIncrementer_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('BuildNumberIncrementer_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,44 +89,56 @@ $(document).ready(function(){initNavTree('BuildNumberIncrementer_8java.html','')
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier BuildNumberIncrementer.java</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>import java.io;</code><br />
+<div class="textblock"><code>import java.io.*;</code><br />
+<code>import java.nio.file.*;</code><br />
+<code>import java.text.SimpleDateFormat;</code><br />
+<code>import java.util.*;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de BuildNumberIncrementer.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="BuildNumberIncrementer_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2BuildNumberIncrementer_8java" alt=""/></div>
+<div class="center"><img src="BuildNumberIncrementer_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2BuildNumberIncrementer_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2BuildNumberIncrementer_8java" id="asrc_2editeurpanovisu_2BuildNumberIncrementer_8java">
-<area shape="rect" title=" " alt="" coords="5,5,227,45"/>
-<area shape="rect" title=" " alt="" coords="83,93,149,119"/>
-<area shape="poly" title=" " alt="" coords="119,46,119,79,113,79,113,46"/>
+<area shape="rect" title=" " alt="" coords="140,5,360,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,82,126"/>
+<area shape="poly" title=" " alt="" coords="196,53,92,94,90,89,194,48"/>
+<area shape="rect" title=" " alt="" coords="105,98,214,126"/>
+<area shape="poly" title=" " alt="" coords="229,49,187,89,184,85,224,51"/>
+<area shape="rect" title=" " alt="" coords="238,98,444,126"/>
+<area shape="poly" title=" " alt="" coords="275,48,317,88,312,87,273,53"/>
+<area shape="rect" title=" " alt="" coords="468,98,553,126"/>
+<area shape="poly" title=" " alt="" coords="320,48,457,93,451,93,319,53"/>
 </map>
 </div>
 </div>
 <p><a href="BuildNumberIncrementer_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1BuildNumberIncrementer.html">editeurpanovisu.BuildNumberIncrementer</a></td></tr>
+<tr class="memitem:editeurpanovisu_2EBuildNumberIncrementer" id="r_editeurpanovisu_2EBuildNumberIncrementer"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1BuildNumberIncrementer.html">editeurpanovisu.BuildNumberIncrementer</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classe utilitaire pour gérer l'incrémentation automatique du numéro de build Utilisée par Maven lors de la compilation.  <a href="classediteurpanovisu_1_1BuildNumberIncrementer.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="BuildNumberIncrementer_8java.html">BuildNumberIncrementer.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="BuildNumberIncrementer_8java.html">BuildNumberIncrementer.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

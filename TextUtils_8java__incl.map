@@ -1,5 +1,9 @@
 <map id="src/editeurpanovisu/TextUtils.java" name="src/editeurpanovisu/TextUtils.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="13,5,164,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,172,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,46,91,79,86,79,86,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="203,5,352,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,172,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,50,134,94,132,89,225,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="195,98,360,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="280,48,280,84,276,81,276,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="384,98,628,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="339,48,458,92,453,93,338,53"/>
 </map>

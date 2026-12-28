@@ -1,5 +1,23 @@
 <map id="src/editeurpanovisu/gpu/ImageResizeGPU.java" name="src/editeurpanovisu/gpu/ImageResizeGPU.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,204,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="75,93,134,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,46,107,79,102,79,102,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="764,5,961,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,106,106,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="760,31,634,39,472,51,295,71,119,101,105,104,103,99,118,95,294,65,472,45,633,34,766,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="130,106,210,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="760,32,652,40,516,51,368,71,223,101,213,103,212,98,222,95,367,66,515,46,651,34,766,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="234,106,429,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="766,44,441,101,413,106,412,101,440,95,760,45"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="453,98,637,143"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="789,50,636,96,635,91,784,51"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="661,98,845,143"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="839,49,792,90,789,86,834,51"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="869,98,1077,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="889,48,937,89,932,87,888,53"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1102,106,1300,134"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="944,48,1139,102,1134,102,943,53"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1324,98,1520,143"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="962,41,1312,98,1306,98,961,46"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1544,106,1767,134"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="961,34,1221,59,1533,95,1571,104,1566,103,1532,101,1220,64,961,40"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1790,106,1937,134"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="961,28,1119,34,1323,46,1550,66,1779,95,1804,103,1799,102,1778,101,1550,71,1322,51,1119,40,961,34"/>
 </map>

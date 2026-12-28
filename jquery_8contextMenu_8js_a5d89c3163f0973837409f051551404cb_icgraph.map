@@ -1,6 +1,6 @@
 <map id="inputLabel" name="inputLabel">
-<area shape="rect" id="Node000001" title=" " alt="" coords="167,29,257,55"/>
-<area shape="rect" id="Node000002" href="$jquery_8contextMenu_8js.html#a46b4d123cbe37bc8a990a0af48c4e8c9" title=" " alt="" coords="5,29,119,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,45,119,45,119,39,153,39"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="88,19,80,11,62,8,47,10,38,15,37,20,41,28,37,31,31,21,34,11,45,5,62,3,83,6,92,15"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="166,29,255,57"/>
+<area shape="rect" id="Node000002" href="$jquery_8contextMenu_8js.html#a46b4d123cbe37bc8a990a0af48c4e8c9" title=" " alt="" coords="5,29,118,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,43,118,46,118,41,153,43"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="85,14,77,10,61,8,46,10,38,14,36,20,40,29,35,29,31,20,34,11,45,5,62,3,79,5,90,13"/>
 </map>

@@ -1,0 +1,12 @@
+<map id="editeurpanovisu.ModelsConfigController.openURL" name="editeurpanovisu.ModelsConfigController.openURL">
+<area shape="rect" id="Node000001" title="Ouvre une URL dans le navigateur par défaut Compatible Linux/Windows/Mac." alt="" coords="815,40,1034,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a92f7178f4fff06842bca554ca71afadd" title="Ajouter un modèle Ollama." alt="" coords="544,5,762,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="797,46,762,44,762,39,802,46"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ModelsConfigController.html#a9cde453d3cf35a19bf5b2ba5d71666b2" title="Ajouter un modèle OpenRouter." alt="" coords="538,75,767,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="803,78,768,85,768,80,797,78"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a05f6913e316d05fa0def8094170771a2" title="Configuration des actions des boutons." alt="" coords="272,40,490,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="525,44,491,51,490,46,530,43"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,40,224,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="253,63,224,65,224,60,259,62"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="520,80,490,79,490,74,525,80"/>
+</map>

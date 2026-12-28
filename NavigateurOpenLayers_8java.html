@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/NavigateurOpenLayers.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('NavigateurOpenLayers_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('NavigateurOpenLayers_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,46 +89,102 @@ $(document).ready(function(){initNavTree('NavigateurOpenLayers_8java.html',''); 
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier NavigateurOpenLayers.java</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>import static;</code><br />
+<div class="textblock"><code>import editeurpanovisu.EditeurPanovisu.getPanoramiquesProjet;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getPoGeolocalisation;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getTabInterface;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getiPanoActuel;</code><br />
+<code>import java.io.File;</code><br />
+<code>import javafx.concurrent.Worker.State;</code><br />
+<code>import javafx.geometry.Pos;</code><br />
+<code>import javafx.scene.control.Button;</code><br />
+<code>import javafx.scene.control.Label;</code><br />
+<code>import javafx.scene.control.RadioButton;</code><br />
+<code>import javafx.scene.control.TextField;</code><br />
+<code>import javafx.scene.control.ToggleGroup;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.ImageView;</code><br />
+<code>import javafx.scene.input.KeyCode;</code><br />
+<code>import javafx.scene.layout.AnchorPane;</code><br />
+<code>import javafx.scene.layout.VBox;</code><br />
+<code>import javafx.scene.paint.Color;</code><br />
+<code>import netscape.javascript.JSObject;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de NavigateurOpenLayers.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="NavigateurOpenLayers_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2NavigateurOpenLayers_8java" alt=""/></div>
+<div class="center"><img src="NavigateurOpenLayers_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2NavigateurOpenLayers_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2NavigateurOpenLayers_8java" id="asrc_2editeurpanovisu_2NavigateurOpenLayers_8java">
-<area shape="rect" title=" " alt="" coords="5,5,212,45"/>
-<area shape="rect" title=" " alt="" coords="79,93,138,119"/>
-<area shape="poly" title=" " alt="" coords="111,46,111,79,106,79,106,46"/>
+<area shape="rect" title=" " alt="" coords="2084,5,2290,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,265,143"/>
+<area shape="poly" title=" " alt="" coords="2081,29,1779,33,1336,43,816,63,546,80,280,101,280,95,546,74,815,58,1336,37,1779,28,2086,29"/>
+<area shape="rect" title=" " alt="" coords="289,98,549,143"/>
+<area shape="poly" title=" " alt="" coords="2081,30,1820,36,1447,47,1012,67,786,82,564,101,564,95,786,77,1011,62,1446,42,1820,31,2086,30"/>
+<area shape="rect" title=" " alt="" coords="573,98,833,143"/>
+<area shape="poly" title=" " alt="" coords="2081,31,1862,40,1558,52,1208,71,849,100,848,95,1207,66,1558,46,1862,34,2086,31"/>
+<area shape="rect" title=" " alt="" coords="857,98,1120,143"/>
+<area shape="poly" title=" " alt="" coords="2081,33,1673,57,1407,76,1135,100,1135,95,1407,70,1672,52,2086,33"/>
+<area shape="rect" title=" " alt="" coords="1144,106,1236,134"/>
+<area shape="poly" title=" " alt="" coords="2086,33,1646,59,1416,78,1321,89,1249,101,1236,104,1236,98,1248,95,1320,83,1415,72,1646,54,2081,33"/>
+<area shape="rect" title=" " alt="" coords="1260,98,1447,143"/>
+<area shape="poly" title=" " alt="" coords="2086,35,1807,60,1637,78,1463,100,1463,95,1637,73,1807,55,2081,36"/>
+<area shape="rect" title=" " alt="" coords="1471,106,1626,134"/>
+<area shape="poly" title=" " alt="" coords="2086,39,1877,65,1638,101,1615,105,1614,100,1637,95,1876,60,2081,39"/>
+<area shape="rect" title=" " alt="" coords="1650,106,1850,134"/>
+<area shape="poly" title=" " alt="" coords="2086,50,1828,106,1828,100,2081,51"/>
+<area shape="rect" title=" " alt="" coords="1874,106,2066,134"/>
+<area shape="poly" title=" " alt="" coords="2138,50,2016,103,2015,98,2132,51"/>
+<area shape="rect" title=" " alt="" coords="2090,98,2284,143"/>
+<area shape="poly" title=" " alt="" coords="2189,48,2189,84,2185,81,2185,52"/>
+<area shape="rect" title=" " alt="" coords="2308,98,2492,143"/>
+<area shape="poly" title=" " alt="" coords="2239,48,2338,92,2333,91,2238,53"/>
+<area shape="rect" title=" " alt="" coords="2517,98,2716,143"/>
+<area shape="poly" title=" " alt="" coords="2290,48,2504,95,2499,95,2290,53"/>
+<area shape="rect" title=" " alt="" coords="2740,106,2935,134"/>
+<area shape="poly" title=" " alt="" coords="2291,38,2494,62,2729,95,2761,103,2755,103,2728,101,2493,67,2290,43"/>
+<area shape="rect" title=" " alt="" coords="2959,106,3186,134"/>
+<area shape="poly" title=" " alt="" coords="2291,33,2586,57,2947,95,2987,104,2982,103,2947,101,2586,62,2290,39"/>
+<area shape="rect" title=" " alt="" coords="3210,106,3412,134"/>
+<area shape="poly" title=" " alt="" coords="2291,29,2689,49,2943,68,3198,95,3236,103,3230,103,3197,101,2942,74,2689,55,2291,35"/>
+<area shape="rect" title=" " alt="" coords="3436,106,3666,134"/>
+<area shape="poly" title=" " alt="" coords="2291,28,2499,34,2781,46,3101,66,3425,95,3468,104,3462,103,3424,101,3100,71,2780,52,2499,40,2291,34"/>
+<area shape="rect" title=" " alt="" coords="3689,106,3877,134"/>
+<area shape="poly" title=" " alt="" coords="2290,26,2537,28,2881,37,3277,58,3480,74,3678,95,3713,103,3708,103,3677,101,3479,79,3276,63,2881,42,2537,33,2291,31"/>
+<area shape="rect" title=" " alt="" coords="3901,106,4081,134"/>
+<area shape="poly" title=" " alt="" coords="2291,28,3092,50,3552,70,3743,82,3889,95,3923,103,3918,103,3888,101,3743,87,3552,75,3092,55,2291,34"/>
+<area shape="rect" title=" " alt="" coords="4105,106,4312,134"/>
+<area shape="poly" title=" " alt="" coords="2291,28,3188,50,3710,70,3928,82,4093,95,4133,104,4128,103,4092,101,3927,87,3710,75,3188,55,2291,33"/>
 </map>
 </div>
 </div>
 <p><a href="NavigateurOpenLayers_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurOpenLayers.html">editeurpanovisu.NavigateurOpenLayers</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurOpenLayers_1_1JavaApplication.html">editeurpanovisu.NavigateurOpenLayers.JavaApplication</a></td></tr>
+<tr class="memitem:editeurpanovisu_2ENavigateurOpenLayers" id="r_editeurpanovisu_2ENavigateurOpenLayers"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurOpenLayers.html">editeurpanovisu.NavigateurOpenLayers</a></td></tr>
+<tr class="memitem:editeurpanovisu_2ENavigateurOpenLayers_2EJavaApplication" id="r_editeurpanovisu_2ENavigateurOpenLayers_2EJavaApplication"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurOpenLayers_1_1JavaApplication.html">editeurpanovisu.NavigateurOpenLayers.JavaApplication</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classe pour la communication JavaScript &lt;-&gt; Java.  <a href="classediteurpanovisu_1_1NavigateurOpenLayers_1_1JavaApplication.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="NavigateurOpenLayers_8java.html">NavigateurOpenLayers.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="NavigateurOpenLayers_8java.html">NavigateurOpenLayers.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -1,5 +1,4 @@
 <map id="editeurpanovisu.EditeurPanovisu.creeEnvironnement" name="editeurpanovisu.EditeurPanovisu.creeEnvironnement">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,272,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="320,13,359,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,23,306,23,306,28,272,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,272,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="88,28,86,19,95,10,112,5,139,3,167,5,186,14,181,14,166,10,138,8,113,10,98,15,92,21,93,30"/>
 </map>

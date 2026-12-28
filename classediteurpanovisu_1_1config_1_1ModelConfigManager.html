@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence de la classe editeurpanovisu.config.ModelConfigManager</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classediteurpanovisu_1_1config_1_1ModelConfigManager.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classediteurpanovisu_1_1config_1_1ModelConfigManager.html','','classediteurpanovisu_1_1config_1_1ModelConfigManager-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,100 +89,73 @@ $(document).ready(function(){initNavTree('classediteurpanovisu_1_1config_1_1Mode
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Fonctions membres publiques</a> &#124;
-<a href="#pri-methods">Fonctions membres privées</a> &#124;
-<a href="#pri-attribs">Attributs privés</a> &#124;
-<a href="#pri-static-attribs">Attributs privés statiques</a> &#124;
-<a href="classediteurpanovisu_1_1config_1_1ModelConfigManager-members.html">Liste de tous les membres</a>  </div>
   <div class="headertitle"><div class="title">Référence de la classe editeurpanovisu.config.ModelConfigManager</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>Gestionnaire de configuration des modèles IA Charge, sauvegarde et vérifie la disponibilité des modèles.  
- <a href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#details">Plus de détails...</a></p>
+ <a href="#details">Plus de détails...</a></p>
 <div class="dynheader">
 Graphe de collaboration de editeurpanovisu.config.ModelConfigManager:</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager__coll__graph.png" border="0" usemap="#aediteurpanovisu_8config_8ModelConfigManager_coll__map" alt="Collaboration graph"/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager__coll__graph.png" border="0" usemap="#aediteurpanovisu_8config_8ModelConfigManager_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="aediteurpanovisu_8config_8ModelConfigManager_coll__map" id="aediteurpanovisu_8config_8ModelConfigManager_coll__map">
-<area shape="rect" title="Gestionnaire de configuration des modèles IA Charge, sauvegarde et vérifie la disponibilité des modèl..." alt="" coords="5,123,220,163"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html" title="Configuration des modèles IA (OpenRouter ou Ollama) Structure correspondant au fichier JSON de config..." alt="" coords="5,5,220,45"/>
-<area shape="poly" title=" " alt="" coords="115,59,115,122,110,122,110,59"/>
+<area shape="rect" title="Gestionnaire de configuration des modèles IA Charge, sauvegarde et vérifie la disponibilité des modèl..." alt="" coords="5,145,219,190"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html" title="Configuration des modèles IA (OpenRouter ou Ollama) Structure correspondant au fichier JSON de config..." alt="" coords="5,5,219,50"/>
+<area shape="poly" title=" " alt="" coords="114,64,115,146,109,144,110,67"/>
 </map>
 <center><span class="legend">[<a target="top" href="graph_legend.html">légende</a>]</span></center></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Fonctions membres publiques</h2></td></tr>
-<tr class="memitem:adb7b6dc0fc4d3b58e1e9961e5fc717d2" id="r_adb7b6dc0fc4d3b58e1e9961e5fc717d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2">loadOpenRouterConfig</a> ()</td></tr>
+<tr class="memitem:adb7b6dc0fc4d3b58e1e9961e5fc717d2" id="r_adb7b6dc0fc4d3b58e1e9961e5fc717d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb7b6dc0fc4d3b58e1e9961e5fc717d2">loadOpenRouterConfig</a> ()</td></tr>
 <tr class="memdesc:adb7b6dc0fc4d3b58e1e9961e5fc717d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge la configuration OpenRouter depuis le fichier JSON.  <br /></td></tr>
-<tr class="separator:adb7b6dc0fc4d3b58e1e9961e5fc717d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8cfc19a335475e096041167626937fe7" id="r_a8cfc19a335475e096041167626937fe7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7">loadOllamaConfig</a> ()</td></tr>
+<tr class="memitem:a8cfc19a335475e096041167626937fe7" id="r_a8cfc19a335475e096041167626937fe7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cfc19a335475e096041167626937fe7">loadOllamaConfig</a> ()</td></tr>
 <tr class="memdesc:a8cfc19a335475e096041167626937fe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge la configuration Ollama depuis le fichier JSON.  <br /></td></tr>
-<tr class="separator:a8cfc19a335475e096041167626937fe7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aecc363f38905dc264995ff5d31e1b32f" id="r_aecc363f38905dc264995ff5d31e1b32f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#aecc363f38905dc264995ff5d31e1b32f">saveOpenRouterConfig</a> (<a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> config)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">IOException</a> </td></tr>
+<tr class="memitem:aecc363f38905dc264995ff5d31e1b32f" id="r_aecc363f38905dc264995ff5d31e1b32f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aecc363f38905dc264995ff5d31e1b32f">saveOpenRouterConfig</a> (<a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> <a class="el" href="namespaceediteurpanovisu_1_1config.html">config</a>)  throws IOException </td></tr>
 <tr class="memdesc:aecc363f38905dc264995ff5d31e1b32f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sauvegarde la configuration OpenRouter.  <br /></td></tr>
-<tr class="separator:aecc363f38905dc264995ff5d31e1b32f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a58ced10d75ecb26c8937b7a9e9443623" id="r_a58ced10d75ecb26c8937b7a9e9443623"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a58ced10d75ecb26c8937b7a9e9443623">saveOllamaConfig</a> (<a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> config)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">IOException</a> </td></tr>
+<tr class="memitem:a58ced10d75ecb26c8937b7a9e9443623" id="r_a58ced10d75ecb26c8937b7a9e9443623"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58ced10d75ecb26c8937b7a9e9443623">saveOllamaConfig</a> (<a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> <a class="el" href="namespaceediteurpanovisu_1_1config.html">config</a>)  throws IOException </td></tr>
 <tr class="memdesc:a58ced10d75ecb26c8937b7a9e9443623"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sauvegarde la configuration Ollama.  <br /></td></tr>
-<tr class="separator:a58ced10d75ecb26c8937b7a9e9443623"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ade55ef6889e37e05fab56e051d9c9444" id="r_ade55ef6889e37e05fab56e051d9c9444"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#ade55ef6889e37e05fab56e051d9c9444">verifyOpenRouterModels</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> apiKey)</td></tr>
+<tr class="memitem:ade55ef6889e37e05fab56e051d9c9444" id="r_ade55ef6889e37e05fab56e051d9c9444"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade55ef6889e37e05fab56e051d9c9444">verifyOpenRouterModels</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> apiKey)</td></tr>
 <tr class="memdesc:ade55ef6889e37e05fab56e051d9c9444"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie la disponibilité des modèles OpenRouter via l'API.  <br /></td></tr>
-<tr class="separator:ade55ef6889e37e05fab56e051d9c9444"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47f3d7e6c91e113224147578fbf658c7" id="r_a47f3d7e6c91e113224147578fbf658c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a47f3d7e6c91e113224147578fbf658c7">verifyOllamaModels</a> ()</td></tr>
+<tr class="memitem:a47f3d7e6c91e113224147578fbf658c7" id="r_a47f3d7e6c91e113224147578fbf658c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47f3d7e6c91e113224147578fbf658c7">verifyOllamaModels</a> ()</td></tr>
 <tr class="memdesc:a47f3d7e6c91e113224147578fbf658c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie la disponibilité des modèles Ollama locaux.  <br /></td></tr>
-<tr class="separator:a47f3d7e6c91e113224147578fbf658c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa410897562ed81956eba844109181e33" id="r_aa410897562ed81956eba844109181e33"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#aa410897562ed81956eba844109181e33">isCacheValid</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> provider)</td></tr>
+<tr class="memitem:aa410897562ed81956eba844109181e33" id="r_aa410897562ed81956eba844109181e33"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa410897562ed81956eba844109181e33">isCacheValid</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> provider)</td></tr>
 <tr class="memdesc:aa410897562ed81956eba844109181e33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie si le cache est encore valide.  <br /></td></tr>
-<tr class="separator:aa410897562ed81956eba844109181e33"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af63190de67b151d0e7368ed276d15a87" id="r_af63190de67b151d0e7368ed276d15a87"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af63190de67b151d0e7368ed276d15a87">getOpenRouterConfig</a> ()</td></tr>
-<tr class="separator:af63190de67b151d0e7368ed276d15a87"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afb582474639422b18d9b370c817c829b" id="r_afb582474639422b18d9b370c817c829b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#afb582474639422b18d9b370c817c829b">getOllamaConfig</a> ()</td></tr>
-<tr class="separator:afb582474639422b18d9b370c817c829b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af63190de67b151d0e7368ed276d15a87" id="r_af63190de67b151d0e7368ed276d15a87"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af63190de67b151d0e7368ed276d15a87">getOpenRouterConfig</a> ()</td></tr>
+<tr class="memitem:afb582474639422b18d9b370c817c829b" id="r_afb582474639422b18d9b370c817c829b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb582474639422b18d9b370c817c829b">getOllamaConfig</a> ()</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Fonctions membres privées</h2></td></tr>
-<tr class="memitem:a1ad2d4940133601adbcd83df913f3389" id="r_a1ad2d4940133601adbcd83df913f3389"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389">chargeCatalogue</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">libelle</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Supplier</a>&lt; <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> &gt; <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">repli</a>)</td></tr>
+<tr class="memitem:a1ad2d4940133601adbcd83df913f3389" id="r_a1ad2d4940133601adbcd83df913f3389"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ad2d4940133601adbcd83df913f3389">chargeCatalogue</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> libelle, Supplier&lt; <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> &gt; repli)</td></tr>
 <tr class="memdesc:a1ad2d4940133601adbcd83df913f3389"><td class="mdescLeft">&#160;</td><td class="mdescRight">Charge un catalogue de modèles, en trois temps.  <br /></td></tr>
-<tr class="separator:a1ad2d4940133601adbcd83df913f3389"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8675845cd9374dfe61ec98658429fb61" id="r_a8675845cd9374dfe61ec98658429fb61"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61">chargeDepuisClasspath</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">libelle</a>)</td></tr>
+<tr class="memitem:a8675845cd9374dfe61ec98658429fb61" id="r_a8675845cd9374dfe61ec98658429fb61"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8675845cd9374dfe61ec98658429fb61">chargeDepuisClasspath</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> libelle)</td></tr>
 <tr class="memdesc:a8675845cd9374dfe61ec98658429fb61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lit un catalogue depuis les ressources du JAR.  <br /></td></tr>
-<tr class="separator:a8675845cd9374dfe61ec98658429fb61"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af6c1f9639c60d047a06c22e28cbc58ab" id="r_af6c1f9639c60d047a06c22e28cbc58ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab">amorceCatalogue</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> config)</td></tr>
+<tr class="memitem:af6c1f9639c60d047a06c22e28cbc58ab" id="r_af6c1f9639c60d047a06c22e28cbc58ab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6c1f9639c60d047a06c22e28cbc58ab">amorceCatalogue</a> (<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin, <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> <a class="el" href="namespaceediteurpanovisu_1_1config.html">config</a>)</td></tr>
 <tr class="memdesc:af6c1f9639c60d047a06c22e28cbc58ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recopie le catalogue embarqué dans <code class="JavaDocCode">configPV/</code> pour le rendre modifiable.  <br /></td></tr>
-<tr class="separator:af6c1f9639c60d047a06c22e28cbc58ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3af308e37191920e6d315da9f7a7abe2" id="r_a3af308e37191920e6d315da9f7a7abe2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a3af308e37191920e6d315da9f7a7abe2">createDefaultOpenRouterConfig</a> ()</td></tr>
+<tr class="memitem:a3af308e37191920e6d315da9f7a7abe2" id="r_a3af308e37191920e6d315da9f7a7abe2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3af308e37191920e6d315da9f7a7abe2">createDefaultOpenRouterConfig</a> ()</td></tr>
 <tr class="memdesc:a3af308e37191920e6d315da9f7a7abe2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crée une configuration OpenRouter par défaut.  <br /></td></tr>
-<tr class="separator:a3af308e37191920e6d315da9f7a7abe2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3eb9305bba70c2c83dbec20806d040e0" id="r_a3eb9305bba70c2c83dbec20806d040e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a3eb9305bba70c2c83dbec20806d040e0">createDefaultOllamaConfig</a> ()</td></tr>
+<tr class="memitem:a3eb9305bba70c2c83dbec20806d040e0" id="r_a3eb9305bba70c2c83dbec20806d040e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3eb9305bba70c2c83dbec20806d040e0">createDefaultOllamaConfig</a> ()</td></tr>
 <tr class="memdesc:a3eb9305bba70c2c83dbec20806d040e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Crée une configuration Ollama par défaut.  <br /></td></tr>
-<tr class="separator:a3eb9305bba70c2c83dbec20806d040e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Attributs privés</h2></td></tr>
-<tr class="memitem:a67be170304fd9c5971ec04f6b3c30bb1" id="r_a67be170304fd9c5971ec04f6b3c30bb1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a67be170304fd9c5971ec04f6b3c30bb1">openRouterConfig</a></td></tr>
-<tr class="separator:a67be170304fd9c5971ec04f6b3c30bb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f6e9a9327029237c345669583c1738d" id="r_a5f6e9a9327029237c345669583c1738d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a5f6e9a9327029237c345669583c1738d">ollamaConfig</a></td></tr>
-<tr class="separator:a5f6e9a9327029237c345669583c1738d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8a97a45d453c9bb91286164a40931bb6" id="r_a8a97a45d453c9bb91286164a40931bb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>&lt; <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Instant</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8a97a45d453c9bb91286164a40931bb6">verificationCache</a> = <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">new</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">HashMap</a>&lt;&gt;()</td></tr>
-<tr class="separator:a8a97a45d453c9bb91286164a40931bb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67be170304fd9c5971ec04f6b3c30bb1" id="r_a67be170304fd9c5971ec04f6b3c30bb1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67be170304fd9c5971ec04f6b3c30bb1">openRouterConfig</a></td></tr>
+<tr class="memitem:a5f6e9a9327029237c345669583c1738d" id="r_a5f6e9a9327029237c345669583c1738d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f6e9a9327029237c345669583c1738d">ollamaConfig</a></td></tr>
+<tr class="memitem:a8a97a45d453c9bb91286164a40931bb6" id="r_a8a97a45d453c9bb91286164a40931bb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>&lt; <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>, Instant &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a97a45d453c9bb91286164a40931bb6">verificationCache</a> = new HashMap&lt;&gt;()</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Attributs privés statiques</h2></td></tr>
-<tr class="memitem:a74fd98c184ab9aa10364636ac5d62549" id="r_a74fd98c184ab9aa10364636ac5d62549"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a74fd98c184ab9aa10364636ac5d62549">OPENROUTER_CONFIG</a> = &quot;configPV/<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">openrouter</a>-models.json&quot;</td></tr>
-<tr class="separator:a74fd98c184ab9aa10364636ac5d62549"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4534b7bf698946bc8d702aa9397d3ab8" id="r_a4534b7bf698946bc8d702aa9397d3ab8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a4534b7bf698946bc8d702aa9397d3ab8">OLLAMA_CONFIG</a> = &quot;configPV/<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">ollama</a>-models.json&quot;</td></tr>
-<tr class="separator:a4534b7bf698946bc8d702aa9397d3ab8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2ad095a582d7eb56640c25d639ef931d" id="r_a2ad095a582d7eb56640c25d639ef931d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a2ad095a582d7eb56640c25d639ef931d">CACHE_FILE</a> = &quot;configPV/models-cache.json&quot;</td></tr>
-<tr class="separator:a2ad095a582d7eb56640c25d639ef931d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc69d69c21fcbaf9c585e3b15aa90100" id="r_acc69d69c21fcbaf9c585e3b15aa90100"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Gson</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#acc69d69c21fcbaf9c585e3b15aa90100">gson</a> = <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">new</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">GsonBuilder</a>().<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">setPrettyPrinting</a>().<a class="el" href="three_8min1_8js.html#a281b6e61d0db0aedeee43e8e203553fb">create</a>()</td></tr>
-<tr class="separator:acc69d69c21fcbaf9c585e3b15aa90100"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74fd98c184ab9aa10364636ac5d62549" id="r_a74fd98c184ab9aa10364636ac5d62549"><td class="memItemLeft" align="right" valign="top">static final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74fd98c184ab9aa10364636ac5d62549">OPENROUTER_CONFIG</a> = &quot;configPV/openrouter-models.json&quot;</td></tr>
+<tr class="memitem:a4534b7bf698946bc8d702aa9397d3ab8" id="r_a4534b7bf698946bc8d702aa9397d3ab8"><td class="memItemLeft" align="right" valign="top">static final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4534b7bf698946bc8d702aa9397d3ab8">OLLAMA_CONFIG</a> = &quot;configPV/ollama-models.json&quot;</td></tr>
+<tr class="memitem:a2ad095a582d7eb56640c25d639ef931d" id="r_a2ad095a582d7eb56640c25d639ef931d"><td class="memItemLeft" align="right" valign="top">static final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ad095a582d7eb56640c25d639ef931d">CACHE_FILE</a> = &quot;configPV/models-cache.json&quot;</td></tr>
+<tr class="memitem:acc69d69c21fcbaf9c585e3b15aa90100" id="r_acc69d69c21fcbaf9c585e3b15aa90100"><td class="memItemLeft" align="right" valign="top">static final Gson&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc69d69c21fcbaf9c585e3b15aa90100">gson</a> = new GsonBuilder().setPrettyPrinting().<a class="el" href="three_8min1_8js.html#a281b6e61d0db0aedeee43e8e203553fb">create</a>()</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Description détaillée</h2>
 <div class="textblock"><p>Gestionnaire de configuration des modèles IA Charge, sauvegarde et vérifie la disponibilité des modèles. </p>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00020">20</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
-</div><h2 class="groupheader">Documentation des fonctions membres</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
 <a id="af6c1f9639c60d047a06c22e28cbc58ab" name="af6c1f9639c60d047a06c22e28cbc58ab"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af6c1f9639c60d047a06c22e28cbc58ab">&#9670;&#160;</a></span>amorceCatalogue()</h2>
 
@@ -194,26 +166,19 @@ Attributs privés statiques</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a> editeurpanovisu.config.ModelConfigManager.amorceCatalogue </td>
+          <td class="memname">void editeurpanovisu.config.ModelConfigManager.amorceCatalogue </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>chemin</em>, </td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>chemin</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td>
-          <td class="paramname"><em>config</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a></td>          <td class="paramname"><span class="paramname"><em>config</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -230,31 +195,21 @@ Attributs privés statiques</h2></td></tr>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00124">124</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">editeurpanovisu.config.ModelConfigManager.gson</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, et <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>.</p>
+<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">gson</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00064">editeurpanovisu.config.ModelConfigManager.chargeCatalogue()</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_cgraph">
-<area shape="rect" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="5,5,244,45"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="292,13,331,38"/>
-<area shape="poly" title=" " alt="" coords="244,23,278,23,278,28,244,28"/>
-</map>
-</div>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00064">chargeCatalogue()</a>.</p>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af6c1f9639c60d047a06c22e28cbc58ab_icgraph">
-<area shape="rect" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="604,37,843,77"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="323,37,556,77"/>
-<area shape="poly" title=" " alt="" coords="591,60,556,60,556,55,591,55"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="21,5,259,45"/>
-<area shape="poly" title=" " alt="" coords="308,46,259,41,260,35,309,41"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,69,275,109"/>
-<area shape="poly" title=" " alt="" coords="309,74,275,78,275,72,309,69"/>
+<area shape="rect" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="602,40,839,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="322,40,554,85"/>
+<area shape="poly" title=" " alt="" coords="584,62,554,65,554,60,589,62"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="20,5,259,50"/>
+<area shape="poly" title=" " alt="" coords="304,47,259,44,259,39,309,47"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,75,274,119"/>
+<area shape="poly" title=" " alt="" coords="304,78,274,84,274,79,309,77"/>
 </map>
 </div>
 
@@ -272,30 +227,22 @@ Voici le graphe des appelants de cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.chargeCatalogue </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>chemin</em>, </td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>chemin</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>libelle</em>, </td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>libelle</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Supplier</a>&lt; <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> &gt;&#160;</td>
-          <td class="paramname"><em>repli</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">Supplier&lt; <a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>repli</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -315,38 +262,31 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00064">64</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00124">editeurpanovisu.config.ModelConfigManager.amorceCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00095">editeurpanovisu.config.ModelConfigManager.chargeDepuisClasspath()</a>, <a class="el" href="ModelConfig_8java_source.html#l00069">editeurpanovisu.config.ModelConfig.getModels()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">editeurpanovisu.config.ModelConfigManager.gson</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00124">amorceCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00095">chargeDepuisClasspath()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">gson</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00043">editeurpanovisu.config.ModelConfigManager.loadOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00035">editeurpanovisu.config.ModelConfigManager.loadOpenRouterConfig()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00043">loadOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00035">loadOpenRouterConfig()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_cgraph">
-<area shape="rect" title="Charge un catalogue de modèles, en trois temps." alt="" coords="5,92,239,132"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="305,5,544,45"/>
-<area shape="poly" title=" " alt="" coords="190,89,286,61,338,46,340,52,287,67,192,95"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="699,70,737,95"/>
-<area shape="poly" title=" " alt="" coords="239,104,684,82,685,87,239,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="287,120,563,160"/>
-<area shape="poly" title=" " alt="" coords="239,120,273,123,273,129,239,125"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="611,148,825,188"/>
-<area shape="poly" title=" " alt="" coords="166,130,223,152,287,169,367,179,448,183,597,178,597,184,448,188,366,185,286,175,221,157,164,135"/>
-<area shape="poly" title=" " alt="" coords="528,43,685,74,684,79,527,48"/>
-<area shape="poly" title=" " alt="" coords="527,117,684,86,685,92,528,123"/>
-<area shape="poly" title=" " alt="" coords="563,151,597,154,597,159,563,156"/>
+<area shape="rect" title="Charge un catalogue de modèles, en trois temps." alt="" coords="5,40,238,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="305,5,542,50"/>
+<area shape="poly" title=" " alt="" coords="238,46,292,42,287,44,239,52"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="286,75,561,119"/>
+<area shape="poly" title=" " alt="" coords="238,73,273,79,267,80,238,78"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a1ad2d4940133601adbcd83df913f3389_icgraph">
-<area shape="rect" title="Charge un catalogue de modèles, en trois temps." alt="" coords="323,37,556,77"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="21,5,259,45"/>
-<area shape="poly" title=" " alt="" coords="308,46,259,41,260,35,309,41"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,69,275,109"/>
-<area shape="poly" title=" " alt="" coords="309,74,275,78,275,72,309,69"/>
+<area shape="rect" title="Charge un catalogue de modèles, en trois temps." alt="" coords="322,40,554,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="20,5,259,50"/>
+<area shape="poly" title=" " alt="" coords="304,47,259,44,259,39,309,47"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,75,274,119"/>
+<area shape="poly" title=" " alt="" coords="304,78,274,84,274,79,309,77"/>
 </map>
 </div>
 
@@ -364,24 +304,17 @@ Voici le graphe des appelants de cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.chargeDepuisClasspath </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>chemin</em>, </td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>chemin</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>libelle</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>libelle</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -398,33 +331,21 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00095">95</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfig_8java_source.html#l00069">editeurpanovisu.config.ModelConfig.getModels()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">editeurpanovisu.config.ModelConfigManager.gson</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
+<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00026">gson</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00064">editeurpanovisu.config.ModelConfigManager.chargeCatalogue()</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_cgraph">
-<area shape="rect" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="5,35,281,75"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="329,5,544,45"/>
-<area shape="poly" title=" " alt="" coords="281,38,315,35,316,40,282,44"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="417,70,456,95"/>
-<area shape="poly" title=" " alt="" coords="282,65,404,77,403,82,281,71"/>
-</map>
-</div>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00064">chargeCatalogue()</a>.</p>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8675845cd9374dfe61ec98658429fb61_icgraph">
-<area shape="rect" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="604,37,880,77"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="323,37,556,77"/>
-<area shape="poly" title=" " alt="" coords="590,60,556,60,556,55,590,55"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="21,5,259,45"/>
-<area shape="poly" title=" " alt="" coords="308,46,259,41,260,35,309,41"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,69,275,109"/>
-<area shape="poly" title=" " alt="" coords="309,74,275,78,275,72,309,69"/>
+<area shape="rect" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="602,40,877,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="322,40,554,85"/>
+<area shape="poly" title=" " alt="" coords="584,62,555,65,554,60,589,62"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8cfc19a335475e096041167626937fe7" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="20,5,259,50"/>
+<area shape="poly" title=" " alt="" coords="304,47,259,44,259,39,309,47"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#adb7b6dc0fc4d3b58e1e9961e5fc717d2" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,75,274,119"/>
+<area shape="poly" title=" " alt="" coords="304,78,274,84,274,79,309,77"/>
 </map>
 </div>
 
@@ -442,13 +363,13 @@ Voici le graphe des appelants de cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.createDefaultOllamaConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -456,30 +377,6 @@ Voici le graphe des appelants de cette fonction :</div>
 <p>Crée une configuration Ollama par défaut. </p>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00303">303</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
-
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfig_8java_source.html#l00084">editeurpanovisu.config.ModelConfig.setModels()</a>, <a class="el" href="ModelConfig_8java_source.html#l00078">editeurpanovisu.config.ModelConfig.setServerUrl()</a>, <a class="el" href="ModelConfig_8java_source.html#l00081">editeurpanovisu.config.ModelConfig.setTimeoutSeconds()</a>, et <a class="el" href="ModelConfig_8java_source.html#l00072">editeurpanovisu.config.ModelConfig.setVerifyAtStartup()</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a3eb9305bba70c2c83dbec20806d040e0_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3eb9305bba70c2c83dbec20806d040e0_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3eb9305bba70c2c83dbec20806d040e0_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3eb9305bba70c2c83dbec20806d040e0_cgraph">
-<area shape="rect" title="Crée une configuration Ollama par défaut." alt="" coords="5,100,264,155"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="575,115,613,140"/>
-<area shape="poly" title=" " alt="" coords="172,98,235,60,272,42,311,29,372,13,422,3,446,3,471,7,528,29,548,44,564,62,585,100,581,103,559,65,544,47,525,34,470,12,446,9,423,9,373,18,313,34,274,47,237,64,175,102"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ab10a575383cedfe329049a585ede92e7" title=" " alt="" coords="312,44,527,84"/>
-<area shape="poly" title=" " alt="" coords="256,98,316,84,317,89,257,103"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#a8fa925e7fbc2573614bd0241a67b0010" title=" " alt="" coords="312,108,527,148"/>
-<area shape="poly" title=" " alt="" coords="264,125,298,125,298,130,264,130"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac9400c4cce0cc97c80726782d0c2039d" title=" " alt="" coords="312,172,527,212"/>
-<area shape="poly" title=" " alt="" coords="257,152,317,166,316,171,256,158"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#a28329e56199d24c197c68bf472c2da0d" title=" " alt="" coords="312,236,527,276"/>
-<area shape="poly" title=" " alt="" coords="182,153,243,187,313,221,332,229,331,234,311,226,241,192,179,157"/>
-<area shape="poly" title=" " alt="" coords="494,81,528,93,564,109,561,114,526,98,492,86"/>
-<area shape="poly" title=" " alt="" coords="527,125,561,125,561,130,527,130"/>
-<area shape="poly" title=" " alt="" coords="492,169,526,157,561,141,564,146,528,162,494,174"/>
-<area shape="poly" title=" " alt="" coords="505,233,525,221,542,206,557,188,579,152,583,154,561,191,546,210,528,226,508,238"/>
-</map>
-</div>
 
 </div>
 </div>
@@ -495,13 +392,13 @@ Voici le graphe d'appel pour cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.createDefaultOpenRouterConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -509,27 +406,6 @@ Voici le graphe d'appel pour cette fonction :</div>
 <p>Crée une configuration OpenRouter par défaut. </p>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00292">292</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
-
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfig_8java_source.html#l00075">editeurpanovisu.config.ModelConfig.setCacheDurationSeconds()</a>, <a class="el" href="ModelConfig_8java_source.html#l00084">editeurpanovisu.config.ModelConfig.setModels()</a>, et <a class="el" href="ModelConfig_8java_source.html#l00072">editeurpanovisu.config.ModelConfig.setVerifyAtStartup()</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a3af308e37191920e6d315da9f7a7abe2_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3af308e37191920e6d315da9f7a7abe2_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3af308e37191920e6d315da9f7a7abe2_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a3af308e37191920e6d315da9f7a7abe2_cgraph">
-<area shape="rect" title="Crée une configuration OpenRouter par défaut." alt="" coords="5,65,252,120"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="585,80,624,105"/>
-<area shape="poly" title=" " alt="" coords="186,63,240,42,299,26,367,12,421,4,474,7,538,26,567,44,589,67,585,71,563,48,536,31,473,12,421,9,368,18,301,31,242,47,188,68"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#a8c69472ffbf7355567358a462e44ef8c" title=" " alt="" coords="300,41,537,81"/>
-<area shape="poly" title=" " alt="" coords="252,76,286,72,287,78,253,82"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ab10a575383cedfe329049a585ede92e7" title=" " alt="" coords="311,105,526,145"/>
-<area shape="poly" title=" " alt="" coords="253,104,298,109,297,114,252,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#a28329e56199d24c197c68bf472c2da0d" title=" " alt="" coords="311,169,526,209"/>
-<area shape="poly" title=" " alt="" coords="199,118,301,154,327,162,326,167,299,159,198,123"/>
-<area shape="poly" title=" " alt="" coords="536,78,572,84,572,90,535,83"/>
-<area shape="poly" title=" " alt="" coords="526,103,571,95,572,101,527,109"/>
-<area shape="poly" title=" " alt="" coords="510,166,536,154,562,135,583,114,587,117,565,139,539,159,513,171"/>
-</map>
-</div>
 
 </div>
 </div>
@@ -542,7 +418,7 @@ Voici le graphe d'appel pour cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.getOllamaConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -550,7 +426,28 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00329">329</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00029">editeurpanovisu.config.ModelConfigManager.ollamaConfig</a>.</p>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00029">ollamaConfig</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="ConfigDialogController_8java_source.html#l00468">editeurpanovisu.ConfigDialogController.ajouterEmojiModele()</a>, et <a class="el" href="ConfigDialogController_8java_source.html#l00505">editeurpanovisu.ConfigDialogController.extraireNomModele()</a>.</p>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_afb582474639422b18d9b370c817c829b_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_afb582474639422b18d9b370c817c829b_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_afb582474639422b18d9b370c817c829b_icgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_afb582474639422b18d9b370c817c829b_icgraph">
+<area shape="rect" title=" " alt="" coords="1199,40,1430,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a94e80d74ce4457c982269f304efdc2c8" title="Ajoute un emoji visuel devant le nom du modèle pour l&#39;interface." alt="" coords="931,5,1151,50"/>
+<area shape="poly" title=" " alt="" coords="1181,46,1151,44,1151,39,1186,46"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a810733d6008cc79ce74243007cac9e23" title="Extrait le nom du modèle sans l&#39;emoji, prix et qualité" alt="" coords="932,75,1150,119"/>
+<area shape="poly" title=" " alt="" coords="1186,79,1151,86,1150,81,1181,79"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a228e9366c0d6a335d6bb5e6b8a09ef78" title=" " alt="" coords="670,40,883,85"/>
+<area shape="poly" title=" " alt="" coords="919,44,884,51,884,46,913,44"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="320,48,622,76"/>
+<area shape="poly" title=" " alt="" coords="652,62,622,65,622,60,657,62"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,40,272,85"/>
+<area shape="poly" title=" " alt="" coords="301,63,273,65,272,60,307,62"/>
+<area shape="poly" title=" " alt="" coords="914,81,884,79,884,74,919,81"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -563,7 +460,7 @@ Voici le graphe d'appel pour cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.getOpenRouterConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -571,7 +468,28 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00325">325</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00028">editeurpanovisu.config.ModelConfigManager.openRouterConfig</a>.</p>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00028">openRouterConfig</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="ConfigDialogController_8java_source.html#l00468">editeurpanovisu.ConfigDialogController.ajouterEmojiModele()</a>, et <a class="el" href="ConfigDialogController_8java_source.html#l00505">editeurpanovisu.ConfigDialogController.extraireNomModele()</a>.</p>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_af63190de67b151d0e7368ed276d15a87_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af63190de67b151d0e7368ed276d15a87_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af63190de67b151d0e7368ed276d15a87_icgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_af63190de67b151d0e7368ed276d15a87_icgraph">
+<area shape="rect" title=" " alt="" coords="1199,40,1460,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a94e80d74ce4457c982269f304efdc2c8" title="Ajoute un emoji visuel devant le nom du modèle pour l&#39;interface." alt="" coords="931,5,1151,50"/>
+<area shape="poly" title=" " alt="" coords="1180,45,1151,44,1151,38,1186,45"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a810733d6008cc79ce74243007cac9e23" title="Extrait le nom du modèle sans l&#39;emoji, prix et qualité" alt="" coords="932,75,1150,119"/>
+<area shape="poly" title=" " alt="" coords="1186,80,1151,87,1150,81,1181,80"/>
+<area shape="rect" href="classediteurpanovisu_1_1ConfigDialogController.html#a228e9366c0d6a335d6bb5e6b8a09ef78" title=" " alt="" coords="670,40,883,85"/>
+<area shape="poly" title=" " alt="" coords="919,44,884,51,884,46,913,44"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="320,48,622,76"/>
+<area shape="poly" title=" " alt="" coords="652,62,622,65,622,60,657,62"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,40,272,85"/>
+<area shape="poly" title=" " alt="" coords="301,63,273,65,272,60,307,62"/>
+<area shape="poly" title=" " alt="" coords="914,81,884,79,884,74,919,81"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -582,10 +500,9 @@ Voici le graphe d'appel pour cette fonction :</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">boolean</a> editeurpanovisu.config.ModelConfigManager.isCacheValid </td>
+          <td class="memname">boolean editeurpanovisu.config.ModelConfigManager.isCacheValid </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>provider</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>provider</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -595,19 +512,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00315">315</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfig_8java_source.html#l00066">editeurpanovisu.config.ModelConfig.getCacheDurationSeconds()</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00028">editeurpanovisu.config.ModelConfigManager.openRouterConfig</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">editeurpanovisu.config.ModelConfigManager.verificationCache</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_aa410897562ed81956eba844109181e33_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aa410897562ed81956eba844109181e33_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aa410897562ed81956eba844109181e33_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aa410897562ed81956eba844109181e33_cgraph">
-<area shape="rect" title="Vérifie si le cache est encore valide." alt="" coords="5,35,220,75"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#aca8c6df378569d77e6545f4afadb9051" title=" " alt="" coords="268,5,507,45"/>
-<area shape="poly" title=" " alt="" coords="220,41,254,37,255,42,221,46"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="368,70,407,95"/>
-<area shape="poly" title=" " alt="" coords="221,63,354,77,354,82,220,68"/>
-</map>
-</div>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00028">openRouterConfig</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">verificationCache</a>.</p>
 
 </div>
 </div>
@@ -620,7 +525,7 @@ Voici le graphe d'appel pour cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.loadOllamaConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -630,26 +535,19 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00043">43</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00064">editeurpanovisu.config.ModelConfigManager.chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00023">editeurpanovisu.config.ModelConfigManager.OLLAMA_CONFIG</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00029">editeurpanovisu.config.ModelConfigManager.ollamaConfig</a>.</p>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00064">chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00023">OLLAMA_CONFIG</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00029">ollamaConfig</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a8cfc19a335475e096041167626937fe7_cgraph">
-<area shape="rect" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="5,92,244,132"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="292,92,525,132"/>
-<area shape="poly" title=" " alt="" coords="244,109,278,109,278,115,244,115"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="592,5,831,45"/>
-<area shape="poly" title=" " alt="" coords="477,89,573,61,625,46,626,52,574,67,478,95"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="985,70,1024,95"/>
-<area shape="poly" title=" " alt="" coords="525,104,971,82,971,87,526,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="573,120,849,160"/>
-<area shape="poly" title=" " alt="" coords="526,120,560,123,559,129,525,125"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="897,148,1112,188"/>
-<area shape="poly" title=" " alt="" coords="453,130,509,152,574,169,654,179,735,183,884,178,884,184,735,188,653,185,573,175,508,157,451,135"/>
-<area shape="poly" title=" " alt="" coords="815,43,972,74,971,79,814,48"/>
-<area shape="poly" title=" " alt="" coords="814,117,971,86,972,92,815,123"/>
-<area shape="poly" title=" " alt="" coords="850,151,884,154,883,159,849,156"/>
+<area shape="rect" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="5,40,244,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="292,40,524,85"/>
+<area shape="poly" title=" " alt="" coords="244,60,279,62,273,63,244,65"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="591,5,828,50"/>
+<area shape="poly" title=" " alt="" coords="524,46,578,43,573,43,525,52"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="572,75,847,119"/>
+<area shape="poly" title=" " alt="" coords="524,73,559,79,554,79,524,78"/>
 </map>
 </div>
 
@@ -664,7 +562,7 @@ Voici le graphe d'appel pour cette fonction :</div>
         <tr>
           <td class="memname"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a> editeurpanovisu.config.ModelConfigManager.loadOpenRouterConfig </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -674,26 +572,19 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00035">35</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00064">editeurpanovisu.config.ModelConfigManager.chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00022">editeurpanovisu.config.ModelConfigManager.OPENROUTER_CONFIG</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00028">editeurpanovisu.config.ModelConfigManager.openRouterConfig</a>.</p>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00064">chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00022">OPENROUTER_CONFIG</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00028">openRouterConfig</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_adb7b6dc0fc4d3b58e1e9961e5fc717d2_cgraph">
-<area shape="rect" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,92,275,132"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="323,92,556,132"/>
-<area shape="poly" title=" " alt="" coords="275,109,309,109,309,115,275,115"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="623,5,861,45"/>
-<area shape="poly" title=" " alt="" coords="507,89,603,61,656,46,657,52,605,67,509,95"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1016,70,1055,95"/>
-<area shape="poly" title=" " alt="" coords="556,104,1002,82,1002,87,556,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="604,120,880,160"/>
-<area shape="poly" title=" " alt="" coords="556,120,590,123,590,129,556,125"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="928,148,1143,188"/>
-<area shape="poly" title=" " alt="" coords="483,130,540,152,605,169,684,179,765,183,914,178,914,184,765,188,684,185,603,175,538,157,482,135"/>
-<area shape="poly" title=" " alt="" coords="846,43,1003,74,1002,79,844,48"/>
-<area shape="poly" title=" " alt="" coords="844,117,1002,86,1003,92,846,123"/>
-<area shape="poly" title=" " alt="" coords="880,151,915,154,914,159,880,156"/>
+<area shape="rect" title="Charge la configuration OpenRouter depuis le fichier JSON." alt="" coords="5,40,274,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="322,40,554,85"/>
+<area shape="poly" title=" " alt="" coords="274,60,309,62,304,63,274,65"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="621,5,858,50"/>
+<area shape="poly" title=" " alt="" coords="554,46,608,43,603,43,555,52"/>
+<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="602,75,877,119"/>
+<area shape="poly" title=" " alt="" coords="554,73,589,79,584,79,554,78"/>
 </map>
 </div>
 
@@ -706,11 +597,10 @@ Voici le graphe d'appel pour cette fonction :</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a> editeurpanovisu.config.ModelConfigManager.saveOllamaConfig </td>
+          <td class="memname">void editeurpanovisu.config.ModelConfigManager.saveOllamaConfig </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td>
-          <td class="paramname"><em>config</em></td><td>)</td>
-          <td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">IOException</a></td>
+          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a></td>          <td class="paramname"><span class="paramname"><em>config</em></span></td><td>)</td>
+          <td> throws IOException</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -719,17 +609,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00152">152</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00026">editeurpanovisu.config.ModelConfigManager.gson</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00023">editeurpanovisu.config.ModelConfigManager.OLLAMA_CONFIG</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00029">editeurpanovisu.config.ModelConfigManager.ollamaConfig</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a58ced10d75ecb26c8937b7a9e9443623_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a58ced10d75ecb26c8937b7a9e9443623_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a58ced10d75ecb26c8937b7a9e9443623_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a58ced10d75ecb26c8937b7a9e9443623_cgraph">
-<area shape="rect" title="Sauvegarde la configuration Ollama." alt="" coords="5,5,248,45"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="296,13,335,38"/>
-<area shape="poly" title=" " alt="" coords="248,23,282,23,282,28,248,28"/>
-</map>
-</div>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00026">gson</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00023">OLLAMA_CONFIG</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00029">ollamaConfig</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
 
 </div>
 </div>
@@ -740,11 +620,10 @@ Voici le graphe d'appel pour cette fonction :</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a> editeurpanovisu.config.ModelConfigManager.saveOpenRouterConfig </td>
+          <td class="memname">void editeurpanovisu.config.ModelConfigManager.saveOpenRouterConfig </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a>&#160;</td>
-          <td class="paramname"><em>config</em></td><td>)</td>
-          <td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">IOException</a></td>
+          <td class="paramtype"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfig.html">ModelConfig</a></td>          <td class="paramname"><span class="paramname"><em>config</em></span></td><td>)</td>
+          <td> throws IOException</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -753,17 +632,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00142">142</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00026">editeurpanovisu.config.ModelConfigManager.gson</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00022">editeurpanovisu.config.ModelConfigManager.OPENROUTER_CONFIG</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00028">editeurpanovisu.config.ModelConfigManager.openRouterConfig</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
-<div class="dynheader">
-Voici le graphe d'appel pour cette fonction :</div>
-<div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_aecc363f38905dc264995ff5d31e1b32f_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aecc363f38905dc264995ff5d31e1b32f_cgraph" alt=""/></div>
-<map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aecc363f38905dc264995ff5d31e1b32f_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_aecc363f38905dc264995ff5d31e1b32f_cgraph">
-<area shape="rect" title="Sauvegarde la configuration OpenRouter." alt="" coords="5,5,277,45"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="325,13,364,38"/>
-<area shape="poly" title=" " alt="" coords="278,23,312,23,312,28,278,28"/>
-</map>
-</div>
+<p class="reference">Références <a class="el" href="ModelConfigManager_8java_source.html#l00026">gson</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00022">OPENROUTER_CONFIG</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00028">openRouterConfig</a>, <a class="el" href="three_8min1_8js_source.html#l00625">Path</a>, et <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>.</p>
 
 </div>
 </div>
@@ -774,9 +643,9 @@ Voici le graphe d'appel pour cette fonction :</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a> editeurpanovisu.config.ModelConfigManager.verifyOllamaModels </td>
+          <td class="memname">void editeurpanovisu.config.ModelConfigManager.verifyOllamaModels </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -786,28 +655,15 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00221">221</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfig_8java_source.html#l00091">editeurpanovisu.config.ModelConfig.getEnabledModels()</a>, <a class="el" href="ModelConfig_8java_source.html#l00069">editeurpanovisu.config.ModelConfig.getModels()</a>, <a class="el" href="ModelConfig_8java_source.html#l00067">editeurpanovisu.config.ModelConfig.getServerUrl()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="ModelConfig_8java_source.html#l00065">editeurpanovisu.config.ModelConfig.isVerifyAtStartup()</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00029">editeurpanovisu.config.ModelConfigManager.ollamaConfig</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">editeurpanovisu.config.ModelConfigManager.verificationCache</a>.</p>
+<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00029">ollamaConfig</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">verificationCache</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_a47f3d7e6c91e113224147578fbf658c7_cgraph">
-<area shape="rect" title="Vérifie la disponibilité des modèles Ollama locaux." alt="" coords="5,152,260,192"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#afe4262572e9a926087ecfc34e4f8ee7d" title="Retourne la liste des modèles activés et disponibles, triés par priorité" alt="" coords="308,5,523,45"/>
-<area shape="poly" title=" " alt="" coords="161,150,226,107,307,62,338,48,341,53,309,66,229,111,164,154"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="659,70,697,95"/>
-<area shape="poly" title=" " alt="" coords="177,150,238,126,307,105,403,90,498,82,645,79,645,85,498,87,404,95,309,111,239,131,179,154"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="308,120,523,160"/>
-<area shape="poly" title=" " alt="" coords="260,155,294,151,295,156,260,160"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#a903bd61be72ad72991cd7bcba627df7e" title=" " alt="" coords="308,184,523,224"/>
-<area shape="poly" title=" " alt="" coords="260,184,295,188,294,193,260,189"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="396,249,435,274"/>
-<area shape="poly" title=" " alt="" coords="185,190,309,233,383,252,382,257,307,239,183,195"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#aa15a307de200331bb17336f447c472c8" title=" " alt="" coords="308,299,523,339"/>
-<area shape="poly" title=" " alt="" coords="161,190,226,237,309,284,326,291,324,296,307,289,224,241,158,195"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#ac93f66df901b8e23e25ac7be99fc2606" title=" " alt="" coords="571,5,785,45"/>
-<area shape="poly" title=" " alt="" coords="523,23,557,23,557,28,523,28"/>
-<area shape="poly" title=" " alt="" coords="508,43,646,73,645,78,507,48"/>
+<area shape="rect" title="Vérifie la disponibilité des modèles Ollama locaux." alt="" coords="5,5,259,50"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="307,14,345,42"/>
+<area shape="poly" title=" " alt="" coords="259,25,294,28,288,28,259,30"/>
 </map>
 </div>
 
@@ -820,10 +676,9 @@ Voici le graphe d'appel pour cette fonction :</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">void</a> editeurpanovisu.config.ModelConfigManager.verifyOpenRouterModels </td>
+          <td class="memname">void editeurpanovisu.config.ModelConfigManager.verifyOpenRouterModels </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>&#160;</td>
-          <td class="paramname"><em>apiKey</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></td>          <td class="paramname"><span class="paramname"><em>apiKey</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -833,32 +688,21 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00162">162</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="ModelConfig_8java_source.html#l00091">editeurpanovisu.config.ModelConfig.getEnabledModels()</a>, <a class="el" href="ModelConfig_8java_source.html#l00069">editeurpanovisu.config.ModelConfig.getModels()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="ModelConfig_8java_source.html#l00065">editeurpanovisu.config.ModelConfig.isVerifyAtStartup()</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00028">editeurpanovisu.config.ModelConfigManager.openRouterConfig</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">editeurpanovisu.config.ModelConfigManager.verificationCache</a>.</p>
+<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00028">openRouterConfig</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00030">verificationCache</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph" id="aclassediteurpanovisu_1_1config_1_1ModelConfigManager_ade55ef6889e37e05fab56e051d9c9444_cgraph">
-<area shape="rect" title="Vérifie la disponibilité des modèles OpenRouter via l&#39;API." alt="" coords="5,120,289,160"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#afe4262572e9a926087ecfc34e4f8ee7d" title="Retourne la liste des modèles activés et disponibles, triés par priorité" alt="" coords="337,5,552,45"/>
-<area shape="poly" title=" " alt="" coords="196,117,336,62,373,48,375,53,338,66,198,122"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="688,70,727,95"/>
-<area shape="poly" title=" " alt="" coords="255,117,337,105,528,89,674,81,674,86,529,94,338,111,256,123"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="337,120,552,160"/>
-<area shape="poly" title=" " alt="" coords="290,137,323,137,323,143,290,143"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="425,185,464,210"/>
-<area shape="poly" title=" " alt="" coords="252,157,412,189,411,194,251,163"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig.html#aa15a307de200331bb17336f447c472c8" title=" " alt="" coords="337,235,552,275"/>
-<area shape="poly" title=" " alt="" coords="192,158,260,188,338,220,360,228,359,233,336,225,258,193,189,162"/>
-<area shape="rect" href="classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#ac93f66df901b8e23e25ac7be99fc2606" title=" " alt="" coords="600,5,815,45"/>
-<area shape="poly" title=" " alt="" coords="552,23,586,23,586,28,552,28"/>
-<area shape="poly" title=" " alt="" coords="538,43,675,73,674,78,536,48"/>
+<area shape="rect" title="Vérifie la disponibilité des modèles OpenRouter via l&#39;API." alt="" coords="5,5,289,50"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="337,14,375,42"/>
+<area shape="poly" title=" " alt="" coords="289,25,324,28,318,28,289,30"/>
 </map>
 </div>
 
 </div>
 </div>
-<h2 class="groupheader">Documentation des données membres</h2>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
 <a id="a2ad095a582d7eb56640c25d639ef931d" name="a2ad095a582d7eb56640c25d639ef931d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2ad095a582d7eb56640c25d639ef931d">&#9670;&#160;</a></span>CACHE_FILE</h2>
 
@@ -869,12 +713,12 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.CACHE_FILE = &quot;configPV/models-cache.json&quot;</td>
+          <td class="memname">final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.CACHE_FILE = &quot;configPV/models-cache.json&quot;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -893,19 +737,19 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Gson</a> editeurpanovisu.config.ModelConfigManager.gson = <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">new</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">GsonBuilder</a>().<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">setPrettyPrinting</a>().<a class="el" href="three_8min1_8js.html#a281b6e61d0db0aedeee43e8e203553fb">create</a>()</td>
+          <td class="memname">final Gson editeurpanovisu.config.ModelConfigManager.gson = new GsonBuilder().setPrettyPrinting().<a class="el" href="three_8min1_8js.html#a281b6e61d0db0aedeee43e8e203553fb">create</a>()</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00026">26</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00124">editeurpanovisu.config.ModelConfigManager.amorceCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00064">editeurpanovisu.config.ModelConfigManager.chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00095">editeurpanovisu.config.ModelConfigManager.chargeDepuisClasspath()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00152">editeurpanovisu.config.ModelConfigManager.saveOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00142">editeurpanovisu.config.ModelConfigManager.saveOpenRouterConfig()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00124">amorceCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00064">chargeCatalogue()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00095">chargeDepuisClasspath()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00152">saveOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00142">saveOpenRouterConfig()</a>.</p>
 
 </div>
 </div>
@@ -919,19 +763,19 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.OLLAMA_CONFIG = &quot;configPV/<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">ollama</a>-models.json&quot;</td>
+          <td class="memname">final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.OLLAMA_CONFIG = &quot;configPV/ollama-models.json&quot;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00023">23</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00043">editeurpanovisu.config.ModelConfigManager.loadOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00152">editeurpanovisu.config.ModelConfigManager.saveOllamaConfig()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00043">loadOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00152">saveOllamaConfig()</a>.</p>
 
 </div>
 </div>
@@ -950,14 +794,14 @@ Voici le graphe d'appel pour cette fonction :</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00029">29</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00329">editeurpanovisu.config.ModelConfigManager.getOllamaConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00043">editeurpanovisu.config.ModelConfigManager.loadOllamaConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00152">editeurpanovisu.config.ModelConfigManager.saveOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00221">editeurpanovisu.config.ModelConfigManager.verifyOllamaModels()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00329">getOllamaConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00043">loadOllamaConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00152">saveOllamaConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00221">verifyOllamaModels()</a>.</p>
 
 </div>
 </div>
@@ -971,19 +815,19 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.OPENROUTER_CONFIG = &quot;configPV/<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">openrouter</a>-models.json&quot;</td>
+          <td class="memname">final <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> editeurpanovisu.config.ModelConfigManager.OPENROUTER_CONFIG = &quot;configPV/openrouter-models.json&quot;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00022">22</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00035">editeurpanovisu.config.ModelConfigManager.loadOpenRouterConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00142">editeurpanovisu.config.ModelConfigManager.saveOpenRouterConfig()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00035">loadOpenRouterConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00142">saveOpenRouterConfig()</a>.</p>
 
 </div>
 </div>
@@ -1002,14 +846,14 @@ Voici le graphe d'appel pour cette fonction :</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00028">28</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00325">editeurpanovisu.config.ModelConfigManager.getOpenRouterConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00315">editeurpanovisu.config.ModelConfigManager.isCacheValid()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00035">editeurpanovisu.config.ModelConfigManager.loadOpenRouterConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00142">editeurpanovisu.config.ModelConfigManager.saveOpenRouterConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00162">editeurpanovisu.config.ModelConfigManager.verifyOpenRouterModels()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00325">getOpenRouterConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00315">isCacheValid()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00035">loadOpenRouterConfig()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00142">saveOpenRouterConfig()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00162">verifyOpenRouterModels()</a>.</p>
 
 </div>
 </div>
@@ -1023,19 +867,19 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>&lt;<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Instant</a>&gt; editeurpanovisu.config.ModelConfigManager.verificationCache = <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">new</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">HashMap</a>&lt;&gt;()</td>
+          <td class="memname"><a class="el" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>&lt;<a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a>, Instant&gt; editeurpanovisu.config.ModelConfigManager.verificationCache = new HashMap&lt;&gt;()</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p class="definition">Définition à la ligne <a class="el" href="ModelConfigManager_8java_source.html#l00030">30</a> du fichier <a class="el" href="ModelConfigManager_8java_source.html">ModelConfigManager.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00315">editeurpanovisu.config.ModelConfigManager.isCacheValid()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00221">editeurpanovisu.config.ModelConfigManager.verifyOllamaModels()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00162">editeurpanovisu.config.ModelConfigManager.verifyOpenRouterModels()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="ModelConfigManager_8java_source.html#l00315">isCacheValid()</a>, <a class="el" href="ModelConfigManager_8java_source.html#l00221">verifyOllamaModels()</a>, et <a class="el" href="ModelConfigManager_8java_source.html#l00162">verifyOpenRouterModels()</a>.</p>
 
 </div>
 </div>
@@ -1044,11 +888,19 @@ Voici le graphe d'appel pour cette fonction :</div>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="namespaceediteurpanovisu_1_1config.html">config</a></li><li class="navelem"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html">ModelConfigManager</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespaceediteurpanovisu.html">editeurpanovisu</a></li><li class="navelem"><a href="namespaceediteurpanovisu_1_1config.html">config</a></li><li class="navelem"><a href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html">ModelConfigManager</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

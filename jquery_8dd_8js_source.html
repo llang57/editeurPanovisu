@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu:  Fichier source de panovisu/libs/msdropdown/jquery.dd.js</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,28 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -68,10 +63,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('jquery_8dd_8js_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -110,7 +104,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">*/</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">   11</a></span>var <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a> = <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a> || {};</div>
 <div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">   12</a></span>(<span class="keyword">function</span> (<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>) {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">   12</a></span>(<span class="keyword">function</span> (<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>) {</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a> = {</div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_variable" href="panovisuInit_8js.html#a614229fff4211edebc3c193d1e7763ec">version</a>: {<a class="code hl_variable" href="jquery_8dd_8js.html#af17fb4496d829a34f66a6c46130ef070">msDropdown</a>:<span class="stringliteral">&#39;3.5.2&#39;</span>},</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    author: <span class="stringliteral">&quot;Marghoob Suleman&quot;</span>,</div>
@@ -137,26 +131,26 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>};</div>
 </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a099bf4a48a3b864223e66e1f096a728d">   38</a></span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.msDropDown = {}; <span class="comment">//Legacy</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#af17fb4496d829a34f66a6c46130ef070">   39</a></span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.msDropdown = {}; <span class="comment">//camelCaps</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.extend(<span class="keyword">true</span>, <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.msDropDown, <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a>);</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.extend(<span class="keyword">true</span>, <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.msDropdown, <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a099bf4a48a3b864223e66e1f096a728d">   38</a></span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.msDropDown = {}; <span class="comment">//Legacy</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#af17fb4496d829a34f66a6c46130ef070">   39</a></span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.msDropdown = {}; <span class="comment">//camelCaps</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.extend(<span class="keyword">true</span>, <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.msDropDown, <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a>);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.extend(<span class="keyword">true</span>, <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.msDropdown, <a class="code hl_variable" href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a>);</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">// make compatibiliy with old and new jquery</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a252e28d38c1bde9b15e8ecb5c7a95ef7">   43</a></span><span class="keywordflow">if</span> (<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.prop === <a class="code hl_variable" href="jquery_8contextMenu_8js.html#a08113a236cc18d2a9d5ce27e638012be">undefined</a>) {<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.prop = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.attr;}</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordflow">if</span> (<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.on === <a class="code hl_variable" href="jquery_8contextMenu_8js.html#a08113a236cc18d2a9d5ce27e638012be">undefined</a>) {<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.on = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.bind;<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.off = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.unbind;}</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a252e28d38c1bde9b15e8ecb5c7a95ef7">   43</a></span><span class="keywordflow">if</span> (<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.prop === <a class="code hl_variable" href="jquery_8contextMenu_8js.html#a08113a236cc18d2a9d5ce27e638012be">undefined</a>) {<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.prop = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.attr;}</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordflow">if</span> (<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.on === <a class="code hl_variable" href="jquery_8contextMenu_8js.html#a08113a236cc18d2a9d5ce27e638012be">undefined</a>) {<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.on = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.bind;<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.off = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.unbind;}</div>
 <div class="foldopen" id="foldopen00045" data-start="{" data-end="}">
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#acc2d8d5874cc83f5df5b4f61e3b36d64">   45</a></span><span class="keywordflow">if</span> (typeof <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.expr.createPseudo === <span class="stringliteral">&#39;function&#39;</span>) {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#acc2d8d5874cc83f5df5b4f61e3b36d64">   45</a></span><span class="keywordflow">if</span> (typeof <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.expr.createPseudo === <span class="stringliteral">&#39;function&#39;</span>) {</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="comment">//jQuery 1.8  or greater</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.expr[<span class="charliteral">&#39;:&#39;</span>].Contains = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.expr.createPseudo(<span class="keyword">function</span> (arg) {<span class="keywordflow">return</span> <span class="keyword">function</span> (elem) { <span class="keywordflow">return</span> <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(elem).text().toUpperCase().indexOf(arg.toUpperCase()) &gt;= 0; }; });</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.expr[<span class="charliteral">&#39;:&#39;</span>].Contains = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.expr.createPseudo(<span class="keyword">function</span> (arg) {<span class="keywordflow">return</span> <span class="keyword">function</span> (elem) { <span class="keywordflow">return</span> <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(elem).text().toUpperCase().indexOf(arg.toUpperCase()) &gt;= 0; }; });</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a0544c3fe466e421738dae463968b70ba">   48</a></span>} <span class="keywordflow">else</span> {</div>
 </div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="comment">//lower version</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.expr[<span class="charliteral">&#39;:&#39;</span>].Contains = <span class="keyword">function</span> (<a class="code hl_variable" href="three_8min1_8js.html#aa4d4888597588a84fd5b1184d00c91f3">a</a>, <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>, <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>) {<span class="keywordflow">return</span> <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(<a class="code hl_variable" href="three_8min1_8js.html#aa4d4888597588a84fd5b1184d00c91f3">a</a>).text().toUpperCase().indexOf(<a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>[3].toUpperCase()) &gt;= 0; };</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.expr[<span class="charliteral">&#39;:&#39;</span>].Contains = <span class="keyword">function</span> (<a class="code hl_variable" href="three_8min1_8js.html#aa4d4888597588a84fd5b1184d00c91f3">a</a>, <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>, <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>) {<span class="keywordflow">return</span> <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(<a class="code hl_variable" href="three_8min1_8js.html#aa4d4888597588a84fd5b1184d00c91f3">a</a>).text().toUpperCase().indexOf(<a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>[3].toUpperCase()) &gt;= 0; };</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>}</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment">//dropdown class</span></div>
 <div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a970847db1a57f09394e1e7e8a3a69c11">   53</a></span><span class="keyword">function</span> <a class="code hl_function" href="jquery_8dd_8js.html#a970847db1a57f09394e1e7e8a3a69c11">dd</a>(element, settings) {</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    var settings = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.extend(<span class="keyword">true</span>,</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    var settings = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.extend(<span class="keyword">true</span>,</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        {byJson: {data: <span class="keyword">null</span>, selectedIndex: 0, name: <span class="keyword">null</span>, size: 0, multiple: <span class="keyword">false</span>, width: 250},</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        mainCSS: <span class="stringliteral">&#39;dd&#39;</span>,</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        height: 120, <span class="comment">//not using currently</span></div>
@@ -193,7 +187,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    settings.reverseMode = settings.reverseMode.toString();</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    settings.roundedCorner = settings.roundedCorner.toString();</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    var <a class="code hl_variable" href="OpenLayers_8js.html#a954677a74575b686463593074f611fcd">isArray</a> = <span class="keyword">function</span>(obj) {</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <span class="keywordflow">return</span> (Object.prototype.toString.call(obj)==<span class="stringliteral">&quot;[object Array]&quot;</span>) ? <span class="keyword">true</span> : <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        <span class="keywordflow">return</span> (Object.prototype.toString.call(obj)==<span class="stringliteral">&quot;[object Array]&quot;</span>) ? true : <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    };</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    var msieversion = <span class="keyword">function</span>()</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    {      </div>
@@ -261,7 +255,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>                        var opt = <span class="keyword">new</span> Option(current.text, current.value);</div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>                        <span class="keywordflow">for</span>(var <a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a> in current) { </div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>                            <span class="keywordflow">if</span> (<a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a>.toLowerCase() != <span class="stringliteral">&#39;text&#39;</span>) { </div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                                var key = (<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.inArray(<a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a>.toLowerCase(), validData)!=-1) ? <span class="stringliteral">&quot;data-&quot;</span> : <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                                var key = (<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.inArray(<a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a>.toLowerCase(), validData)!=-1) ? <span class="stringliteral">&quot;data-&quot;</span> : <span class="stringliteral">&quot;&quot;</span>;</div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>                                opt.setAttribute(key+<a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a>, current[<a class="code hl_function" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a>]);</div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>                            };</div>
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>                        };</div>
@@ -329,7 +323,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>            var attrTitle = opt.title || <span class="stringliteral">&quot;&quot;</span>;</div>
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>            <span class="comment">//data-title</span></div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>            <span class="keywordflow">if</span> (attrTitle!=<span class="stringliteral">&quot;&quot;</span>) {</div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>                var reg = /^\{.*\}<a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>/;</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>                var reg = /^\{.*\}<a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>/;</div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>                var isJson = reg.test(attrTitle);</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>                <span class="keywordflow">if</span> (isJson &amp;&amp; settings.jsonTitle) {</div>
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>                    var obj =  eval(<span class="stringliteral">&quot;[&quot;</span>+attrTitle+<span class="stringliteral">&quot;]&quot;</span>); </div>
@@ -598,7 +592,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00493" name="l00493"></a><span class="lineno">  493</span>        });</div>
 <div class="line"><a id="l00494" name="l00494"></a><span class="lineno">  494</span>        <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(<span class="stringliteral">&quot;#&quot;</span> + childid + <span class="stringliteral">&quot; li.&quot;</span> + css.enabled).on(<span class="stringliteral">&quot;click&quot;</span>, <span class="keyword">function</span> (<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>) {</div>
 <div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>            <span class="keywordflow">if</span>(<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.target.nodeName.toLowerCase() !== <span class="stringliteral">&quot;input&quot;</span>) {</div>
-<div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>                close(this);</div>
+<div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>                close(<span class="keyword">this</span>);</div>
 <div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>            };</div>
 <div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>        });</div>
 <div class="line"><a id="l00499" name="l00499"></a><span class="lineno">  499</span>        <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(<span class="stringliteral">&quot;#&quot;</span> + childid + <span class="stringliteral">&quot; li.&quot;</span> + css.enabled).on(<span class="stringliteral">&quot;mousedown&quot;</span>, <span class="keyword">function</span> (<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>) {</div>
@@ -686,7 +680,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>            <a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.preventDefault();</div>
 <div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>            <a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a>.stopPropagation();</div>
 <div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>            <span class="keywordflow">if</span>(settings.enableCheckbox===<span class="keyword">true</span>) {</div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>                controlHolded = false;</div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>                controlHolded = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>            };</div>
 <div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>            var selected = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>(<span class="stringliteral">&quot;#&quot;</span> + childid + <span class="stringliteral">&quot; li.&quot;</span> + css.selected).length;         </div>
 <div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>            forcedTrigger = (oldSelected.length != selected || selected == 0) ? <span class="keyword">true</span> : <span class="keyword">false</span>;   </div>
@@ -965,8 +959,8 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>        }</div>
 <div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>        <span class="comment">// True if a handler has been added using jQuery.</span></div>
 <div class="line"><a id="l00862" name="l00862"></a><span class="lineno">  862</span>        var evs;</div>
-<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>        <span class="keywordflow">if</span> (typeof <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>._data == <span class="stringliteral">&quot;function&quot;</span>) { <span class="comment">//1.8</span></div>
-<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>            evs = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>._data(obj[0], <span class="stringliteral">&quot;events&quot;</span>);</div>
+<div class="line"><a id="l00863" name="l00863"></a><span class="lineno">  863</span>        <span class="keywordflow">if</span> (typeof <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>._data == <span class="stringliteral">&quot;function&quot;</span>) { <span class="comment">//1.8</span></div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno">  864</span>            evs = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>._data(obj[0], <span class="stringliteral">&quot;events&quot;</span>);</div>
 <div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>            evs = obj.data(<span class="stringliteral">&quot;events&quot;</span>);</div>
 <div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>        };</div>
@@ -1362,7 +1356,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span><span class="comment">    /*********************** &lt;/layout&gt; *************************************/</span>   </div>
 <div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>    var mergeAllProp = <span class="keyword">function</span> () {</div>
 <div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>        <span class="keywordflow">try</span> {</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>            orginial = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.extend(<span class="keyword">true</span>, {}, <a class="code hl_variable" href="OpenLayers_8js.html#af02bef5825e6dac0ffa30500d562a8a3">getElement</a>(element));</div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>            orginial = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.extend(<span class="keyword">true</span>, {}, <a class="code hl_variable" href="OpenLayers_8js.html#af02bef5825e6dac0ffa30500d562a8a3">getElement</a>(element));</div>
 <div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>            <span class="keywordflow">for</span> (var <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> in orginial) {</div>
 <div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>                <span class="keywordflow">if</span> (typeof orginial[<a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>] != <span class="stringliteral">&quot;function&quot;</span>) {             </div>
 <div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>                    $this[<a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>] = orginial[<a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>]; <span class="comment">//properties</span></div>
@@ -1693,7 +1687,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l01588" name="l01588"></a><span class="lineno"> 1588</span>};</div>
 </div>
 <div class="line"><a id="l01589" name="l01589"></a><span class="lineno"> 1589</span><span class="comment">//bind in jquery</span></div>
-<div class="line"><a id="l01590" name="l01590"></a><span class="lineno"> 1590</span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.extend({</div>
+<div class="line"><a id="l01590" name="l01590"></a><span class="lineno"> 1590</span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.extend({</div>
 <div class="line"><a id="l01591" name="l01591"></a><span class="lineno"> 1591</span>            <a class="code hl_variable" href="jquery_8dd_8js.html#a099bf4a48a3b864223e66e1f096a728d">msDropDown</a>: <span class="keyword">function</span>(settings)</div>
 <div class="line"><a id="l01592" name="l01592"></a><span class="lineno"> 1592</span>            {</div>
 <div class="line"><a id="l01593" name="l01593"></a><span class="lineno"> 1593</span>                <span class="keywordflow">return</span> this.each(<span class="keyword">function</span>()</div>
@@ -1705,22 +1699,22 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="line"><a id="l01599" name="l01599"></a><span class="lineno"> 1599</span>                });</div>
 <div class="line"><a id="l01600" name="l01600"></a><span class="lineno"> 1600</span>            }</div>
 <div class="line"><a id="l01601" name="l01601"></a><span class="lineno"> 1601</span>});</div>
-<div class="line"><a id="l01602" name="l01602"></a><span class="lineno"> 1602</span><a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.msDropdown = <a class="code hl_variable" href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a>.fn.msDropDown; <span class="comment">//make a copy</span></div>
-<div class="line"><a id="l01603" name="l01603"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c"> 1603</a></span>})(<a class="code hl_variable" href="jquery_8dd_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c">jQuery</a>);</div>
+<div class="line"><a id="l01602" name="l01602"></a><span class="lineno"> 1602</span><a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.msDropdown = <a class="code hl_variable" href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a>.fn.msDropDown; <span class="comment">//make a copy</span></div>
+<div class="line"><a id="l01603" name="l01603"></a><span class="lineno"><a class="line" href="jquery_8dd_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c"> 1603</a></span>})(<a class="code hl_variable" href="jquery_8contextMenu_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c">jQuery</a>);</div>
 <div class="ttc" id="aOpenLayers_8js_html_a53f9337c990d85ceea4e433abcb13a5f"><div class="ttname"><a href="OpenLayers_8js.html#a53f9337c990d85ceea4e433abcb13a5f">Array</a></div><div class="ttdeci">OpenLayers Array</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00064">OpenLayers.js:64</a></div></div>
 <div class="ttc" id="aOpenLayers_8js_html_a954677a74575b686463593074f611fcd"><div class="ttname"><a href="OpenLayers_8js.html#a954677a74575b686463593074f611fcd">isArray</a></div><div class="ttdeci">OpenLayers Util isArray</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00082">OpenLayers.js:82</a></div></div>
 <div class="ttc" id="aOpenLayers_8js_html_a9743ccc804e26497c55e8c17aad15010"><div class="ttname"><a href="OpenLayers_8js.html#a9743ccc804e26497c55e8c17aad15010">style</a></div><div class="ttdeci">OpenLayers Feature Vector style</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00301">OpenLayers.js:301</a></div></div>
 <div class="ttc" id="aOpenLayers_8js_html_ac653c8deb5ab5d1d57fea1390a7673f2"><div class="ttname"><a href="OpenLayers_8js.html#ac653c8deb5ab5d1d57fea1390a7673f2">document</a></div><div class="ttdeci">OpenLayers Format XML document</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00293">OpenLayers.js:293</a></div></div>
 <div class="ttc" id="aOpenLayers_8js_html_af02bef5825e6dac0ffa30500d562a8a3"><div class="ttname"><a href="OpenLayers_8js.html#af02bef5825e6dac0ffa30500d562a8a3">getElement</a></div><div class="ttdeci">OpenLayers Util getElement</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00082">OpenLayers.js:82</a></div></div>
 <div class="ttc" id="ajquery_8contextMenu_8js_html_a08113a236cc18d2a9d5ce27e638012be"><div class="ttname"><a href="jquery_8contextMenu_8js.html#a08113a236cc18d2a9d5ce27e638012be">undefined</a></div><div class="ttdeci">function undefined</div><div class="ttdef"><b>Definition</b> <a href="jquery_8contextMenu_8js_source.html#l00015">jquery.contextMenu.js:15</a></div></div>
+<div class="ttc" id="ajquery_8contextMenu_8js_html_a2b1d6f9c448e3ce72f4e1865d6e38d2c"><div class="ttname"><a href="jquery_8contextMenu_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c">jQuery</a></div><div class="ttdeci">jQuery</div><div class="ttdef"><b>Definition</b> <a href="jquery_8contextMenu_8js_source.html#l01686">jquery.contextMenu.js:1686</a></div></div>
 <div class="ttc" id="ajquery_8contextMenu_8js_html_a6cd7cf9e99f913a81b229df07c4dee63"><div class="ttname"><a href="jquery_8contextMenu_8js.html#a6cd7cf9e99f913a81b229df07c4dee63">op</a></div><div class="ttdeci">var op</div><div class="ttdef"><b>Definition</b> <a href="jquery_8contextMenu_8js_source.html#l00787">jquery.contextMenu.js:787</a></div></div>
 <div class="ttc" id="ajquery_8contextMenu_8js_html_ae2ecbfe6e878f64156d90e6f31875f2c"><div class="ttname"><a href="jquery_8contextMenu_8js.html#ae2ecbfe6e878f64156d90e6f31875f2c">counter</a></div><div class="ttdeci">var counter</div><div class="ttdef"><b>Definition</b> <a href="jquery_8contextMenu_8js_source.html#l00069">jquery.contextMenu.js:69</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_a099bf4a48a3b864223e66e1f096a728d"><div class="ttname"><a href="jquery_8dd_8js.html#a099bf4a48a3b864223e66e1f096a728d">msDropDown</a></div><div class="ttdeci">$ msDropDown</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l00038">jquery.dd.js:38</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_a2b1d6f9c448e3ce72f4e1865d6e38d2c"><div class="ttname"><a href="jquery_8dd_8js.html#a2b1d6f9c448e3ce72f4e1865d6e38d2c">jQuery</a></div><div class="ttdeci">jQuery</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l01603">jquery.dd.js:1603</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_a53764fe9db6c42d4fee927bc6e493614"><div class="ttname"><a href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a></div><div class="ttdeci">var msBeautify</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l00011">jquery.dd.js:11</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_a970847db1a57f09394e1e7e8a3a69c11"><div class="ttname"><a href="jquery_8dd_8js.html#a970847db1a57f09394e1e7e8a3a69c11">dd</a></div><div class="ttdeci">function dd(element, settings)</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l00053">jquery.dd.js:53</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_ab63a7754967c678e14c9ece9cf96be37"><div class="ttname"><a href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a></div><div class="ttdeci">function $</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l00012">jquery.dd.js:12</a></div></div>
-<div class="ttc" id="ajquery_8dd_8js_html_af17fb4496d829a34f66a6c46130ef070"><div class="ttname"><a href="jquery_8dd_8js.html#af17fb4496d829a34f66a6c46130ef070">msDropdown</a></div><div class="ttdeci">$ msDropdown</div><div class="ttdef"><b>Definition</b> <a href="jquery_8dd_8js_source.html#l00039">jquery.dd.js:39</a></div></div>
+<div class="ttc" id="ajquery_8dd_8js_html_a099bf4a48a3b864223e66e1f096a728d"><div class="ttname"><a href="jquery_8dd_8js.html#a099bf4a48a3b864223e66e1f096a728d">msDropDown</a></div><div class="ttdeci">$ msDropDown</div><div class="ttdef"><b>Definition</b> <a href="#l00038">jquery.dd.js:38</a></div></div>
+<div class="ttc" id="ajquery_8dd_8js_html_a53764fe9db6c42d4fee927bc6e493614"><div class="ttname"><a href="jquery_8dd_8js.html#a53764fe9db6c42d4fee927bc6e493614">msBeautify</a></div><div class="ttdeci">var msBeautify</div><div class="ttdef"><b>Definition</b> <a href="#l00011">jquery.dd.js:11</a></div></div>
+<div class="ttc" id="ajquery_8dd_8js_html_a970847db1a57f09394e1e7e8a3a69c11"><div class="ttname"><a href="jquery_8dd_8js.html#a970847db1a57f09394e1e7e8a3a69c11">dd</a></div><div class="ttdeci">function dd(element, settings)</div><div class="ttdef"><b>Definition</b> <a href="#l00053">jquery.dd.js:53</a></div></div>
+<div class="ttc" id="ajquery_8dd_8js_html_ab63a7754967c678e14c9ece9cf96be37"><div class="ttname"><a href="jquery_8dd_8js.html#ab63a7754967c678e14c9ece9cf96be37">$</a></div><div class="ttdeci">function $</div><div class="ttdef"><b>Definition</b> <a href="#l00012">jquery.dd.js:12</a></div></div>
+<div class="ttc" id="ajquery_8dd_8js_html_af17fb4496d829a34f66a6c46130ef070"><div class="ttname"><a href="jquery_8dd_8js.html#af17fb4496d829a34f66a6c46130ef070">msDropdown</a></div><div class="ttdeci">$ msDropdown</div><div class="ttdef"><b>Definition</b> <a href="#l00039">jquery.dd.js:39</a></div></div>
 <div class="ttc" id="ajquery_8mobile_8custom_8js_html_a6966a4bf23931ad4f323b1b8c1e1801f"><div class="ttname"><a href="jquery_8mobile_8custom_8js.html#a6966a4bf23931ad4f323b1b8c1e1801f">doc</a></div><div class="ttdeci">function doc</div><div class="ttdef"><b>Definition</b> <a href="jquery_8mobile_8custom_8js_source.html#l00011">jquery.mobile.custom.js:11</a></div></div>
 <div class="ttc" id="ajquery_8ui_8position_8js_html_a5ad443f923343165ca8f36e32eaaec1c"><div class="ttname"><a href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a></div><div class="ttdeci">$ position</div><div class="ttdef"><b>Definition</b> <a href="jquery_8ui_8position_8js_source.html#l00067">jquery.ui.position.js:67</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_a119fe127d24908030b95ca1d594219f3"><div class="ttname"><a href="leaflet_8js.html#a119fe127d24908030b95ca1d594219f3">st</a></div><div class="ttdeci">var st</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
@@ -1731,6 +1725,7 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="ttc" id="aleaflet_8js_html_a400dc8109620963da8314d4bdfa14f83"><div class="ttname"><a href="leaflet_8js.html#a400dc8109620963da8314d4bdfa14f83">o</a></div><div class="ttdeci">var o</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_a68bde8ea3a92a44f147823a6b968a199"><div class="ttname"><a href="leaflet_8js.html#a68bde8ea3a92a44f147823a6b968a199">v</a></div><div class="ttdeci">function v(t, e, i)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_a73aff07b65d7c0b09ccf6b4c4f1b7a9d"><div class="ttname"><a href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a></div><div class="ttdeci">function i(t, e)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_a892819e946158493b8744c5ba83dfc12"><div class="ttname"><a href="leaflet_8js.html#a892819e946158493b8744c5ba83dfc12">$</a></div><div class="ttdeci">var $</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_ab5902775854a8b8440bcd25e0fe1c120"><div class="ttname"><a href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a></div><div class="ttdeci">var e</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_ac9d2edebd7fcbd1859350df1da98a847"><div class="ttname"><a href="leaflet_8js.html#ac9d2edebd7fcbd1859350df1da98a847">li</a></div><div class="ttdeci">var li</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
 <div class="ttc" id="aleaflet_8js_html_acaad4b36c0476b761b674f28b36d565c"><div class="ttname"><a href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c">p</a></div><div class="ttdeci">function p(t, e, i)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
@@ -1747,11 +1742,12 @@ $(document).ready(function(){initNavTree('jquery_8dd_8js_source.html',''); initR
 <div class="ttc" id="athree_8min1_8js_html_af18f429f8df3a034e0b85e138503795c"><div class="ttname"><a href="three_8min1_8js.html#af18f429f8df3a034e0b85e138503795c">add</a></div><div class="ttdeci">THREE CurvePath prototype add</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00616">three.min1.js:616</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_c53403758c779aa1c62c64f64cbd5714.html">panovisu</a></li><li class="navelem"><a class="el" href="dir_71071455f42cefc2d6284f4fe35b55c4.html">libs</a></li><li class="navelem"><a class="el" href="dir_c930e263056e89a8b7e846ca4eb4266a.html">msdropdown</a></li><li class="navelem"><a class="el" href="jquery_8dd_8js.html">jquery.dd.js</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_c53403758c779aa1c62c64f64cbd5714.html">panovisu</a></li><li class="navelem"><a href="dir_71071455f42cefc2d6284f4fe35b55c4.html">libs</a></li><li class="navelem"><a href="dir_c930e263056e89a8b7e846ca4eb4266a.html">msdropdown</a></li><li class="navelem"><a href="jquery_8dd_8js.html">jquery.dd.js</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

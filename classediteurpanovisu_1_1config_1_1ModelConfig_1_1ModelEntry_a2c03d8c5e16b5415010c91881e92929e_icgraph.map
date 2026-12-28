@@ -1,0 +1,9 @@
+<map id="editeurpanovisu.config.ModelConfig.ModelEntry.setPrice" name="editeurpanovisu.config.ModelConfig.ModelEntry.setPrice">
+<area shape="rect" id="Node000001" title=" " alt="" coords="815,5,1029,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a9cde453d3cf35a19bf5b2ba5d71666b2" title="Ajouter un modèle OpenRouter." alt="" coords="538,5,767,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="797,28,768,30,768,25,802,28"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a05f6913e316d05fa0def8094170771a2" title="Configuration des actions des boutons." alt="" coords="272,5,490,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="520,28,490,30,490,25,525,28"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,5,224,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="253,28,224,30,224,25,259,28"/>
+</map>

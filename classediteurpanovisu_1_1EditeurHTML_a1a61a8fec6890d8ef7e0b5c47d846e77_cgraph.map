@@ -1,5 +1,8 @@
 <map id="editeurpanovisu.EditeurHTML.afficherCodeHTML" name="editeurpanovisu.EditeurHTML.afficherCodeHTML">
-<area shape="rect" id="Node000001" title="Affiche le code HTML source dans une fenêtre de dialogue." alt="" coords="5,5,272,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="320,13,359,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,23,306,23,306,28,272,28"/>
+<area shape="rect" id="Node000001" title="Affiche le code HTML source dans une fenêtre de dialogue." alt="" coords="5,29,272,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="75,28,73,19,84,10,106,5,139,3,174,5,198,14,192,14,174,10,138,8,107,10,87,15,78,21,80,30"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurHTML.html#afaa102e8bf1228da273c9947018fb259" title="Formate le code HTML avec indentation pour une meilleure lisibilité" alt="" coords="320,38,631,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="272,49,307,52,301,52,272,54"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="679,38,717,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="631,49,666,52,661,52,631,54"/>
 </map>

@@ -1,5 +1,7 @@
 <map id="editeurpanovisu.ModelsConfigController.removeOllamaModel" name="editeurpanovisu.ModelsConfigController.removeOllamaModel">
-<area shape="rect" id="Node000001" title="Supprimer un modèle Ollama." alt="" coords="5,5,232,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="280,13,319,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,23,266,23,266,28,232,28"/>
+<area shape="rect" id="Node000001" title="Supprimer un modèle Ollama." alt="" coords="5,40,231,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#aae9bb19e3d1771bc5905c9b5e079922e" title=" " alt="" coords="291,5,542,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,47,278,43,273,45,232,52"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController_1_1ModelEntryWrapper.html#a407b13836fa042b8789e27c4e5bcf761" title=" " alt="" coords="279,75,554,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="231,73,266,79,260,79,231,78"/>
 </map>

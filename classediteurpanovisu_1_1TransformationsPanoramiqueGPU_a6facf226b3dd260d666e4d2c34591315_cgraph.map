@@ -1,39 +1,50 @@
 <map id="editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube" name="editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube">
-<area shape="rect" id="Node000001" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="5,266,241,306"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="289,516,552,556"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,305,201,384,243,430,291,472,321,492,352,508,350,512,318,496,288,476,240,434,197,388,136,309"/>
-<area shape="rect" id="Node000004" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="884,220,923,246"/>
-<area shape="poly" id="edge22_Node000001_Node000004" title=" " alt="" coords="131,265,153,223,187,169,232,115,259,91,288,71,331,49,369,37,404,30,438,28,510,32,600,32,669,20,725,6,751,3,778,5,807,14,838,32,857,50,872,70,892,118,902,166,905,206,900,206,896,167,887,119,867,73,853,53,834,36,805,19,777,10,752,8,726,12,670,26,600,37,510,37,438,34,404,35,370,42,333,54,291,75,262,95,236,118,191,172,157,225,136,267"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)" alt="" coords="303,266,539,306"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="242,284,289,284,289,289,242,289"/>
-<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="289,422,552,462"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="164,304,370,413,368,418,161,309"/>
-<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="299,85,542,125"/>
-<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="156,264,373,130,376,135,159,269"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="699,598,737,623"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="489,553,601,584,686,602,684,607,599,589,487,558"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="450,554,524,602,573,628,626,650,681,665,736,670,762,667,788,660,812,649,834,634,853,608,868,567,879,516,888,460,897,346,899,259,905,259,902,346,893,460,884,517,873,569,858,610,838,638,814,654,790,665,763,672,736,675,680,670,624,655,570,632,521,606,447,558"/>
-<area shape="rect" id="Node000005" href="$leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="699,450,737,475"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="493,513,599,485,685,466,686,471,601,490,494,518"/>
-<area shape="rect" id="Node000006" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="699,499,737,524"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="552,522,684,512,685,517,552,528"/>
-<area shape="rect" id="Node000007" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="699,548,737,574"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="552,544,685,556,684,561,552,550"/>
-<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="465,304,539,333,584,346,634,356,685,362,737,361,787,352,835,333,854,318,870,299,891,257,896,260,875,302,858,322,837,338,789,358,738,367,685,368,633,362,583,351,537,338,463,309"/>
-<area shape="poly" id="edge11_Node000008_Node000005" title=" " alt="" coords="457,304,688,442,685,447,454,309"/>
-<area shape="rect" id="Node000009" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="699,150,737,175"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="451,264,517,224,599,185,643,172,685,164,686,169,645,177,601,190,520,229,454,268"/>
-<area shape="rect" id="Node000010" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="699,199,737,224"/>
-<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="490,264,599,234,685,215,686,221,601,240,491,269"/>
-<area shape="rect" id="Node000011" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="699,248,737,274"/>
-<area shape="poly" id="edge12_Node000008_Node000011" title=" " alt="" coords="539,274,685,261,685,266,539,279"/>
-<area shape="rect" id="Node000012" href="$leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="699,298,737,323"/>
-<area shape="poly" id="edge13_Node000008_Node000012" title=" " alt="" coords="539,293,685,305,685,310,539,299"/>
-<area shape="poly" id="edge15_Node000013_Node000004" title=" " alt="" coords="552,430,634,421,716,408,787,390,814,380,834,368,858,344,875,315,895,258,900,260,880,317,862,347,838,372,817,385,789,395,717,413,635,426,552,435"/>
-<area shape="poly" id="edge16_Node000013_Node000006" title=" " alt="" coords="498,460,601,485,686,503,685,508,599,490,497,465"/>
-<area shape="poly" id="edge17_Node000013_Node000007" title=" " alt="" coords="470,460,553,501,577,519,601,535,645,548,686,555,685,561,643,553,599,539,574,524,551,506,468,465"/>
-<area shape="poly" id="edge21_Node000014_Node000004" title=" " alt="" coords="466,82,542,56,589,44,639,35,691,32,742,35,792,48,838,71,866,100,885,136,897,174,902,206,897,207,892,175,881,138,862,103,834,75,790,53,741,41,691,37,640,40,590,49,544,61,468,87"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="600,85,836,125"/>
-<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="542,102,586,102,586,108,542,108"/>
-<area shape="poly" id="edge20_Node000015_Node000004" title=" " alt="" coords="814,123,838,136,855,152,871,170,893,206,888,209,866,173,852,156,834,141,811,127"/>
+<area shape="rect" id="Node000001" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="5,361,241,406"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="289,292,550,336"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,358,308,339,304,342,223,363"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)." alt="" coords="302,128,538,172"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="151,358,378,179,377,185,155,362"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="599,421,866,466"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="221,404,289,415,441,430,586,439,581,441,440,435,288,420,222,409"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="289,361,551,406"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="240,381,276,382,271,384,242,386"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="299,490,541,535"/>
+<area shape="poly" id="edge20_Node000001_Node000018" title=" " alt="" coords="170,403,290,459,346,484,341,485,288,464,170,409"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="713,265,752,293"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="550,297,701,282,696,284,552,302"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="713,213,752,241"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="482,289,598,251,701,232,696,234,600,256,484,293"/>
+<area shape="rect" id="Node000005" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="713,317,752,345"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="550,318,701,328,696,330,551,324"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="713,369,752,397"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="514,334,600,354,700,376,695,377,598,359,514,339"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="496,170,600,198,700,220,695,222,598,203,497,175"/>
+<area shape="rect" id="Node000008" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="713,5,752,33"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="451,125,517,83,598,43,650,28,700,22,696,24,651,34,600,48,520,88,455,129"/>
+<area shape="rect" id="Node000009" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="713,57,752,85"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="493,125,598,95,700,76,695,78,600,100,496,129"/>
+<area shape="rect" id="Node000010" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="713,109,752,137"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="537,137,700,125,696,127,539,142"/>
+<area shape="rect" id="Node000011" href="$leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="713,161,752,189"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="537,157,700,171,695,174,539,162"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)." alt="" coords="914,421,1161,466"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="867,441,902,443,896,444,867,446"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="1209,429,1539,457"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1161,441,1196,443,1191,443,1161,446"/>
+<area shape="rect" id="Node000015" href="$leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="1716,399,1755,426"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="1539,426,1704,415,1698,416,1540,432"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="1587,450,1884,495"/>
+<area shape="poly" id="edge16_Node000014_Node000016" title=" " alt="" coords="1539,454,1574,459,1569,459,1540,459"/>
+<area shape="poly" id="edge18_Node000017_Node000005" title=" " alt="" coords="551,359,701,336,696,338,552,364"/>
+<area shape="poly" id="edge19_Node000017_Node000006" title=" " alt="" coords="551,381,701,382,696,384,552,386"/>
+<area shape="poly" id="edge22_Node000018_Node000012" title=" " alt="" coords="523,487,617,469,611,470,525,492"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="615,490,850,535"/>
+<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="541,510,602,512,597,513,542,515"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a8ab212f67f6cafa33c1ecfbd00b830a0" title="Charge le kernel cube2equi." alt="" coords="619,560,846,604"/>
+<area shape="poly" id="edge23_Node000018_Node000020" title=" " alt="" coords="524,533,617,555,611,556,524,538"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a199ee6d627edf4b26a4e0f9cff7c8bf8" title="Charge le kernel equi2cube." alt="" coords="619,629,846,674"/>
+<area shape="poly" id="edge25_Node000018_Node000022" title=" " alt="" coords="454,533,521,574,600,614,620,624,615,623,598,619,518,579,453,538"/>
+<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="924,594,1151,639"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="847,592,911,602,906,602,847,597"/>
+<area shape="poly" id="edge26_Node000022_Node000021" title=" " alt="" coords="847,636,906,631,911,631,847,641"/>
 </map>

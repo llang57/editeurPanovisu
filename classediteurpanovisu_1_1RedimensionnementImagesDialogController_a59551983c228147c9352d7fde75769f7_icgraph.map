@@ -1,14 +1,20 @@
 <map id="editeurpanovisu.RedimensionnementImagesDialogController.getFormatSortie" name="editeurpanovisu.RedimensionnementImagesDialogController.getFormatSortie">
-<area shape="rect" id="Node000001" title="Retourne le format de sortie sélectionné." alt="" coords="1712,35,1996,75"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a00a3fa2440f3e8be278c85fa64837687" title="Détermine le fichier de sortie selon le mode de sauvegarde sélectionné." alt="" coords="1332,5,1664,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1698,44,1664,42,1664,36,1698,39"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#ab168aa11eb9244730c3e3862da44f500" title="Traite (redimensionne et compresse) une image selon les paramètres définis." alt="" coords="1017,35,1284,75"/>
-<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="1698,60,1664,60,1332,60,1284,60,1284,54,1332,55,1664,55,1698,54"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1319,43,1285,46,1284,41,1318,38"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a93a629dce64b4bfc868b54c629642061" title="Lance le traitement des images." alt="" coords="680,35,969,75"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1003,57,970,57,970,52,1003,52"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a3537215c3ae75ac08746b31652a789d4" title="Crée les boutons d&#39;action (Valider, Annuler)." alt="" coords="325,35,632,75"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="666,57,632,57,632,52,666,52"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a182869c52f51180d4809f7e0f1e2fcec" title="Affiche la fenêtre de dialogue de redimensionnement d&#39;images." alt="" coords="5,35,277,75"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="312,57,278,57,278,52,312,52"/>
+<area shape="rect" id="Node000001" title="Retourne le format de sortie sélectionné." alt="" coords="2696,36,2979,81"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a00a3fa2440f3e8be278c85fa64837687" title="Détermine le fichier de sortie selon le mode de sauvegarde sélectionné." alt="" coords="2317,5,2648,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2678,45,2648,45,2648,39,2683,45"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#ab168aa11eb9244730c3e3862da44f500" title="Traite (redimensionne et compresse) une image selon les paramètres définis." alt="" coords="2003,36,2269,81"/>
+<area shape="poly" id="edge9_Node000001_Node000003" title=" " alt="" coords="2683,62,2648,65,2317,65,2269,64,2269,59,2317,60,2648,60,2678,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2304,44,2269,49,2269,44,2298,44"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a93a629dce64b4bfc868b54c629642061" title="Lance le traitement des images." alt="" coords="1667,36,1955,81"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1985,58,1956,61,1956,56,1990,58"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a3537215c3ae75ac08746b31652a789d4" title="Crée les boutons d&#39;action (Valider, Annuler)." alt="" coords="1314,36,1619,81"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1649,58,1620,61,1620,56,1654,58"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a182869c52f51180d4809f7e0f1e2fcec" title="Affiche la fenêtre de dialogue de redimensionnement d&#39;images." alt="" coords="994,36,1266,81"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1296,58,1266,61,1266,56,1301,58"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a8e857c840229659875a6909186cb4714" title="Ouvre l&#39;interface de l&#39;outil de redimensionnement et compression d&#39;images." alt="" coords="670,36,946,81"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="976,58,947,61,947,56,981,58"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="320,44,622,72"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="652,58,623,61,623,56,657,58"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,36,272,81"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="301,58,272,61,272,56,307,58"/>
 </map>

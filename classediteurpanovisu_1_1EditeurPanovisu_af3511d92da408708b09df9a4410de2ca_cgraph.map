@@ -1,14 +1,20 @@
 <map id="editeurpanovisu.EditeurPanovisu.creeDiaporamaHTML" name="editeurpanovisu.EditeurPanovisu.creeDiaporamaHTML">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,51,272,91"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="823,5,861,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,49,320,37,447,20,546,11,646,9,775,11,809,13,808,18,775,17,646,14,547,17,447,25,320,42,245,54"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="823,91,861,116"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,89,320,101,463,108,603,109,809,103,809,108,603,115,463,114,320,106,234,94"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac875b8819ddfbadc3482dab5e043f16b" title=" " alt="" coords="320,51,519,91"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="272,69,306,69,306,74,272,74"/>
-<area shape="poly" id="edge7_Node000004_Node000003" title=" " alt="" coords="519,76,809,98,809,104,519,81"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ReadWriteImage.html#ae93614e117cb7a4718f4ac3d5fd33c4e" title=" " alt="" coords="567,26,775,66"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="519,59,553,55,553,60,519,64"/>
-<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="775,26,809,21,810,26,775,32"/>
-<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="732,64,810,90,808,95,730,69"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,175,272,219"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a8efc7dc7e69ecc141c1613ad5dc7c0aa" title="Copie un fichier unique vers un répertoire de destination." alt="" coords="641,29,914,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,172,181,138,219,99,266,60,319,32,364,18,410,9,505,3,596,10,678,25,673,26,596,15,505,8,411,14,365,23,321,37,269,65,223,103,185,142,158,176"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab6b446bc030b942ad136e6ee9d284350" title="Copie récursivement un répertoire et tout son contenu vers une destination." alt="" coords="320,71,593,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,172,319,125,347,119,343,121,321,130,196,176"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae9640dc5eb2933e07534464d6477d96c" title="Retourne la valeur de strRepertAppli." alt="" coords="327,140,586,185"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="271,180,313,177,309,179,273,185"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a948143344d7a90ae50f3d5001a69eef6" title="Retourne la valeur de strRepertTemp." alt="" coords="327,209,586,254"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="272,209,314,215,308,216,273,214"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="962,308,1001,336"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="188,217,251,242,320,264,948,317,946,322,319,269,249,248,188,223"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac875b8819ddfbadc3482dab5e043f16b" title=" " alt="" coords="357,329,555,374"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="171,217,238,262,321,308,356,324,350,323,319,313,236,267,170,222"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="593,73,628,70,623,72,594,78"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="397,69,395,60,405,51,425,46,456,44,490,46,512,55,507,56,489,52,456,49,426,51,407,56,400,62,402,71"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1ReadWriteImage.html#ae93614e117cb7a4718f4ac3d5fd33c4e" title=" " alt="" coords="674,329,881,374"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="556,349,661,351,656,352,556,354"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="882,334,944,327,950,327,882,339"/>
 </map>

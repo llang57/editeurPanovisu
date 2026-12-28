@@ -1,7 +1,13 @@
 <map id="editeurpanovisu.NavigateurOpenLayers.getApChoixCartographie" name="editeurpanovisu.NavigateurOpenLayers.getApChoixCartographie">
-<area shape="rect" id="Node000001" title="Retourne la valeur de apChoixCartographie." alt="" coords="575,5,837,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ae079f34d67363ee97cb8c0cbfee71823" title=" " alt="" coords="271,5,527,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="561,28,527,28,527,23,561,23"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a3a6dc2db0ee3eacba379c83d31c17903" title=" " alt="" coords="5,5,223,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,28,223,28,223,23,257,23"/>
+<area shape="rect" id="Node000001" title="Retourne la valeur de apChoixCartographie." alt="" coords="907,84,1169,129"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ae079f34d67363ee97cb8c0cbfee71823" title=" " alt="" coords="588,38,843,82"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="889,86,843,81,843,76,895,86"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#af404b0c40f1be6ee0fa9f05525606813" title=" " alt="" coords="571,131,859,176"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="894,128,860,135,859,130,889,128"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a3a6dc2db0ee3eacba379c83d31c17903" title=" " alt="" coords="307,38,523,82"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="570,60,524,63,523,58,575,60"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#af630fce3d9e50d52340c42deefc607b7" title="Initialise NavigateurCarte en lazy loading (uniquement au premier appel) pour éviter l&#39;erreur &quot;textur..." alt="" coords="5,29,259,91"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="289,61,260,63,259,58,294,60"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="177,16,161,11,132,8,107,10,91,15,83,21,82,30,77,28,78,19,89,10,106,5,132,3,162,6,182,15"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="763,116,746,112,715,110,687,112,669,117,662,123,663,132,659,129,657,121,667,112,686,106,715,105,747,107,768,116"/>
 </map>

@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/util/LocalHTTPServer.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('LocalHTTPServer_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('LocalHTTPServer_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,47 +89,76 @@ $(document).ready(function(){initNavTree('LocalHTTPServer_8java.html',''); initR
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier LocalHTTPServer.java</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>import com.sun.net.httpserver.HttpExchange;</code><br />
+<code>import com.sun.net.httpserver.HttpHandler;</code><br />
+<code>import com.sun.net.httpserver.HttpServer;</code><br />
+<code>import java.io.*;</code><br />
+<code>import java.net.InetSocketAddress;</code><br />
+<code>import java.nio.file.Files;</code><br />
+<code>import java.nio.file.Path;</code><br />
+<code>import java.util.HashMap;</code><br />
+<code>import java.util.Map;</code><br />
+<code>import java.util.concurrent.Executors;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de LocalHTTPServer.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="LocalHTTPServer_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2util_2LocalHTTPServer_8java" alt=""/></div>
+<div class="center"><img src="LocalHTTPServer_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2util_2LocalHTTPServer_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2util_2LocalHTTPServer_8java" id="asrc_2editeurpanovisu_2util_2LocalHTTPServer_8java">
-<area shape="rect" title=" " alt="" coords="11,5,203,45"/>
-<area shape="rect" title=" " alt="" coords="5,93,209,133"/>
-<area shape="poly" title=" " alt="" coords="110,46,110,79,105,79,105,46"/>
+<area shape="rect" title=" " alt="" coords="887,5,1079,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,209,143"/>
+<area shape="poly" title=" " alt="" coords="884,35,595,60,412,78,224,100,224,95,412,73,595,55,890,35"/>
+<area shape="rect" title=" " alt="" coords="233,98,437,143"/>
+<area shape="poly" title=" " alt="" coords="890,40,691,67,452,100,452,95,691,61,884,40"/>
+<area shape="rect" title=" " alt="" coords="461,98,665,143"/>
+<area shape="poly" title=" " alt="" coords="890,49,679,97,678,92,885,50"/>
+<area shape="rect" title=" " alt="" coords="689,106,765,134"/>
+<area shape="poly" title=" " alt="" coords="918,50,779,101,772,103,771,98,777,95,912,51"/>
+<area shape="rect" title=" " alt="" coords="789,106,988,134"/>
+<area shape="poly" title=" " alt="" coords="963,49,914,98,912,93,958,51"/>
+<area shape="rect" title=" " alt="" coords="1012,106,1143,134"/>
+<area shape="poly" title=" " alt="" coords="1006,48,1056,96,1051,95,1004,53"/>
+<area shape="rect" title=" " alt="" coords="1168,106,1297,134"/>
+<area shape="poly" title=" " alt="" coords="1043,48,1184,101,1179,101,1042,53"/>
+<area shape="rect" title=" " alt="" coords="1321,106,1461,134"/>
+<area shape="poly" title=" " alt="" coords="1079,45,1310,95,1330,102,1324,102,1309,101,1079,51"/>
+<area shape="rect" title=" " alt="" coords="1484,106,1591,134"/>
+<area shape="poly" title=" " alt="" coords="1079,35,1263,57,1368,74,1473,95,1489,102,1483,101,1472,101,1367,80,1262,63,1079,40"/>
+<area shape="rect" title=" " alt="" coords="1614,106,1829,134"/>
+<area shape="poly" title=" " alt="" coords="1079,35,1318,60,1603,95,1640,104,1635,103,1603,101,1317,65,1079,40"/>
 </map>
 </div>
 </div>
 <p><a href="LocalHTTPServer_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1util_1_1LocalHTTPServer.html">editeurpanovisu.util.LocalHTTPServer</a></td></tr>
+<tr class="memitem:editeurpanovisu_2Eutil_2ELocalHTTPServer" id="r_editeurpanovisu_2Eutil_2ELocalHTTPServer"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1util_1_1LocalHTTPServer.html">editeurpanovisu.util.LocalHTTPServer</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serveur HTTP local simple pour servir les visites virtuelles.  <a href="classediteurpanovisu_1_1util_1_1LocalHTTPServer.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1util_1_1LocalHTTPServer_1_1FileHandler.html">editeurpanovisu.util.LocalHTTPServer.FileHandler</a></td></tr>
+<tr class="memitem:editeurpanovisu_2Eutil_2ELocalHTTPServer_2EFileHandler" id="r_editeurpanovisu_2Eutil_2ELocalHTTPServer_2EFileHandler"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1util_1_1LocalHTTPServer_1_1FileHandler.html">editeurpanovisu.util.LocalHTTPServer.FileHandler</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handler HTTP pour servir les fichiers.  <a href="classediteurpanovisu_1_1util_1_1LocalHTTPServer_1_1FileHandler.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu_1_1util" id="r_namespaceediteurpanovisu_1_1util"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1util.html">editeurpanovisu.util</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2Eutil" id="r_editeurpanovisu_2Eutil"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1util.html">editeurpanovisu.util</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="dir_58297869b1328f064a94224c606048cd.html">util</a></li><li class="navelem"><a class="el" href="LocalHTTPServer_8java.html">LocalHTTPServer.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="dir_58297869b1328f064a94224c606048cd.html">util</a></li><li class="navelem"><a href="LocalHTTPServer_8java.html">LocalHTTPServer.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -1,6 +1,4 @@
 <map id="editeurpanovisu.NavigateurPanoramique.imgTransformationImage" name="editeurpanovisu.NavigateurPanoramique.imgTransformationImage">
-<area shape="rect" id="Node000001" title="Transforme une image rectangulaire en projection équirectangulaire." alt="" coords="5,29,280,69"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="104,30,102,20,108,11,122,5,143,3,166,6,179,13,177,18,165,11,143,8,123,10,112,15,107,21,110,28"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="328,37,367,62"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="280,47,314,47,314,52,280,52"/>
+<area shape="rect" id="Node000001" title="Transforme une image rectangulaire en projection équirectangulaire." alt="" coords="5,29,280,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="91,28,89,19,98,10,116,5,143,3,172,5,191,14,186,14,171,10,142,8,117,10,101,15,94,21,96,30"/>
 </map>

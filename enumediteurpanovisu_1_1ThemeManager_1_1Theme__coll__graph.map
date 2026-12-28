@@ -1,9 +1,9 @@
 <map id="editeurpanovisu.ThemeManager.Theme" name="editeurpanovisu.ThemeManager.Theme">
-<area shape="rect" id="Node000001" title="Liste des thèmes disponibles &#45; organisés par thème clair/sombre." alt="" coords="5,211,241,251"/>
-<area shape="rect" id="Node000002" href="$enumediteurpanovisu_1_1ThemeManager_1_1ThemeProvider.html" title="Type de bibliothèque de thème." alt="" coords="5,5,241,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,59,118,108,118,148,124,210,118,211,113,148,113,108,117,59"/>
-<area shape="rect" id="Node000003" href="$enumediteurpanovisu_1_1ThemeManager_1_1Theme.html" title="Liste des thèmes disponibles &#45; organisés par thème clair/sombre." alt="" coords="185,108,421,148"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="170,50,271,106,268,110,168,54"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="259,157,158,213,156,208,256,152"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="436,120,448,128,440,135,422,139,421,134,438,131,443,128,433,124"/>
+<area shape="rect" id="Node000001" title="Liste des thèmes disponibles &#45; organisés par thème clair/sombre." alt="" coords="5,241,241,285"/>
+<area shape="rect" id="Node000002" href="$enumediteurpanovisu_1_1ThemeManager_1_1ThemeProvider.html" title="Type de bibliothèque de thème." alt="" coords="5,5,241,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,63,117,123,117,168,123,241,118,240,112,168,112,123,118,68"/>
+<area shape="rect" id="Node000003" href="$enumediteurpanovisu_1_1ThemeManager_1_1Theme.html" title="Liste des thèmes disponibles &#45; organisés par thème clair/sombre." alt="" coords="188,123,423,168"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="171,56,274,121,269,123,170,61"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="261,176,159,242,156,238,256,177"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="439,136,450,145,442,154,425,157,423,152,440,149,445,145,438,141"/>
 </map>

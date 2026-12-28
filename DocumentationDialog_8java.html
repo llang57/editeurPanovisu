@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/DocumentationDialog.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('DocumentationDialog_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('DocumentationDialog_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,53 +89,86 @@ $(document).ready(function(){initNavTree('DocumentationDialog_8java.html',''); i
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier DocumentationDialog.java</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>import javafx.application.Application;</code><br />
+<code>import javafx.geometry.Insets;</code><br />
+<code>import javafx.scene.Scene;</code><br />
+<code>import javafx.scene.control.*;</code><br />
+<code>import javafx.scene.layout.BorderPane;</code><br />
+<code>import javafx.scene.layout.HBox;</code><br />
+<code>import javafx.scene.web.WebView;</code><br />
+<code>import javafx.stage.FileChooser;</code><br />
+<code>import javafx.stage.Stage;</code><br />
+<code>import java.io.File;</code><br />
+<code>import java.io.IOException;</code><br />
+<code>import java.util.ResourceBundle;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de DocumentationDialog.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="DocumentationDialog_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2DocumentationDialog_8java" alt=""/></div>
+<div class="center"><img src="DocumentationDialog_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2DocumentationDialog_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2DocumentationDialog_8java" id="asrc_2editeurpanovisu_2DocumentationDialog_8java">
-<area shape="rect" title=" " alt="" coords="13,5,213,45"/>
-<area shape="rect" title=" " alt="" coords="5,93,221,119"/>
-<area shape="poly" title=" " alt="" coords="116,46,116,79,111,79,111,46"/>
+<area shape="rect" title=" " alt="" coords="1153,5,1353,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,221,126"/>
+<area shape="poly" title=" " alt="" coords="1150,35,757,62,236,100,236,95,756,56,1156,34"/>
+<area shape="rect" title=" " alt="" coords="245,98,416,126"/>
+<area shape="poly" title=" " alt="" coords="1150,36,836,63,431,100,431,95,836,58,1156,36"/>
+<area shape="rect" title=" " alt="" coords="439,98,587,126"/>
+<area shape="poly" title=" " alt="" coords="1156,38,907,66,602,100,601,95,906,60,1150,38"/>
+<area shape="rect" title=" " alt="" coords="611,98,775,126"/>
+<area shape="poly" title=" " alt="" coords="1156,43,791,99,790,94,1150,44"/>
+<area shape="rect" title=" " alt="" coords="799,98,1027,126"/>
+<area shape="poly" title=" " alt="" coords="1165,50,983,97,982,91,1160,51"/>
+<area shape="rect" title=" " alt="" coords="1051,98,1239,126"/>
+<area shape="poly" title=" " alt="" coords="1227,50,1175,91,1174,86,1222,51"/>
+<area shape="rect" title=" " alt="" coords="1263,98,1462,126"/>
+<area shape="poly" title=" " alt="" coords="1283,48,1335,89,1330,87,1281,53"/>
+<area shape="rect" title=" " alt="" coords="1486,98,1668,126"/>
+<area shape="poly" title=" " alt="" coords="1339,48,1513,94,1508,94,1339,53"/>
+<area shape="rect" title=" " alt="" coords="1692,98,1835,126"/>
+<area shape="poly" title=" " alt="" coords="1354,42,1679,97,1674,97,1353,48"/>
+<area shape="rect" title=" " alt="" coords="1859,98,1951,126"/>
+<area shape="poly" title=" " alt="" coords="1353,35,1574,58,1846,98,1841,97,1574,63,1353,40"/>
+<area shape="rect" title=" " alt="" coords="1975,98,2123,126"/>
+<area shape="poly" title=" " alt="" coords="1353,35,1623,59,1963,98,1957,98,1623,64,1353,40"/>
+<area shape="rect" title=" " alt="" coords="2147,98,2330,126"/>
+<area shape="poly" title=" " alt="" coords="1353,33,1693,57,2134,98,2129,98,1693,63,1353,38"/>
 </map>
 </div>
 </div>
 <p><a href="DocumentationDialog_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog.html">editeurpanovisu.DocumentationDialog</a></td></tr>
+<tr class="memitem:editeurpanovisu_2EDocumentationDialog" id="r_editeurpanovisu_2EDocumentationDialog"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog.html">editeurpanovisu.DocumentationDialog</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dialogue pour afficher la documentation au format Markdown.  <a href="classediteurpanovisu_1_1DocumentationDialog.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html">editeurpanovisu.DocumentationDialog.DocumentType</a></td></tr>
+<tr class="memitem:editeurpanovisu_2EDocumentationDialog_2EDocumentType" id="r_editeurpanovisu_2EDocumentationDialog_2EDocumentType"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html">editeurpanovisu.DocumentationDialog.DocumentType</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumération des documents disponibles.  <a href="enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html">editeurpanovisu.DocumentationDialog.DocumentItem</a></td></tr>
+<tr class="memitem:editeurpanovisu_2EDocumentationDialog_2EDocumentItem" id="r_editeurpanovisu_2EDocumentationDialog_2EDocumentItem"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html">editeurpanovisu.DocumentationDialog.DocumentItem</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Item de document pour le ComboBox.  <a href="classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog_1_1TestApp.html">editeurpanovisu.DocumentationDialog.TestApp</a></td></tr>
+<tr class="memitem:editeurpanovisu_2EDocumentationDialog_2ETestApp" id="r_editeurpanovisu_2EDocumentationDialog_2ETestApp"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1DocumentationDialog_1_1TestApp.html">editeurpanovisu.DocumentationDialog.TestApp</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application de test.  <a href="classediteurpanovisu_1_1DocumentationDialog_1_1TestApp.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="DocumentationDialog_8java.html">DocumentationDialog.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="DocumentationDialog_8java.html">DocumentationDialog.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

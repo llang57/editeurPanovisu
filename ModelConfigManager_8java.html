@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/config/ModelConfigManager.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('ModelConfigManager_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('ModelConfigManager_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,44 +89,80 @@ $(document).ready(function(){initNavTree('ModelConfigManager_8java.html',''); in
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier ModelConfigManager.java</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>import com.google.gson.Gson;</code><br />
+<code>import com.google.gson.GsonBuilder;</code><br />
+<code>import com.google.gson.JsonArray;</code><br />
+<code>import com.google.gson.JsonObject;</code><br />
+<code>import com.google.gson.JsonParser;</code><br />
+<code>import java.io.*;</code><br />
+<code>import java.net.*;</code><br />
+<code>import java.nio.charset.StandardCharsets;</code><br />
+<code>import java.nio.file.*;</code><br />
+<code>import java.time.Instant;</code><br />
+<code>import java.util.*;</code><br />
+<code>import java.util.function.Supplier;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de ModelConfigManager.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="ModelConfigManager_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2config_2ModelConfigManager_8java" alt=""/></div>
+<div class="center"><img src="ModelConfigManager_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2config_2ModelConfigManager_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2config_2ModelConfigManager_8java" id="asrc_2editeurpanovisu_2config_2ModelConfigManager_8java">
-<area shape="rect" title=" " alt="" coords="5,5,244,45"/>
-<area shape="rect" title=" " alt="" coords="39,93,210,119"/>
-<area shape="poly" title=" " alt="" coords="127,46,127,79,122,79,122,46"/>
+<area shape="rect" title=" " alt="" coords="1087,5,1325,50"/>
+<area shape="rect" title=" " alt="" coords="5,106,175,134"/>
+<area shape="poly" title=" " alt="" coords="1084,32,911,40,686,52,437,72,186,101,159,105,158,100,186,95,436,66,686,47,911,35,1089,31"/>
+<area shape="rect" title=" " alt="" coords="198,106,414,134"/>
+<area shape="poly" title=" " alt="" coords="1084,37,787,62,606,80,426,101,390,106,390,101,426,95,606,74,786,57,1089,36"/>
+<area shape="rect" title=" " alt="" coords="438,106,636,134"/>
+<area shape="poly" title=" " alt="" coords="1090,41,882,68,648,101,617,106,617,100,647,95,881,63,1084,42"/>
+<area shape="rect" title=" " alt="" coords="659,106,865,134"/>
+<area shape="poly" title=" " alt="" coords="1102,50,842,105,841,100,1097,51"/>
+<area shape="rect" title=" " alt="" coords="888,106,1092,134"/>
+<area shape="poly" title=" " alt="" coords="1157,50,1036,103,1035,98,1152,51"/>
+<area shape="rect" title=" " alt="" coords="1116,106,1192,134"/>
+<area shape="poly" title=" " alt="" coords="1196,49,1171,95,1168,90,1191,52"/>
+<area shape="rect" title=" " alt="" coords="1217,106,1302,134"/>
+<area shape="poly" title=" " alt="" coords="1220,48,1246,94,1242,92,1217,53"/>
+<area shape="rect" title=" " alt="" coords="1326,98,1513,143"/>
+<area shape="poly" title=" " alt="" coords="1258,48,1357,92,1352,91,1257,53"/>
+<area shape="rect" title=" " alt="" coords="1537,106,1646,134"/>
+<area shape="poly" title=" " alt="" coords="1318,48,1525,95,1540,102,1535,101,1524,101,1318,53"/>
+<area shape="rect" title=" " alt="" coords="1669,106,1802,134"/>
+<area shape="poly" title=" " alt="" coords="1325,41,1484,64,1659,95,1678,102,1673,102,1657,101,1483,69,1325,46"/>
+<area shape="rect" title=" " alt="" coords="1826,106,1911,134"/>
+<area shape="poly" title=" " alt="" coords="1325,31,1431,38,1554,50,1685,69,1815,95,1827,101,1822,101,1813,101,1684,74,1553,56,1430,43,1325,36"/>
+<area shape="rect" title=" " alt="" coords="1936,106,2124,134"/>
+<area shape="poly" title=" " alt="" coords="1325,34,1599,57,1762,74,1924,95,1957,103,1951,103,1923,101,1761,80,1599,62,1325,40"/>
 </map>
 </div>
 </div>
 <p><a href="ModelConfigManager_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html">editeurpanovisu.config.ModelConfigManager</a></td></tr>
+<tr class="memitem:editeurpanovisu_2Econfig_2EModelConfigManager" id="r_editeurpanovisu_2Econfig_2EModelConfigManager"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html">editeurpanovisu.config.ModelConfigManager</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gestionnaire de configuration des modèles IA Charge, sauvegarde et vérifie la disponibilité des modèles.  <a href="classediteurpanovisu_1_1config_1_1ModelConfigManager.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu_1_1config" id="r_namespaceediteurpanovisu_1_1config"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1config.html">editeurpanovisu.config</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2Econfig" id="r_editeurpanovisu_2Econfig"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu_1_1config.html">editeurpanovisu.config</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="dir_5c0ca9858580bc5c44117821a96b87c0.html">config</a></li><li class="navelem"><a class="el" href="ModelConfigManager_8java.html">ModelConfigManager.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="dir_5c0ca9858580bc5c44117821a96b87c0.html">config</a></li><li class="navelem"><a href="ModelConfigManager_8java.html">ModelConfigManager.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

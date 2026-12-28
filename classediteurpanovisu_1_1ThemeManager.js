@@ -1,7 +1,7 @@
 var classediteurpanovisu_1_1ThemeManager =
 [
-    [ "Theme", "enumediteurpanovisu_1_1ThemeManager_1_1Theme.html", "enumediteurpanovisu_1_1ThemeManager_1_1Theme" ],
     [ "ThemeProvider", "enumediteurpanovisu_1_1ThemeManager_1_1ThemeProvider.html", "enumediteurpanovisu_1_1ThemeManager_1_1ThemeProvider" ],
+    [ "Theme", "enumediteurpanovisu_1_1ThemeManager_1_1Theme.html", "enumediteurpanovisu_1_1ThemeManager_1_1Theme" ],
     [ "addCustomStyles", "classediteurpanovisu_1_1ThemeManager.html#afd4bdeb257d4dc5f4974ac2b7ea52ba7", null ],
     [ "applyAtlantaFXTheme", "classediteurpanovisu_1_1ThemeManager.html#a14f6bcaa7772dbe0a9895a52a392625f", null ],
     [ "applyCustomTheme", "classediteurpanovisu_1_1ThemeManager.html#a44ee3b09a7f6b1960fdcbef28902dc35", null ],

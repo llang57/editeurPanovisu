@@ -1,0 +1,19 @@
+<map id="editeurpanovisu.NavigateurCarteGluon.initializeMap" name="editeurpanovisu.NavigateurCarteGluon.initializeMap">
+<area shape="rect" id="Node000001" title="Initialise réellement le JMapViewer (appelé la première fois qu&#39;on affiche la carte)." alt="" coords="588,179,790,223"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#acb3121dbc21cded5498fd1578b0865e0" title="Affiche le navigateur de carte." alt="" coords="256,5,540,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="658,166,606,114,574,87,539,65,514,53,514,48,541,60,577,83,610,110,663,167"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a4a6e606145fb4686d0bf387e0ac24c57" title="Ajoute un marqueur à la carte avec CoordonneesGeographiques." alt="" coords="297,75,499,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="629,172,539,134,500,122,499,116,541,129,634,171"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#afff3d7140d138311deb7ec3b54b2a071" title="Ajoute un marqueur à la carte." alt="" coords="297,144,499,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="570,188,500,181,499,176,575,187"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#add28d3b2d57dcf144e2e818c9eb5c97b" title="Centre la carte sur des coordonnées géographiques avec zoom." alt="" coords="292,213,504,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="570,215,505,226,504,220,576,214"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a72b2a64cef1c0fde6e1c61c6ba62b013" title="Centre la carte sur des coordonnées géographiques." alt="" coords="292,283,504,327"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="634,230,541,273,503,285,502,279,539,268,629,232"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#af18d8e43c743ad0f9cd2dbc190ee5341" title="Définit le niveau de zoom." alt="" coords="297,352,499,397"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="663,234,610,292,577,319,541,342,500,359,499,354,539,337,574,315,606,288,658,237"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a4aba6d55431480109c8e9f12582703ac" title="Géocode une adresse et centre la carte dessus." alt="" coords="5,248,208,293"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="274,291,208,285,208,280,279,290"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a1534bbf9a4b0d10d59d040f586a4f267" title="Géocode une adresse avec zoom personnalisé" alt="" coords="5,317,208,362"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="274,320,209,330,208,325,279,319"/>
+</map>

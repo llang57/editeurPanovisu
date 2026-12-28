@@ -1,7 +1,11 @@
 <map id="editeurpanovisu.ConfigDialogController.extraireNomModele" name="editeurpanovisu.ConfigDialogController.extraireNomModele">
-<area shape="rect" id="Node000001" title="Extrait le nom du modèle sans l&#39;emoji, prix et qualité" alt="" coords="5,35,224,75"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OllamaService.html#ab25532e1b94926d9a00d8d88faa89af4" title="Récupère le gestionnaire de configuration des modèles." alt="" coords="272,5,523,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,41,258,37,259,42,225,46"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="378,70,417,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,63,365,77,364,82,224,68"/>
+<area shape="rect" id="Node000001" title="Extrait le nom du modèle sans l&#39;emoji, prix et qualité" alt="" coords="5,109,224,154"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OllamaService.html#ab25532e1b94926d9a00d8d88faa89af4" title="Récupère le gestionnaire de configuration des modèles." alt="" coords="277,5,528,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,106,271,60,296,54,291,56,273,65,163,111"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="296,75,509,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="223,116,283,111,278,113,225,121"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#afb582474639422b18d9b370c817c829b" title=" " alt="" coords="287,144,518,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="224,142,274,150,269,151,224,147"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af63190de67b151d0e7368ed276d15a87" title=" " alt="" coords="272,213,533,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="163,152,273,199,296,208,291,208,271,203,162,157"/>
 </map>

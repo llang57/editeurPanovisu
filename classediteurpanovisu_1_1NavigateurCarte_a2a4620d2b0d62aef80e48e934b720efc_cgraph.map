@@ -1,0 +1,4 @@
+<map id="editeurpanovisu.NavigateurCarte.recupereCoordonnees" name="editeurpanovisu.NavigateurCarte.recupereCoordonnees">
+<area shape="rect" id="Node000001" title="Récupère les coordonnées actuelles du centre de la carte." alt="" coords="5,29,208,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="68,28,66,19,73,10,86,5,107,3,128,5,143,14,137,14,127,10,106,8,88,10,76,15,72,21,73,30"/>
+</map>

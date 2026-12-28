@@ -1,5 +1,5 @@
 <map id="editeurpanovisu.OllamaService.chargerEtVerifierModeles" name="editeurpanovisu.OllamaService.chargerEtVerifierModeles">
-<area shape="rect" id="Node000001" title="Charge les configurations de modèles et vérifie leur disponibilité" alt="" coords="5,5,284,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="332,13,371,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="284,23,318,23,318,28,284,28"/>
+<area shape="rect" id="Node000001" title="Charge les configurations de modèles et vérifie leur disponibilité" alt="" coords="5,5,284,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1config_1_1ModelConfig.html#aa15a307de200331bb17336f447c472c8" title=" " alt="" coords="332,5,545,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="284,25,319,28,313,28,284,30"/>
 </map>

@@ -1,16 +1,9 @@
 <map id="editeurpanovisu.config.ModelConfigManager.loadOllamaConfig" name="editeurpanovisu.config.ModelConfigManager.loadOllamaConfig">
-<area shape="rect" id="Node000001" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="5,92,244,132"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="292,92,525,132"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,109,278,109,278,115,244,115"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="592,5,831,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="477,89,573,61,625,46,626,52,574,67,478,95"/>
-<area shape="rect" id="Node000004" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="985,70,1024,95"/>
-<area shape="poly" id="edge8_Node000002_Node000004" title=" " alt="" coords="525,104,971,82,971,87,526,109"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="573,120,849,160"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="526,120,560,123,559,129,525,125"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1config_1_1ModelConfig.html#ac2e0f11b3aebd7d9a55013906070f233" title=" " alt="" coords="897,148,1112,188"/>
-<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="453,130,509,152,574,169,654,179,735,183,884,178,884,184,735,188,653,185,573,175,508,157,451,135"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="815,43,972,74,971,79,814,48"/>
-<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="814,117,971,86,972,92,815,123"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="850,151,884,154,883,159,849,156"/>
+<area shape="rect" id="Node000001" title="Charge la configuration Ollama depuis le fichier JSON." alt="" coords="5,40,244,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a1ad2d4940133601adbcd83df913f3389" title="Charge un catalogue de modèles, en trois temps." alt="" coords="292,40,524,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,60,279,62,273,63,244,65"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#af6c1f9639c60d047a06c22e28cbc58ab" title="Recopie le catalogue embarqué dans configPV/ pour le rendre modifiable." alt="" coords="591,5,828,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="524,46,578,43,573,43,525,52"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a8675845cd9374dfe61ec98658429fb61" title="Lit un catalogue depuis les ressources du JAR." alt="" coords="572,75,847,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="524,73,559,79,554,79,524,78"/>
 </map>

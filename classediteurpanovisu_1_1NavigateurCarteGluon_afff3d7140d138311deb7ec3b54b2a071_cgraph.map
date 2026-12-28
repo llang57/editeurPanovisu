@@ -1,5 +1,7 @@
 <map id="editeurpanovisu.NavigateurCarteGluon.ajouteMarqueur" name="editeurpanovisu.NavigateurCarteGluon.ajouteMarqueur">
-<area shape="rect" id="Node000001" title="Ajoute un marqueur à la carte." alt="" coords="5,5,208,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="256,13,295,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,23,243,23,243,28,208,28"/>
+<area shape="rect" id="Node000001" title="Ajoute un marqueur à la carte." alt="" coords="5,40,208,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html#a550a7fc12fb8b19e05c58a529f134dd9" title="Initialise réellement le JMapViewer (appelé la première fois qu&#39;on affiche la carte)." alt="" coords="256,5,458,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,46,244,43,238,44,209,51"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1MapMarkerWithHtml.html#aa234fa23c949952b45e93ae057a9c078" title="Définit le contenu (peut contenir du HTML: titre nom) Extrait le texte brut et formate: &quot;titre &#45; nom&quot;..." alt="" coords="256,75,459,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,74,243,81,238,81,208,79"/>
 </map>

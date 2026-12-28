@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/OrdrePanoramique.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('OrdrePanoramique_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('OrdrePanoramique_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,43 +89,64 @@ $(document).ready(function(){initNavTree('OrdrePanoramique_8java.html',''); init
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier OrdrePanoramique.java</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>import static;</code><br />
+<div class="textblock"><code>import editeurpanovisu.EditeurPanovisu.getPanoramiquesProjet;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getiNombrePanoramiques;</code><br />
+<code>import java.io.File;</code><br />
+<code>import javafx.collections.FXCollections;</code><br />
+<code>import javafx.collections.ObservableList;</code><br />
+<code>import javafx.scene.control.ListView;</code><br />
+<code>import javafx.scene.layout.AnchorPane;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de OrdrePanoramique.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="OrdrePanoramique_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2OrdrePanoramique_8java" alt=""/></div>
+<div class="center"><img src="OrdrePanoramique_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2OrdrePanoramique_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2OrdrePanoramique_8java" id="asrc_2editeurpanovisu_2OrdrePanoramique_8java">
-<area shape="rect" title=" " alt="" coords="5,5,184,45"/>
-<area shape="rect" title=" " alt="" coords="65,93,124,119"/>
-<area shape="poly" title=" " alt="" coords="97,46,97,79,92,79,92,46"/>
+<area shape="rect" title=" " alt="" coords="716,5,895,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,265,143"/>
+<area shape="poly" title=" " alt="" coords="716,43,281,100,280,95,716,38"/>
+<area shape="rect" title=" " alt="" coords="289,98,552,143"/>
+<area shape="poly" title=" " alt="" coords="719,50,528,97,527,91,714,50"/>
+<area shape="rect" title=" " alt="" coords="576,106,668,134"/>
+<area shape="poly" title=" " alt="" coords="764,50,663,102,661,97,759,51"/>
+<area shape="rect" title=" " alt="" coords="692,106,920,134"/>
+<area shape="poly" title=" " alt="" coords="808,48,808,93,804,89,804,52"/>
+<area shape="rect" title=" " alt="" coords="944,106,1182,134"/>
+<area shape="poly" title=" " alt="" coords="868,48,1014,101,1008,101,867,53"/>
+<area shape="rect" title=" " alt="" coords="1206,106,1418,134"/>
+<area shape="poly" title=" " alt="" coords="895,42,1226,103,1221,103,895,48"/>
+<area shape="rect" title=" " alt="" coords="1443,106,1672,134"/>
+<area shape="poly" title=" " alt="" coords="896,35,1138,60,1431,95,1470,104,1465,103,1431,101,1137,65,895,40"/>
 </map>
 </div>
 </div>
 <p><a href="OrdrePanoramique_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1OrdrePanoramique.html">editeurpanovisu.OrdrePanoramique</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2EOrdrePanoramique" id="r_editeurpanovisu_2EOrdrePanoramique"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1OrdrePanoramique.html">editeurpanovisu.OrdrePanoramique</a></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="OrdrePanoramique_8java.html">OrdrePanoramique.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="OrdrePanoramique_8java.html">OrdrePanoramique.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

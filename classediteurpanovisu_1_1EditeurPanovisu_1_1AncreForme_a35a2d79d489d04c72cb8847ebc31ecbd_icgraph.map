@@ -1,5 +1,7 @@
 <map id="editeurpanovisu.EditeurPanovisu.AncreForme.enableDrag" name="editeurpanovisu.EditeurPanovisu.AncreForme.enableDrag">
-<area shape="rect" id="Node000001" title=" " alt="" coords="292,5,531,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu_1_1AncreForme.html#a18d9616d991999df1e569393905f4a58" title=" " alt="" coords="5,5,244,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="278,28,244,28,244,23,278,23"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="292,29,530,74"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="456,14,440,10,411,8,384,10,367,15,360,21,362,30,357,27,355,19,364,10,383,5,411,3,441,5,461,14"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu_1_1AncreForme.html#a18d9616d991999df1e569393905f4a58" title=" " alt="" coords="5,29,244,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,52,244,54,244,49,279,52"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="170,14,154,10,124,8,98,10,81,15,74,21,76,30,70,28,69,19,78,10,97,5,125,3,155,5,175,14"/>
 </map>

@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/TransformationsPanoramiqueGPU.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('TransformationsPanoramiqueGPU_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('TransformationsPanoramiqueGPU_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,44 +89,77 @@ $(document).ready(function(){initNavTree('TransformationsPanoramiqueGPU_8java.ht
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier TransformationsPanoramiqueGPU.java</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>import editeurpanovisu.gpu.GPUManager;</code><br />
+<code>import editeurpanovisu.gpu.GPUKernelLoader;</code><br />
+<code>import javafx.application.Platform;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.PixelReader;</code><br />
+<code>import javafx.scene.image.PixelWriter;</code><br />
+<code>import javafx.scene.image.WritableImage;</code><br />
+<code>import javafx.scene.paint.Color;</code><br />
+<code>import org.jocl.*;</code><br />
+<code>import org.jocl.CL.*;</code><br />
+<code>import java.nio.ByteBuffer;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de TransformationsPanoramiqueGPU.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="TransformationsPanoramiqueGPU_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2TransformationsPanoramiqueGPU_8java" alt=""/></div>
+<div class="center"><img src="TransformationsPanoramiqueGPU_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2TransformationsPanoramiqueGPU_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2TransformationsPanoramiqueGPU_8java" id="asrc_2editeurpanovisu_2TransformationsPanoramiqueGPU_8java">
-<area shape="rect" title=" " alt="" coords="19,5,235,60"/>
-<area shape="rect" title=" " alt="" coords="5,108,249,133"/>
-<area shape="poly" title=" " alt="" coords="130,60,130,94,125,94,125,60"/>
+<area shape="rect" title=" " alt="" coords="1158,5,1373,67"/>
+<area shape="rect" title=" " alt="" coords="5,124,249,151"/>
+<area shape="poly" title=" " alt="" coords="1155,43,763,71,513,92,262,118,220,123,219,118,261,112,513,87,762,66,1160,43"/>
+<area shape="rect" title=" " alt="" coords="273,115,501,160"/>
+<area shape="poly" title=" " alt="" coords="1155,47,872,76,516,117,516,112,872,71,1160,46"/>
+<area shape="rect" title=" " alt="" coords="525,124,724,151"/>
+<area shape="poly" title=" " alt="" coords="1160,52,961,82,735,118,706,123,705,117,735,112,960,77,1155,52"/>
+<area shape="rect" title=" " alt="" coords="747,124,942,151"/>
+<area shape="poly" title=" " alt="" coords="1160,62,916,122,915,117,1155,63"/>
+<area shape="rect" title=" " alt="" coords="966,115,1150,160"/>
+<area shape="poly" title=" " alt="" coords="1205,67,1118,111,1116,105,1200,68"/>
+<area shape="rect" title=" " alt="" coords="1174,115,1358,160"/>
+<area shape="poly" title=" " alt="" coords="1268,66,1268,101,1264,98,1264,69"/>
+<area shape="rect" title=" " alt="" coords="1382,115,1590,160"/>
+<area shape="poly" title=" " alt="" coords="1333,65,1426,109,1421,108,1332,70"/>
+<area shape="rect" title=" " alt="" coords="1613,124,1793,151"/>
+<area shape="poly" title=" " alt="" coords="1374,59,1633,120,1628,119,1373,64"/>
+<area shape="rect" title=" " alt="" coords="1816,124,1896,151"/>
+<area shape="poly" title=" " alt="" coords="1374,43,1576,66,1691,86,1805,112,1816,118,1811,117,1804,118,1690,91,1575,72,1373,48"/>
+<area shape="rect" title=" " alt="" coords="1921,124,2021,151"/>
+<area shape="poly" title=" " alt="" coords="1374,41,1620,64,1765,85,1909,112,1925,119,1919,118,1908,118,1764,90,1619,70,1374,46"/>
+<area shape="rect" title=" " alt="" coords="2046,124,2192,151"/>
+<area shape="poly" title=" " alt="" coords="1374,41,1672,65,1853,86,2034,112,2059,120,2054,119,2033,118,1853,91,1672,70,1374,46"/>
 </map>
 </div>
 </div>
 <p><a href="TransformationsPanoramiqueGPU_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html">editeurpanovisu.TransformationsPanoramiqueGPU</a></td></tr>
+<tr class="memitem:editeurpanovisu_2ETransformationsPanoramiqueGPU" id="r_editeurpanovisu_2ETransformationsPanoramiqueGPU"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html">editeurpanovisu.TransformationsPanoramiqueGPU</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classe pour les transformations panoramiques accélérées par GPU Utilise OpenCL pour des performances jusqu'à 50x plus rapides.  <a href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#details">Plus de détails...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="TransformationsPanoramiqueGPU_8java.html">TransformationsPanoramiqueGPU.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="TransformationsPanoramiqueGPU_8java.html">TransformationsPanoramiqueGPU.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

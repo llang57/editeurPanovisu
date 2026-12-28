@@ -1,5 +1,14 @@
 <map id="editeurpanovisu.MarkdownViewer.chargerFontes" name="editeurpanovisu.MarkdownViewer.chargerFontes">
-<area shape="rect" id="Node000001" title="Charge les polices personnalisées pour le WebView Wingdings doit être chargée explicitement car WebVi..." alt="" coords="252,5,451,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1MarkdownViewer.html#a97cf5f887bf60ee77ea235722283e071" title="Constructeur avec support des extensions GFM (GitHub Flavored Markdown)" alt="" coords="5,5,204,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,28,204,28,204,23,238,23"/>
+<area shape="rect" id="Node000001" title="Charge les polices personnalisées pour le WebView Wingdings doit être chargée explicitement car WebVi..." alt="" coords="1010,40,1208,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1MarkdownViewer.html#a97cf5f887bf60ee77ea235722283e071" title="Constructeur avec support des extensions GFM (GitHub Flavored Markdown)." alt="" coords="763,40,962,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="991,71,962,74,962,69,996,71"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="977,51,1012,53,1006,54,978,56"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1MarkdownViewer.html#a7dd9cb34e8163f5e8849b594d2e0d7ec" title="Retourne l&#39;URL de la police Wingdings pour @font&#45;face CSS." alt="" coords="510,5,715,50"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="745,46,716,45,716,39,750,46"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1MarkdownViewer.html#a6a08acdfb7fcb27bbb308ce0487da36d" title="Exemple d&#39;utilisation." alt="" coords="514,75,712,119"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="751,78,713,86,712,81,745,78"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1MarkdownViewer.html#af174733239ea1569baee494ad3b0e77c" title="Génère le CSS @font&#45;face pour charger Wingdings dans le WebView." alt="" coords="261,5,462,50"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="492,28,463,30,462,25,497,27"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1MarkdownViewer.html#a6174fefac84f4ff02188525f02b64dc3" title="Enveloppe le HTML dans une structure complète avec CSS et URL de base." alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="243,28,214,30,213,25,248,27"/>
 </map>

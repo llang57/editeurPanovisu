@@ -1,5 +1,11 @@
 <map id="src/editeurpanovisu/ApiKeysConfig.java" name="src/editeurpanovisu/ApiKeysConfig.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="17,5,167,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,93,179,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,46,95,79,89,79,89,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="286,5,436,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,178,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,52,150,96,148,91,287,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="202,98,349,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="341,49,302,89,299,84,336,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="373,98,522,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="385,48,425,88,420,87,383,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="546,98,690,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="430,48,565,93,560,93,429,53"/>
 </map>

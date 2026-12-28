@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence de la classe editeurpanovisu.TransformationsPanoramique</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classediteurpanovisu_1_1TransformationsPanoramique.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classediteurpanovisu_1_1TransformationsPanoramique.html','','classediteurpanovisu_1_1TransformationsPanoramique-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,54 +89,42 @@ $(document).ready(function(){initNavTree('classediteurpanovisu_1_1Transformation
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-static-methods">Fonctions membres publiques statiques</a> &#124;
-<a href="#pub-static-attribs">Attributs publics statiques</a> &#124;
-<a href="#pri-static-methods">Fonctions membres privées statiques</a> &#124;
-<a href="classediteurpanovisu_1_1TransformationsPanoramique-members.html">Liste de tous les membres</a>  </div>
   <div class="headertitle"><div class="title">Référence de la classe editeurpanovisu.TransformationsPanoramique</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>fonctions de transformation des images panoramiques (Cube / Equirectangulaire) Version CPU optimisée avec support multithread  
- <a href="classediteurpanovisu_1_1TransformationsPanoramique.html#details">Plus de détails...</a></p>
+ <a href="#details">Plus de détails...</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Fonctions membres publiques statiques</h2></td></tr>
-<tr class="memitem:a40e8eab00c695efd2b7f4403be260feb" id="r_a40e8eab00c695efd2b7f4403be260feb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a40e8eab00c695efd2b7f4403be260feb">equi2cubeAuto</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">equi</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
+<tr class="memitem:a40e8eab00c695efd2b7f4403be260feb" id="r_a40e8eab00c695efd2b7f4403be260feb"><td class="memItemLeft" align="right" valign="top">static Image[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40e8eab00c695efd2b7f4403be260feb">equi2cubeAuto</a> (Image equi, int taille)  throws InterruptedException </td></tr>
 <tr class="memdesc:a40e8eab00c695efd2b7f4403be260feb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte automatiquement si un GPU est disponible et l'utilise.  <br /></td></tr>
-<tr class="separator:a40e8eab00c695efd2b7f4403be260feb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0cc52e5ea8c62bf993d60216992d1993" id="r_a0cc52e5ea8c62bf993d60216992d1993"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993">equi2cube</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">equi</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
-<tr class="memdesc:a0cc52e5ea8c62bf993d60216992d1993"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Équirectangulaire vers Cube (version CPU originale)  <br /></td></tr>
-<tr class="separator:a0cc52e5ea8c62bf993d60216992d1993"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a42f56a7d71ca555f5c7f2979eef2965c" id="r_a42f56a7d71ca555f5c7f2979eef2965c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c">cube2equiAuto</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[] <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">cube</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
+<tr class="memitem:a0cc52e5ea8c62bf993d60216992d1993" id="r_a0cc52e5ea8c62bf993d60216992d1993"><td class="memItemLeft" align="right" valign="top">static Image[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0cc52e5ea8c62bf993d60216992d1993">equi2cube</a> (Image equi, int taille)  throws InterruptedException </td></tr>
+<tr class="memdesc:a0cc52e5ea8c62bf993d60216992d1993"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Équirectangulaire vers Cube (version CPU originale).  <br /></td></tr>
+<tr class="memitem:a42f56a7d71ca555f5c7f2979eef2965c" id="r_a42f56a7d71ca555f5c7f2979eef2965c"><td class="memItemLeft" align="right" valign="top">static Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42f56a7d71ca555f5c7f2979eef2965c">cube2equiAuto</a> (Image[] cube, int taille)  throws InterruptedException </td></tr>
 <tr class="memdesc:a42f56a7d71ca555f5c7f2979eef2965c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte automatiquement si un GPU est disponible et l'utilise.  <br /></td></tr>
-<tr class="separator:a42f56a7d71ca555f5c7f2979eef2965c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23bde8356adf63d2d2228ae4ca755af0" id="r_a23bde8356adf63d2d2228ae4ca755af0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0">cube2equi</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[] <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">cube</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
-<tr class="memdesc:a23bde8356adf63d2d2228ae4ca755af0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Cube vers Équirectangulaire (version CPU, tableau)  <br /></td></tr>
-<tr class="separator:a23bde8356adf63d2d2228ae4ca755af0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1996d35a9e7dcf6f2802baad590febb5" id="r_a1996d35a9e7dcf6f2802baad590febb5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5">cube2rect</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">front</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">left</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">right</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">behind</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">top</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">bottom</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
-<tr class="memdesc:a1996d35a9e7dcf6f2802baad590febb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation cube vers équirectangulaire (version CPU originale)  <br /></td></tr>
-<tr class="separator:a1996d35a9e7dcf6f2802baad590febb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23bde8356adf63d2d2228ae4ca755af0" id="r_a23bde8356adf63d2d2228ae4ca755af0"><td class="memItemLeft" align="right" valign="top">static Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23bde8356adf63d2d2228ae4ca755af0">cube2equi</a> (Image[] cube, int taille)  throws InterruptedException </td></tr>
+<tr class="memdesc:a23bde8356adf63d2d2228ae4ca755af0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation Cube vers Équirectangulaire (version CPU, tableau).  <br /></td></tr>
+<tr class="memitem:a1996d35a9e7dcf6f2802baad590febb5" id="r_a1996d35a9e7dcf6f2802baad590febb5"><td class="memItemLeft" align="right" valign="top">static Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1996d35a9e7dcf6f2802baad590febb5">cube2rect</a> (Image front, Image left, Image right, Image behind, Image top, Image bottom, int taille)  throws InterruptedException </td></tr>
+<tr class="memdesc:a1996d35a9e7dcf6f2802baad590febb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transformation cube vers équirectangulaire (version CPU originale).  <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Attributs publics statiques</h2></td></tr>
-<tr class="memitem:a668fa608b6167dc606b988bfc6b58e1a" id="r_a668fa608b6167dc606b988bfc6b58e1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a668fa608b6167dc606b988bfc6b58e1a">RAPPORTCUBEEQUI</a> = 0.3183</td></tr>
+<tr class="memitem:a668fa608b6167dc606b988bfc6b58e1a" id="r_a668fa608b6167dc606b988bfc6b58e1a"><td class="memItemLeft" align="right" valign="top">static final double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a668fa608b6167dc606b988bfc6b58e1a">RAPPORTCUBEEQUI</a> = 0.3183</td></tr>
 <tr class="memdesc:a668fa608b6167dc606b988bfc6b58e1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constante rapport de taille d'image transformation entre cube equi Taille face de cube = RAPPORTCUBEEQUI*TailleEqui X RAPPORTCUBEEQUI*TailleEqui.  <br /></td></tr>
-<tr class="separator:a668fa608b6167dc606b988bfc6b58e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Fonctions membres privées statiques</h2></td></tr>
-<tr class="memitem:af0f384302a39c7d25e2e1606038d07d8" id="r_af0f384302a39c7d25e2e1606038d07d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8">cube2rectCPU</a> (<a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">front</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">left</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">right</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">behind</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">top</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">bottom</a>, <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">taille</a>)  <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a> </td></tr>
+<tr class="memitem:af0f384302a39c7d25e2e1606038d07d8" id="r_af0f384302a39c7d25e2e1606038d07d8"><td class="memItemLeft" align="right" valign="top">static Image&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0f384302a39c7d25e2e1606038d07d8">cube2rectCPU</a> (Image front, Image left, Image right, Image behind, Image top, Image bottom, int taille)  throws InterruptedException </td></tr>
 <tr class="memdesc:af0f384302a39c7d25e2e1606038d07d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version CPU de cube2rect Convertit les 6 faces d'un cube en image équirectangulaire.  <br /></td></tr>
-<tr class="separator:af0f384302a39c7d25e2e1606038d07d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Description détaillée</h2>
 <div class="textblock"><p>fonctions de transformation des images panoramiques (Cube / Equirectangulaire) Version CPU optimisée avec support multithread </p>
 <dl class="section author"><dt>Auteur</dt><dd>llang </dd></dl>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00029">29</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
-</div><h2 class="groupheader">Documentation des fonctions membres</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
 <a id="a23bde8356adf63d2d2228ae4ca755af0" name="a23bde8356adf63d2d2228ae4ca755af0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23bde8356adf63d2d2228ae4ca755af0">&#9670;&#160;</a></span>cube2equi()</h2>
 
@@ -148,31 +135,24 @@ Fonctions membres privées statiques</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> editeurpanovisu.TransformationsPanoramique.cube2equi </td>
+          <td class="memname">Image editeurpanovisu.TransformationsPanoramique.cube2equi </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[]&#160;</td>
-          <td class="paramname"><em>cube</em>, </td>
+          <td class="paramtype">Image[]</td>          <td class="paramname"><span class="paramname"><em>cube</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Transformation Cube vers Équirectangulaire (version CPU, tableau) </p>
+<p>Transformation Cube vers Équirectangulaire (version CPU, tableau). </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
     <tr><td class="paramname">cube</td><td>Tableau de 6 images [front, behind, right, left, top, bottom] </td></tr>
@@ -190,42 +170,38 @@ Fonctions membres privées statiques</h2></td></tr>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00537">537</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00556">editeurpanovisu.TransformationsPanoramique.cube2rect()</a>, et <a class="el" href="leaflet_8js_source.html#l00005">k()</a>.</p>
+<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00556">cube2rect()</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00320">editeurpanovisu.TransformationsPanoramiqueGPU.cube2equi()</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00508">editeurpanovisu.TransformationsPanoramique.cube2equiAuto()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00320">editeurpanovisu.TransformationsPanoramiqueGPU.cube2equi()</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00508">cube2equiAuto()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_cgraph">
-<area shape="rect" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)" alt="" coords="5,147,241,187"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="289,118,525,158"/>
-<area shape="poly" title=" " alt="" coords="241,152,275,149,276,154,242,158"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="857,153,896,179"/>
-<area shape="poly" title=" " alt="" coords="242,167,289,167,549,168,809,165,843,164,843,169,809,170,549,173,289,173,242,172"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="573,67,809,107"/>
-<area shape="poly" title=" " alt="" coords="519,115,565,107,566,112,520,121"/>
-<area shape="poly" title=" " alt="" coords="526,142,844,161,844,167,526,148"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="857,5,896,31"/>
-<area shape="poly" title=" " alt="" coords="745,65,844,27,845,32,746,70"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="857,55,896,80"/>
-<area shape="poly" title=" " alt="" coords="809,72,843,68,844,73,810,77"/>
-<area shape="poly" title=" " alt="" coords="763,105,810,124,847,144,844,148,808,128,761,110"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="857,104,896,129"/>
-<area shape="poly" title=" " alt="" coords="810,103,844,109,843,114,809,109"/>
+<area shape="rect" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)." alt="" coords="5,49,241,94"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="289,49,524,94"/>
+<area shape="poly" title=" " alt="" coords="241,69,275,71,270,72,242,74"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="572,49,807,94"/>
+<area shape="poly" title=" " alt="" coords="525,69,559,71,554,71,525,74"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="855,5,894,33"/>
+<area shape="poly" title=" " alt="" coords="771,46,838,29,843,28,772,51"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="855,57,894,85"/>
+<area shape="poly" title=" " alt="" coords="808,69,842,71,837,71,808,74"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="855,109,894,137"/>
+<area shape="poly" title=" " alt="" coords="772,91,843,114,838,114,771,97"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a23bde8356adf63d2d2228ae4ca755af0_icgraph">
-<area shape="rect" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)" alt="" coords="573,35,809,75"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="289,5,525,45"/>
-<area shape="poly" title=" " alt="" coords="560,44,525,40,526,35,560,38"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,35,241,75"/>
-<area shape="poly" title=" " alt="" coords="560,60,525,60,289,60,242,59,242,54,289,55,525,55,559,54"/>
-<area shape="poly" title=" " alt="" coords="276,42,242,45,241,40,276,36"/>
+<area shape="rect" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)." alt="" coords="572,36,807,81"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="289,5,524,50"/>
+<area shape="poly" title=" " alt="" coords="554,44,524,43,525,38,559,44"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,36,241,81"/>
+<area shape="poly" title=" " alt="" coords="554,62,524,65,289,65,241,64,241,59,289,60,524,60,559,62"/>
+<area shape="poly" title=" " alt="" coords="270,42,241,48,241,43,276,42"/>
 </map>
 </div>
 
@@ -241,26 +217,19 @@ Voici le graphe des appelants de cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> editeurpanovisu.TransformationsPanoramique.cube2equiAuto </td>
+          <td class="memname">Image editeurpanovisu.TransformationsPanoramique.cube2equiAuto </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[]&#160;</td>
-          <td class="paramname"><em>cube</em>, </td>
+          <td class="paramtype">Image[]</td>          <td class="paramname"><span class="paramname"><em>cube</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -283,57 +252,66 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00508">508</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00537">editeurpanovisu.TransformationsPanoramique.cube2equi()</a>, <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00320">editeurpanovisu.TransformationsPanoramiqueGPU.cube2equi()</a>, <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">editeurpanovisu.TransformationsPanoramique.RAPPORTCUBEEQUI</a>.</p>
+<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00537">cube2equi()</a>, <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00320">editeurpanovisu.TransformationsPanoramiqueGPU.cube2equi()</a>, <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="GPUManager_8java_source.html#l00045">editeurpanovisu.gpu.GPUManager.getInstance()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">RAPPORTCUBEEQUI</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a42f56a7d71ca555f5c7f2979eef2965c_cgraph">
-<area shape="rect" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,211,241,251"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)" alt="" coords="587,211,823,251"/>
-<area shape="poly" title=" " alt="" coords="241,229,572,229,572,234,241,234"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1459,269,1497,295"/>
-<area shape="poly" title=" " alt="" coords="236,209,407,183,629,156,877,139,1003,136,1127,139,1209,137,1276,130,1307,130,1340,135,1374,147,1412,168,1434,186,1450,209,1472,255,1467,258,1446,212,1430,190,1409,172,1372,152,1338,140,1307,135,1276,135,1210,142,1127,145,1003,142,877,144,629,162,408,188,236,214"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="289,269,525,309"/>
-<area shape="poly" title=" " alt="" coords="224,249,295,263,293,268,223,254"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="887,154,1123,194"/>
-<area shape="poly" title=" " alt="" coords="810,209,886,194,887,199,811,214"/>
-<area shape="poly" title=" " alt="" coords="823,228,1093,235,1252,245,1411,263,1446,270,1445,276,1410,269,1252,251,1093,240,823,233"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="1175,53,1411,93"/>
-<area shape="poly" title=" " alt="" coords="1062,151,1221,95,1223,100,1064,156"/>
-<area shape="poly" title=" " alt="" coords="1123,161,1191,162,1265,169,1341,184,1412,210,1441,231,1463,256,1459,260,1437,235,1409,215,1339,189,1265,174,1191,167,1123,167"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="1459,5,1497,31"/>
-<area shape="poly" title=" " alt="" coords="1360,50,1445,25,1446,30,1362,55"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="1459,59,1497,84"/>
-<area shape="poly" title=" " alt="" coords="1411,69,1445,69,1445,74,1411,74"/>
-<area shape="poly" title=" " alt="" coords="1385,91,1412,109,1439,144,1458,183,1470,222,1476,255,1471,256,1464,224,1453,185,1435,147,1409,113,1382,95"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="1459,108,1497,133"/>
-<area shape="poly" title=" " alt="" coords="1371,90,1446,110,1445,115,1370,95"/>
-<area shape="poly" title=" " alt="" coords="511,266,587,251,588,257,512,271"/>
-<area shape="poly" title=" " alt="" coords="439,266,500,231,572,197,737,135,867,96,1001,68,1174,38,1250,28,1325,21,1445,16,1445,21,1326,27,1251,33,1175,43,1002,73,869,102,738,141,574,202,502,236,442,271"/>
-<area shape="poly" title=" " alt="" coords="417,308,435,359,467,427,488,462,513,496,542,526,575,552,616,574,653,587,687,593,721,594,793,589,884,587,967,597,1041,611,1169,638,1228,642,1286,634,1315,624,1345,609,1377,590,1409,564,1422,546,1434,520,1452,448,1465,370,1472,308,1477,308,1470,371,1458,449,1439,521,1427,549,1413,568,1380,594,1348,614,1317,629,1287,639,1228,647,1168,643,1040,616,966,602,884,593,794,594,721,600,686,599,651,592,614,579,572,556,538,530,509,500,484,465,462,430,430,361,412,310"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="573,401,836,441"/>
-<area shape="poly" title=" " alt="" coords="455,306,647,393,645,398,452,311"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="573,502,836,542"/>
-<area shape="poly" title=" " alt="" coords="427,307,489,374,530,414,575,451,610,474,647,493,644,498,608,478,572,455,527,418,485,378,423,311"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="884,269,1127,309"/>
-<area shape="poly" title=" " alt="" coords="526,286,870,286,870,291,526,291"/>
-<area shape="poly" title=" " alt="" coords="806,438,935,453,1011,457,1092,456,1174,448,1257,432,1336,406,1409,369,1426,356,1441,340,1463,306,1467,309,1445,343,1430,360,1412,374,1338,411,1258,437,1175,453,1092,461,1011,462,935,459,805,443"/>
-<area shape="rect" href="leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="986,383,1025,408"/>
-<area shape="poly" title=" " alt="" coords="836,407,972,395,973,401,836,412"/>
-<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="986,333,1025,359"/>
-<area shape="poly" title=" " alt="" coords="771,398,883,367,972,349,973,354,885,373,772,403"/>
-<area shape="rect" href="leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="986,484,1025,509"/>
-<area shape="poly" title=" " alt="" coords="785,438,974,486,972,491,784,443"/>
-<area shape="rect" href="leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="986,533,1025,559"/>
-<area shape="poly" title=" " alt="" coords="748,439,837,488,861,505,885,520,930,533,973,540,972,546,929,538,883,524,858,509,835,492,745,443"/>
-<area shape="poly" title=" " alt="" coords="764,539,822,556,884,569,952,578,1006,582,1059,579,1126,569,1214,553,1282,538,1313,526,1343,509,1375,485,1409,454,1434,419,1452,379,1464,341,1471,308,1476,309,1469,342,1457,381,1439,422,1413,457,1378,489,1346,513,1315,530,1284,543,1215,558,1127,574,1059,585,1006,587,952,583,884,574,820,561,762,545"/>
-<area shape="poly" title=" " alt="" coords="836,508,972,497,973,502,836,514"/>
-<area shape="poly" title=" " alt="" coords="836,530,973,541,972,546,836,535"/>
-<area shape="poly" title=" " alt="" coords="1127,284,1445,280,1445,285,1127,290"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="1175,319,1411,359"/>
-<area shape="poly" title=" " alt="" coords="1120,306,1166,314,1165,320,1119,311"/>
-<area shape="poly" title=" " alt="" coords="1357,317,1445,289,1446,294,1359,322"/>
+<area shape="rect" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,232,241,276"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)." alt="" coords="586,46,821,91"/>
+<area shape="poly" title=" " alt="" coords="194,229,571,107,618,95,613,97,573,112,196,233"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="289,232,524,276"/>
+<area shape="poly" title=" " alt="" coords="240,251,275,252,271,255,242,256"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="882,373,1150,418"/>
+<area shape="poly" title=" " alt="" coords="187,274,360,329,465,357,572,378,647,387,723,393,869,399,864,400,723,398,647,392,572,383,464,362,358,334,187,279"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="898,46,1134,91"/>
+<area shape="poly" title=" " alt="" coords="821,66,886,68,881,69,822,71"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="1203,46,1438,91"/>
+<area shape="poly" title=" " alt="" coords="1134,66,1191,68,1185,69,1135,71"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="1638,113,1676,141"/>
+<area shape="poly" title=" " alt="" coords="1439,86,1625,121,1620,122,1439,92"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="1638,5,1676,33"/>
+<area shape="poly" title=" " alt="" coords="1438,49,1625,23,1620,25,1440,54"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="1638,57,1676,85"/>
+<area shape="poly" title=" " alt="" coords="1438,67,1625,70,1620,71,1439,72"/>
+<area shape="poly" title=" " alt="" coords="426,229,487,169,527,136,571,108,601,95,597,98,573,112,530,141,490,173,430,233"/>
+<area shape="poly" title=" " alt="" coords="460,229,571,182,727,149,887,128,1046,115,1198,109,1337,109,1458,112,1625,124,1620,125,1458,117,1337,114,1198,115,1046,120,887,133,728,155,573,187,463,233"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="572,197,834,242"/>
+<area shape="poly" title=" " alt="" coords="523,238,560,235,555,237,525,243"/>
+<area shape="poly" title=" " alt="" coords="454,274,511,299,573,321,647,340,724,355,870,380,865,381,723,361,646,345,571,326,509,304,454,279"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="572,266,834,311"/>
+<area shape="poly" title=" " alt="" coords="524,265,559,271,554,272,525,270"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="582,442,824,487"/>
+<area shape="poly" title=" " alt="" coords="440,274,660,432,655,433,439,279"/>
+<area shape="rect" href="leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="997,217,1035,245"/>
+<area shape="poly" title=" " alt="" coords="834,222,984,229,979,231,835,227"/>
+<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="997,165,1035,193"/>
+<area shape="poly" title=" " alt="" coords="834,200,984,183,979,184,835,205"/>
+<area shape="rect" href="leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="997,321,1035,349"/>
+<area shape="poly" title=" " alt="" coords="812,239,836,252,852,266,860,280,869,294,884,306,908,317,933,325,984,334,979,335,932,330,906,322,881,311,865,297,856,283,847,269,833,256,811,245"/>
+<area shape="rect" href="leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="997,269,1035,297"/>
+<area shape="poly" title=" " alt="" coords="813,239,883,254,984,276,979,277,882,259,813,245"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)." alt="" coords="1198,373,1444,418"/>
+<area shape="poly" title=" " alt="" coords="1150,393,1185,395,1180,395,1151,398"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="1492,381,1822,409"/>
+<area shape="poly" title=" " alt="" coords="1444,393,1479,395,1474,395,1445,398"/>
+<area shape="rect" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="2000,351,2038,378"/>
+<area shape="poly" title=" " alt="" coords="1823,378,1987,367,1982,368,1823,384"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="1870,402,2168,447"/>
+<area shape="poly" title=" " alt="" coords="1823,406,1858,411,1852,411,1823,411"/>
+<area shape="poly" title=" " alt="" coords="835,305,984,330,979,331,835,311"/>
+<area shape="poly" title=" " alt="" coords="834,284,984,283,979,284,835,289"/>
+<area shape="poly" title=" " alt="" coords="807,439,900,421,895,422,808,444"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="898,581,1134,626"/>
+<area shape="poly" title=" " alt="" coords="738,485,804,526,883,566,904,576,898,575,881,571,801,531,737,490"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a8ab212f67f6cafa33c1ecfbd00b830a0" title="Charge le kernel cube2equi." alt="" coords="902,442,1130,487"/>
+<area shape="poly" title=" " alt="" coords="825,462,890,464,884,465,825,467"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a199ee6d627edf4b26a4e0f9cff7c8bf8" title="Charge le kernel equi2cube." alt="" coords="902,512,1130,556"/>
+<area shape="poly" title=" " alt="" coords="808,485,900,508,895,508,807,490"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="1207,477,1434,522"/>
+<area shape="poly" title=" " alt="" coords="1130,475,1195,484,1189,485,1130,480"/>
+<area shape="poly" title=" " alt="" coords="1130,518,1189,514,1195,514,1131,524"/>
 </map>
 </div>
 
@@ -349,61 +327,49 @@ Voici le graphe d'appel pour cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> editeurpanovisu.TransformationsPanoramique.cube2rect </td>
+          <td class="memname">Image editeurpanovisu.TransformationsPanoramique.cube2rect </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>front</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>front</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>left</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>right</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>right</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>behind</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>behind</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>top</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>top</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>bottom</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>bottom</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Transformation cube vers équirectangulaire (version CPU originale) </p>
+<p>Transformation cube vers équirectangulaire (version CPU originale). </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
     <tr><td class="paramname">front</td><td>face avant </td></tr>
@@ -420,84 +386,106 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00556">556</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00574">editeurpanovisu.TransformationsPanoramique.cube2rectCPU()</a>, et <a class="el" href="leaflet_8js_source.html#l00005">k()</a>.</p>
+<p class="reference">Références <a class="el" href="TransformationsPanoramique_8java_source.html#l00574">cube2rectCPU()</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="EditeurPanovisu_8java_source.html#l11368">editeurpanovisu.EditeurPanovisu.ajoutePanoramiqueProjet()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00537">editeurpanovisu.TransformationsPanoramique.cube2equi()</a>, <a class="el" href="EditeurPanovisu_8java_source.html#l11583">editeurpanovisu.EditeurPanovisu.rechargePanoramiqueProjet()</a>, et <a class="el" href="EquiCubeDialogController_8java_source.html#l00122">editeurpanovisu.EquiCubeDialogController.traiteFichier()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="EditeurPanovisu_8java_source.html#l11366">editeurpanovisu.EditeurPanovisu.ajoutePanoramiqueProjet()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00537">cube2equi()</a>, et <a class="el" href="EquiCubeDialogController_8java_source.html#l00122">editeurpanovisu.EquiCubeDialogController.traiteFichier()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_cgraph">
-<area shape="rect" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="5,118,241,158"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="289,89,525,129"/>
-<area shape="poly" title=" " alt="" coords="241,123,275,120,276,125,242,128"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="573,153,612,179"/>
-<area shape="poly" title=" " alt="" coords="242,142,560,161,560,167,242,148"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="573,5,612,31"/>
-<area shape="poly" title=" " alt="" coords="448,86,560,31,562,35,450,91"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="573,55,612,80"/>
-<area shape="poly" title=" " alt="" coords="497,86,559,72,560,77,498,91"/>
-<area shape="poly" title=" " alt="" coords="473,126,561,154,560,159,472,131"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="573,104,612,129"/>
-<area shape="poly" title=" " alt="" coords="526,111,560,113,559,118,525,116"/>
+<area shape="rect" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="5,49,241,94"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="289,49,524,94"/>
+<area shape="poly" title=" " alt="" coords="241,69,275,71,270,72,242,74"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="572,5,610,33"/>
+<area shape="poly" title=" " alt="" coords="487,46,554,29,560,28,489,51"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="572,57,610,85"/>
+<area shape="poly" title=" " alt="" coords="524,69,559,71,554,71,525,74"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="572,109,610,137"/>
+<area shape="poly" title=" " alt="" coords="488,91,560,114,554,114,488,97"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a1996d35a9e7dcf6f2802baad590febb5_icgraph">
-<area shape="rect" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="2021,376,2257,416"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="1685,280,1965,320"/>
-<area shape="poly" title=" " alt="" coords="2079,373,1973,335,1928,323,1929,318,1974,329,2081,368"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)" alt="" coords="1707,344,1943,384"/>
-<area shape="poly" title=" " alt="" coords="2007,385,1943,379,1944,373,2008,380"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2ccdf558afac728f39c37338b4a4073c" title=" " alt="" coords="1677,408,1973,448"/>
-<area shape="poly" title=" " alt="" coords="2008,412,1974,416,1973,410,2007,407"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="1721,472,1930,512"/>
-<area shape="poly" title=" " alt="" coords="2081,424,1974,463,1929,474,1928,469,1973,457,2079,419"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="1371,115,1629,155"/>
-<area shape="poly" title=" " alt="" coords="1771,276,1540,157,1542,152,1774,271"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1371,280,1629,320"/>
-<area shape="poly" title=" " alt="" coords="1672,303,1630,303,1630,297,1672,297"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="9,5,286,45"/>
-<area shape="poly" title=" " alt="" coords="1386,115,1322,105,1034,75,747,54,488,40,286,32,286,27,488,35,747,49,1034,70,1323,100,1387,110"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="1018,115,1295,155"/>
-<area shape="poly" title=" " alt="" coords="1357,137,1296,137,1296,132,1357,132"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="663,115,943,155"/>
-<area shape="poly" title=" " alt="" coords="1005,146,943,146,943,141,1005,141"/>
-<area shape="poly" title=" " alt="" coords="677,115,614,104,274,48,275,43,615,99,678,110"/>
-<area shape="poly" title=" " alt="" coords="956,123,1018,123,1018,129,956,128"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="337,177,615,217"/>
-<area shape="poly" title=" " alt="" coords="685,160,581,180,580,175,684,155"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="337,113,615,153"/>
-<area shape="poly" title=" " alt="" coords="649,137,615,137,615,131,649,131"/>
-<area shape="poly" title=" " alt="" coords="342,172,336,167,323,154,316,140,311,112,306,84,299,72,288,59,270,48,273,43,291,55,304,69,311,83,316,111,321,138,327,151,339,163,345,168"/>
-<area shape="poly" title=" " alt="" coords="629,188,781,178,942,164,1034,152,1034,157,943,169,781,184,629,193"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="11,69,283,109"/>
-<area shape="poly" title=" " alt="" coords="352,175,336,168,321,157,311,145,302,134,288,124,260,112,263,107,291,119,306,130,315,142,324,153,339,163,354,170"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,133,289,173"/>
-<area shape="poly" title=" " alt="" coords="323,180,289,175,290,170,324,174"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="5,197,289,237"/>
-<area shape="poly" title=" " alt="" coords="323,209,290,211,289,206,323,204"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="5,325,289,365"/>
-<area shape="poly" title=" " alt="" coords="431,227,339,284,316,301,290,316,257,328,255,323,288,311,313,296,336,279,428,222"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="8,261,287,301"/>
-<area shape="poly" title=" " alt="" coords="394,224,290,252,241,264,239,259,289,247,393,219"/>
-<area shape="poly" title=" " alt="" coords="1357,307,290,343,290,338,1357,302"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="991,337,1323,377"/>
-<area shape="poly" title=" " alt="" coords="1367,325,1278,340,1277,335,1366,320"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="1382,344,1618,384"/>
-<area shape="poly" title=" " alt="" coords="1693,367,1618,367,1618,361,1693,361"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1039,401,1275,441"/>
-<area shape="poly" title=" " alt="" coords="1702,389,1630,399,1443,414,1275,421,1275,416,1443,408,1629,393,1702,384"/>
-<area shape="poly" title=" " alt="" coords="1369,389,1276,404,1275,399,1368,383"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="1389,472,1611,512"/>
-<area shape="poly" title=" " alt="" coords="1707,495,1611,495,1611,489,1707,489"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1056,472,1257,512"/>
-<area shape="poly" title=" " alt="" coords="1375,495,1258,495,1258,489,1375,489"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="691,472,915,512"/>
-<area shape="poly" title=" " alt="" coords="1042,495,915,495,915,489,1042,489"/>
+<area shape="rect" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="2680,273,2915,318"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="2353,273,2632,318"/>
+<area shape="poly" title=" " alt="" coords="2662,296,2633,298,2632,293,2667,295"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)." alt="" coords="2375,388,2610,433"/>
+<area shape="poly" title=" " alt="" coords="2724,323,2555,390,2553,385,2719,325"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="2388,119,2596,163"/>
+<area shape="poly" title=" " alt="" coords="2736,266,2538,167,2539,161,2741,266"/>
+<area shape="poly" title=" " alt="" coords="2541,258,2524,254,2492,252,2464,254,2445,259,2438,265,2440,274,2435,271,2433,263,2443,254,2463,249,2492,247,2525,249,2546,258"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="2046,227,2305,271"/>
+<area shape="poly" title=" " alt="" coords="2335,273,2305,271,2305,265,2340,273"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1079,648,1338,693"/>
+<area shape="poly" title=" " alt="" coords="2335,305,2204,319,2049,340,1884,370,1802,390,1723,413,1651,438,1579,468,1443,535,1328,600,1246,650,1244,645,1325,595,1441,530,1577,463,1649,433,1721,408,1801,385,1883,365,2048,334,2203,314,2340,304"/>
+<area shape="poly" title=" " alt="" coords="2226,211,2208,208,2175,205,2146,207,2127,212,2119,218,2121,227,2117,225,2114,216,2125,207,2145,202,2176,200,2209,202,2231,211"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="716,195,993,239"/>
+<area shape="poly" title=" " alt="" coords="2058,224,1998,217,1857,205,1738,200,1535,201,1332,210,1070,217,994,218,992,212,1070,212,1332,205,1535,196,1738,194,1858,200,1999,212,2063,223"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="1722,227,1998,271"/>
+<area shape="poly" title=" " alt="" coords="2028,249,1999,252,1998,246,2034,249"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="337,314,639,342"/>
+<area shape="poly" title=" " alt="" coords="737,245,688,261,528,316,526,311,686,256,742,242"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="14,492,280,537"/>
+<area shape="poly" title=" " alt="" coords="446,352,191,494,188,489,448,347"/>
+<area shape="poly" title=" " alt="" coords="1733,224,1674,217,1457,192,1177,166,1033,158,899,158,781,166,731,174,688,185,630,212,577,248,534,285,504,315,500,311,530,281,574,244,627,207,686,180,730,169,780,160,898,152,1034,153,1177,160,1457,186,1674,212,1738,223"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="1395,227,1674,271"/>
+<area shape="poly" title=" " alt="" coords="1704,258,1675,261,1674,255,1709,258"/>
+<area shape="poly" title=" " alt="" coords="1377,243,994,226,993,221,1382,241"/>
+<area shape="poly" title=" " alt="" coords="1689,237,1724,240,1719,241,1690,243"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="1070,400,1347,445"/>
+<area shape="poly" title=" " alt="" coords="1429,276,1396,293,1350,318,1306,348,1237,402,1234,397,1303,343,1347,314,1393,288,1424,278"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="1070,255,1347,299"/>
+<area shape="poly" title=" " alt="" coords="1376,263,1348,268,1346,263,1382,262"/>
+<area shape="poly" title=" " alt="" coords="1155,392,1021,311,899,243,899,237,1024,307,1161,391"/>
+<area shape="poly" title=" " alt="" coords="1142,393,1085,373,1022,356,924,340,823,330,640,325,639,320,824,325,924,334,1023,350,1087,368,1147,393"/>
+<area shape="poly" title=" " alt="" coords="1267,390,1327,363,1394,338,1742,271,1737,273,1395,344,1329,368,1269,395"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="719,435,990,479"/>
+<area shape="poly" title=" " alt="" coords="1053,438,992,446,990,441,1058,437"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,748,289,793"/>
+<area shape="poly" title=" " alt="" coords="1179,455,1125,527,1097,569,1073,613,1064,637,1060,660,1059,702,1058,721,1053,740,1042,759,1024,776,975,808,923,833,869,852,813,866,755,874,697,879,581,876,469,862,367,842,278,818,210,796,210,791,280,813,368,836,470,857,581,871,697,873,755,869,812,861,868,847,921,828,973,803,1021,772,1038,756,1048,738,1053,720,1054,701,1055,659,1059,636,1068,611,1093,566,1121,524,1175,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="713,528,996,573"/>
+<area shape="poly" title=" " alt="" coords="1130,452,1023,494,923,530,921,525,1021,489,1135,450"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="713,717,996,762"/>
+<area shape="poly" title=" " alt="" coords="1182,455,1129,529,1073,613,1060,640,1054,664,1044,686,1024,707,998,723,996,718,1021,703,1040,683,1049,662,1055,638,1068,610,1125,526,1177,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2b3125ffe2e6291efacf19df6cb30a8d" title="Méthode de démarrage de l&#39;application JavaFX." alt="" coords="354,662,622,690"/>
+<area shape="poly" title=" " alt="" coords="1181,455,1114,526,1071,560,1024,587,976,607,934,619,896,625,859,627,783,628,687,638,557,664,556,659,687,633,783,623,859,622,895,619,933,613,974,602,1021,583,1068,555,1111,522,1177,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="716,365,993,410"/>
+<area shape="poly" title=" " alt="" coords="1053,408,994,404,993,399,1058,407"/>
+<area shape="poly" title=" " alt="" coords="710,431,686,425,589,384,514,345,514,339,591,379,688,420,715,430"/>
+<area shape="poly" title=" " alt="" coords="753,523,686,494,628,456,576,414,502,345,503,339,579,410,631,452,688,489,758,522"/>
+<area shape="poly" title=" " alt="" coords="911,513,892,509,855,507,821,509,800,514,791,520,793,529,789,526,786,518,798,509,820,503,855,501,892,504,917,513"/>
+<area shape="poly" title=" " alt="" coords="697,713,685,707,659,679,630,637,573,530,523,419,494,345,495,339,528,417,578,527,635,635,663,676,689,703,702,714"/>
+<area shape="poly" title=" " alt="" coords="705,714,571,693,571,687,711,714"/>
+<area shape="poly" title=" " alt="" coords="441,656,196,540,197,535,445,653"/>
+<area shape="poly" title=" " alt="" coords="418,696,231,750,229,745,422,693"/>
+<area shape="poly" title=" " alt="" coords="1053,286,687,312,638,316,636,311,687,306,1057,284"/>
+<area shape="poly" title=" " alt="" coords="1078,696,973,719,972,714,1073,697"/>
+<area shape="poly" title=" " alt="" coords="1261,633,1242,629,1208,627,1178,629,1158,634,1151,639,1152,649,1148,646,1145,638,1156,629,1177,623,1209,621,1243,624,1266,633"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="689,648,1020,693"/>
+<area shape="poly" title=" " alt="" coords="1061,671,1021,673,1020,668,1066,670"/>
+<area shape="poly" title=" " alt="" coords="777,641,731,619,685,587,620,523,564,452,521,388,496,344,497,339,526,385,569,449,624,519,689,583,734,614,783,641"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="2058,448,2293,493"/>
+<area shape="poly" title=" " alt="" coords="2362,435,2294,451,2293,445,2356,436"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1742,423,1978,467"/>
+<area shape="poly" title=" " alt="" coords="2356,418,1979,441,1978,436,2362,417"/>
+<area shape="poly" title=" " alt="" coords="2039,460,1978,457,1978,452,2045,459"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="2065,73,2286,118"/>
+<area shape="poly" title=" " alt="" coords="2370,124,2286,114,2286,109,2375,124"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1760,29,1960,74"/>
+<area shape="poly" title=" " alt="" coords="2047,79,1961,68,1961,63,2053,78"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="1097,29,1320,74"/>
+<area shape="poly" title=" " alt="" coords="1742,53,1321,54,1320,49,1747,51"/>
+<area shape="poly" title=" " alt="" coords="1261,15,1242,10,1208,8,1178,10,1158,15,1151,21,1152,30,1147,28,1145,19,1156,10,1177,5,1209,3,1243,5,1266,14"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a93957c2097ff96e3588049e82b749c2d" title=" " alt="" coords="687,5,1022,50"/>
+<area shape="poly" title=" " alt="" coords="1079,44,1023,42,1022,36,1084,42"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a11f8778a8326d6a7dee94344a246ec02" title=" " alt="" coords="687,75,1022,119"/>
+<area shape="poly" title=" " alt="" coords="1079,69,1024,78,1022,73,1084,67"/>
+<area shape="poly" title=" " alt="" coords="693,59,688,65,652,92,618,125,562,197,522,266,498,315,493,312,517,263,558,194,614,121,648,88,686,60,697,56"/>
+<area shape="poly" title=" " alt="" coords="713,127,688,141,627,182,574,232,531,279,502,315,498,311,527,276,570,228,624,178,686,136,718,124"/>
 </map>
 </div>
 
@@ -513,56 +501,44 @@ Voici le graphe des appelants de cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a> editeurpanovisu.TransformationsPanoramique.cube2rectCPU </td>
+          <td class="memname">Image editeurpanovisu.TransformationsPanoramique.cube2rectCPU </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>front</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>front</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>left</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>right</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>right</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>behind</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>behind</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>top</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>top</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>bottom</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>bottom</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -584,83 +560,106 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00574">574</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="three_8min1_8js_source.html#l00006">Color</a>, <a class="el" href="leaflet_8js_source.html#l00005">d</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="leaflet_8js_source.html#l00005">j()</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">editeurpanovisu.TransformationsPanoramique.RAPPORTCUBEEQUI</a>, <a class="el" href="leaflet_8js_source.html#l00005">X</a>, et <a class="el" href="leaflet_8js_source.html#l00005">Y()</a>.</p>
+<p class="reference">Références <a class="el" href="three_8min1_8js_source.html#l00006">Color</a>, <a class="el" href="leaflet_8js_source.html#l00005">d</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="leaflet_8js_source.html#l00005">j()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">RAPPORTCUBEEQUI</a>, <a class="el" href="leaflet_8js_source.html#l00005">X</a>, et <a class="el" href="leaflet_8js_source.html#l00005">Y()</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="TransformationsPanoramique_8java_source.html#l00556">editeurpanovisu.TransformationsPanoramique.cube2rect()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="TransformationsPanoramique_8java_source.html#l00556">cube2rect()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_cgraph">
-<area shape="rect" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="5,73,241,113"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="289,5,328,31"/>
-<area shape="poly" title=" " alt="" coords="173,70,275,28,277,33,175,75"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="289,55,328,80"/>
-<area shape="poly" title=" " alt="" coords="241,74,275,69,276,74,242,79"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="289,104,328,129"/>
-<area shape="poly" title=" " alt="" coords="242,105,276,110,275,115,241,111"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="289,153,328,179"/>
-<area shape="poly" title=" " alt="" coords="176,110,278,151,276,156,174,115"/>
+<area shape="rect" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="5,49,241,94"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="289,5,327,33"/>
+<area shape="poly" title=" " alt="" coords="204,46,276,28,271,30,206,51"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="289,57,327,85"/>
+<area shape="poly" title=" " alt="" coords="241,69,276,71,270,72,242,74"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="289,109,327,137"/>
+<area shape="poly" title=" " alt="" coords="205,91,276,114,271,114,204,97"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_af0f384302a39c7d25e2e1606038d07d8_icgraph">
-<area shape="rect" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="2305,376,2541,416"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="2021,376,2257,416"/>
-<area shape="poly" title=" " alt="" coords="2291,399,2258,399,2258,393,2291,393"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="1685,280,1965,320"/>
-<area shape="poly" title=" " alt="" coords="2079,373,1973,335,1928,323,1929,318,1974,329,2081,368"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)" alt="" coords="1707,344,1943,384"/>
-<area shape="poly" title=" " alt="" coords="2007,385,1943,379,1944,373,2008,380"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2ccdf558afac728f39c37338b4a4073c" title=" " alt="" coords="1677,408,1973,448"/>
-<area shape="poly" title=" " alt="" coords="2008,412,1974,416,1973,410,2007,407"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="1721,472,1930,512"/>
-<area shape="poly" title=" " alt="" coords="2081,424,1974,463,1929,474,1928,469,1973,457,2079,419"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="1371,115,1629,155"/>
-<area shape="poly" title=" " alt="" coords="1771,276,1540,157,1542,152,1774,271"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1371,280,1629,320"/>
-<area shape="poly" title=" " alt="" coords="1672,303,1630,303,1630,297,1672,297"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="9,5,286,45"/>
-<area shape="poly" title=" " alt="" coords="1386,115,1322,105,1034,75,747,54,488,40,286,32,286,27,488,35,747,49,1034,70,1323,100,1387,110"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="1018,115,1295,155"/>
-<area shape="poly" title=" " alt="" coords="1357,137,1296,137,1296,132,1357,132"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="663,115,943,155"/>
-<area shape="poly" title=" " alt="" coords="1005,146,943,146,943,141,1005,141"/>
-<area shape="poly" title=" " alt="" coords="677,115,614,104,274,48,275,43,615,99,678,110"/>
-<area shape="poly" title=" " alt="" coords="956,123,1018,123,1018,129,956,128"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="337,177,615,217"/>
-<area shape="poly" title=" " alt="" coords="685,160,581,180,580,175,684,155"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="337,113,615,153"/>
-<area shape="poly" title=" " alt="" coords="649,137,615,137,615,131,649,131"/>
-<area shape="poly" title=" " alt="" coords="342,172,336,167,323,154,316,140,311,112,306,84,299,72,288,59,270,48,273,43,291,55,304,69,311,83,316,111,321,138,327,151,339,163,345,168"/>
-<area shape="poly" title=" " alt="" coords="629,188,781,178,942,164,1034,152,1034,157,943,169,781,184,629,193"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="11,69,283,109"/>
-<area shape="poly" title=" " alt="" coords="352,175,336,168,321,157,311,145,302,134,288,124,260,112,263,107,291,119,306,130,315,142,324,153,339,163,354,170"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,133,289,173"/>
-<area shape="poly" title=" " alt="" coords="323,180,289,175,290,170,324,174"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="5,197,289,237"/>
-<area shape="poly" title=" " alt="" coords="323,209,290,211,289,206,323,204"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="5,325,289,365"/>
-<area shape="poly" title=" " alt="" coords="431,227,339,284,316,301,290,316,257,328,255,323,288,311,313,296,336,279,428,222"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="8,261,287,301"/>
-<area shape="poly" title=" " alt="" coords="394,224,290,252,241,264,239,259,289,247,393,219"/>
-<area shape="poly" title=" " alt="" coords="1357,307,290,343,290,338,1357,302"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="991,337,1323,377"/>
-<area shape="poly" title=" " alt="" coords="1367,325,1278,340,1277,335,1366,320"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="1382,344,1618,384"/>
-<area shape="poly" title=" " alt="" coords="1693,367,1618,367,1618,361,1693,361"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1039,401,1275,441"/>
-<area shape="poly" title=" " alt="" coords="1702,389,1630,399,1443,414,1275,421,1275,416,1443,408,1629,393,1702,384"/>
-<area shape="poly" title=" " alt="" coords="1369,389,1276,404,1275,399,1368,383"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="1389,472,1611,512"/>
-<area shape="poly" title=" " alt="" coords="1707,495,1611,495,1611,489,1707,489"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1056,472,1257,512"/>
-<area shape="poly" title=" " alt="" coords="1375,495,1258,495,1258,489,1375,489"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="691,472,915,512"/>
-<area shape="poly" title=" " alt="" coords="1042,495,915,495,915,489,1042,489"/>
+<area shape="rect" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="2963,273,3199,318"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="2680,273,2915,318"/>
+<area shape="poly" title=" " alt="" coords="2945,296,2916,298,2916,293,2950,295"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a50e220de3f9a12fde56a2f23e2f59cd2" title=" " alt="" coords="2353,273,2632,318"/>
+<area shape="poly" title=" " alt="" coords="2662,296,2633,298,2632,293,2667,295"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a23bde8356adf63d2d2228ae4ca755af0" title="Transformation Cube vers Équirectangulaire (version CPU, tableau)." alt="" coords="2375,388,2610,433"/>
+<area shape="poly" title=" " alt="" coords="2724,323,2555,390,2553,385,2719,325"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="2388,119,2596,163"/>
+<area shape="poly" title=" " alt="" coords="2736,266,2538,167,2539,161,2741,266"/>
+<area shape="poly" title=" " alt="" coords="2541,258,2524,254,2492,252,2464,254,2445,259,2438,265,2440,274,2435,271,2433,263,2443,254,2463,249,2492,247,2525,249,2546,258"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="2046,227,2305,271"/>
+<area shape="poly" title=" " alt="" coords="2335,273,2305,271,2305,265,2340,273"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1079,648,1338,693"/>
+<area shape="poly" title=" " alt="" coords="2335,305,2204,319,2049,340,1884,370,1802,390,1723,413,1651,438,1579,468,1443,535,1328,600,1246,650,1244,645,1325,595,1441,530,1577,463,1649,433,1721,408,1801,385,1883,365,2048,334,2203,314,2340,304"/>
+<area shape="poly" title=" " alt="" coords="2226,211,2208,208,2175,205,2146,207,2127,212,2119,218,2121,227,2117,225,2114,216,2125,207,2145,202,2176,200,2209,202,2231,211"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="716,195,993,239"/>
+<area shape="poly" title=" " alt="" coords="2058,224,1998,217,1857,205,1738,200,1535,201,1332,210,1070,217,994,218,992,212,1070,212,1332,205,1535,196,1738,194,1858,200,1999,212,2063,223"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="1722,227,1998,271"/>
+<area shape="poly" title=" " alt="" coords="2028,249,1999,252,1998,246,2034,249"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="337,314,639,342"/>
+<area shape="poly" title=" " alt="" coords="737,245,688,261,528,316,526,311,686,256,742,242"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="14,492,280,537"/>
+<area shape="poly" title=" " alt="" coords="446,352,191,494,188,489,448,347"/>
+<area shape="poly" title=" " alt="" coords="1733,224,1674,217,1457,192,1177,166,1033,158,899,158,781,166,731,174,688,185,630,212,577,248,534,285,504,315,500,311,530,281,574,244,627,207,686,180,730,169,780,160,898,152,1034,153,1177,160,1457,186,1674,212,1738,223"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="1395,227,1674,271"/>
+<area shape="poly" title=" " alt="" coords="1704,258,1675,261,1674,255,1709,258"/>
+<area shape="poly" title=" " alt="" coords="1377,243,994,226,993,221,1382,241"/>
+<area shape="poly" title=" " alt="" coords="1689,237,1724,240,1719,241,1690,243"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="1070,400,1347,445"/>
+<area shape="poly" title=" " alt="" coords="1429,276,1396,293,1350,318,1306,348,1237,402,1234,397,1303,343,1347,314,1393,288,1424,278"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="1070,255,1347,299"/>
+<area shape="poly" title=" " alt="" coords="1376,263,1348,268,1346,263,1382,262"/>
+<area shape="poly" title=" " alt="" coords="1155,392,1021,311,899,243,899,237,1024,307,1161,391"/>
+<area shape="poly" title=" " alt="" coords="1142,393,1085,373,1022,356,924,340,823,330,640,325,639,320,824,325,924,334,1023,350,1087,368,1147,393"/>
+<area shape="poly" title=" " alt="" coords="1267,390,1327,363,1394,338,1742,271,1737,273,1395,344,1329,368,1269,395"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="719,435,990,479"/>
+<area shape="poly" title=" " alt="" coords="1053,438,992,446,990,441,1058,437"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,748,289,793"/>
+<area shape="poly" title=" " alt="" coords="1179,455,1125,527,1097,569,1073,613,1064,637,1060,660,1059,702,1058,721,1053,740,1042,759,1024,776,975,808,923,833,869,852,813,866,755,874,697,879,581,876,469,862,367,842,278,818,210,796,210,791,280,813,368,836,470,857,581,871,697,873,755,869,812,861,868,847,921,828,973,803,1021,772,1038,756,1048,738,1053,720,1054,701,1055,659,1059,636,1068,611,1093,566,1121,524,1175,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="713,528,996,573"/>
+<area shape="poly" title=" " alt="" coords="1130,452,1023,494,923,530,921,525,1021,489,1135,450"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="713,717,996,762"/>
+<area shape="poly" title=" " alt="" coords="1182,455,1129,529,1073,613,1060,640,1054,664,1044,686,1024,707,998,723,996,718,1021,703,1040,683,1049,662,1055,638,1068,610,1125,526,1177,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2b3125ffe2e6291efacf19df6cb30a8d" title="Méthode de démarrage de l&#39;application JavaFX." alt="" coords="354,662,622,690"/>
+<area shape="poly" title=" " alt="" coords="1181,455,1114,526,1071,560,1024,587,976,607,934,619,896,625,859,627,783,628,687,638,557,664,556,659,687,633,783,623,859,622,895,619,933,613,974,602,1021,583,1068,555,1111,522,1177,458"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="716,365,993,410"/>
+<area shape="poly" title=" " alt="" coords="1053,408,994,404,993,399,1058,407"/>
+<area shape="poly" title=" " alt="" coords="710,431,686,425,589,384,514,345,514,339,591,379,688,420,715,430"/>
+<area shape="poly" title=" " alt="" coords="753,523,686,494,628,456,576,414,502,345,503,339,579,410,631,452,688,489,758,522"/>
+<area shape="poly" title=" " alt="" coords="911,513,892,509,855,507,821,509,800,514,791,520,793,529,789,526,786,518,798,509,820,503,855,501,892,504,917,513"/>
+<area shape="poly" title=" " alt="" coords="697,713,685,707,659,679,630,637,573,530,523,419,494,345,495,339,528,417,578,527,635,635,663,676,689,703,702,714"/>
+<area shape="poly" title=" " alt="" coords="705,714,571,693,571,687,711,714"/>
+<area shape="poly" title=" " alt="" coords="441,656,196,540,197,535,445,653"/>
+<area shape="poly" title=" " alt="" coords="418,696,231,750,229,745,422,693"/>
+<area shape="poly" title=" " alt="" coords="1053,286,687,312,638,316,636,311,687,306,1057,284"/>
+<area shape="poly" title=" " alt="" coords="1078,696,973,719,972,714,1073,697"/>
+<area shape="poly" title=" " alt="" coords="1261,633,1242,629,1208,627,1178,629,1158,634,1151,639,1152,649,1148,646,1145,638,1156,629,1177,623,1209,621,1243,624,1266,633"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="689,648,1020,693"/>
+<area shape="poly" title=" " alt="" coords="1061,671,1021,673,1020,668,1066,670"/>
+<area shape="poly" title=" " alt="" coords="777,641,731,619,685,587,620,523,564,452,521,388,496,344,497,339,526,385,569,449,624,519,689,583,734,614,783,641"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#ae710cdf874af584ac78d2c61ea44bbce" title="Transformation Cube vers Équirectangulaire accélérée par GPU." alt="" coords="2058,448,2293,493"/>
+<area shape="poly" title=" " alt="" coords="2362,435,2294,451,2293,445,2356,436"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a42f56a7d71ca555f5c7f2979eef2965c" title="Transformation Cube vers Équirectangulaire avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1742,423,1978,467"/>
+<area shape="poly" title=" " alt="" coords="2356,418,1979,441,1978,436,2362,417"/>
+<area shape="poly" title=" " alt="" coords="2039,460,1978,457,1978,452,2045,459"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="2065,73,2286,118"/>
+<area shape="poly" title=" " alt="" coords="2370,124,2286,114,2286,109,2375,124"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1760,29,1960,74"/>
+<area shape="poly" title=" " alt="" coords="2047,79,1961,68,1961,63,2053,78"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="1097,29,1320,74"/>
+<area shape="poly" title=" " alt="" coords="1742,53,1321,54,1320,49,1747,51"/>
+<area shape="poly" title=" " alt="" coords="1261,15,1242,10,1208,8,1178,10,1158,15,1151,21,1152,30,1147,28,1145,19,1156,10,1177,5,1209,3,1243,5,1266,14"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a93957c2097ff96e3588049e82b749c2d" title=" " alt="" coords="687,5,1022,50"/>
+<area shape="poly" title=" " alt="" coords="1079,44,1023,42,1022,36,1084,42"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a11f8778a8326d6a7dee94344a246ec02" title=" " alt="" coords="687,75,1022,119"/>
+<area shape="poly" title=" " alt="" coords="1079,69,1024,78,1022,73,1084,67"/>
+<area shape="poly" title=" " alt="" coords="693,59,688,65,652,92,618,125,562,197,522,266,498,315,493,312,517,263,558,194,614,121,648,88,686,60,697,56"/>
+<area shape="poly" title=" " alt="" coords="713,127,688,141,627,182,574,232,531,279,502,315,498,311,527,276,570,228,624,178,686,136,718,124"/>
 </map>
 </div>
 
@@ -676,31 +675,24 @@ Voici le graphe des appelants de cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[] editeurpanovisu.TransformationsPanoramique.equi2cube </td>
+          <td class="memname">Image[] editeurpanovisu.TransformationsPanoramique.equi2cube </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>equi</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>equi</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Transformation Équirectangulaire vers Cube (version CPU originale) </p>
+<p>Transformation Équirectangulaire vers Cube (version CPU originale). </p>
 <dl class="params"><dt>Paramètres</dt><dd>
   <table class="params">
     <tr><td class="paramname">equi</td><td>Image source équirectangulaire </td></tr>
@@ -718,52 +710,58 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00070">70</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="three_8min1_8js_source.html#l00006">Color</a>, <a class="el" href="leaflet_8js_source.html#l00005">d</a>, <a class="el" href="OpenLayers_8js_source.html#l00159">f</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="leaflet_8js_source.html#l00005">j()</a>, <a class="el" href="leaflet_8js_source.html#l00005">k()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, <a class="el" href="leaflet_8js_source.html#l00005">r()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">editeurpanovisu.TransformationsPanoramique.RAPPORTCUBEEQUI</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, <a class="el" href="leaflet_8js_source.html#l00005">X</a>, <a class="el" href="leaflet_8js_source.html#l00005">Y()</a>, et <a class="el" href="leaflet_8js_source.html#l00005">Z()</a>.</p>
+<p class="reference">Références <a class="el" href="three_8min1_8js_source.html#l00006">Color</a>, <a class="el" href="leaflet_8js_source.html#l00005">d</a>, <a class="el" href="OpenLayers_8js_source.html#l00159">f</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="leaflet_8js_source.html#l00005">j()</a>, <a class="el" href="three_8min1_8js_source.html#l00135">Math</a>, <a class="el" href="leaflet_8js_source.html#l00005">r()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">RAPPORTCUBEEQUI</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, <a class="el" href="leaflet_8js_source.html#l00005">X</a>, <a class="el" href="leaflet_8js_source.html#l00005">Y()</a>, et <a class="el" href="leaflet_8js_source.html#l00005">Z()</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00046">editeurpanovisu.TransformationsPanoramique.equi2cubeAuto()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>, et <a class="el" href="TransformationsPanoramique_8java_source.html#l00046">equi2cubeAuto()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_cgraph">
-<area shape="rect" title="Transformation Équirectangulaire vers Cube (version CPU originale)" alt="" coords="5,122,241,162"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="289,5,328,31"/>
-<area shape="poly" title=" " alt="" coords="153,120,276,36,279,40,156,124"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="289,55,328,80"/>
-<area shape="poly" title=" " alt="" coords="173,120,275,77,277,82,175,124"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="289,104,328,129"/>
-<area shape="poly" title=" " alt="" coords="241,123,275,118,276,124,242,128"/>
-<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="289,153,328,179"/>
-<area shape="poly" title=" " alt="" coords="242,155,276,159,275,164,241,160"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="289,203,328,228"/>
-<area shape="poly" title=" " alt="" coords="176,160,278,201,276,206,174,165"/>
-<area shape="rect" href="leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="289,252,328,277"/>
-<area shape="poly" title=" " alt="" coords="156,160,279,242,276,247,153,164"/>
+<area shape="rect" title="Transformation Équirectangulaire vers Cube (version CPU originale)." alt="" coords="5,101,241,146"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="289,5,327,33"/>
+<area shape="poly" title=" " alt="" coords="163,98,277,35,273,39,166,103"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="289,57,327,85"/>
+<area shape="poly" title=" " alt="" coords="204,98,276,79,271,82,206,103"/>
+<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="289,109,327,137"/>
+<area shape="poly" title=" " alt="" coords="241,121,276,122,270,124,242,126"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="289,161,327,189"/>
+<area shape="poly" title=" " alt="" coords="205,143,276,165,271,166,205,149"/>
+<area shape="rect" href="leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="289,213,327,241"/>
+<area shape="poly" title=" " alt="" coords="165,143,277,208,273,210,164,149"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a0cc52e5ea8c62bf993d60216992d1993_icgraph">
-<area shape="rect" title="Transformation Équirectangulaire vers Cube (version CPU originale)" alt="" coords="1708,69,1944,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="1424,40,1660,80"/>
-<area shape="poly" title=" " alt="" coords="1694,78,1660,75,1661,70,1695,73"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a40e8eab00c695efd2b7f4403be260feb" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1140,69,1376,109"/>
-<area shape="poly" title=" " alt="" coords="1694,94,1660,95,1424,95,1376,94,1376,89,1424,89,1660,89,1694,89"/>
-<area shape="poly" title=" " alt="" coords="1411,76,1377,80,1376,74,1410,71"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2ccdf558afac728f39c37338b4a4073c" title=" " alt="" coords="796,5,1092,45"/>
-<area shape="poly" title=" " alt="" coords="1145,69,1042,48,1043,43,1146,64"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="845,69,1043,109"/>
-<area shape="poly" title=" " alt="" coords="1126,92,1043,92,1043,87,1126,87"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="839,133,1049,173"/>
-<area shape="poly" title=" " alt="" coords="1146,115,1043,136,1042,131,1145,110"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="527,133,748,173"/>
-<area shape="poly" title=" " alt="" coords="826,156,748,156,748,151,826,151"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="277,133,479,173"/>
-<area shape="poly" title=" " alt="" coords="513,156,479,156,479,151,513,151"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="5,133,229,173"/>
-<area shape="poly" title=" " alt="" coords="264,156,230,156,230,151,264,151"/>
+<area shape="rect" title="Transformation Équirectangulaire vers Cube (version CPU originale)." alt="" coords="2664,40,2900,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="2381,9,2616,54"/>
+<area shape="poly" title=" " alt="" coords="2646,48,2617,47,2617,42,2651,48"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a40e8eab00c695efd2b7f4403be260feb" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="2098,40,2333,85"/>
+<area shape="poly" title=" " alt="" coords="2646,66,2616,69,2381,69,2333,68,2333,63,2381,64,2616,64,2652,66"/>
+<area shape="poly" title=" " alt="" coords="2368,46,2334,52,2333,47,2363,46"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="1846,5,2045,50"/>
+<area shape="poly" title=" " alt="" coords="2079,45,2045,43,2045,38,2085,45"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="1841,75,2050,119"/>
+<area shape="poly" title=" " alt="" coords="2085,79,2050,86,2050,81,2079,80"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="1573,75,1793,119"/>
+<area shape="poly" title=" " alt="" coords="1823,97,1794,100,1794,94,1828,97"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1325,75,1525,119"/>
+<area shape="poly" title=" " alt="" coords="1555,97,1526,100,1526,94,1560,97"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="1053,75,1277,119"/>
+<area shape="poly" title=" " alt="" coords="1306,97,1277,100,1277,94,1311,97"/>
+<area shape="poly" title=" " alt="" coords="1206,59,1192,56,1165,53,1141,55,1125,60,1119,66,1120,76,1116,72,1114,64,1123,56,1140,50,1165,48,1193,50,1211,60"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a93957c2097ff96e3588049e82b749c2d" title=" " alt="" coords="670,40,1005,85"/>
+<area shape="poly" title=" " alt="" coords="1035,84,1006,83,1006,77,1040,84"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a11f8778a8326d6a7dee94344a246ec02" title=" " alt="" coords="670,109,1005,154"/>
+<area shape="poly" title=" " alt="" coords="1040,110,1006,117,1005,111,1035,111"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="320,83,622,111"/>
+<area shape="poly" title=" " alt="" coords="652,80,623,85,622,80,657,79"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,75,272,119"/>
+<area shape="poly" title=" " alt="" coords="301,97,273,100,272,94,307,97"/>
+<area shape="poly" title=" " alt="" coords="652,114,622,114,623,109,657,114"/>
 </map>
 </div>
 
@@ -779,26 +777,19 @@ Voici le graphe des appelants de cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">static</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>[] editeurpanovisu.TransformationsPanoramique.equi2cubeAuto </td>
+          <td class="memname">Image[] editeurpanovisu.TransformationsPanoramique.equi2cubeAuto </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">Image</a>&#160;</td>
-          <td class="paramname"><em>equi</em>, </td>
+          <td class="paramtype">Image</td>          <td class="paramname"><span class="paramname"><em>equi</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">int</a>&#160;</td>
-          <td class="paramname"><em>taille</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">throws</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">InterruptedException</a></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taille</em></span>&#160;) throws InterruptedException</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -821,81 +812,100 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00046">46</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00070">editeurpanovisu.TransformationsPanoramique.equi2cube()</a>, <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>, et <a class="el" href="leaflet_8js_source.html#l00005">k()</a>.</p>
+<p class="reference">Références <a class="el" href="leaflet_8js_source.html#l00005">e</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00070">equi2cube()</a>, <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>, et <a class="el" href="GPUManager_8java_source.html#l00045">editeurpanovisu.gpu.GPUManager.getInstance()</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="EditeurPanovisu_8java_source.html#l11583">editeurpanovisu.EditeurPanovisu.rechargePanoramiqueProjet()</a>, <a class="el" href="PanoramicCube_8java_source.html#l00175">editeurpanovisu.PanoramicCube.setPanoramicImage()</a>, et <a class="el" href="EquiCubeDialogController_8java_source.html#l00122">editeurpanovisu.EquiCubeDialogController.traiteFichier()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="PanoramicCube_8java_source.html#l00175">editeurpanovisu.PanoramicCube.setPanoramicImage()</a>, et <a class="el" href="EquiCubeDialogController_8java_source.html#l00122">editeurpanovisu.EquiCubeDialogController.traiteFichier()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_cgraph">
-<area shape="rect" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,260,241,300"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)" alt="" coords="587,260,823,300"/>
-<area shape="poly" title=" " alt="" coords="241,277,572,277,572,283,241,283"/>
-<area shape="rect" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1168,617,1207,642"/>
-<area shape="poly" title=" " alt="" coords="153,258,220,215,318,160,439,101,575,49,647,29,719,14,792,5,863,4,933,12,1000,30,1063,60,1122,102,1136,130,1148,181,1167,327,1180,486,1187,602,1182,603,1175,486,1162,328,1143,182,1131,132,1118,106,1061,64,998,35,932,17,863,9,792,10,720,19,648,34,577,54,441,106,320,165,223,220,155,262"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="289,525,525,565"/>
-<area shape="poly" title=" " alt="" coords="148,298,377,514,373,518,144,302"/>
-<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="983,117,1021,142"/>
-<area shape="poly" title=" " alt="" coords="726,258,793,204,836,175,883,151,927,137,969,129,970,135,929,142,885,156,839,180,796,208,729,262"/>
-<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="983,166,1021,191"/>
-<area shape="poly" title=" " alt="" coords="753,257,883,208,968,184,970,189,885,213,754,262"/>
-<area shape="poly" title=" " alt="" coords="749,257,827,229,874,217,926,208,978,205,1029,210,1078,225,1122,253,1140,278,1155,316,1166,363,1175,416,1185,521,1188,603,1183,603,1179,522,1169,416,1161,364,1150,318,1136,280,1118,256,1076,230,1028,215,978,210,926,213,876,222,828,234,750,262"/>
-<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="983,366,1021,391"/>
-<area shape="poly" title=" " alt="" coords="750,298,813,325,885,351,970,371,969,376,883,356,811,330,748,302"/>
-<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="983,267,1021,293"/>
-<area shape="poly" title=" " alt="" coords="823,277,969,277,969,283,823,283"/>
-<area shape="rect" href="leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="983,317,1021,342"/>
-<area shape="poly" title=" " alt="" coords="823,297,969,321,969,327,822,302"/>
-<area shape="poly" title=" " alt="" coords="430,523,669,307,673,311,433,527"/>
-<area shape="poly" title=" " alt="" coords="458,563,513,582,574,599,658,613,743,624,911,633,1055,633,1154,629,1154,634,1055,638,911,638,743,629,657,619,573,604,512,587,457,568"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="573,476,836,516"/>
-<area shape="poly" title=" " alt="" coords="525,523,570,516,571,521,526,528"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="573,549,836,589"/>
-<area shape="poly" title=" " alt="" coords="526,552,560,555,559,560,525,557"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="583,717,826,757"/>
-<area shape="poly" title=" " alt="" coords="427,563,487,629,529,665,575,696,604,710,602,715,572,701,526,669,484,633,423,567"/>
-<area shape="poly" title=" " alt="" coords="781,473,857,461,945,456,991,459,1037,467,1080,481,1121,502,1145,523,1163,549,1183,602,1178,604,1158,552,1141,526,1119,506,1078,486,1035,473,990,465,945,462,857,466,782,478"/>
-<area shape="poly" title=" " alt="" coords="736,474,802,436,883,400,927,388,968,380,969,385,929,393,885,405,805,441,739,478"/>
-<area shape="rect" href="leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="983,415,1021,441"/>
-<area shape="poly" title=" " alt="" coords="792,473,968,433,969,438,793,478"/>
-<area shape="rect" href="leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="983,566,1021,591"/>
-<area shape="poly" title=" " alt="" coords="770,513,837,535,885,551,970,570,968,575,883,556,835,540,769,518"/>
-<area shape="rect" href="leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="983,517,1021,542"/>
-<area shape="poly" title=" " alt="" coords="836,508,969,523,969,528,836,513"/>
-<area shape="poly" title=" " alt="" coords="804,587,884,600,1036,616,1155,625,1154,630,1035,621,884,605,803,592"/>
-<area shape="poly" title=" " alt="" coords="836,571,969,575,969,580,836,576"/>
-<area shape="poly" title=" " alt="" coords="836,549,969,531,970,536,836,554"/>
-<area shape="poly" title=" " alt="" coords="753,755,828,781,874,792,923,800,974,803,1025,800,1074,789,1118,767,1143,744,1161,714,1173,683,1180,655,1185,656,1178,685,1166,717,1147,747,1122,771,1075,794,1026,805,974,809,923,805,873,797,827,786,751,760"/>
-<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="884,717,1120,757"/>
-<area shape="poly" title=" " alt="" coords="826,735,870,735,870,740,826,740"/>
-<area shape="poly" title=" " alt="" coords="1081,715,1119,696,1145,675,1167,651,1171,655,1149,679,1121,701,1083,720"/>
+<area shape="rect" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="5,325,241,370"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)." alt="" coords="586,153,821,198"/>
+<area shape="poly" title=" " alt="" coords="200,322,611,200,610,205,202,327"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="289,325,524,370"/>
+<area shape="poly" title=" " alt="" coords="240,345,275,346,271,348,242,350"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="882,424,1150,468"/>
+<area shape="poly" title=" " alt="" coords="228,368,289,379,430,405,572,423,724,435,869,443,864,444,723,440,572,428,429,410,288,384,230,373"/>
+<area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="997,5,1035,33"/>
+<area shape="poly" title=" " alt="" coords="727,150,793,96,836,67,881,43,933,27,984,21,979,23,934,32,883,48,838,72,796,100,730,155"/>
+<area shape="rect" href="leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="997,57,1035,85"/>
+<area shape="poly" title=" " alt="" coords="749,150,811,122,882,95,933,82,984,75,979,77,935,87,883,100,813,127,751,155"/>
+<area shape="rect" href="leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="997,213,1035,241"/>
+<area shape="poly" title=" " alt="" coords="821,192,984,221,979,222,822,197"/>
+<area shape="rect" href="leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="997,109,1035,137"/>
+<area shape="poly" title=" " alt="" coords="820,153,984,128,979,130,822,158"/>
+<area shape="rect" href="leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="997,161,1035,189"/>
+<area shape="poly" title=" " alt="" coords="821,173,984,174,979,176,822,178"/>
+<area shape="poly" title=" " alt="" coords="440,322,571,241,645,203,641,206,573,245,443,327"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="572,256,834,300"/>
+<area shape="poly" title=" " alt="" coords="504,322,592,303,587,305,506,327"/>
+<area shape="poly" title=" " alt="" coords="511,367,572,379,870,426,865,428,572,384,512,373"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="572,325,834,370"/>
+<area shape="poly" title=" " alt="" coords="524,345,559,346,554,348,525,350"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="582,496,824,540"/>
+<area shape="poly" title=" " alt="" coords="447,367,652,487,647,488,446,372"/>
+<area shape="poly" title=" " alt="" coords="834,254,984,232,979,233,835,259"/>
+<area shape="rect" href="leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="997,265,1035,293"/>
+<area shape="poly" title=" " alt="" coords="834,276,984,278,979,280,835,281"/>
+<area shape="rect" href="leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="997,369,1035,397"/>
+<area shape="poly" title=" " alt="" coords="809,298,836,310,851,321,860,333,869,344,884,354,934,371,984,381,979,382,933,377,881,359,866,348,856,336,847,325,833,315,809,303"/>
+<area shape="rect" href="leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="997,317,1035,345"/>
+<area shape="poly" title=" " alt="" coords="834,297,984,325,979,326,834,303"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)." alt="" coords="1198,424,1444,468"/>
+<area shape="poly" title=" " alt="" coords="1150,443,1185,446,1180,446,1151,448"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="1492,432,1822,460"/>
+<area shape="poly" title=" " alt="" coords="1444,443,1479,446,1474,446,1445,448"/>
+<area shape="rect" href="leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="2000,401,2038,429"/>
+<area shape="poly" title=" " alt="" coords="1823,429,1987,418,1982,418,1823,434"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="1870,453,2168,498"/>
+<area shape="poly" title=" " alt="" coords="1823,457,1858,462,1852,462,1823,462"/>
+<area shape="poly" title=" " alt="" coords="835,360,984,379,979,380,835,365"/>
+<area shape="poly" title=" " alt="" coords="834,338,984,332,979,334,835,343"/>
+<area shape="poly" title=" " alt="" coords="803,492,899,473,904,471,804,497"/>
+<area shape="rect" href="classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="898,632,1134,676"/>
+<area shape="poly" title=" " alt="" coords="739,538,805,578,883,617,904,627,899,626,881,622,802,583,737,543"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a8ab212f67f6cafa33c1ecfbd00b830a0" title="Charge le kernel cube2equi." alt="" coords="902,562,1130,607"/>
+<area shape="poly" title=" " alt="" coords="811,538,896,558,890,558,811,543"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a199ee6d627edf4b26a4e0f9cff7c8bf8" title="Charge le kernel equi2cube." alt="" coords="902,493,1130,538"/>
+<area shape="poly" title=" " alt="" coords="825,514,890,516,884,517,825,519"/>
+<area shape="rect" href="classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="1207,528,1434,572"/>
+<area shape="poly" title=" " alt="" coords="1130,569,1189,565,1195,564,1131,574"/>
+<area shape="poly" title=" " alt="" coords="1130,525,1195,535,1189,535,1130,531"/>
 </map>
 </div>
 <div class="dynheader">
 Voici le graphe des appelants de cette fonction :</div>
 <div class="dyncontent">
-<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph" alt=""/></div>
+<div class="center"><img src="classediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph" id="aclassediteurpanovisu_1_1TransformationsPanoramique_a40e8eab00c695efd2b7f4403be260feb_icgraph">
-<area shape="rect" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="1140,69,1376,109"/>
-<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a2ccdf558afac728f39c37338b4a4073c" title=" " alt="" coords="796,5,1092,45"/>
-<area shape="poly" title=" " alt="" coords="1145,69,1042,48,1043,43,1146,64"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="845,69,1043,109"/>
-<area shape="poly" title=" " alt="" coords="1126,92,1043,92,1043,87,1126,87"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="839,133,1049,173"/>
-<area shape="poly" title=" " alt="" coords="1146,115,1043,136,1042,131,1145,110"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="527,133,748,173"/>
-<area shape="poly" title=" " alt="" coords="826,156,748,156,748,151,826,151"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="277,133,479,173"/>
-<area shape="poly" title=" " alt="" coords="513,156,479,156,479,151,513,151"/>
-<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="5,133,229,173"/>
-<area shape="poly" title=" " alt="" coords="264,156,230,156,230,151,264,151"/>
+<area shape="rect" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="2098,40,2333,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="1846,5,2045,50"/>
+<area shape="poly" title=" " alt="" coords="2079,45,2045,43,2045,38,2085,45"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="1841,75,2050,119"/>
+<area shape="poly" title=" " alt="" coords="2085,79,2050,86,2050,81,2079,80"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a979c808c5262cc7443c4db0528a70a5c" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="1573,75,1793,119"/>
+<area shape="poly" title=" " alt="" coords="1823,97,1794,100,1794,94,1828,97"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a29f2bdf8cb9ac2486c6d038ada9c2ce6" title=" " alt="" coords="1325,75,1525,119"/>
+<area shape="poly" title=" " alt="" coords="1555,97,1526,100,1526,94,1560,97"/>
+<area shape="rect" href="classediteurpanovisu_1_1EquiCubeDialogController.html#a05e62237b5363eba15018189320cf5db" title="Affiche la fenêtre de transformation d&#39;images." alt="" coords="1053,75,1277,119"/>
+<area shape="poly" title=" " alt="" coords="1306,97,1277,100,1277,94,1311,97"/>
+<area shape="poly" title=" " alt="" coords="1206,59,1192,56,1165,53,1141,55,1125,60,1119,66,1120,76,1116,72,1114,64,1123,56,1140,50,1165,48,1193,50,1211,60"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a93957c2097ff96e3588049e82b749c2d" title=" " alt="" coords="670,40,1005,85"/>
+<area shape="poly" title=" " alt="" coords="1035,84,1006,83,1006,77,1040,84"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a11f8778a8326d6a7dee94344a246ec02" title=" " alt="" coords="670,109,1005,154"/>
+<area shape="poly" title=" " alt="" coords="1040,110,1006,117,1005,111,1035,111"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="320,83,622,111"/>
+<area shape="poly" title=" " alt="" coords="652,80,623,85,622,80,657,79"/>
+<area shape="rect" href="classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="5,75,272,119"/>
+<area shape="poly" title=" " alt="" coords="301,97,273,100,272,94,307,97"/>
+<area shape="poly" title=" " alt="" coords="652,114,622,114,623,109,657,114"/>
 </map>
 </div>
 
 </div>
 </div>
-<h2 class="groupheader">Documentation des données membres</h2>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
 <a id="a668fa608b6167dc606b988bfc6b58e1a" name="a668fa608b6167dc606b988bfc6b58e1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a668fa608b6167dc606b988bfc6b58e1a">&#9670;&#160;</a></span>RAPPORTCUBEEQUI</h2>
 
@@ -906,12 +916,12 @@ Voici le graphe des appelants de cette fonction :</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">final</a> <a class="el" href="leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0">double</a> editeurpanovisu.TransformationsPanoramique.RAPPORTCUBEEQUI = 0.3183</td>
+          <td class="memname">final double editeurpanovisu.TransformationsPanoramique.RAPPORTCUBEEQUI = 0.3183</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -920,7 +930,7 @@ Voici le graphe des appelants de cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="TransformationsPanoramique_8java_source.html#l00035">35</a> du fichier <a class="el" href="TransformationsPanoramique_8java_source.html">TransformationsPanoramique.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="TransformationsPanoramique_8java_source.html#l00508">editeurpanovisu.TransformationsPanoramique.cube2equiAuto()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00574">editeurpanovisu.TransformationsPanoramique.cube2rectCPU()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00070">editeurpanovisu.TransformationsPanoramique.equi2cube()</a>, et <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="TransformationsPanoramique_8java_source.html#l00508">cube2equiAuto()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00574">cube2rectCPU()</a>, <a class="el" href="TransformationsPanoramique_8java_source.html#l00070">equi2cube()</a>, et <a class="el" href="TransformationsPanoramiqueGPU_8java_source.html#l00197">editeurpanovisu.TransformationsPanoramiqueGPU.equi2cube()</a>.</p>
 
 </div>
 </div>
@@ -929,11 +939,19 @@ Voici le graphe des appelants de cette fonction :</div>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="classediteurpanovisu_1_1TransformationsPanoramique.html">TransformationsPanoramique</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespaceediteurpanovisu.html">editeurpanovisu</a></li><li class="navelem"><a href="classediteurpanovisu_1_1TransformationsPanoramique.html">TransformationsPanoramique</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

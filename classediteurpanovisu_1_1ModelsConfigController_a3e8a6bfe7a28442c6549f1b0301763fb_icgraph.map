@@ -1,0 +1,15 @@
+<map id="editeurpanovisu.ModelsConfigController.updateConfigFromTable" name="editeurpanovisu.ModelsConfigController.updateConfigFromTable">
+<area shape="rect" id="Node000001" title="Met à jour les configurations depuis les tables." alt="" coords="804,75,1046,119"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#aeac9b6b2ab1e963aad35db8bf659dee9" title="Rafraîchir la disponibilité des modèles Ollama." alt="" coords="538,5,756,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="815,70,739,53,740,48,821,70"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ModelsConfigController.html#a3c71f4301961062f267f90a4e5d14a1f" title="Rafraîchir la disponibilité des modèles OpenRouter." alt="" coords="538,75,756,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="786,97,757,100,757,94,791,97"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1ModelsConfigController.html#a543f9fb77b6241a42b25752dea8ad7b3" title="Sauvegarder et fermer." alt="" coords="538,144,756,189"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="820,123,740,146,739,141,815,124"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a05f6913e316d05fa0def8094170771a2" title="Configuration des actions des boutons." alt="" coords="272,75,490,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="546,54,470,77,469,71,541,55"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,75,224,119"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="254,98,225,100,224,94,259,96"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="520,97,491,100,490,94,525,97"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="541,139,469,123,470,117,546,140"/>
+</map>

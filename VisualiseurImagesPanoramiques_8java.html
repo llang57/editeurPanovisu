@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/VisualiseurImagesPanoramiques.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('VisualiseurImagesPanoramiques_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('VisualiseurImagesPanoramiques_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,43 +89,148 @@ $(document).ready(function(){initNavTree('VisualiseurImagesPanoramiques_8java.ht
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier VisualiseurImagesPanoramiques.java</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>import java.beans.PropertyChangeEvent;</code><br />
+<code>import java.beans.PropertyChangeListener;</code><br />
+<code>import java.beans.PropertyChangeSupport;</code><br />
+<code>import java.math.BigDecimal;</code><br />
+<code>import java.util.ResourceBundle;</code><br />
+<code>import javafx.animation.KeyFrame;</code><br />
+<code>import javafx.animation.Timeline;</code><br />
+<code>import javafx.event.ActionEvent;</code><br />
+<code>import javafx.geometry.NodeOrientation;</code><br />
+<code>import javafx.geometry.Pos;</code><br />
+<code>import javafx.scene.Group;</code><br />
+<code>import javafx.scene.PerspectiveCamera;</code><br />
+<code>import javafx.scene.SubScene;</code><br />
+<code>import javafx.scene.control.Button;</code><br />
+<code>import javafx.scene.control.Label;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.PixelReader;</code><br />
+<code>import javafx.scene.image.PixelWriter;</code><br />
+<code>import javafx.scene.image.WritableImage;</code><br />
+<code>import javafx.scene.layout.AnchorPane;</code><br />
+<code>import javafx.scene.layout.Background;</code><br />
+<code>import javafx.scene.layout.BackgroundFill;</code><br />
+<code>import javafx.scene.paint.Color;</code><br />
+<code>import javafx.scene.paint.PhongMaterial;</code><br />
+<code>import javafx.scene.shape.CullFace;</code><br />
+<code>import javafx.scene.shape.Line;</code><br />
+<code>import javafx.scene.shape.Rectangle;</code><br />
+<code>import javafx.scene.shape.Sphere;</code><br />
+<code>import javafx.scene.transform.Rotate;</code><br />
+<code>import javafx.util.Duration;</code><br />
+<code>import editeurpanovisu.BigDecimalField;</code><br />
+<code>import editeurpanovisu.gpu.ImageResizeGPU;</code><br />
+<code>import editeurpanovisu.gpu.InterpolationMethod;</code><br />
+<code>import java.util.logging.Level;</code><br />
+<code>import java.util.logging.Logger;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de VisualiseurImagesPanoramiques.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="VisualiseurImagesPanoramiques_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2VisualiseurImagesPanoramiques_8java" alt=""/></div>
+<div class="center"><img src="VisualiseurImagesPanoramiques_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2VisualiseurImagesPanoramiques_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2VisualiseurImagesPanoramiques_8java" id="asrc_2editeurpanovisu_2VisualiseurImagesPanoramiques_8java">
-<area shape="rect" title=" " alt="" coords="5,5,276,45"/>
-<area shape="rect" title=" " alt="" coords="40,93,241,133"/>
-<area shape="poly" title=" " alt="" coords="143,46,143,79,138,79,138,46"/>
+<area shape="rect" title=" " alt="" coords="3566,5,3835,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,206,143"/>
+<area shape="poly" title=" " alt="" coords="3563,29,2907,32,1946,40,1438,48,959,61,542,78,221,100,221,95,541,72,959,55,1438,43,1946,35,2907,27,3568,29"/>
+<area shape="rect" title=" " alt="" coords="229,98,430,143"/>
+<area shape="poly" title=" " alt="" coords="3562,29,2945,33,2049,42,1577,50,1131,63,743,79,445,100,445,95,743,74,1131,57,1577,45,2049,37,2945,28,3568,29"/>
+<area shape="rect" title=" " alt="" coords="453,98,654,143"/>
+<area shape="poly" title=" " alt="" coords="3563,29,2984,35,2153,44,1716,53,1304,65,946,81,669,101,669,95,945,75,1304,60,1716,48,2153,39,2984,29,3568,29"/>
+<area shape="rect" title=" " alt="" coords="678,106,845,134"/>
+<area shape="poly" title=" " alt="" coords="3562,29,3010,33,2227,42,1819,50,1436,62,1106,79,856,101,827,105,827,100,856,95,1106,74,1436,57,1818,45,2227,36,3010,28,3568,29"/>
+<area shape="rect" title=" " alt="" coords="868,106,1052,134"/>
+<area shape="poly" title=" " alt="" coords="3562,29,3047,36,2324,46,1948,55,1596,66,1293,82,1063,101,1031,106,1030,100,1063,95,1292,76,1596,61,1948,49,2323,41,3046,30,3568,29"/>
+<area shape="rect" title=" " alt="" coords="1076,106,1277,134"/>
+<area shape="poly" title=" " alt="" coords="3562,30,3086,38,2429,50,1770,70,1496,84,1288,101,1251,106,1251,101,1288,95,1496,79,1770,65,2429,45,3086,33,3568,30"/>
+<area shape="rect" title=" " alt="" coords="1301,106,1494,134"/>
+<area shape="poly" title=" " alt="" coords="3562,30,3125,39,2531,52,1939,72,1693,85,1506,101,1471,106,1470,100,1505,95,1692,80,1939,66,2531,46,3125,34,3568,30"/>
+<area shape="rect" title=" " alt="" coords="1518,106,1704,134"/>
+<area shape="poly" title=" " alt="" coords="3562,31,3164,41,2631,54,2102,73,1883,86,1716,101,1683,106,1683,100,1716,95,1883,81,2102,68,2631,48,3164,35,3568,31"/>
+<area shape="rect" title=" " alt="" coords="1728,106,1966,134"/>
+<area shape="poly" title=" " alt="" coords="3563,29,3277,35,2883,44,2433,65,2203,81,1978,101,1934,106,1934,101,1977,95,2203,75,2433,60,2883,39,3277,29,3568,29"/>
+<area shape="rect" title=" " alt="" coords="1990,106,2144,134"/>
+<area shape="poly" title=" " alt="" coords="3562,32,2840,56,2445,76,2281,87,2157,101,2130,105,2130,100,2156,95,2281,82,2444,70,2840,51,3568,32"/>
+<area shape="rect" title=" " alt="" coords="2168,106,2315,134"/>
+<area shape="poly" title=" " alt="" coords="3568,32,2923,58,2578,77,2436,88,2327,101,2302,105,2302,100,2326,95,2435,83,2578,72,2923,53,3562,33"/>
+<area shape="rect" title=" " alt="" coords="2339,98,2523,143"/>
+<area shape="poly" title=" " alt="" coords="3562,31,3367,39,3113,50,2829,70,2538,100,2538,95,2828,65,3113,45,3367,34,3568,31"/>
+<area shape="rect" title=" " alt="" coords="2546,106,2718,134"/>
+<area shape="poly" title=" " alt="" coords="3568,32,3397,42,3188,54,2959,73,2730,101,2702,105,2701,100,2729,95,2958,68,3188,49,3396,37,3562,33"/>
+<area shape="rect" title=" " alt="" coords="2741,106,2942,134"/>
+<area shape="poly" title=" " alt="" coords="3568,38,3283,63,3118,80,2954,101,2921,106,2920,101,2953,95,3117,75,3282,58,3562,38"/>
+<area shape="rect" title=" " alt="" coords="2965,106,3158,134"/>
+<area shape="poly" title=" " alt="" coords="3568,44,3378,70,3170,101,3140,106,3140,100,3169,95,3377,65,3562,44"/>
+<area shape="rect" title=" " alt="" coords="3182,106,3376,134"/>
+<area shape="poly" title=" " alt="" coords="3602,50,3356,105,3355,100,3597,51"/>
+<area shape="rect" title=" " alt="" coords="3400,98,3584,143"/>
+<area shape="poly" title=" " alt="" coords="3653,50,3556,94,3555,89,3648,51"/>
+<area shape="rect" title=" " alt="" coords="3608,98,3792,143"/>
+<area shape="poly" title=" " alt="" coords="3702,48,3702,84,3698,81,3698,52"/>
+<area shape="rect" title=" " alt="" coords="3816,98,4024,143"/>
+<area shape="poly" title=" " alt="" coords="3753,48,3856,92,3851,91,3752,53"/>
+<area shape="rect" title=" " alt="" coords="4048,106,4278,134"/>
+<area shape="poly" title=" " alt="" coords="3811,48,4083,103,4078,103,3811,53"/>
+<area shape="rect" title=" " alt="" coords="4301,106,4531,134"/>
+<area shape="poly" title=" " alt="" coords="3835,40,4049,64,4290,95,4328,104,4323,103,4289,101,4048,70,3835,46"/>
+<area shape="rect" title=" " alt="" coords="4556,106,4805,134"/>
+<area shape="poly" title=" " alt="" coords="3836,34,4159,58,4543,95,4588,104,4583,103,4543,101,4158,63,3835,40"/>
+<area shape="rect" title=" " alt="" coords="4829,106,5008,134"/>
+<area shape="poly" title=" " alt="" coords="3835,28,4028,34,4273,46,4545,66,4818,95,4851,103,4845,103,4817,101,4545,71,4273,51,4028,40,3835,34"/>
+<area shape="rect" title=" " alt="" coords="5033,98,5218,143"/>
+<area shape="poly" title=" " alt="" coords="3835,27,4058,31,4350,42,4681,62,4851,77,5020,98,5015,98,4850,82,4681,67,4350,47,4058,36,3835,32"/>
+<area shape="rect" title=" " alt="" coords="5243,106,5448,134"/>
+<area shape="poly" title=" " alt="" coords="3835,26,4094,29,4441,39,4834,60,5035,76,5231,95,5270,103,5265,103,5231,101,5034,81,4834,65,4441,45,4094,35,3835,32"/>
+<area shape="rect" title=" " alt="" coords="5472,106,5651,134"/>
+<area shape="poly" title=" " alt="" coords="3835,29,4663,50,5124,70,5315,82,5460,95,5495,103,5489,103,5460,101,5315,87,5124,75,4663,56,3835,34"/>
+<area shape="rect" title=" " alt="" coords="5675,106,5891,134"/>
+<area shape="poly" title=" " alt="" coords="3835,29,4760,51,5281,70,5498,82,5663,95,5706,104,5700,103,5663,101,5498,87,5281,76,4760,56,3835,34"/>
+<area shape="rect" title=" " alt="" coords="5915,106,6112,134"/>
+<area shape="poly" title=" " alt="" coords="3835,28,4277,34,4873,47,5468,67,5715,80,5903,95,5941,103,5936,103,5903,101,5715,85,5468,72,4873,52,4277,40,3835,33"/>
+<area shape="rect" title=" " alt="" coords="6136,106,6355,134"/>
+<area shape="poly" title=" " alt="" coords="3835,28,4316,34,4977,46,5639,66,5915,80,6124,95,6167,104,6162,103,6124,101,5915,85,5639,72,4977,52,4316,39,3835,33"/>
+<area shape="rect" title=" " alt="" coords="6380,106,6527,134"/>
+<area shape="poly" title=" " alt="" coords="3835,26,4359,27,5091,36,5471,44,5828,57,6135,73,6367,95,6396,103,6390,102,6366,101,6134,79,5828,62,5471,50,5091,41,4359,33,3835,31"/>
+<area shape="rect" title=" " alt="" coords="6551,98,6756,143"/>
+<area shape="poly" title=" " alt="" coords="3835,27,4383,31,5157,41,5945,62,6278,77,6538,98,6533,98,6278,82,5945,67,5157,46,4383,36,3835,32"/>
+<area shape="rect" title=" " alt="" coords="6780,98,6980,143"/>
+<area shape="poly" title=" " alt="" coords="3835,26,4423,29,5263,38,5705,47,6123,59,6486,75,6768,98,6762,98,6485,80,6122,64,5705,52,5263,44,4423,34,3835,32"/>
+<area shape="rect" title=" " alt="" coords="7004,98,7245,143"/>
+<area shape="poly" title=" " alt="" coords="3835,27,4461,30,5366,40,6294,61,6686,76,6990,98,6985,98,6686,81,6294,66,5366,46,4461,36,3835,32"/>
+<area shape="rect" title=" " alt="" coords="7270,106,7435,134"/>
+<area shape="poly" title=" " alt="" coords="3835,27,4579,34,5646,48,6663,68,7037,81,7258,95,7290,103,7285,103,7257,101,7037,86,6663,73,5646,53,4578,40,3835,33"/>
+<area shape="rect" title=" " alt="" coords="7458,106,7633,134"/>
+<area shape="poly" title=" " alt="" coords="3835,27,4613,34,5740,47,6817,68,7213,81,7447,95,7481,103,7475,103,7447,101,7213,86,6817,73,5740,53,4613,39,3835,33"/>
 </map>
 </div>
 </div>
 <p><a href="VisualiseurImagesPanoramiques_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html">editeurpanovisu.VisualiseurImagesPanoramiques</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2EVisualiseurImagesPanoramiques" id="r_editeurpanovisu_2EVisualiseurImagesPanoramiques"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html">editeurpanovisu.VisualiseurImagesPanoramiques</a></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="VisualiseurImagesPanoramiques_8java.html">VisualiseurImagesPanoramiques.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="VisualiseurImagesPanoramiques_8java.html">VisualiseurImagesPanoramiques.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

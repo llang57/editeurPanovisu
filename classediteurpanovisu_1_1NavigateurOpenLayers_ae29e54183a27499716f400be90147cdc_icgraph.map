@@ -1,7 +1,10 @@
 <map id="editeurpanovisu.NavigateurOpenLayers.recupereCartographiesOpenLayers" name="editeurpanovisu.NavigateurOpenLayers.recupereCartographiesOpenLayers">
-<area shape="rect" id="Node000001" title=" " alt="" coords="575,5,825,60"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ae079f34d67363ee97cb8c0cbfee71823" title=" " alt="" coords="271,13,527,53"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="561,35,527,35,527,30,561,30"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a3a6dc2db0ee3eacba379c83d31c17903" title=" " alt="" coords="5,13,223,53"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,35,223,35,223,30,257,30"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="874,29,1125,91"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#ae079f34d67363ee97cb8c0cbfee71823" title=" " alt="" coords="571,38,826,82"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="856,60,827,63,827,58,862,60"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#a3a6dc2db0ee3eacba379c83d31c17903" title=" " alt="" coords="307,38,523,82"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="553,60,524,63,524,58,558,60"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1NavigateurOpenLayers.html#af630fce3d9e50d52340c42deefc607b7" title="Initialise NavigateurCarte en lazy loading (uniquement au premier appel) pour éviter l&#39;erreur &quot;textur..." alt="" coords="5,29,259,91"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="289,60,259,63,259,58,294,60"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="176,16,161,11,132,8,107,10,91,15,83,21,82,30,77,28,78,19,89,10,106,5,132,3,162,6,182,15"/>
 </map>

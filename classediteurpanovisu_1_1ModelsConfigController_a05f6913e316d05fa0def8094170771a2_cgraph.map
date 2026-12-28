@@ -1,0 +1,64 @@
+<map id="editeurpanovisu.ModelsConfigController.setupActions" name="editeurpanovisu.ModelsConfigController.setupActions">
+<area shape="rect" id="Node000001" title="Configuration des actions des boutons." alt="" coords="5,733,224,778"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a92f7178f4fff06842bca554ca71afadd" title="Ajouter un modèle Ollama." alt="" coords="290,352,508,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,731,371,407,373,412,135,734"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1ModelsConfigController.html#a9cde453d3cf35a19bf5b2ba5d71666b2" title="Ajouter un modèle OpenRouter." alt="" coords="285,283,514,327"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="115,732,124,657,149,551,169,493,195,436,228,384,270,338,277,334,274,339,274,342,233,387,200,439,174,495,154,552,130,658,120,733"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1ModelsConfigController.html#a1b4158d7b65381a9a302275ff375a6ca" title="Annuler et fermer." alt="" coords="290,629,508,674"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="161,731,271,684,296,677,291,681,273,689,164,735"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1ModelsConfigController.html#aeac9b6b2ab1e963aad35db8bf659dee9" title="Rafraîchir la disponibilité des modèles Ollama." alt="" coords="290,768,508,813"/>
+<area shape="poly" id="edge21_Node000001_Node000015" title=" " alt="" coords="223,766,277,774,272,776,225,772"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1ModelsConfigController.html#a3c71f4301961062f267f90a4e5d14a1f" title="Rafraîchir la disponibilité des modèles OpenRouter." alt="" coords="290,837,508,882"/>
+<area shape="poly" id="edge25_Node000001_Node000019" title=" " alt="" coords="162,776,273,823,296,832,291,833,271,827,163,781"/>
+<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1ModelsConfigController.html#a0f57d99b688f57b5cd75fb1d178a13ed" title="Supprimer un modèle Ollama." alt="" coords="287,932,512,977"/>
+<area shape="poly" id="edge29_Node000001_Node000021" title=" " alt="" coords="138,776,197,832,273,892,331,925,325,926,270,897,194,836,137,781"/>
+<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1ModelsConfigController.html#a93a7a5cd8306ab152511e23055730cfe" title="Supprimer un modèle OpenRouter." alt="" coords="272,1001,527,1046"/>
+<area shape="poly" id="edge32_Node000001_Node000024" title=" " alt="" coords="125,776,147,822,178,879,221,937,246,964,273,987,282,994,276,993,270,991,242,968,217,941,174,882,142,825,124,781"/>
+<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1ModelsConfigController.html#a543f9fb77b6241a42b25752dea8ad7b3" title="Sauvegarder et fermer." alt="" coords="290,699,508,743"/>
+<area shape="poly" id="edge35_Node000001_Node000025" title=" " alt="" coords="223,740,276,735,272,738,225,745"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a22ec41f0f0d5e1bfda1ff0044ae33a7c" title="Ouvre une URL dans le navigateur par défaut Compatible Linux/Windows/Mac." alt="" coords="604,421,822,466"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="503,395,596,416,591,418,504,400"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a3ad088ca7310fa4098801f71dcf8db68" title=" " alt="" coords="594,491,831,535"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="432,395,498,436,576,476,596,485,591,486,574,481,495,441,433,400"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#ac2b57839a20d131487852aefba8c9e8c" title=" " alt="" coords="588,75,838,119"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="507,352,525,338,543,313,550,287,551,262,548,236,545,209,546,183,554,156,573,130,580,127,576,131,577,133,559,158,551,184,551,209,553,235,556,262,556,288,548,315,529,342,511,356"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a3fab04db883afed08fc17898126f9219" title=" " alt="" coords="606,144,820,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="507,351,525,338,538,321,545,305,548,270,551,234,559,216,573,199,593,187,590,191,577,203,563,219,557,236,554,270,550,306,543,324,529,342,511,355"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a1ae493b06f71e2488a57cf63f1ef4fdb" title=" " alt="" coords="606,213,819,258"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="505,349,525,338,541,321,548,304,557,286,573,268,594,259,590,262,577,272,561,289,553,306,545,324,529,342,508,353"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a3d036eb0e8d4c144a209610c1cb9f1bb" title=" " alt="" coords="606,283,819,327"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="502,349,596,330,592,333,505,354"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a666bb2a16df583b0ec25397347bc3972" title=" " alt="" coords="606,352,819,397"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="508,372,593,373,588,376,510,377"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a5c179d065c1cf549250ec2aef08cb9a8" title=" " alt="" coords="606,560,819,605"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="417,394,482,470,527,511,576,545,594,556,589,556,574,550,523,515,478,473,417,399"/>
+<area shape="poly" id="edge11_Node000011_Node000003" title=" " alt="" coords="506,325,529,338,545,355,553,373,561,391,577,407,592,417,587,418,573,411,557,394,548,376,541,358,525,342,507,331"/>
+<area shape="poly" id="edge12_Node000011_Node000004" title=" " alt="" coords="511,325,529,338,543,355,550,373,554,409,557,444,563,460,577,476,584,484,579,484,573,480,559,463,551,445,548,409,545,375,538,358,525,342,512,330"/>
+<area shape="poly" id="edge13_Node000011_Node000005" title=" " alt="" coords="415,281,478,206,523,165,574,129,588,124,584,128,576,134,527,169,482,210,419,284"/>
+<area shape="poly" id="edge14_Node000011_Node000006" title=" " alt="" coords="431,280,495,239,574,199,596,192,592,196,576,203,498,243,434,284"/>
+<area shape="poly" id="edge15_Node000011_Node000007" title=" " alt="" coords="502,280,596,260,592,264,505,284"/>
+<area shape="poly" id="edge17_Node000011_Node000008" title=" " alt="" coords="513,303,593,304,588,306,516,307"/>
+<area shape="poly" id="edge18_Node000011_Node000009" title=" " alt="" coords="503,325,596,347,591,349,504,331"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#a2c03d8c5e16b5415010c91881e92929e" title=" " alt="" coords="606,5,819,50"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="408,281,431,234,467,174,515,113,543,84,574,60,593,51,590,55,576,65,546,88,519,116,471,177,436,237,413,283"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1ModelsConfigController.html#a87200e9680c4bcd51408dfa9e3711358" title="Fermer la fenêtre." alt="" coords="604,629,822,674"/>
+<area shape="poly" id="edge20_Node000013_Node000014" title=" " alt="" coords="508,649,590,651,585,653,510,654"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1ModelsConfigController.html#a2f3108e5433af56ac18f4cc6467b3aae" title="Chargement des données Ollama." alt="" coords="604,768,822,813"/>
+<area shape="poly" id="edge22_Node000015_Node000016" title=" " alt="" coords="508,788,590,790,585,791,509,793"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1ModelsConfigController.html#a3e8a6bfe7a28442c6549f1b0301763fb" title="Met à jour les configurations depuis les tables." alt="" coords="592,699,833,743"/>
+<area shape="poly" id="edge23_Node000015_Node000017" title=" " alt="" coords="503,765,596,746,591,748,505,770"/>
+<area shape="rect" id="Node000018" href="$leaflet_8js.html#a1d65f9ed6dcf047a15e74bf42381d1b3" title=" " alt="" coords="693,836,732,864"/>
+<area shape="poly" id="edge24_Node000015_Node000018" title=" " alt="" coords="509,809,576,822,681,844,676,845,574,828,509,815"/>
+<area shape="poly" id="edge27_Node000019_Node000017" title=" " alt="" coords="505,834,525,823,541,807,548,789,557,771,573,754,580,752,585,750,577,758,561,774,553,791,545,810,529,827,508,839"/>
+<area shape="poly" id="edge28_Node000019_Node000018" title=" " alt="" coords="508,854,681,851,675,852,509,859"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1ModelsConfigController.html#adf708a39dbd6b8862e8dd1201c7bf330" title="Chargement des données OpenRouter." alt="" coords="600,888,825,933"/>
+<area shape="poly" id="edge26_Node000019_Node000020" title=" " alt="" coords="509,875,588,889,583,890,509,880"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html#aae9bb19e3d1771bc5905c9b5e079922e" title=" " alt="" coords="587,957,838,1002"/>
+<area shape="poly" id="edge30_Node000021_Node000022" title=" " alt="" coords="512,961,574,968,569,968,512,966"/>
+<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1ModelsConfigController_1_1ModelEntryWrapper.html#a407b13836fa042b8789e27c4e5bcf761" title=" " alt="" coords="575,1027,850,1071"/>
+<area shape="poly" id="edge31_Node000021_Node000023" title=" " alt="" coords="494,975,528,987,552,999,576,1012,598,1022,593,1021,574,1017,550,1004,526,991,493,980"/>
+<area shape="poly" id="edge33_Node000024_Node000022" title=" " alt="" coords="527,1003,569,1000,574,999,528,1008"/>
+<area shape="poly" id="edge34_Node000024_Node000023" title=" " alt="" coords="528,1031,562,1037,557,1037,527,1037"/>
+<area shape="poly" id="edge36_Node000025_Node000014" title=" " alt="" coords="503,696,596,677,591,679,505,700"/>
+<area shape="poly" id="edge37_Node000025_Node000017" title=" " alt="" coords="508,718,580,720,574,722,510,724"/>
+</map>

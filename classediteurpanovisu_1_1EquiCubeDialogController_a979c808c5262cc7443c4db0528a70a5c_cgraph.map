@@ -1,81 +1,83 @@
 <map id="editeurpanovisu.EquiCubeDialogController.tskTraitement" name="editeurpanovisu.EquiCubeDialogController.tskTraitement">
-<area shape="rect" id="Node000001" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="5,49,227,89"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ab7046ae25351b998b61260f82cabe8" title=" " alt="" coords="360,5,399,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,46,346,22,347,27,221,51"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1717,675,1756,700"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="227,66,660,66,1255,66,1321,63,1380,56,1483,45,1531,47,1577,59,1623,83,1671,124,1685,155,1697,211,1717,368,1730,538,1737,661,1731,661,1724,539,1711,369,1692,212,1680,157,1667,128,1620,88,1575,64,1530,52,1483,50,1380,62,1321,68,1255,71,660,71,227,71"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="275,1001,484,1041"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="125,88,371,987,366,988,120,90"/>
-<area shape="poly" id="edge38_Node000004_Node000003" title=" " alt="" coords="388,1040,405,1089,433,1153,453,1186,476,1218,503,1246,533,1269,590,1299,640,1315,687,1322,733,1322,832,1310,889,1303,955,1301,1255,1301,1321,1304,1380,1313,1482,1330,1529,1332,1574,1324,1620,1302,1667,1264,1681,1235,1693,1178,1712,1015,1725,840,1732,714,1737,714,1730,840,1718,1016,1698,1179,1686,1236,1671,1268,1623,1307,1576,1329,1529,1337,1482,1336,1379,1318,1320,1310,1255,1306,955,1306,890,1309,832,1315,733,1327,687,1328,639,1321,588,1304,531,1274,499,1250,472,1221,448,1189,429,1155,400,1091,383,1042"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)" alt="" coords="839,1087,1075,1127"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="484,1034,825,1085,824,1090,484,1039"/>
-<area shape="rect" id="Node000007" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="1532,925,1571,951"/>
-<area shape="poly" id="edge37_Node000004_Node000007" title=" " alt="" coords="419,998,471,976,531,958,678,934,829,920,978,913,1121,911,1365,920,1519,932,1518,937,1365,925,1121,917,979,918,830,925,679,939,533,963,473,981,421,1003"/>
-<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a40e8eab00c695efd2b7f4403be260feb" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="543,579,779,619"/>
-<area shape="poly" id="edge11_Node000004_Node000010" title=" " alt="" coords="392,999,637,630,641,632,396,1002"/>
-<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac16a47fd8d8c27b8be3304abb86b5f05" title=" " alt="" coords="562,229,761,269"/>
-<area shape="poly" id="edge39_Node000004_Node000022" title=" " alt="" coords="384,1000,442,821,529,566,592,405,644,281,649,283,597,407,535,568,447,823,389,1001"/>
-<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a54bb4a3d5ddcc81d0a59f84bda4830cf" title="Définit la valeur de strTypeFichierTransf." alt="" coords="532,973,791,1013"/>
-<area shape="poly" id="edge41_Node000004_Node000023" title=" " alt="" coords="484,1008,518,1004,519,1010,485,1013"/>
-<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1ReadWriteImage.html#a7b400a8c48ae7235834aacc7e1729893" title=" " alt="" coords="857,1023,1056,1063"/>
-<area shape="poly" id="edge43_Node000004_Node000024" title=" " alt="" coords="484,1022,843,1036,843,1042,484,1027"/>
-<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac875b8819ddfbadc3482dab5e043f16b" title=" " alt="" coords="857,1151,1056,1191"/>
-<area shape="poly" id="edge48_Node000004_Node000026" title=" " alt="" coords="421,1039,474,1063,533,1085,613,1107,695,1126,844,1153,843,1159,694,1131,612,1113,531,1090,472,1067,419,1043"/>
-<area shape="rect" id="Node000027" href="$classediteurpanovisu_1_1ReadWriteImage.html#a51b638334cf7682f0af306be38141133" title=" " alt="" coords="562,1219,761,1259"/>
-<area shape="poly" id="edge51_Node000004_Node000027" title=" " alt="" coords="397,1039,453,1107,491,1145,533,1180,591,1212,589,1216,531,1184,488,1149,449,1110,393,1043"/>
-<area shape="poly" id="edge10_Node000005_Node000003" title=" " alt="" coords="1064,1125,1220,1149,1400,1166,1485,1168,1562,1163,1624,1150,1649,1140,1667,1128,1688,1099,1704,1054,1716,997,1724,934,1732,808,1733,714,1738,714,1737,808,1729,935,1721,998,1709,1055,1693,1101,1671,1132,1651,1145,1626,1155,1563,1169,1485,1173,1399,1171,1220,1154,1063,1130"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="1136,858,1372,898"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1050,1085,1073,1073,1123,1035,1167,991,1203,946,1231,908,1235,911,1208,950,1171,995,1127,1039,1076,1078,1052,1089"/>
-<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="1372,884,1457,887,1543,886,1618,877,1647,869,1668,858,1684,844,1697,827,1716,788,1726,748,1731,714,1737,714,1732,749,1721,790,1701,830,1688,848,1671,863,1649,874,1619,882,1543,891,1457,893,1372,890"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1354,895,1519,929,1518,934,1353,901"/>
-<area shape="rect" id="Node000008" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="1532,775,1571,800"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1302,855,1363,832,1433,809,1518,790,1519,795,1434,814,1365,837,1304,860"/>
-<area shape="rect" id="Node000009" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="1532,824,1571,849"/>
-<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="1372,859,1518,838,1519,844,1373,864"/>
-<area shape="poly" id="edge36_Node000010_Node000003" title=" " alt="" coords="685,577,837,452,913,387,971,334,1033,287,1073,265,1122,244,1174,225,1242,207,1321,189,1404,176,1486,168,1561,168,1625,179,1651,189,1671,203,1684,217,1695,237,1712,288,1724,351,1732,420,1739,559,1739,661,1733,661,1733,559,1727,421,1719,351,1707,289,1690,239,1679,220,1668,207,1648,194,1623,184,1561,174,1486,173,1404,181,1322,194,1244,212,1176,230,1124,248,1075,270,1036,292,974,338,916,391,840,456,688,581"/>
-<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)" alt="" coords="1136,693,1372,733"/>
-<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="767,617,1135,687,1134,693,766,622"/>
-<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="839,466,1075,506"/>
-<area shape="poly" id="edge19_Node000010_Node000014" title=" " alt="" coords="713,577,890,509,892,514,715,582"/>
-<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="1372,704,1704,686,1704,692,1372,709"/>
-<area shape="poly" id="edge13_Node000011_Node000007" title=" " alt="" coords="1280,731,1348,790,1435,859,1522,917,1519,922,1432,863,1345,794,1277,735"/>
-<area shape="poly" id="edge14_Node000011_Node000008" title=" " alt="" coords="1325,730,1434,759,1519,778,1518,784,1433,765,1323,735"/>
-<area shape="poly" id="edge17_Node000011_Node000009" title=" " alt="" coords="1287,731,1353,770,1434,809,1478,822,1519,830,1518,835,1477,827,1432,814,1350,775,1284,735"/>
-<area shape="rect" id="Node000012" href="$leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="1532,624,1571,649"/>
-<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="1332,690,1517,642,1519,647,1334,695"/>
-<area shape="rect" id="Node000013" href="$leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="1532,725,1571,751"/>
-<area shape="poly" id="edge18_Node000011_Node000013" title=" " alt="" coords="1372,720,1519,733,1518,738,1372,725"/>
-<area shape="poly" id="edge35_Node000014_Node000003" title=" " alt="" coords="995,463,1054,436,1122,411,1244,380,1404,349,1486,340,1561,338,1624,347,1650,356,1671,369,1687,390,1700,421,1720,503,1731,591,1737,661,1731,661,1726,592,1714,504,1695,423,1683,393,1668,373,1648,361,1623,352,1560,344,1486,345,1405,354,1245,385,1123,417,1056,441,997,468"/>
-<area shape="poly" id="edge26_Node000014_Node000011" title=" " alt="" coords="986,504,1217,682,1214,686,983,508"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="1123,507,1385,547"/>
-<area shape="poly" id="edge20_Node000014_Node000015" title=" " alt="" coords="1075,500,1109,505,1109,510,1075,505"/>
-<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="1123,426,1385,466"/>
-<area shape="poly" id="edge27_Node000014_Node000019" title=" " alt="" coords="1075,467,1109,463,1109,468,1075,473"/>
-<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="1133,258,1375,298"/>
-<area shape="poly" id="edge31_Node000014_Node000020" title=" " alt="" coords="970,464,1030,391,1073,350,1121,314,1149,301,1151,305,1124,319,1077,354,1034,395,974,467"/>
-<area shape="poly" id="edge22_Node000015_Node000003" title=" " alt="" coords="1386,522,1468,524,1550,530,1621,541,1649,549,1671,560,1694,581,1712,608,1732,660,1727,662,1707,610,1690,585,1668,564,1647,554,1620,546,1549,535,1467,529,1386,528"/>
-<area shape="poly" id="edge23_Node000015_Node000012" title=" " alt="" coords="1293,545,1358,578,1434,609,1478,621,1519,629,1518,634,1477,626,1432,614,1355,582,1290,550"/>
-<area shape="rect" id="Node000016" href="$leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="1532,575,1571,600"/>
-<area shape="poly" id="edge21_Node000015_Node000016" title=" " alt="" coords="1354,545,1519,578,1518,584,1353,550"/>
-<area shape="rect" id="Node000017" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="1532,473,1571,499"/>
-<area shape="poly" id="edge24_Node000015_Node000017" title=" " alt="" coords="1385,506,1518,488,1519,493,1386,512"/>
-<area shape="rect" id="Node000018" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="1532,424,1571,449"/>
-<area shape="poly" id="edge25_Node000015_Node000018" title=" " alt="" coords="1308,505,1433,458,1518,439,1519,444,1434,463,1309,510"/>
-<area shape="poly" id="edge28_Node000019_Node000003" title=" " alt="" coords="1296,423,1373,394,1420,380,1472,370,1524,366,1576,369,1626,383,1671,409,1685,427,1698,454,1716,524,1729,599,1736,661,1730,661,1723,600,1711,525,1693,455,1681,430,1668,413,1624,388,1576,374,1524,371,1472,375,1422,385,1374,399,1297,428"/>
-<area shape="poly" id="edge29_Node000019_Node000017" title=" " alt="" coords="1386,461,1519,479,1518,484,1385,466"/>
-<area shape="poly" id="edge30_Node000019_Node000018" title=" " alt="" coords="1385,439,1518,435,1518,440,1386,445"/>
-<area shape="poly" id="edge34_Node000020_Node000003" title=" " alt="" coords="1296,255,1373,225,1422,211,1473,201,1526,197,1578,201,1627,216,1671,244,1693,275,1709,321,1721,378,1729,441,1737,567,1738,661,1733,661,1732,567,1724,441,1715,379,1704,322,1688,277,1667,248,1625,221,1577,207,1526,202,1474,206,1423,216,1375,230,1297,260"/>
-<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="1433,258,1669,298"/>
-<area shape="poly" id="edge32_Node000020_Node000021" title=" " alt="" coords="1376,275,1420,275,1420,281,1376,281"/>
-<area shape="poly" id="edge33_Node000021_Node000003" title=" " alt="" coords="1648,296,1671,315,1687,342,1700,381,1720,479,1731,582,1737,661,1731,661,1726,583,1714,480,1695,382,1682,344,1667,318,1644,300"/>
-<area shape="poly" id="edge40_Node000022_Node000003" title=" " alt="" coords="741,226,956,178,1092,152,1233,131,1371,118,1497,117,1551,122,1600,132,1640,147,1671,167,1685,194,1697,245,1716,389,1730,546,1737,661,1731,661,1724,546,1711,390,1692,246,1680,196,1667,170,1638,151,1598,137,1551,128,1496,122,1372,124,1234,136,1092,157,957,183,742,231"/>
-<area shape="poly" id="edge42_Node000023_Node000003" title=" " alt="" coords="791,995,1027,1000,1301,1000,1429,996,1540,989,1622,977,1650,969,1668,960,1681,943,1692,918,1711,849,1723,774,1730,713,1736,714,1729,775,1716,850,1697,920,1685,946,1671,964,1652,974,1624,982,1540,994,1430,1002,1301,1006,1027,1005,791,1000"/>
-<area shape="poly" id="edge47_Node000024_Node000003" title=" " alt="" coords="1056,1042,1223,1043,1415,1039,1580,1027,1637,1018,1668,1005,1682,985,1695,954,1714,872,1726,784,1731,714,1737,714,1731,784,1719,873,1700,956,1687,988,1671,1009,1638,1023,1581,1033,1415,1044,1223,1048,1056,1048"/>
-<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1ReadWriteImage.html#ae93614e117cb7a4718f4ac3d5fd33c4e" title=" " alt="" coords="1150,1074,1358,1114"/>
-<area shape="poly" id="edge44_Node000024_Node000025" title=" " alt="" coords="1057,1058,1137,1071,1136,1077,1056,1063"/>
-<area shape="poly" id="edge46_Node000025_Node000003" title=" " alt="" coords="1342,1111,1420,1121,1507,1119,1551,1113,1593,1100,1632,1082,1667,1056,1684,1032,1698,995,1717,897,1728,793,1732,714,1737,714,1733,794,1723,898,1703,996,1689,1034,1671,1060,1635,1086,1595,1105,1552,1118,1508,1125,1420,1126,1341,1117"/>
-<area shape="poly" id="edge45_Node000025_Node000007" title=" " alt="" coords="1292,1072,1519,952,1521,956,1295,1076"/>
-<area shape="poly" id="edge50_Node000026_Node000003" title=" " alt="" coords="1056,1185,1213,1205,1395,1218,1482,1218,1560,1212,1624,1198,1648,1187,1667,1175,1679,1151,1691,1105,1710,970,1723,823,1731,714,1736,714,1729,823,1715,971,1696,1106,1684,1153,1671,1178,1651,1192,1625,1203,1561,1217,1482,1224,1394,1223,1212,1210,1056,1190"/>
-<area shape="poly" id="edge49_Node000026_Node000025" title=" " alt="" coords="1034,1149,1162,1115,1164,1120,1035,1154"/>
-<area shape="poly" id="edge52_Node000027_Node000003" title=" " alt="" coords="761,1243,995,1254,1280,1260,1416,1259,1533,1253,1621,1242,1650,1234,1667,1224,1680,1197,1692,1146,1712,996,1725,833,1731,714,1737,714,1730,833,1717,996,1698,1146,1686,1199,1671,1228,1652,1239,1622,1247,1533,1259,1416,1264,1280,1266,995,1259,761,1248"/>
+<area shape="rect" id="Node000001" title="Crée la tâche de traitement de transformation d&#39;image." alt="" coords="5,274,226,318"/>
+<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ab7046ae25351b998b61260f82cabe8" title=" " alt="" coords="359,251,397,279"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,281,345,267,341,271,228,285"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EquiCubeDialogController.html#a859d7bcbdb37f828495100df8fa4f397" title=" " alt="" coords="274,303,482,348"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,306,260,310,256,313,227,311"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a1996d35a9e7dcf6f2802baad590febb5" title="Transformation cube vers équirectangulaire (version CPU originale)." alt="" coords="836,243,1072,288"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="481,310,530,304,823,276,819,279,530,309,484,314"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="1544,186,1583,214"/>
+<area shape="poly" id="edge38_Node000003_Node000006" title=" " alt="" coords="466,301,480,289,495,266,502,244,500,197,498,174,500,151,509,129,528,109,591,68,658,38,728,18,801,7,875,3,950,6,1025,14,1099,27,1238,63,1362,106,1462,148,1533,183,1528,183,1460,153,1360,111,1237,68,1097,32,1024,19,950,11,875,8,801,12,729,23,659,43,593,73,532,113,514,132,505,152,504,174,505,197,507,244,500,269,484,292,470,304"/>
+<area shape="rect" id="Node000007" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="1544,245,1583,272"/>
+<area shape="poly" id="edge39_Node000003_Node000007" title=" " alt="" coords="482,326,654,328,878,327,1129,316,1257,307,1382,293,1429,283,1531,264,1526,266,1431,288,1382,299,1257,312,1130,321,878,332,654,334,483,331"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a40e8eab00c695efd2b7f4403be260feb" title="Transformation Équirectangulaire vers Cube avec routage automatique GPU/CPU Cette méthode détecte aut..." alt="" coords="542,363,777,408"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="482,345,539,358,534,360,483,350"/>
+<area shape="rect" id="Node000029" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac16a47fd8d8c27b8be3304abb86b5f05" title=" " alt="" coords="560,432,758,477"/>
+<area shape="poly" id="edge40_Node000003_Node000029" title=" " alt="" coords="409,345,465,382,531,417,549,426,544,427,529,422,463,387,410,351"/>
+<area shape="rect" id="Node000030" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a54bb4a3d5ddcc81d0a59f84bda4830cf" title="Définit la valeur de strTypeFichierTransf." alt="" coords="530,502,788,546"/>
+<area shape="poly" id="edge41_Node000003_Node000030" title=" " alt="" coords="394,345,450,416,488,455,531,487,543,495,537,495,529,491,485,459,446,420,394,351"/>
+<area shape="rect" id="Node000031" href="$classediteurpanovisu_1_1ReadWriteImage.html#a7b400a8c48ae7235834aacc7e1729893" title=" " alt="" coords="560,123,758,168"/>
+<area shape="poly" id="edge42_Node000003_Node000031" title=" " alt="" coords="464,300,480,289,491,275,498,262,503,234,508,206,516,192,528,178,548,167,544,171,532,182,520,195,513,208,508,235,503,264,496,278,484,293,468,304"/>
+<area shape="rect" id="Node000033" href="$classediteurpanovisu_1_1ReadWriteImage.html#ac875b8819ddfbadc3482dab5e043f16b" title=" " alt="" coords="560,192,758,237"/>
+<area shape="poly" id="edge45_Node000003_Node000033" title=" " alt="" coords="454,300,481,288,504,271,529,254,562,241,558,244,531,258,508,275,483,293,457,305"/>
+<area shape="rect" id="Node000034" href="$classediteurpanovisu_1_1ReadWriteImage.html#a51b638334cf7682f0af306be38141133" title=" " alt="" coords="560,571,758,616"/>
+<area shape="poly" id="edge47_Node000003_Node000034" title=" " alt="" coords="388,345,409,392,439,449,480,507,504,533,532,556,548,568,543,568,528,561,501,537,476,510,435,451,404,394,387,351"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#af0f384302a39c7d25e2e1606038d07d8" title="Version CPU de cube2rect Convertit les 6 faces d&#39;un cube en image équirectangulaire." alt="" coords="1133,239,1368,284"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1071,261,1120,262,1115,264,1073,266"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1367,236,1532,206,1527,207,1369,241"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="1368,258,1531,258,1526,260,1369,263"/>
+<area shape="rect" id="Node000008" href="$leaflet_8js.html#a873cae0273c5a7d9673544bbe0a6fe8b" title=" " alt="" coords="1544,297,1583,324"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="1369,277,1531,305,1526,306,1369,282"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1TransformationsPanoramique.html#a0cc52e5ea8c62bf993d60216992d1993" title="Transformation Équirectangulaire vers Cube (version CPU originale)." alt="" coords="1133,363,1368,408"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="777,383,1120,384,1115,386,778,388"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a6facf226b3dd260d666e4d2c34591315" title="Transformation Équirectangulaire vers Cube accélérée par GPU." alt="" coords="836,496,1072,541"/>
+<area shape="poly" id="edge15_Node000009_Node000013" title=" " alt="" coords="756,405,789,417,854,450,911,487,906,487,851,455,787,422,757,411"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a65cc6674dbee14bcf2d3f11f06a26e4b" title="Récupère l&#39;instance unique du gestionnaire GPU." alt="" coords="1430,816,1697,861"/>
+<area shape="poly" id="edge37_Node000009_Node000018" title=" " alt="" coords="772,405,790,418,804,434,813,450,819,483,823,516,829,533,839,552,901,643,956,709,988,736,1024,761,1067,785,1121,809,1193,833,1269,846,1344,852,1417,854,1412,854,1344,857,1268,851,1192,838,1119,814,1065,790,1021,766,984,740,953,713,896,646,834,555,824,535,818,517,814,483,808,452,800,437,787,422,772,411"/>
+<area shape="poly" id="edge10_Node000010_Node000006" title=" " alt="" coords="1291,360,1335,331,1380,294,1394,277,1402,261,1412,246,1428,231,1453,218,1479,209,1532,201,1527,203,1481,214,1455,223,1432,235,1416,249,1407,264,1398,280,1384,298,1338,335,1293,365"/>
+<area shape="poly" id="edge11_Node000010_Node000007" title=" " alt="" coords="1346,360,1380,342,1395,328,1403,313,1412,297,1429,283,1453,271,1480,263,1531,258,1526,260,1481,269,1455,276,1431,287,1416,301,1408,315,1399,331,1384,346,1348,365"/>
+<area shape="poly" id="edge13_Node000010_Node000008" title=" " alt="" coords="1332,360,1429,335,1531,316,1526,317,1431,340,1334,365"/>
+<area shape="rect" id="Node000011" href="$leaflet_8js.html#ad6ed3998db5d3752930802ce2c9ddef7" title=" " alt="" coords="1544,401,1583,428"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="1369,394,1531,411,1526,412,1369,399"/>
+<area shape="rect" id="Node000012" href="$leaflet_8js.html#a225602860fb21629c65836853697cc39" title=" " alt="" coords="1544,349,1583,376"/>
+<area shape="poly" id="edge14_Node000010_Node000012" title=" " alt="" coords="1368,374,1531,364,1526,366,1369,379"/>
+<area shape="poly" id="edge21_Node000013_Node000010" title=" " alt="" coords="1005,493,1183,415,1188,413,1007,498"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a388060ab2185713a0e2795327a767a55" title="Convertit un buffer RGBA OpenCL en WritableImage JavaFX." alt="" coords="1120,462,1382,506"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1071,502,1107,500,1102,502,1073,507"/>
+<area shape="poly" id="edge22_Node000013_Node000018" title=" " alt="" coords="967,539,991,582,1024,634,1068,688,1094,712,1121,732,1172,755,1245,777,1417,815,1412,815,1244,782,1170,760,1118,737,1090,716,1064,691,1020,638,986,585,965,544"/>
+<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a578f7c9a63ac6b50e7348a20ce155a5d" title="Convertit une image JavaFX en buffer RGBA pour OpenCL." alt="" coords="1120,531,1382,576"/>
+<area shape="poly" id="edge27_Node000013_Node000023" title=" " alt="" coords="1072,530,1107,536,1102,536,1072,535"/>
+<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#a76ead707f2a4060d42944d2783888d0c" title="Initialise les programmes et kernels OpenCL Doit être appelé une seule fois au démarrage." alt="" coords="1130,678,1372,722"/>
+<area shape="poly" id="edge30_Node000013_Node000024" title=" " alt="" coords="993,539,1202,669,1197,669,992,544"/>
+<area shape="poly" id="edge18_Node000014_Node000011" title=" " alt="" coords="1344,458,1429,439,1531,420,1526,422,1431,444,1345,464"/>
+<area shape="rect" id="Node000015" href="$leaflet_8js.html#a0b6140e993237f978249c7632f6e0bd9" title=" " alt="" coords="1544,453,1583,480"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="1381,474,1532,468,1527,469,1382,479"/>
+<area shape="rect" id="Node000016" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="1544,557,1583,584"/>
+<area shape="poly" id="edge19_Node000014_Node000016" title=" " alt="" coords="1348,504,1383,516,1407,529,1431,541,1482,556,1532,566,1526,567,1481,561,1429,546,1405,534,1381,521,1348,510"/>
+<area shape="rect" id="Node000017" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="1544,505,1583,532"/>
+<area shape="poly" id="edge20_Node000014_Node000017" title=" " alt="" coords="1382,496,1532,515,1527,515,1382,501"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#a3ba0aa0d6379b3b216d07d19ee71e251" title="Constructeur privé (singleton)." alt="" coords="1745,816,1992,861"/>
+<area shape="poly" id="edge23_Node000018_Node000019" title=" " alt="" coords="1698,836,1733,839,1727,839,1698,841"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#ad758dc8906499865aeaf412236ba042c" title="Initialise OpenCL et détecte les GPU disponibles." alt="" coords="2040,825,2370,852"/>
+<area shape="poly" id="edge24_Node000019_Node000020" title=" " alt="" coords="1992,836,2027,839,2022,839,1992,841"/>
+<area shape="rect" id="Node000021" href="$leaflet_8js.html#acaad4b36c0476b761b674f28b36d565c" title=" " alt="" coords="2547,794,2586,822"/>
+<area shape="poly" id="edge25_Node000020_Node000021" title=" " alt="" coords="2370,822,2529,811,2535,811,2371,827"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1gpu_1_1GPUManager.html#af70605c6c0bf0dd246801d1c51fb90dc" title="Récupère les informations détaillées du GPU." alt="" coords="2418,846,2715,890"/>
+<area shape="poly" id="edge26_Node000020_Node000022" title=" " alt="" coords="2371,849,2405,855,2400,855,2370,855"/>
+<area shape="poly" id="edge28_Node000023_Node000016" title=" " alt="" coords="1382,558,1532,568,1527,569,1383,563"/>
+<area shape="poly" id="edge29_Node000023_Node000017" title=" " alt="" coords="1382,536,1532,522,1527,523,1383,541"/>
+<area shape="poly" id="edge32_Node000024_Node000018" title=" " alt="" coords="1334,720,1384,746,1399,760,1408,775,1417,789,1432,802,1442,810,1437,809,1428,806,1413,792,1403,778,1395,764,1380,750,1333,725"/>
+<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html#adf794835acd7ef94fdf5c72bb6677175" title="Récupère le log de build d&#39;un programme OpenCL Utile pour diagnostiquer les erreurs de compilation." alt="" coords="1446,678,1681,722"/>
+<area shape="poly" id="edge31_Node000024_Node000025" title=" " alt="" coords="1372,697,1433,700,1428,700,1373,703"/>
+<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a8ab212f67f6cafa33c1ecfbd00b830a0" title="Charge le kernel cube2equi." alt="" coords="1450,747,1677,792"/>
+<area shape="poly" id="edge33_Node000024_Node000026" title=" " alt="" coords="1355,720,1448,743,1442,743,1355,726"/>
+<area shape="rect" id="Node000028" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#a199ee6d627edf4b26a4e0f9cff7c8bf8" title="Charge le kernel equi2cube." alt="" coords="1450,608,1677,653"/>
+<area shape="poly" id="edge35_Node000024_Node000028" title=" " alt="" coords="1355,674,1442,657,1448,656,1356,680"/>
+<area shape="rect" id="Node000027" href="$classediteurpanovisu_1_1gpu_1_1GPUKernelLoader.html#af75a057bee5cbaaad3ea651050f058f0" title="Charge un kernel OpenCL depuis les ressources." alt="" coords="1755,678,1982,722"/>
+<area shape="poly" id="edge34_Node000026_Node000027" title=" " alt="" coords="1665,744,1750,727,1755,726,1666,749"/>
+<area shape="poly" id="edge36_Node000028_Node000027" title=" " alt="" coords="1665,651,1755,674,1750,673,1665,656"/>
+<area shape="rect" id="Node000032" href="$classediteurpanovisu_1_1ReadWriteImage.html#ae93614e117cb7a4718f4ac3d5fd33c4e" title=" " alt="" coords="850,174,1058,218"/>
+<area shape="poly" id="edge43_Node000031_Node000032" title=" " alt="" coords="758,160,838,175,833,176,759,165"/>
+<area shape="poly" id="edge44_Node000032_Node000006" title=" " alt="" coords="1058,194,1531,199,1527,201,1059,199"/>
+<area shape="poly" id="edge46_Node000033_Node000032" title=" " alt="" coords="758,206,837,202,832,205,760,211"/>
 </map>

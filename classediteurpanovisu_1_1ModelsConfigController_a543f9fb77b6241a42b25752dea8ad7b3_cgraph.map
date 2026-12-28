@@ -1,5 +1,7 @@
 <map id="editeurpanovisu.ModelsConfigController.saveAndClose" name="editeurpanovisu.ModelsConfigController.saveAndClose">
-<area shape="rect" id="Node000001" title="Sauvegarder et fermer." alt="" coords="5,5,224,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="272,13,311,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,23,258,23,258,28,224,28"/>
+<area shape="rect" id="Node000001" title="Sauvegarder et fermer." alt="" coords="5,40,224,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a87200e9680c4bcd51408dfa9e3711358" title="Fermer la fenêtre." alt="" coords="283,5,502,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,46,270,43,265,44,225,51"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#a3e8a6bfe7a28442c6549f1b0301763fb" title="Met à jour les configurations depuis les tables." alt="" coords="272,75,513,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,73,259,80,254,80,224,79"/>
 </map>

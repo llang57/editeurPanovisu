@@ -1,7 +1,11 @@
 <map id="editeurpanovisu.PanoramicCube.createQuadFace" name="editeurpanovisu.PanoramicCube.createQuadFace">
-<area shape="rect" id="Node000001" title="Crée un quad (TriangleMesh) à partir de 4 coins dans l&#39;ordre : top&#45;left, top&#45;right,..." alt="" coords="499,5,697,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1PanoramicCube.html#ae030a871c78c8d44cbaa9f08cb6c572b" title="Crée les 6 faces du cube panoramique." alt="" coords="252,5,451,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="485,28,451,28,451,23,485,23"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1PanoramicCube.html#a011d3c5a56b7428f54133c89693d66ff" title=" " alt="" coords="5,5,204,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="238,28,204,28,204,23,238,23"/>
+<area shape="rect" id="Node000001" title="Crée un quad (TriangleMesh) à partir de 4 coins dans l&#39;ordre : top&#45;left, top&#45;right,..." alt="" coords="1006,5,1204,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1PanoramicCube.html#ae030a871c78c8d44cbaa9f08cb6c572b" title="Crée les 6 faces du cube panoramique." alt="" coords="759,5,958,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="987,28,958,30,958,25,992,28"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1PanoramicCube.html#a011d3c5a56b7428f54133c89693d66ff" title=" " alt="" coords="513,5,711,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="741,28,712,30,712,25,746,28"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1PanoramicCube.html#ae3447e86fef1c622cc0a4ed3796b7982" title=" " alt="" coords="252,5,465,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="495,28,465,30,465,25,500,28"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="5,5,204,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="234,28,204,30,204,25,239,27"/>
 </map>

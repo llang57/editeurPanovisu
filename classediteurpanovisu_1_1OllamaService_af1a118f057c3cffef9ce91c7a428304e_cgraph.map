@@ -1,55 +1,56 @@
 <map id="editeurpanovisu.OllamaService.genererDescription" name="editeurpanovisu.OllamaService.genererDescription">
-<area shape="rect" id="Node000001" title="Génère une description géographique basée sur les informations disponibles IMPORTANT : Tient compte d..." alt="" coords="5,310,285,350"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OllamaService.html#a95326db045c9dc203b3283e491ac844a" title="Appelle l&#39;API appropriée (Ollama ou Hugging Face) pour générer le texte." alt="" coords="676,238,959,278"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,307,333,295,503,277,662,265,662,270,503,283,334,301,254,313"/>
-<area shape="rect" id="Node000005" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="1667,379,1705,404"/>
-<area shape="poly" id="edge16_Node000001_Node000005" title=" " alt="" coords="170,308,268,237,339,192,422,145,513,102,611,66,713,42,764,35,816,33,1149,33,1223,29,1289,21,1404,4,1457,4,1510,14,1564,39,1621,82,1636,102,1648,133,1667,213,1679,298,1686,365,1680,365,1674,298,1662,214,1643,135,1631,105,1617,85,1561,44,1508,19,1457,9,1404,10,1290,26,1224,34,1149,38,816,38,765,40,714,47,613,72,516,107,424,150,342,196,271,241,173,312"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1OllamaService.html#a21849cc172a155f57c0ea097a4f3b6e9" title="Construit le prompt pour Ollama selon les données disponibles et la langue Utilise le géocodage inver..." alt="" coords="333,310,628,350"/>
-<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="285,327,319,327,319,333,285,333"/>
-<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1OllamaService.html#a5a3b422fe4f3c35957c5768ef48e6e29" title="Retourne le nom du service actuellement utilisé" alt="" coords="355,393,606,433"/>
-<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="228,348,386,387,385,392,227,353"/>
-<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1VerificationDescription.html#affb1ef60c1dc9734e72201b1e9b112ad" title="Écrit les signalements sur la sortie standard, pour la trace de génération." alt="" coords="379,549,583,589"/>
-<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="177,348,442,538,438,543,173,353"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1OllamaService.html#a1caed1d4412230dcd4e64455198fe5ce" title="Appelle l&#39;API Ollama locale pour générer le texte." alt="" coords="1007,174,1289,214"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="921,235,1030,214,1031,219,922,241"/>
-<area shape="poly" id="edge10_Node000002_Node000005" title=" " alt="" coords="849,236,919,196,962,176,1006,160,1142,124,1229,106,1321,91,1412,83,1496,82,1568,93,1597,103,1620,117,1635,135,1647,161,1665,230,1678,304,1685,365,1680,365,1673,305,1660,231,1642,163,1630,138,1617,121,1594,108,1566,98,1496,88,1412,88,1322,97,1230,111,1143,129,1007,165,964,181,921,201,851,240"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1OllamaService.html#ad46cd20a1434f44192b570bbbf272f2c" title="Appelle OpenRouter API (accès unifié à GPT&#45;4, Claude, Gemini, etc.) Documentation: https://openrouter..." alt="" coords="1007,238,1289,278"/>
-<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="959,255,993,255,993,261,959,261"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1OllamaService.html#a368a60df70b43652f89aaf8ffa1ec3fc" title="Extrait la réponse du JSON retourné par Ollama." alt="" coords="1337,174,1619,214"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1290,191,1324,191,1324,197,1290,197"/>
-<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="1192,172,1278,140,1333,126,1391,115,1451,111,1511,115,1568,131,1595,144,1620,160,1633,174,1644,196,1662,252,1684,365,1678,366,1657,253,1639,198,1628,177,1617,164,1592,148,1566,136,1510,121,1451,116,1392,120,1334,131,1280,145,1194,177"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1OllamaService.html#abc0f0c35d2b4399af7b040fc1357c198" title="Récupère la liste des modèles Ollama installés localement." alt="" coords="1353,238,1603,278"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1253,212,1361,233,1360,238,1251,217"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1603,212,1620,224,1648,256,1666,294,1678,332,1684,364,1679,366,1673,333,1661,296,1643,259,1617,228,1600,217"/>
-<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="1584,276,1620,295,1638,310,1653,328,1676,365,1671,368,1649,332,1634,314,1617,299,1582,281"/>
-<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="1268,276,1480,314,1569,332,1620,345,1660,368,1657,373,1618,350,1568,337,1479,319,1267,281"/>
-<area shape="poly" id="edge13_Node000008_Node000005" title=" " alt="" coords="628,336,676,338,1148,357,1354,365,1619,382,1653,385,1653,391,1618,387,1354,371,1147,362,676,343,628,341"/>
-<area shape="rect" id="Node000009" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="798,303,837,328"/>
-<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="628,321,784,314,784,320,628,326"/>
-<area shape="poly" id="edge15_Node000010_Node000005" title=" " alt="" coords="606,408,1653,389,1653,395,606,413"/>
-<area shape="poly" id="edge18_Node000011_Node000005" title=" " alt="" coords="583,549,676,534,1147,467,1618,400,1652,394,1653,399,1619,405,1148,472,676,539,584,554"/>
-<area shape="rect" id="Node000012" href="$leaflet_8js.html#af1ca895898688e63b5f816c8255fb77d" title=" " alt="" coords="798,613,837,639"/>
-<area shape="poly" id="edge19_Node000011_Node000012" title=" " alt="" coords="584,584,785,618,784,623,583,589"/>
-<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1VerificationDescription.html#a75819d7c96e76ce6650043d848d91c4d" title="Un énoncé signalé dans une description." alt="" coords="1376,721,1580,761"/>
-<area shape="poly" id="edge20_Node000011_Node000013" title=" " alt="" coords="524,586,594,618,677,649,768,676,840,694,1007,719,1194,735,1362,739,1362,744,1194,740,1006,725,839,699,766,682,675,654,592,623,522,591"/>
-<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1VerificationDescription.html#a68560d700189175129ff2823deef1bd9" title="Analyse une description générée et renvoie les énoncés à relire." alt="" coords="715,549,919,589"/>
-<area shape="poly" id="edge22_Node000011_Node000014" title=" " alt="" coords="583,566,702,566,702,571,583,571"/>
-<area shape="poly" id="edge21_Node000013_Node000005" title=" " alt="" coords="1579,730,1599,720,1617,707,1630,686,1643,655,1661,573,1674,486,1680,418,1685,418,1679,487,1667,574,1648,656,1635,688,1621,711,1602,725,1581,735"/>
-<area shape="poly" id="edge34_Node000014_Node000005" title=" " alt="" coords="919,557,1343,516,1533,496,1618,484,1635,470,1650,452,1672,415,1677,418,1655,455,1639,474,1620,489,1533,501,1343,521,920,562"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1VerificationDescription.html#a9df326f11d795a6196572329f02d3eb6" title="Applique un motif et retient les correspondances absentes du contexte." alt="" coords="1046,606,1250,646"/>
-<area shape="poly" id="edge23_Node000014_Node000015" title=" " alt="" coords="920,584,1033,604,1032,609,919,589"/>
-<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1VerificationDescription.html#ae6ac57023133266f7c46306c5cb5b25e" title="Retire les accents et passe en minuscules, pour comparer un texte au contexte." alt="" coords="1376,555,1580,595"/>
-<area shape="poly" id="edge35_Node000014_Node000017" title=" " alt="" coords="920,567,1362,572,1362,577,920,572"/>
-<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1VerificationDescription.html#a1c7be522e06315f6b6208e42d0c61f62" title="Signale les noms propres absents du contexte fourni au modèle." alt="" coords="1029,670,1267,710"/>
-<area shape="poly" id="edge29_Node000014_Node000018" title=" " alt="" coords="921,582,960,600,976,614,985,629,993,643,1008,656,1020,662,1017,667,1005,660,989,646,980,632,972,617,957,604,919,587"/>
-<area shape="poly" id="edge24_Node000015_Node000005" title=" " alt="" coords="1250,633,1351,638,1459,638,1554,628,1591,619,1617,605,1636,587,1652,564,1672,513,1681,461,1683,418,1688,419,1686,462,1677,514,1656,567,1640,590,1620,610,1593,624,1555,634,1459,643,1351,643,1250,638"/>
-<area shape="poly" id="edge28_Node000015_Node000013" title=" " alt="" coords="1251,639,1291,656,1306,669,1316,682,1324,695,1339,707,1364,718,1362,723,1336,711,1320,698,1311,685,1302,672,1288,660,1249,644"/>
-<area shape="rect" id="Node000016" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="1459,671,1497,696"/>
-<area shape="poly" id="edge25_Node000015_Node000016" title=" " alt="" coords="1251,641,1445,675,1444,681,1250,646"/>
-<area shape="poly" id="edge26_Node000015_Node000017" title=" " alt="" coords="1250,608,1362,591,1363,596,1251,613"/>
-<area shape="poly" id="edge27_Node000017_Node000005" title=" " alt="" coords="1579,557,1599,547,1617,535,1640,508,1658,477,1677,417,1682,419,1663,479,1645,511,1620,539,1602,552,1581,561"/>
-<area shape="poly" id="edge30_Node000018_Node000005" title=" " alt="" coords="1181,708,1266,755,1321,779,1382,799,1444,812,1506,814,1536,810,1565,801,1592,789,1617,771,1635,746,1649,708,1660,661,1669,607,1678,500,1682,418,1687,418,1684,500,1674,608,1665,662,1654,710,1639,749,1621,775,1594,793,1566,806,1537,815,1506,819,1444,818,1380,804,1319,784,1263,759,1179,713"/>
-<area shape="poly" id="edge33_Node000018_Node000013" title=" " alt="" coords="1268,706,1363,720,1362,726,1267,711"/>
-<area shape="poly" id="edge31_Node000018_Node000016" title=" " alt="" coords="1267,685,1445,681,1445,687,1268,690"/>
-<area shape="poly" id="edge32_Node000018_Node000017" title=" " alt="" coords="1247,668,1288,656,1360,628,1423,599,1426,604,1362,633,1290,661,1249,673"/>
+<area shape="rect" id="Node000001" title="Génère une description géographique basée sur les informations disponibles IMPORTANT : Tient compte d..." alt="" coords="5,317,285,362"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1OllamaService.html#a95326db045c9dc203b3283e491ac844a" title="Appelle l&#39;API appropriée (Ollama ou Hugging Face) pour générer le texte." alt="" coords="339,75,621,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,315,436,126,434,132,179,319"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1OllamaService.html#a21849cc172a155f57c0ea097a4f3b6e9" title="Construit le prompt pour Ollama selon les données disponibles et la langue Utilise le géocodage inver..." alt="" coords="333,248,627,293"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="255,314,356,295,352,298,258,319"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1OllamaService.html#a024a97abb9fbff8d815dffbfe2acb1a3" title="Géocodage inverse : convertit des coordonnées GPS en adresse/lieu réel Utilise l&#39;API LocationIQ (5000..." alt="" coords="338,317,622,362"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="284,337,325,338,320,341,286,342"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1OllamaService.html#a5a3b422fe4f3c35957c5768ef48e6e29" title="Retourne le nom du service actuellement utilisé" alt="" coords="355,387,605,431"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="256,360,356,382,351,384,257,365"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1VerificationDescription.html#affb1ef60c1dc9734e72201b1e9b112ad" title="Écrit les signalements sur la sortie standard, pour la trace de génération." alt="" coords="378,525,582,570"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="183,360,431,515,427,518,182,365"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1OllamaService.html#a1caed1d4412230dcd4e64455198fe5ce" title="Appelle l&#39;API Ollama locale pour générer le texte." alt="" coords="675,75,957,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="620,95,662,96,657,98,622,99"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1OllamaService.html#ad46cd20a1434f44192b570bbbf272f2c" title="Appelle OpenRouter API (accès unifié à GPT&#45;4, Claude, Gemini, etc.) Documentation: https://openrouter..." alt="" coords="675,5,957,50"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="591,72,692,52,688,55,593,76"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1OllamaService.html#a368a60df70b43652f89aaf8ffa1ec3fc" title="Extrait la réponse du JSON retourné par Ollama." alt="" coords="1005,5,1286,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="925,72,1024,53,1019,55,927,76"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1OllamaService.html#abc0f0c35d2b4399af7b040fc1357c198" title="Récupère la liste des modèles Ollama installés localement." alt="" coords="1020,75,1271,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="957,94,1007,96,1002,98,959,100"/>
+<area shape="rect" id="Node000008" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="797,256,835,284"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="627,268,784,269,779,271,628,273"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1OllamaService.html#a57941e092d111027f496e6e9c39bfd9b" title="Parse la réponse JSON de LocationIQ et construit une description structurée pour que l&#39;IA comprenne p..." alt="" coords="681,317,951,362"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="621,337,668,339,663,340,623,342"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1OllamaService.html#a9d1bfef6a21fd06e94ebc7fe05ef063a" title="Extrait un champ d&#39;un JSON simple (sans bibliothèque)." alt="" coords="1005,144,1286,189"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="922,314,956,294,966,282,972,271,978,247,985,223,992,211,1004,199,1009,198,1013,196,1007,203,996,214,990,225,984,249,977,273,970,286,959,298,924,319"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1OllamaService.html#aae59c2bcef5290e5fd738b6a32df0deb" title="Traduit les types de loisirs OpenStreetMap en français explicite." alt="" coords="1018,213,1273,258"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="898,314,956,293,980,280,1004,268,1028,262,1024,264,1006,273,982,285,958,298,900,319"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1OllamaService.html#a3d34a2f19068dcc51d9feac8b9254d27" title="Traduit les types historiques OpenStreetMap en français explicite." alt="" coords="1018,283,1273,327"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="951,323,1005,319,999,321,952,328"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1OllamaService.html#a19776a7be81e39cdd5656dc7136e9831" title="Traduit les types de loisirs OpenStreetMap en français explicite." alt="" coords="1018,352,1273,397"/>
+<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="951,351,1005,359,999,360,952,357"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1OllamaService.html#ab0951b52de12ed6761a3e5bb505a2721" title="Traduit les types naturels OpenStreetMap en français explicite." alt="" coords="1018,421,1273,466"/>
+<area shape="poly" id="edge14_Node000010_Node000015" title=" " alt="" coords="875,360,1006,406,1035,417,1030,417,1005,412,874,365"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1OllamaService.html#ad4f002f4d6ccc1eaac2280eec8f3b250" title="Traduit les types de tourisme OpenStreetMap en français explicite." alt="" coords="1018,491,1273,535"/>
+<area shape="poly" id="edge15_Node000010_Node000016" title=" " alt="" coords="842,360,913,418,959,449,1007,476,1023,485,1018,485,1004,481,956,454,910,423,841,365"/>
+<area shape="rect" id="Node000019" href="$leaflet_8js.html#af1ca895898688e63b5f816c8255fb77d" title=" " alt="" coords="797,508,835,536"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="581,537,784,524,779,526,582,543"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1VerificationDescription.html#a75819d7c96e76ce6650043d848d91c4d" title="Un énoncé signalé dans une description." alt="" coords="1334,585,1537,630"/>
+<area shape="poly" id="edge19_Node000018_Node000020" title=" " alt="" coords="582,551,1320,598,1317,603,582,557"/>
+<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1VerificationDescription.html#a68560d700189175129ff2823deef1bd9" title="Analyse une description générée et renvoie les énoncés à relire." alt="" coords="714,645,918,690"/>
+<area shape="poly" id="edge20_Node000018_Node000021" title=" " alt="" coords="546,568,739,639,734,640,545,573"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1VerificationDescription.html#a9df326f11d795a6196572329f02d3eb6" title="Applique un motif et retient les correspondances absentes du contexte." alt="" coords="1044,611,1247,655"/>
+<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="918,654,1025,646,1031,645,918,660"/>
+<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1VerificationDescription.html#ae6ac57023133266f7c46306c5cb5b25e" title="Retire les accents et passe en minuscules, pour comparer un texte au contexte." alt="" coords="1334,705,1537,750"/>
+<area shape="poly" id="edge29_Node000021_Node000024" title=" " alt="" coords="866,688,932,714,1006,734,1086,744,1168,747,1247,745,1315,743,1321,742,1247,750,1168,752,1086,750,1005,740,930,719,865,693"/>
+<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1VerificationDescription.html#a1c7be522e06315f6b6208e42d0c61f62" title="Signale les noms propres absents du contexte fourni au modèle." alt="" coords="1027,680,1264,725"/>
+<area shape="poly" id="edge25_Node000021_Node000025" title=" " alt="" coords="918,676,1014,688,1009,688,918,681"/>
+<area shape="poly" id="edge24_Node000022_Node000020" title=" " alt="" coords="1247,621,1321,618,1316,618,1248,627"/>
+<area shape="rect" id="Node000023" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="1416,654,1455,682"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="1248,643,1403,664,1398,664,1248,648"/>
+<area shape="poly" id="edge23_Node000022_Node000024" title=" " alt="" coords="1248,653,1287,665,1311,678,1335,691,1352,700,1347,699,1333,695,1309,682,1285,670,1247,658"/>
+<area shape="poly" id="edge28_Node000025_Node000020" title=" " alt="" coords="1250,677,1285,665,1309,653,1333,640,1347,637,1352,635,1335,645,1311,658,1287,670,1251,682"/>
+<area shape="poly" id="edge26_Node000025_Node000023" title=" " alt="" coords="1264,685,1398,672,1403,671,1265,691"/>
+<area shape="poly" id="edge27_Node000025_Node000024" title=" " alt="" coords="1265,710,1320,717,1315,717,1264,715"/>
 </map>

@@ -1,11 +1,11 @@
 <map id="editeurpanovisu.GestionnairePlanController" name="editeurpanovisu.GestionnairePlanController">
-<area shape="rect" id="Node000001" title=" " alt="" coords="114,197,329,237"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ExtensionsFilter.html" title="Génération de listes FileFilter." alt="" coords="5,80,208,120"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,128,204,195,200,199,133,132"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="67,5,146,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,44,109,80,104,80,104,44"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BigDecimalField.html" title="Classe de remplacement pour jfxtras.labs.scene.control.BigDecimalField qui n&#39;est plus disponible dans..." alt="" coords="233,80,439,120"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="318,133,283,175,253,199,250,195,279,171,314,130"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="296,5,376,31"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="339,44,339,80,333,80,333,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="113,222,326,267"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ExtensionsFilter.html" title="Génération de listes FileFilter." alt="" coords="5,82,207,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,137,182,197,203,222,198,222,178,200,131,142"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="67,5,145,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="107,46,109,82,103,81,105,51"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BigDecimalField.html" title="Classe de remplacement pour jfxtras.labs.scene.control.BigDecimalField qui n&#39;est plus disponible dans..." alt="" coords="231,82,437,127"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="320,139,304,172,283,200,255,224,253,219,279,197,299,169,316,143"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="294,5,374,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="335,46,336,83,332,81,333,51"/>
 </map>

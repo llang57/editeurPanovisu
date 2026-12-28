@@ -1,5 +1,10 @@
 <map id="editeurpanovisu.ModelsConfigController.loadOllamaData" name="editeurpanovisu.ModelsConfigController.loadOllamaData">
-<area shape="rect" id="Node000001" title="Chargement des données Ollama." alt="" coords="272,5,491,45"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,5,224,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="258,28,224,28,224,23,258,23"/>
+<area shape="rect" id="Node000001" title="Chargement des données Ollama." alt="" coords="804,5,1023,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ModelsConfigController.html#a43a38fea1e6d52c6fee90bead609dc63" title="Initialisation du contrôleur." alt="" coords="5,5,224,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="786,23,756,25,514,22,272,25,224,26,224,21,272,20,514,17,756,20,792,23"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ModelsConfigController.html#aeac9b6b2ab1e963aad35db8bf659dee9" title="Rafraîchir la disponibilité des modèles Ollama." alt="" coords="538,35,756,79"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="791,41,757,48,757,42,786,42"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ModelsConfigController.html#a05f6913e316d05fa0def8094170771a2" title="Configuration des actions des boutons." alt="" coords="272,35,490,79"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="520,57,491,60,491,54,525,57"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="253,43,224,42,224,37,259,43"/>
 </map>

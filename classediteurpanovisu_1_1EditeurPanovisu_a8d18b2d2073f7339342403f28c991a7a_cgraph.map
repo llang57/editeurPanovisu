@@ -1,5 +1,7 @@
 <map id="editeurpanovisu.EditeurPanovisu.modeleSauver" name="editeurpanovisu.EditeurPanovisu.modeleSauver">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,293,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="341,13,380,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="294,23,327,23,327,28,294,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,293,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae36b51d8b05bffca34e8ba29c2f71ba4" title="Retourne la valeur de gestionnaireInterface." alt="" coords="341,5,600,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,44,328,43,322,44,293,49"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae9640dc5eb2933e07534464d6477d96c" title="Retourne la valeur de strRepertAppli." alt="" coords="341,75,600,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="293,75,328,81,322,81,293,81"/>
 </map>

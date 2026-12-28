@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.Panoramique.getCubeFacesPetiteResolution" name="editeurpanovisu.Panoramique.getCubeFacesPetiteResolution">
+<area shape="rect" id="Node000001" title="Retourne la valeur de cubeFacesPetiteResolution." alt="" coords="310,40,550,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#aa23c7df1670b34fea1d5649a0e7f9e3b" title="Affiche le panorama avec cache des cubes pré&#45;calculés si disponible." alt="" coords="32,5,235,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="291,47,235,42,235,37,297,46"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurPanoramique.html#a7483eaf5b2281817cf9f1c4254b9a8b2" title="Applique une image panoramique avec cubes pré&#45;calculés (optimisation) Utilise le cache si disponible,..." alt="" coords="5,75,262,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="292,79,263,85,262,79,297,78"/>
+</map>

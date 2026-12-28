@@ -1,5 +1,13 @@
 <map id="src/editeurpanovisu/NavigateurCarte.java" name="src/editeurpanovisu/NavigateurCarte.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,171,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="35,93,141,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,46,91,79,85,79,85,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="302,5,466,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,110,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="302,52,125,96,124,91,301,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="134,98,261,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="337,50,242,94,240,89,332,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="285,98,483,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="386,48,386,84,382,81,382,52"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="508,98,719,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="445,48,565,92,560,92,445,53"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="743,98,942,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="467,41,756,94,751,95,466,46"/>
 </map>

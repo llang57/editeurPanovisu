@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/NavigateurPanoramique.java</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -34,21 +35,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Généré par Doxygen 1.9.8 -->
+<!-- Généré par Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','Recherche');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -63,10 +63,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('NavigateurPanoramique_8java.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('NavigateurPanoramique_8java.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -90,43 +89,157 @@ $(document).ready(function(){initNavTree('NavigateurPanoramique_8java.html','');
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Paquetages</a>  </div>
   <div class="headertitle"><div class="title">Référence du fichier NavigateurPanoramique.java</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>import static;</code><br />
+<div class="textblock"><code>import editeurpanovisu.EditeurPanovisu.getPanoramiquesProjet;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getStrRepertAppli;</code><br />
+<code>import editeurpanovisu.EditeurPanovisu.getiPanoActuel;</code><br />
+<code>import java.beans.PropertyChangeEvent;</code><br />
+<code>import java.beans.PropertyChangeListener;</code><br />
+<code>import java.beans.PropertyChangeSupport;</code><br />
+<code>import java.io.File;</code><br />
+<code>import java.io.IOException;</code><br />
+<code>import java.math.BigDecimal;</code><br />
+<code>import java.util.ResourceBundle;</code><br />
+<code>import java.util.logging.Level;</code><br />
+<code>import java.util.logging.Logger;</code><br />
+<code>import javafx.animation.KeyFrame;</code><br />
+<code>import javafx.animation.Timeline;</code><br />
+<code>import javafx.application.ConditionalFeature;</code><br />
+<code>import javafx.application.Platform;</code><br />
+<code>import javafx.event.ActionEvent;</code><br />
+<code>import javafx.geometry.Pos;</code><br />
+<code>import javafx.scene.Group;</code><br />
+<code>import javafx.scene.PerspectiveCamera;</code><br />
+<code>import javafx.scene.SnapshotParameters;</code><br />
+<code>import javafx.scene.SubScene;</code><br />
+<code>import javafx.scene.control.Button;</code><br />
+<code>import javafx.scene.control.Label;</code><br />
+<code>import javafx.scene.control.Tooltip;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.ImageView;</code><br />
+<code>import javafx.scene.image.PixelReader;</code><br />
+<code>import javafx.scene.image.PixelWriter;</code><br />
+<code>import javafx.scene.image.WritableImage;</code><br />
+<code>import javafx.scene.layout.AnchorPane;</code><br />
+<code>import javafx.scene.layout.Background;</code><br />
+<code>import javafx.scene.layout.BackgroundFill;</code><br />
+<code>import javafx.scene.paint.Color;</code><br />
+<code>import javafx.scene.shape.Line;</code><br />
+<code>import javafx.scene.shape.Rectangle;</code><br />
+<code>import javafx.scene.transform.Rotate;</code><br />
+<code>import javafx.util.Duration;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Graphe des dépendances par inclusion de NavigateurPanoramique.java:</div>
 <div class="dyncontent">
-<div class="center"><img src="NavigateurPanoramique_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2NavigateurPanoramique_8java" alt=""/></div>
+<div class="center"><img src="NavigateurPanoramique_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2NavigateurPanoramique_8java" loading="lazy" alt=""/></div>
 <map name="asrc_2editeurpanovisu_2NavigateurPanoramique_8java" id="asrc_2editeurpanovisu_2NavigateurPanoramique_8java">
-<area shape="rect" title=" " alt="" coords="5,5,220,45"/>
-<area shape="rect" title=" " alt="" coords="83,93,142,119"/>
-<area shape="poly" title=" " alt="" coords="115,46,115,79,110,79,110,46"/>
+<area shape="rect" title=" " alt="" coords="3961,5,4176,50"/>
+<area shape="rect" title=" " alt="" coords="5,98,265,143"/>
+<area shape="poly" title=" " alt="" coords="3958,29,3269,34,2210,43,1644,52,1106,64,639,80,281,101,280,95,638,75,1106,59,1644,47,2210,38,3269,29,3963,29"/>
+<area shape="rect" title=" " alt="" coords="289,98,549,143"/>
+<area shape="poly" title=" " alt="" coords="3958,29,3315,35,2339,45,1818,54,1324,66,894,81,564,100,564,95,893,76,1324,60,1817,49,2338,40,3315,30,3963,29"/>
+<area shape="rect" title=" " alt="" coords="573,98,836,143"/>
+<area shape="poly" title=" " alt="" coords="3958,30,3363,37,2470,48,1545,68,1153,83,852,101,851,95,1153,77,1545,63,2470,42,3363,31,3964,29"/>
+<area shape="rect" title=" " alt="" coords="860,98,1060,143"/>
+<area shape="poly" title=" " alt="" coords="3958,29,3400,34,2571,44,2132,53,1716,64,1354,80,1076,100,1076,95,1354,75,1716,59,2132,47,2571,39,3400,29,3963,29"/>
+<area shape="rect" title=" " alt="" coords="1084,98,1284,143"/>
+<area shape="poly" title=" " alt="" coords="3958,29,3438,36,2674,46,1889,66,1556,82,1300,100,1300,95,1556,76,1889,61,2674,41,3437,30,3963,29"/>
+<area shape="rect" title=" " alt="" coords="1308,98,1508,143"/>
+<area shape="poly" title=" " alt="" coords="3958,30,3476,37,2778,48,2062,68,1759,83,1524,100,1524,95,1758,77,2062,63,2778,43,3476,32,3963,30"/>
+<area shape="rect" title=" " alt="" coords="1533,106,1625,134"/>
+<area shape="poly" title=" " alt="" coords="3958,30,3444,39,2720,52,2036,72,1786,86,1638,101,1624,104,1624,99,1637,95,1785,80,2036,67,2720,47,3444,34,3963,30"/>
+<area shape="rect" title=" " alt="" coords="1649,106,1797,134"/>
+<area shape="poly" title=" " alt="" coords="3958,29,3520,35,2898,46,2574,54,2270,66,2008,81,1810,101,1785,105,1784,100,1809,95,2007,76,2269,61,2574,49,2898,40,3520,30,3963,29"/>
+<area shape="rect" title=" " alt="" coords="1821,106,1988,134"/>
+<area shape="poly" title=" " alt="" coords="3958,30,3553,38,2986,50,2416,70,2179,84,1999,101,1970,105,1970,100,1999,95,2179,79,2416,65,2986,44,3553,33,3963,30"/>
+<area shape="rect" title=" " alt="" coords="2011,106,2195,134"/>
+<area shape="poly" title=" " alt="" coords="3958,31,3591,41,3084,54,2578,74,2367,86,2207,101,2174,106,2174,100,2207,95,2367,81,2577,68,3084,49,3590,35,3964,31"/>
+<area shape="rect" title=" " alt="" coords="2219,106,2384,134"/>
+<area shape="poly" title=" " alt="" coords="3958,31,3624,41,3173,55,2724,74,2538,87,2397,101,2368,105,2367,100,2396,95,2538,81,2724,69,3173,49,3624,36,3963,31"/>
+<area shape="rect" title=" " alt="" coords="2408,106,2582,134"/>
+<area shape="poly" title=" " alt="" coords="3958,28,3716,32,3377,41,2988,62,2789,79,2594,101,2564,106,2564,100,2593,95,2788,73,2987,57,3376,35,3716,27,3964,28"/>
+<area shape="rect" title=" " alt="" coords="2606,106,2808,134"/>
+<area shape="poly" title=" " alt="" coords="3958,30,3750,38,3466,49,3144,69,2819,101,2784,106,2784,101,2819,95,3144,64,3466,44,3750,33,3963,30"/>
+<area shape="rect" title=" " alt="" coords="2832,106,3025,134"/>
+<area shape="poly" title=" " alt="" coords="3963,32,3555,54,3297,73,3038,101,3005,106,3004,100,3037,95,3297,68,3554,48,3958,32"/>
+<area shape="rect" title=" " alt="" coords="3050,98,3266,143"/>
+<area shape="poly" title=" " alt="" coords="3963,35,3660,61,3473,79,3281,100,3281,95,3472,73,3659,56,3958,36"/>
+<area shape="rect" title=" " alt="" coords="3290,106,3489,134"/>
+<area shape="poly" title=" " alt="" coords="3963,40,3748,67,3501,101,3470,106,3470,100,3500,95,3747,62,3958,40"/>
+<area shape="rect" title=" " alt="" coords="3513,106,3698,134"/>
+<area shape="poly" title=" " alt="" coords="3963,49,3710,101,3685,106,3685,100,3709,95,3958,50"/>
+<area shape="rect" title=" " alt="" coords="3722,106,3876,134"/>
+<area shape="poly" title=" " alt="" coords="4006,50,3853,104,3852,99,4001,51"/>
+<area shape="rect" title=" " alt="" coords="3900,106,4047,134"/>
+<area shape="poly" title=" " alt="" coords="4048,49,3999,98,3997,93,4043,51"/>
+<area shape="rect" title=" " alt="" coords="4071,98,4255,143"/>
+<area shape="poly" title=" " alt="" coords="4092,48,4132,88,4127,87,4090,53"/>
+<area shape="rect" title=" " alt="" coords="4279,106,4522,134"/>
+<area shape="poly" title=" " alt="" coords="4148,48,4340,102,4335,102,4148,53"/>
+<area shape="rect" title=" " alt="" coords="4545,106,4717,134"/>
+<area shape="poly" title=" " alt="" coords="4176,40,4345,64,4534,95,4561,103,4556,103,4533,101,4344,70,4176,46"/>
+<area shape="rect" title=" " alt="" coords="4740,106,4940,134"/>
+<area shape="poly" title=" " alt="" coords="4176,35,4429,59,4729,95,4763,103,4758,103,4728,101,4428,64,4176,40"/>
+<area shape="rect" title=" " alt="" coords="4964,106,5156,134"/>
+<area shape="poly" title=" " alt="" coords="4176,31,4522,52,4737,70,4953,95,4987,103,4982,103,4952,101,4737,76,4522,57,4176,36"/>
+<area shape="rect" title=" " alt="" coords="5180,106,5380,134"/>
+<area shape="poly" title=" " alt="" coords="4176,29,4364,35,4611,47,4889,67,5169,95,5205,103,5200,103,5168,101,4888,72,4610,52,4363,40,4176,34"/>
+<area shape="rect" title=" " alt="" coords="5404,106,5599,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,4398,31,4701,42,5045,62,5221,77,5393,95,5429,103,5424,103,5392,101,5220,82,5044,67,4700,47,4398,36,4176,32"/>
+<area shape="rect" title=" " alt="" coords="5623,106,5850,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,4431,30,4786,40,5196,61,5406,76,5611,95,5655,104,5650,103,5611,101,5405,81,5195,66,4786,46,4431,35,4176,32"/>
+<area shape="rect" title=" " alt="" coords="5874,98,6058,143"/>
+<area shape="poly" title=" " alt="" coords="4176,28,5008,49,5492,69,5698,81,5861,98,5856,98,5698,86,5492,74,5008,54,4176,34"/>
+<area shape="rect" title=" " alt="" coords="6082,98,6266,143"/>
+<area shape="poly" title=" " alt="" coords="4176,28,4566,34,5106,47,5653,67,5886,80,6069,98,6064,98,5885,85,5653,72,5105,52,4566,39,4176,33"/>
+<area shape="rect" title=" " alt="" coords="6290,98,6498,143"/>
+<area shape="poly" title=" " alt="" coords="4176,28,4602,34,5202,47,5814,67,6074,80,6277,98,6272,98,6073,85,5814,72,5202,52,4602,39,4176,33"/>
+<area shape="rect" title=" " alt="" coords="6522,106,6751,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,4648,34,5323,46,6007,66,6293,80,6510,95,6555,104,6550,103,6509,101,6293,85,6007,72,5323,52,4648,39,4176,33"/>
+<area shape="rect" title=" " alt="" coords="6774,106,7005,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,4692,32,5440,44,6203,64,6522,78,6763,95,6809,104,6804,103,6763,101,6522,84,6203,70,5440,49,4692,38,4176,32"/>
+<area shape="rect" title=" " alt="" coords="7029,106,7278,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,4734,32,5556,44,6398,64,6750,78,7017,95,7067,104,7062,103,7016,101,6750,84,6398,69,5556,49,4734,37,4176,32"/>
+<area shape="rect" title=" " alt="" coords="7303,106,7482,134"/>
+<area shape="poly" title=" " alt="" coords="4176,26,4781,26,5683,34,6160,42,6610,55,6998,72,7291,95,7326,103,7321,103,7291,101,6998,77,6610,60,6160,47,5682,39,4781,32,4176,31"/>
+<area shape="rect" title=" " alt="" coords="7506,106,7684,134"/>
+<area shape="poly" title=" " alt="" coords="4176,26,4814,25,5775,32,6285,40,6766,53,7181,71,7352,82,7494,95,7529,103,7523,103,7493,101,7352,87,7181,76,6765,58,6285,45,5775,37,4814,31,4176,31"/>
+<area shape="rect" title=" " alt="" coords="7708,106,7924,134"/>
+<area shape="poly" title=" " alt="" coords="4176,26,4848,27,5867,35,6409,43,6921,56,7363,73,7697,95,7740,104,7735,103,7696,101,7363,78,6921,61,6409,49,5867,40,4848,32,4176,31"/>
+<area shape="rect" title=" " alt="" coords="7948,106,8167,134"/>
+<area shape="poly" title=" " alt="" coords="4176,26,4886,26,5976,33,6556,41,7105,54,7579,72,7775,83,7937,95,7981,104,7976,103,7936,101,7775,88,7579,77,7105,59,6556,47,5976,39,4886,32,4176,31"/>
+<area shape="rect" title=" " alt="" coords="8192,106,8339,134"/>
+<area shape="poly" title=" " alt="" coords="4176,27,5000,31,6253,42,6894,51,7467,63,7915,78,8074,86,8179,95,8208,103,8203,102,8179,101,8073,91,7915,83,7467,68,6894,57,6253,48,5000,36,4176,32"/>
 </map>
 </div>
 </div>
 <p><a href="NavigateurPanoramique_8java_source.html">Aller au code source de ce fichier.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurPanoramique.html">editeurpanovisu.NavigateurPanoramique</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu_2ENavigateurPanoramique" id="r_editeurpanovisu_2ENavigateurPanoramique"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1NavigateurPanoramique.html">editeurpanovisu.NavigateurPanoramique</a></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Paquetages</h2></td></tr>
-<tr class="memitem:namespaceediteurpanovisu" id="r_namespaceediteurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a class="el" href="NavigateurPanoramique_8java.html">NavigateurPanoramique.java</a></li>
-    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="NavigateurPanoramique_8java.html">NavigateurPanoramique.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

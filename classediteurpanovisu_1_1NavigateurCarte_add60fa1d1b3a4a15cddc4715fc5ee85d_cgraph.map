@@ -1,9 +1,12 @@
 <map id="editeurpanovisu.NavigateurCarte.NavigateurCarte" name="editeurpanovisu.NavigateurCarte.NavigateurCarte">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,208,63"/>
-<area shape="rect" id="Node000002" href="$jquery_8contextMenu_8js.html#ab8d7dbe8a83284450ee7bb3deacf5af6" title=" " alt="" coords="256,5,295,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,25,242,20,243,25,209,31"/>
-<area shape="rect" id="Node000004" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="256,55,295,80"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="209,55,243,60,242,65,208,60"/>
-<area shape="rect" id="Node000003" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="343,5,381,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="295,15,329,15,329,21,295,21"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,35,208,79"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ApiKeysConfig.html#a9e2b14331cf4892ef3078733c4c543ed" title="Récupère la clé API LocationIQ." alt="" coords="554,5,802,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,32,255,20,328,14,401,11,541,16,536,18,401,17,328,19,256,25,191,37"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ApiKeysConfig.html#a904967c4ca879709082fd0b58c115562" title="Vérifie si une clé API LocationIQ est configurée." alt="" coords="256,35,506,79"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,54,243,56,237,58,209,60"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1NavigateurCarte.html#a000d6a94765404ed38cae69ba10baa45" title="Force le recalcul de la taille de la carte Leaflet." alt="" coords="280,104,482,149"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="198,77,278,99,272,100,198,83"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1ApiKeysConfig.html#a7babcdd2b84a59ec6088d85c66d00551" title="Charge le fichier de configuration des clés API." alt="" coords="850,5,1106,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="803,25,837,27,832,28,803,30"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="506,42,541,41,536,42,507,47"/>
 </map>

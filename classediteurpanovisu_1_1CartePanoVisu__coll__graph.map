@@ -1,8 +1,8 @@
 <map id="editeurpanovisu.CartePanoVisu" name="editeurpanovisu.CartePanoVisu">
-<area shape="rect" id="Node000001" title="définition de l&#39;ensemble carte + marqueurs" alt="" coords="5,211,231,236"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html" title=" " alt="" coords="10,5,226,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,59,113,101,113,148,119,210,114,211,107,148,108,101,111,59"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1MarqueurGeolocalisation.html" title=" " alt="" coords="203,108,396,148"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="165,50,267,106,264,110,163,54"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,157,142,213,139,208,249,152"/>
+<area shape="rect" id="Node000001" title="définition de l&#39;ensemble carte + marqueurs" alt="" coords="5,241,230,268"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html" title=" " alt="" coords="10,5,225,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,63,111,114,111,168,118,241,113,240,106,168,106,114,112,68"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1MarqueurGeolocalisation.html" title=" " alt="" coords="204,123,396,168"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="165,56,268,121,264,124,164,61"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,176,141,242,139,238,247,175"/>
 </map>
