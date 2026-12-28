@@ -5873,18 +5873,6 @@ public class EditeurPanovisu extends Application {
                                 }
                             }
                             getPanoramiquesProjet()[getiPanoActuel()].addHotspot(HS);
-
-                            // Reconstruire l'icône si couleur personnalisée OU icône source personnalisée
-                            if ((HS.getStrCouleurPerso() != null && !HS.getStrCouleurPerso().isEmpty()) ||
-                                    (HS.getStrNomIconeSource() != null && !HS.getStrNomIconeSource().isEmpty())) {
-                                String nomIconeAUtiliser = (HS.getStrNomIconeSource() != null
-                                        && !HS.getStrNomIconeSource().isEmpty())
-                                                ? HS.getStrNomIconeSource()
-                                                : strNomfichierHS;
-                                reconstruireIconeHotspot(HS, getiPanoActuel(),
-                                        getPanoramiquesProjet()[getiPanoActuel()].getNombreHotspots() - 1, "hs",
-                                        nomIconeAUtiliser);
-                            }
                         }
 
                         for (int jj = 0; jj < iNbImg; jj++) {
@@ -6012,18 +6000,6 @@ public class EditeurPanovisu extends Application {
                                 }
                             }
                             getPanoramiquesProjet()[getiPanoActuel()].addHotspotImage(HS);
-
-                            // Reconstruire l'icône si couleur personnalisée OU icône source personnalisée
-                            if ((HS.getStrCouleurPerso() != null && !HS.getStrCouleurPerso().isEmpty()) ||
-                                    (HS.getStrNomIconeSource() != null && !HS.getStrNomIconeSource().isEmpty())) {
-                                String nomIconeAUtiliser = (HS.getStrNomIconeSource() != null
-                                        && !HS.getStrNomIconeSource().isEmpty())
-                                                ? HS.getStrNomIconeSource()
-                                                : strNomfichierHSImage;
-                                reconstruireIconeHotspot(HS, getiPanoActuel(),
-                                        getPanoramiquesProjet()[getiPanoActuel()].getNombreHotspotImage() - 1,
-                                        "hsImage", nomIconeAUtiliser);
-                            }
                         }
                         for (int jj = 0; jj < iNbHSDiapo; jj++) {
                             ikk++;
@@ -6131,18 +6107,6 @@ public class EditeurPanovisu extends Application {
                                 }
                             }
                             getPanoramiquesProjet()[getiPanoActuel()].addHotspotHTML(HS);
-
-                            // Reconstruire l'icône si couleur personnalisée OU icône source personnalisée
-                            if ((HS.getStrCouleurPerso() != null && !HS.getStrCouleurPerso().isEmpty()) ||
-                                    (HS.getStrNomIconeSource() != null && !HS.getStrNomIconeSource().isEmpty())) {
-                                String nomIconeAUtiliser = (HS.getStrNomIconeSource() != null
-                                        && !HS.getStrNomIconeSource().isEmpty())
-                                                ? HS.getStrNomIconeSource()
-                                                : strNomfichierHSHTML;
-                                reconstruireIconeHotspot(HS, getiPanoActuel(),
-                                        getPanoramiquesProjet()[getiPanoActuel()].getNombreHotspotHTML() - 1, "hsHTML",
-                                        nomIconeAUtiliser);
-                            }
                         }
 
                     }
@@ -6389,8 +6353,7 @@ public class EditeurPanovisu extends Application {
                     }
 
                 }
-                for (int i = 0; i < getiNombreDiapo(); i++) {
-                }
+                reconstruireIconesHotspots();
                 return true;
             }
 
@@ -7609,6 +7572,38 @@ public class EditeurPanovisu extends Application {
     }
 
     /**
+     * Recrée les icônes des hotspots personnalisés. À appeler une fois tout le projet lu : le modèle
+     * d'interface, qui donne l'icône et la couleur par défaut, vient après les panoramiques.
+     */
+    private static void reconstruireIconesHotspots() {
+        for (int i = 0; i < getiNombrePanoramiques(); i++) {
+            Panoramique pano = getPanoramiquesProjet()[i];
+            for (int j = 0; j < pano.getNombreHotspots(); j++) {
+                HotSpot hs = pano.getHotspot(j);
+                if (estPersonnalise(hs.getStrCouleurPerso(), hs.getStrNomIconeSource())) {
+                    reconstruireIconeHotspot(hs, i, j, "hs", strNomfichierHS);
+                }
+            }
+            for (int j = 0; j < pano.getNombreHotspotImage(); j++) {
+                HotspotImage hs = pano.getHotspotImage(j);
+                if (estPersonnalise(hs.getStrCouleurPerso(), hs.getStrNomIconeSource())) {
+                    reconstruireIconeHotspot(hs, i, j, "hsImage", strNomfichierHSImage);
+                }
+            }
+            for (int j = 0; j < pano.getNombreHotspotHTML(); j++) {
+                HotspotHTML hs = pano.getHotspotHTML(j);
+                if (estPersonnalise(hs.getStrCouleurPerso(), hs.getStrNomIconeSource())) {
+                    reconstruireIconeHotspot(hs, i, j, "hsHTML", strNomfichierHSHTML);
+                }
+            }
+        }
+    }
+
+    private static boolean estPersonnalise(String couleur, String icone) {
+        return couleur != null && !couleur.isEmpty() || icone != null && !icone.isEmpty();
+    }
+
+    /**
      * Reconstruit une icône de hotspot colorée lors du chargement d'un projet
      * 
      * @param hotspot               Le hotspot (peut être HotSpot, HotspotImage ou
@@ -7648,8 +7643,7 @@ public class EditeurPanovisu extends Application {
             // Déterminer quelle icône utiliser
             String nomFichierIcone = nomIconeSource;
             if (nomFichierIcone == null || nomFichierIcone.isBlank()) {
-                // Le modèle d'interface est lu après les panoramiques : son icône n'est pas encore connue ici.
-                nomFichierIcone = hotspot instanceof HotSpot ? nomFichierIconeDefaut : "";
+                nomFichierIcone = nomFichierIconeDefaut;
             }
             if (nomFichierIcone.isBlank()) {
                 return;
