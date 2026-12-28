@@ -513,8 +513,6 @@ class IconesModeleInterfaceTest {
             pret = false;
         }
         assumeTrue(pret, "toolkit JavaFX indisponible — test ignoré");
-        // Dossier courant de Surefire : la racine du projet, qui contient theme/.
-        EditeurPanovisu.setStrRepertAppli(new java.io.File("").getAbsolutePath());
     }
 
     @Test
@@ -609,7 +607,8 @@ final class GrilleIcones extends Pane {
 
     static synchronized BibliothequeIcones getBibliothequeIcones() {
         if (bibliothequeIcones == null) {
-            bibliothequeIcones = new BibliothequeIcones(Path.of(getStrRepertAppli(), "theme"),
+            // Répertoire courant = getStrRepertAppli(), sans initialiser EditeurPanovisu hors du fil JavaFX.
+            bibliothequeIcones = new BibliothequeIcones(Path.of("theme").toAbsolutePath(),
                     Path.of(System.getProperty("user.home"), ".panovisu", "icones"));
         }
         return bibliothequeIcones;

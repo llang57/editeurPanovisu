@@ -1,0 +1,49 @@
+package editeurpanovisu;
+
+import java.util.List;
+import java.util.Set;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
+import javafx.application.Platform;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assumptions.assumeTrue;
+
+/** Un projet dont une icône manque s'ouvre avec l'icône par défaut et le signale. */
+@DisplayName("Modèle d'interface — icônes introuvables")
+class IconesModeleInterfaceTest {
+
+    @BeforeAll
+    static void demarreJavaFX() {
+        boolean pret;
+        try {
+            CountDownLatch demarre = new CountDownLatch(1);
+            Platform.startup(demarre::countDown);
+            pret = demarre.await(15, TimeUnit.SECONDS);
+        } catch (IllegalStateException dejaDemarre) {
+            pret = true;
+        } catch (Throwable indisponible) {
+            pret = false;
+        }
+        assumeTrue(pret, "toolkit JavaFX indisponible — test ignoré");
+    }
+
+    @Test
+    @DisplayName("icône absente : remplacée par celle par défaut et signalée une fois")
+    void iconeAbsenteRemplacee() {
+        GestionnaireInterfaceController.videIconesManquantes();
+        GestionnaireInterfaceController gi = new GestionnaireInterfaceController();
+        gi.setTemplate(List.of("styleHotspots=absente-00000000.png", "styleHotspotImages=absente-00000000.png",
+                "styleHotspotHTML=html1.png", "imageBoussole=../x.png"));
+        assertEquals("hotspot.png", gi.getStrStyleHotSpots());
+        assertEquals("photo2.png", gi.getStrStyleHotSpotImages());
+        assertEquals("html1.png", gi.getStrStyleHotSpotHTML());
+        assertEquals("rose3.png", gi.getStrImageBoussole());
+        assertEquals("png", GestionnaireInterfaceController.strTypeHS);
+        assertEquals(Set.of("absente-00000000.png", "../x.png"), GestionnaireInterfaceController.videIconesManquantes());
+        assertEquals(Set.of(), GestionnaireInterfaceController.videIconesManquantes());
+    }
+}

@@ -41,11 +41,16 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.UnsupportedEncodingException;
 import java.math.BigDecimal;
+import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Date;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.ResourceBundle;
+import java.util.Set;
+import java.util.function.Consumer;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import javafx.collections.FXCollections;
@@ -54,6 +59,7 @@ import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.control.Alert;
+import javafx.scene.control.Alert.AlertType;
 import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.CheckBox;
@@ -3108,6 +3114,259 @@ public class GestionnaireInterfaceController {
      */
     private PixelWriter pwNouveauxMasque;
 
+    private static BibliothequeIcones bibliothequeIcones;
+    /** Rempli pendant l'ouverture d'un projet, hors du fil JavaFX. */
+    private static final Set<String> ICONES_MANQUANTES = Collections.synchronizedSet(new LinkedHashSet<>());
+
+    private GrilleIcones grillePano;
+    private GrilleIcones grillePhoto;
+    private GrilleIcones grilleHTML;
+    private GrilleIcones grilleBoussole;
+
+    static synchronized BibliothequeIcones getBibliothequeIcones() {
+        if (bibliothequeIcones == null) {
+            // Répertoire courant = getStrRepertAppli(), sans initialiser EditeurPanovisu hors du fil JavaFX.
+            bibliothequeIcones = new BibliothequeIcones(Path.of("theme").toAbsolutePath(),
+                    Path.of(System.getProperty("user.home"), ".panovisu", "icones"));
+        }
+        return bibliothequeIcones;
+    }
+
+    static void signaleIconeManquante(String nom) {
+        ICONES_MANQUANTES.add(nom);
+    }
+
+    /** Rend les noms signalés depuis le dernier appel, puis les oublie. */
+    static Set<String> videIconesManquantes() {
+        synchronized (ICONES_MANQUANTES) {
+            Set<String> noms = Set.copyOf(ICONES_MANQUANTES);
+            ICONES_MANQUANTES.clear();
+            return noms;
+        }
+    }
+
+    /** Nom à utiliser pour une icône lue dans un modèle : le sien, ou celui par défaut si elle manque. */
+    private static String nomIconeDisponible(TypeIcone type, String nom) {
+        if (getBibliothequeIcones().trouve(type, nom).isPresent()) {
+            return nom;
+        }
+        signaleIconeManquante(nom);
+        return type.nomDefaut;
+    }
+
+    private static String urlIcone(TypeIcone type, String nom) {
+        return getBibliothequeIcones().trouveOuDefaut(type, nom).toUri().toString();
+    }
+
+    /** Bouton « Importer… » : ajoute le fichier choisi à la bibliothèque et à la grille, puis le sélectionne. */
+    private Button creeBoutonImport(TypeIcone type, GrilleIcones grille, Consumer<String> auChoix) {
+        Button btnImporte = new Button(rbLocalisation.getString("interface.importerIcone"));
+        btnImporte.setOnAction(e -> {
+            FileChooser fcIcone = new FileChooser();
+            fcIcone.setTitle(rbLocalisation.getString("interface.importerIconeTitre"));
+            fcIcone.getExtensionFilters().add(type.accepteGif
+                    ? new FileChooser.ExtensionFilter("PNG, GIF", "*.png", "*.PNG", "*.gif", "*.GIF")
+                    : new FileChooser.ExtensionFilter("PNG", "*.png", "*.PNG"));
+            File fichier = fcIcone.showOpenDialog(getStPrincipal());
+            if (fichier == null) {
+                return;
+            }
+            try {
+                String nom = getBibliothequeIcones().importe(type, fichier.toPath());
+                grille.ajoute(nom, getBibliothequeIcones().trouveOuDefaut(type, nom));
+                auChoix.accept(nom);
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+            } catch (IOException ex) {
+                Alert alert = new Alert(AlertType.ERROR);
+                alert.initOwner(getStPrincipal());
+                alert.setTitle(rbLocalisation.getString("interface.importerIconeTitre"));
+                alert.setHeaderText(null);
+                alert.setContentText(rbLocalisation.getString("interface.importerIconeErreur"));
+                alert.showAndWait();
+            }
+        });
+        return btnImporte;
+    }
+
+    /** Grille des icônes livrées puis importées d'un type. */
+    private GrilleIcones creeGrille(TypeIcone type, int colonnes, double pas, double hauteurIcone,
+            List<String> livrees, Consumer<String> auChoix) {
+        GrilleIcones grille = new GrilleIcones(colonnes, pas, hauteurIcone, auChoix);
+        livrees.forEach(nom -> grille.ajoute(nom, getBibliothequeIcones().trouveOuDefaut(type, nom)));
+        ajouteImportees(type, grille);
+        return grille;
+    }
+
+    private static void ajouteImportees(TypeIcone type, GrilleIcones grille) {
+        if (grille == null) {
+            return; // interface pas encore construite
+        }
+        try {
+            for (String nom : getBibliothequeIcones().importees(type)) {
+                grille.ajoute(nom, getBibliothequeIcones().trouveOuDefaut(type, nom));
+            }
+        } catch (IOException ex) {
+            Logger.getLogger(GestionnaireInterfaceController.class.getName()).log(Level.WARNING, null, ex);
+        }
+    }
+
+    /** À appeler après l'ouverture d'un projet, qui a pu enrichir la bibliothèque. */
+    void rafraichitIconesImportees() {
+        ajouteImportees(TypeIcone.PANORAMIQUE, grillePano);
+        ajouteImportees(TypeIcone.PHOTO, grillePhoto);
+        ajouteImportees(TypeIcone.HTML, grilleHTML);
+        ajouteImportees(TypeIcone.BOUSSOLE, grilleBoussole);
+    }
+
+    /** Sélectionne l'icône des hotspots panoramiques et met à jour les aperçus. */
+    private void choisitIconePano(String strNomImage) {
+        String strExtension = strNomImage.substring(strNomImage.length() - 3);
+        apVisualisation.getChildren().remove(hbbarreBoutons);
+        // Ne supprimer que l'ImageView panoramique qui va être recréée
+        apVisualisation.getChildren().remove(ivHotSpotPanoramique);
+        setStrStyleHotSpots(strNomImage);
+        strTypeHS = strExtension.toLowerCase();
+        cpCouleurHotspotsPanoramique.setDisable(strTypeHS.equals("gif"));
+
+        strNomfichierHS = strNomImage;
+        // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
+        chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
+
+        changeCouleurHS(couleurHotspots.getHue(), couleurHotspots.getSaturation(), couleurHotspots.getBrightness());
+        
+        // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
+        if (!strTypeHS.equals("gif")) {
+            ivHotSpotPanoramique = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
+            ivHotSpotPanoramique.setSmooth(true);
+        } else {
+            ivHotSpotPanoramique = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strNomImage)));
+            ivHotSpotPanoramique.setSmooth(true);
+        }
+        ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
+        ivHotSpotPanoramique.setPreserveRatio(true);
+        ivHotSpotPanoramique.setLayoutX(700);
+        ivHotSpotPanoramique.setLayoutY(260);
+        apVisualisation.getChildren().add(ivHotSpotPanoramique);
+        
+        // Recréer la vignette du panel de configuration
+        paneVignettePano.getChildren().clear();
+        if (!strTypeHS.equals("gif")) {
+            ivVignettePanoConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
+        } else {
+            ivVignettePanoConfig = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strNomImage)));
+        }
+        ivVignettePanoConfig.setSmooth(true);
+        ivVignettePanoConfig.setPreserveRatio(true);
+        ivVignettePanoConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+        paneVignettePano.getChildren().add(ivVignettePanoConfig);
+        
+        // Remettre la barre de boutons
+        apVisualisation.getChildren().add(hbbarreBoutons);
+        
+        // Réappliquer l'animation
+        previsualiserAnimation(ivVignettePanoConfig, strTypeAnimationPanoDefaut, "pano");
+    }
+
+    /** Sélectionne l'icône des hotspots photo et met à jour les aperçus. */
+    private void choisitIconePhoto(String strNomImage) {
+        String strExtension = strNomImage.substring(strNomImage.length() - 3);
+        apVisualisation.getChildren().remove(hbbarreBoutons);
+        // Ne supprimer que l'ImageView Image qui va être recréée
+        apVisualisation.getChildren().remove(ivHotSpotImage);
+        strTypeHSImage = strExtension.toLowerCase();
+        cpCouleurHotspotsPhoto.setDisable(strTypeHSImage.equals("gif"));
+        strNomfichierHSImage = strNomImage;
+        setStrStyleHotSpotImages(strNomImage);
+        // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
+        chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
+        
+        changeCouleurHSPhoto(couleurHotspotsPhoto.getHue(), couleurHotspotsPhoto.getSaturation(), couleurHotspotsPhoto.getBrightness());
+        // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
+        if (!strTypeHSImage.equals("gif")) {
+            ivHotSpotImage = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
+            ivHotSpotImage.setSmooth(true);
+        } else {
+            ivHotSpotImage = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, strNomImage)));
+            ivHotSpotImage.setSmooth(true);
+        }
+        ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
+        ivHotSpotImage.setPreserveRatio(true);
+        ivHotSpotImage.setLayoutX(820);
+        ivHotSpotImage.setLayoutY(260);
+        apVisualisation.getChildren().add(ivHotSpotImage);
+        
+        // Recréer la vignette du panel de configuration
+        paneVignetteImage.getChildren().clear();
+        if (!strTypeHSImage.equals("gif")) {
+            ivVignetteImageConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
+        } else {
+            ivVignetteImageConfig = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, strNomImage)));
+        }
+        ivVignetteImageConfig.setSmooth(true);
+        ivVignetteImageConfig.setPreserveRatio(true);
+        ivVignetteImageConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+        paneVignetteImage.getChildren().add(ivVignetteImageConfig);
+        
+        // Remettre la barre de boutons
+        apVisualisation.getChildren().add(hbbarreBoutons);
+        
+        // Réappliquer l'animation
+        previsualiserAnimation(ivVignetteImageConfig, strTypeAnimationPhotoDefaut, "photo");
+    }
+
+    /** Sélectionne l'icône des hotspots HTML et met à jour les aperçus. */
+    private void choisitIconeHTML(String strNomHTML) {
+        String strExtension = strNomHTML.substring(strNomHTML.length() - 3);
+        apVisualisation.getChildren().remove(hbbarreBoutons);
+        // Ne supprimer que l'ImageView HTML qui va être recréée
+        apVisualisation.getChildren().remove(ivHotSpotHTML);
+        strTypeHSHTML = strExtension.toLowerCase();
+        cpCouleurHotspotsHTML.setDisable(strTypeHSHTML.equals("gif"));
+        strNomfichierHSHTML = strNomHTML;
+        setStrStyleHotSpotHTML(strNomHTML);
+        // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
+        chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
+        
+        changeCouleurHSHTML(couleurHotspotsHTML.getHue(), couleurHotspotsHTML.getSaturation(), couleurHotspotsHTML.getBrightness());
+        // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
+        if (!strTypeHSHTML.equals("gif")) {
+            ivHotSpotHTML = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
+            ivHotSpotHTML.setSmooth(true);
+        } else {
+            ivHotSpotHTML = new ImageView(new Image(urlIcone(TypeIcone.HTML, strNomHTML)));
+            ivHotSpotHTML.setSmooth(true);
+        }
+        ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
+        ivHotSpotHTML.setPreserveRatio(true);
+        ivHotSpotHTML.setLayoutX(940);
+        ivHotSpotHTML.setLayoutY(260);
+        apVisualisation.getChildren().add(ivHotSpotHTML);
+        
+        // Recréer la vignette du panel de configuration
+        paneVignetteHTML.getChildren().clear();
+        if (!strTypeHSHTML.equals("gif")) {
+            ivVignetteHTMLConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
+        } else {
+            ivVignetteHTMLConfig = new ImageView(new Image(urlIcone(TypeIcone.HTML, strNomHTML)));
+        }
+        ivVignetteHTMLConfig.setSmooth(true);
+        ivVignetteHTMLConfig.setPreserveRatio(true);
+        ivVignetteHTMLConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+        paneVignetteHTML.getChildren().add(ivVignetteHTMLConfig);
+        
+        // Remettre la barre de boutons
+        apVisualisation.getChildren().add(hbbarreBoutons);
+        
+        // Réappliquer l'animation
+        previsualiserAnimation(ivVignetteHTMLConfig, strTypeAnimationHTMLDefaut, "html");
+    }
+
+    private void choisitBoussole(String strNomImage) {
+        setStrImageBoussole(strNomImage);
+        afficheBoussole();
+    }
+
     /**
      *
      * @param strStyleBarre style de la barre
@@ -3195,40 +3454,40 @@ public class GestionnaireInterfaceController {
             }
         }
         setiNombreImagesBouton(i);
-        getImgBoutons()[getiNombreImagesBouton()] = new Image("file:" + strRepertHotSpots + File.separator + strHotSpot);
+        getImgBoutons()[getiNombreImagesBouton()] = new Image(urlIcone(TypeIcone.PANORAMIQUE, strHotSpot));
         getPrLisBoutons()[getiNombreImagesBouton()] = getImgBoutons()[getiNombreImagesBouton()].getPixelReader();
         int iLargeur = (int) getImgBoutons()[getiNombreImagesBouton()].getWidth();
         int iHauteur = (int) getImgBoutons()[getiNombreImagesBouton()].getHeight();
         getWiNouveauxBoutons()[getiNombreImagesBouton()] = new WritableImage(iLargeur, iHauteur);
         getPwNouveauxBoutons()[getiNombreImagesBouton()] = getWiNouveauxBoutons()[getiNombreImagesBouton()].getPixelWriter();
         if (strTypeHS.equals("gif")) {
-            ivHotSpotPanoramique = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strHotSpot));
+            ivHotSpotPanoramique = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strHotSpot)));
         } else {
             ivHotSpotPanoramique = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
         ivHotSpotPanoramique.setSmooth(true);
         setiNombreImagesBouton(i + 1);
-        getImgBoutons()[getiNombreImagesBouton()] = new Image("file:" + strRepertHotSpotsPhoto + File.separator + getStrStyleHotSpotImages());
+        getImgBoutons()[getiNombreImagesBouton()] = new Image(urlIcone(TypeIcone.PHOTO, getStrStyleHotSpotImages()));
         getPrLisBoutons()[getiNombreImagesBouton()] = getImgBoutons()[getiNombreImagesBouton()].getPixelReader();
         iLargeur = (int) getImgBoutons()[getiNombreImagesBouton()].getWidth();
         iHauteur = (int) getImgBoutons()[getiNombreImagesBouton()].getHeight();
         getWiNouveauxBoutons()[getiNombreImagesBouton()] = new WritableImage(iLargeur, iHauteur);
         getPwNouveauxBoutons()[getiNombreImagesBouton()] = getWiNouveauxBoutons()[getiNombreImagesBouton()].getPixelWriter();
         if (strTypeHSImage.equals("gif")) {
-            ivHotSpotImage = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + getStrStyleHotSpotImages()));
+            ivHotSpotImage = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, getStrStyleHotSpotImages())));
         } else {
             ivHotSpotImage = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
         ivHotSpotImage.setSmooth(true);
         setiNombreImagesBouton(i + 2);
-        getImgBoutons()[getiNombreImagesBouton()] = new Image("file:" + strRepertHotSpotsHTML + File.separator + getStrStyleHotSpotHTML());
+        getImgBoutons()[getiNombreImagesBouton()] = new Image(urlIcone(TypeIcone.HTML, getStrStyleHotSpotHTML()));
         getPrLisBoutons()[getiNombreImagesBouton()] = getImgBoutons()[getiNombreImagesBouton()].getPixelReader();
         iLargeur = (int) getImgBoutons()[getiNombreImagesBouton()].getWidth();
         iHauteur = (int) getImgBoutons()[getiNombreImagesBouton()].getHeight();
         getWiNouveauxBoutons()[getiNombreImagesBouton()] = new WritableImage(iLargeur, iHauteur);
         getPwNouveauxBoutons()[getiNombreImagesBouton()] = getWiNouveauxBoutons()[getiNombreImagesBouton()].getPixelWriter();
         if (strTypeHSHTML.equals("gif")) {
-            ivHotSpotHTML = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + getStrStyleHotSpotHTML()));
+            ivHotSpotHTML = new ImageView(new Image(urlIcone(TypeIcone.HTML, getStrStyleHotSpotHTML())));
         } else {
             ivHotSpotHTML = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
@@ -3236,21 +3495,21 @@ public class GestionnaireInterfaceController {
         
         // Initialiser les vignettes pour les panels de configuration (copies indépendantes)
         if (strTypeHS.equals("gif")) {
-            ivVignettePanoConfig = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strHotSpot));
+            ivVignettePanoConfig = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strHotSpot)));
         } else {
             ivVignettePanoConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
         }
         ivVignettePanoConfig.setSmooth(true);
         
         if (strTypeHSImage.equals("gif")) {
-            ivVignetteImageConfig = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + getStrStyleHotSpotImages()));
+            ivVignetteImageConfig = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, getStrStyleHotSpotImages())));
         } else {
             ivVignetteImageConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
         }
         ivVignetteImageConfig.setSmooth(true);
         
         if (strTypeHSHTML.equals("gif")) {
-            ivVignetteHTMLConfig = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + getStrStyleHotSpotHTML()));
+            ivVignetteHTMLConfig = new ImageView(new Image(urlIcone(TypeIcone.HTML, getStrStyleHotSpotHTML())));
         } else {
             ivVignetteHTMLConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
@@ -3804,7 +4063,7 @@ public class GestionnaireInterfaceController {
         imgAiguille.setOpacity(getOpaciteBoussole());
         imgAiguille.setSmooth(true);
 
-        imgBoussole.setImage(new Image("file:" + strRepertBoussoles + File.separator + getStrImageBoussole()));
+        imgBoussole.setImage(new Image(urlIcone(TypeIcone.BOUSSOLE, getStrImageBoussole())));
         imgBoussole.setFitWidth(getTailleBoussole());
         imgBoussole.setFitHeight(getTailleBoussole());
         imgBoussole.setOpacity(getOpaciteBoussole());
@@ -6386,22 +6645,19 @@ public class GestionnaireInterfaceController {
                         setbSuivantPrecedent(strValeur.equals("true"));
                         break;
                     case "styleHotspots":
-                        String strExtension = strValeur.substring(strValeur.length() - 3, strValeur.length());
-                        strTypeHS = strExtension.toLowerCase();
-                        strNomfichierHS = strValeur;
-                        setStrStyleHotSpots(strValeur);
+                        strNomfichierHS = nomIconeDisponible(TypeIcone.PANORAMIQUE, strValeur);
+                        strTypeHS = strNomfichierHS.substring(strNomfichierHS.length() - 3).toLowerCase();
+                        setStrStyleHotSpots(strNomfichierHS);
                         break;
                     case "styleHotspotImages":
-                        String strExtension1 = strValeur.substring(strValeur.length() - 3, strValeur.length());
-                        strTypeHSImage = strExtension1.toLowerCase();
-                        strNomfichierHSImage = strValeur;
-                        setStrStyleHotSpotImages(strValeur);
+                        strNomfichierHSImage = nomIconeDisponible(TypeIcone.PHOTO, strValeur);
+                        strTypeHSImage = strNomfichierHSImage.substring(strNomfichierHSImage.length() - 3).toLowerCase();
+                        setStrStyleHotSpotImages(strNomfichierHSImage);
                         break;
                     case "styleHotspotHTML":
-                        String strExtension2 = strValeur.substring(strValeur.length() - 3, strValeur.length());
-                        strTypeHSHTML = strExtension2.toLowerCase();
-                        strNomfichierHSHTML = strValeur;
-                        setStrStyleHotSpotHTML(strValeur);
+                        strNomfichierHSHTML = nomIconeDisponible(TypeIcone.HTML, strValeur);
+                        strTypeHSHTML = strNomfichierHSHTML.substring(strNomfichierHSHTML.length() - 3).toLowerCase();
+                        setStrStyleHotSpotHTML(strNomfichierHSHTML);
                         break;
                     case "position":
                         setStrPositionBarreClassique(strValeur);
@@ -6675,7 +6931,7 @@ public class GestionnaireInterfaceController {
                         setbAfficheBoussole(strValeur.equals("true"));
                         break;
                     case "imageBoussole":
-                        setStrImageBoussole(strValeur);
+                        setStrImageBoussole(nomIconeDisponible(TypeIcone.BOUSSOLE, strValeur));
                         break;
                     case "tailleBoussole":
                         setTailleBoussole(Double.parseDouble(strValeur));
@@ -8174,12 +8430,6 @@ public class GestionnaireInterfaceController {
         ArrayList<String> strListeHotSpotsHTML = strListerHotSpots(strRepertHotSpotsHTML);
         ArrayList<String> strListeBoussoles = strListerBoussoles(strRepertBoussoles);
         ArrayList<String> strListeMasques = strListerMasques(strRepertMasques);
-        int iNombreHotSpots = strListeHotSpots.size();
-        ImageView[] ivHotspots = new ImageView[iNombreHotSpots];
-        int iNombreHotSpotsPhoto = strListeHotSpotsPhoto.size();
-        int iNombreHotSpotsHTML = strListeHotSpotsHTML.size();
-        ImageView[] ivHotspotsPhoto = new ImageView[iNombreHotSpotsPhoto];
-        ImageView[] ivHotspotsHTML = new ImageView[iNombreHotSpotsHTML];
         imgClaire = new Image("file:" + getStrRepertAppli() + File.separator + "images/claire.jpg");
         imgSombre = new Image("file:" + getStrRepertAppli() + File.separator + "images/sombre.jpg");
         imgSuivant = new ImageView(new Image("file:" + getStrRepertAppli() + File.separator + "panovisu/images/suivant.png"));
@@ -8319,8 +8569,8 @@ public class GestionnaireInterfaceController {
         rbClair.setUserData("claire");
         rbSombre.setUserData("sombre");
         rbPerso.setUserData("perso");
-        imgBoussole = new ImageView(new Image("file:" + strRepertBoussoles + File.separator + getStrImageBoussole()));
-        imgAiguille = new ImageView("file:" + strRepertBoussoles + File.separator + "aiguille.png");
+        imgBoussole = new ImageView(new Image(urlIcone(TypeIcone.BOUSSOLE, getStrImageBoussole())));
+        imgAiguille = new ImageView(urlIcone(TypeIcone.BOUSSOLE, "aiguille.png"));
         apAfficheBarrePersonnalisee = new AnchorPane();
         apAfficheBarrePersonnalisee.setBackground(Background.EMPTY);
         apAfficheBarrePersonnalisee.setLayoutX(ivVisualisation.getLayoutX());
@@ -8952,89 +9202,25 @@ public class GestionnaireInterfaceController {
          */
         int iIconesParLigne = 6;  // Réduit de 9 à 6 pour l'espacement
         
-        // AnchorPane pour les icônes seulement
-        AnchorPane apIconesHS1Content = new AnchorPane();
-        // Calcul correct du nombre de lignes : arrondi supérieur de (nombre / par ligne)
-        int iNombreLignes = (int) Math.ceil((double) iNombreHotSpots / iIconesParLigne);
-        apIconesHS1Content.setPrefHeight(45.d * iNombreLignes + 50);
-        apIconesHS1Content.setPadding(new Insets(PANEL_TOP_MARGIN, 5, 5, 15));  // Espacement haut + décalage gauche
-        
         // Déterminer la couleur de fond selon le thème
         boolean estThemeSombre = ThemeManager.getCurrentTheme().isDark();
         String couleurFond = estThemeSombre ? "#3a3a3a" : "#e8e8e8";  // Plus clair si sombre, plus sombre si clair
-        apIconesHS1Content.setStyle("-fx-background-color: " + couleurFond + "; -fx-background-radius: 5px;");
-        
+        grillePano = creeGrille(TypeIcone.PANORAMIQUE, iIconesParLigne, 50, 30, strListeHotSpots, this::choisitIconePano);
+        grillePano.setStyle("-fx-background-color: " + couleurFond + "; -fx-background-radius: 5px;");
+        Button btnImportePano = creeBoutonImport(TypeIcone.PANORAMIQUE, grillePano, this::choisitIconePano);
+        btnImportePano.setLayoutX(10);
+        btnImportePano.setLayoutY(8);
+
         int i = 0;
         double xHS;
         double yHS = 25;
-        for (String strNomImage : strListeHotSpots) {
-            String strExtension = strNomImage.substring(strNomImage.length() - 3, strNomImage.length());
-            Pane paneFond = new Pane();
-            ivHotspots[i] = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strNomImage, -1, 30, true, true, true));
-
-            int iCol = i % iIconesParLigne;
-            int iRow = i / iIconesParLigne;
-            xHS = iCol * 50 + 5;  // Espacement horizontal
-            yHS = iRow * 45 + 25;  // Espacement vertical
-            paneFond.setLayoutX(xHS);
-            paneFond.setLayoutY(yHS);
-            paneFond.setOnMouseClicked((me) -> {
-                apVisualisation.getChildren().remove(hbbarreBoutons);
-                // Ne supprimer que l'ImageView panoramique qui va être recréée
-                apVisualisation.getChildren().remove(ivHotSpotPanoramique);
-                setStrStyleHotSpots(strNomImage);
-                strTypeHS = strExtension.toLowerCase();
-                cpCouleurHotspotsPanoramique.setDisable(strTypeHS.equals("gif"));
-
-                strNomfichierHS = strNomImage;
-                // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
-                chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
-
-                changeCouleurHS(couleurHotspots.getHue(), couleurHotspots.getSaturation(), couleurHotspots.getBrightness());
-                
-                // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
-                if (!strTypeHS.equals("gif")) {
-                    ivHotSpotPanoramique = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
-                    ivHotSpotPanoramique.setSmooth(true);
-                } else {
-                    ivHotSpotPanoramique = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strNomImage));
-                    ivHotSpotPanoramique.setSmooth(true);
-                }
-                ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
-                ivHotSpotPanoramique.setPreserveRatio(true);
-                ivHotSpotPanoramique.setLayoutX(700);
-                ivHotSpotPanoramique.setLayoutY(260);
-                apVisualisation.getChildren().add(ivHotSpotPanoramique);
-                
-                // Recréer la vignette du panel de configuration
-                paneVignettePano.getChildren().clear();
-                if (!strTypeHS.equals("gif")) {
-                    ivVignettePanoConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
-                } else {
-                    ivVignettePanoConfig = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strNomImage));
-                }
-                ivVignettePanoConfig.setSmooth(true);
-                ivVignettePanoConfig.setPreserveRatio(true);
-                ivVignettePanoConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
-                paneVignettePano.getChildren().add(ivVignettePanoConfig);
-                
-                // Remettre la barre de boutons
-                apVisualisation.getChildren().add(hbbarreBoutons);
-                
-                // Réappliquer l'animation
-                previsualiserAnimation(ivVignettePanoConfig, strTypeAnimationPanoDefaut, "pano");
-            });
-            paneFond.getChildren().add(ivHotspots[i]);
-            apIconesHS1Content.getChildren().add(paneFond);
-            i++;
-        }
-        
         // ScrollPane pour limiter la hauteur et éviter que le contenu passe derrière les autres contrôles
-        ScrollPane spIconesHS1 = new ScrollPane(apIconesHS1Content);
+        ScrollPane spIconesHS1 = new ScrollPane(grillePano);
         spIconesHS1.setLayoutX(10);
-        spIconesHS1.setLayoutY(10);
+        spIconesHS1.setLayoutY(45);
         spIconesHS1.setPrefWidth(largeur - 20);
-        spIconesHS1.setMaxHeight(200);  // Hauteur maximale pour éviter le débordement
+        spIconesHS1.setPrefHeight(165);
+        spIconesHS1.setMaxHeight(165);  // 45 + 165 = 210 : les contrôles suivants commencent à 220
         spIconesHS1.setFitToWidth(true);
         spIconesHS1.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
         spIconesHS1.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
@@ -9043,7 +9229,7 @@ public class GestionnaireInterfaceController {
         // Pas de hauteur fixe - s'adapte au contenu
         apHotSpots1 = new AnchorPane();
         
-        apHotSpots1.getChildren().add(spIconesHS1);
+        apHotSpots1.getChildren().addAll(btnImportePano, spIconesHS1);
         
         // Conteneur dédié pour la vignette de prévisualisation
         paneVignettePano = new Pane();
@@ -9145,84 +9331,22 @@ public class GestionnaireInterfaceController {
          * *************************************************
         
          */
-        // AnchorPane pour les icônes seulement
-        AnchorPane apIconesHS2Content = new AnchorPane();
-        // Calcul correct du nombre de lignes : arrondi supérieur de (nombre / par ligne)
-        int iNombreLignesPhoto = (int) Math.ceil((double) iNombreHotSpotsPhoto / iIconesParLigne);
-        apIconesHS2Content.setPrefHeight(45.d * iNombreLignesPhoto + 50);
-        apIconesHS2Content.setPadding(new Insets(PANEL_TOP_MARGIN, 5, 5, 15));  // Espacement haut + décalage gauche
-        
         // Déterminer la couleur de fond selon le thème
         boolean estThemeSombre2 = ThemeManager.getCurrentTheme().isDark();
         String couleurFond2 = estThemeSombre2 ? "#3a3a3a" : "#e8e8e8";
-        apIconesHS2Content.setStyle("-fx-background-color: " + couleurFond2 + "; -fx-background-radius: 5px;");
-        
-        i = 0;
-        for (String strNomImage : strListeHotSpotsPhoto) {
-            String strExtension = strNomImage.substring(strNomImage.length() - 3, strNomImage.length());
-            Pane paneFond = new Pane();
-            ivHotspotsPhoto[i] = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + strNomImage, -1, 30, true, true, true));
-            int iCol = i % iIconesParLigne;
-            int iRow = i / iIconesParLigne;
-            xHS = iCol * 50 + 5;
-            yHS = (iRow) * 45 + 25;
-            paneFond.setLayoutX(xHS);
-            paneFond.setLayoutY(yHS);
-            paneFond.setOnMouseClicked((me) -> {
-                apVisualisation.getChildren().remove(hbbarreBoutons);
-                // Ne supprimer que l'ImageView Image qui va être recréée
-                apVisualisation.getChildren().remove(ivHotSpotImage);
-                strTypeHSImage = strExtension.toLowerCase();
-                cpCouleurHotspotsPhoto.setDisable(strTypeHSImage.equals("gif"));
-                strNomfichierHSImage = strNomImage;
-                setStrStyleHotSpotImages(strNomImage);
-                // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
-                chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
-                
-                changeCouleurHSPhoto(couleurHotspotsPhoto.getHue(), couleurHotspotsPhoto.getSaturation(), couleurHotspotsPhoto.getBrightness());
-                // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
-                if (!strTypeHSImage.equals("gif")) {
-                    ivHotSpotImage = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
-                    ivHotSpotImage.setSmooth(true);
-                } else {
-                    ivHotSpotImage = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + strNomImage));
-                    ivHotSpotImage.setSmooth(true);
-                }
-                ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
-                ivHotSpotImage.setPreserveRatio(true);
-                ivHotSpotImage.setLayoutX(820);
-                ivHotSpotImage.setLayoutY(260);
-                apVisualisation.getChildren().add(ivHotSpotImage);
-                
-                // Recréer la vignette du panel de configuration
-                paneVignetteImage.getChildren().clear();
-                if (!strTypeHSImage.equals("gif")) {
-                    ivVignetteImageConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
-                } else {
-                    ivVignetteImageConfig = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + strNomImage));
-                }
-                ivVignetteImageConfig.setSmooth(true);
-                ivVignetteImageConfig.setPreserveRatio(true);
-                ivVignetteImageConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
-                paneVignetteImage.getChildren().add(ivVignetteImageConfig);
-                
-                // Remettre la barre de boutons
-                apVisualisation.getChildren().add(hbbarreBoutons);
-                
-                // Réappliquer l'animation
-                previsualiserAnimation(ivVignetteImageConfig, strTypeAnimationPhotoDefaut, "photo");
-            });
-            paneFond.getChildren().add(ivHotspotsPhoto[i]);
-            apIconesHS2Content.getChildren().add(paneFond);
-            i++;
-        }
-        
+        grillePhoto = creeGrille(TypeIcone.PHOTO, iIconesParLigne, 50, 30, strListeHotSpotsPhoto, this::choisitIconePhoto);
+        grillePhoto.setStyle("-fx-background-color: " + couleurFond2 + "; -fx-background-radius: 5px;");
+        Button btnImportePhoto = creeBoutonImport(TypeIcone.PHOTO, grillePhoto, this::choisitIconePhoto);
+        btnImportePhoto.setLayoutX(10);
+        btnImportePhoto.setLayoutY(8);
+
         // ScrollPane pour limiter la hauteur et éviter que le contenu passe derrière les autres contrôles
-        ScrollPane spIconesHS2 = new ScrollPane(apIconesHS2Content);
+        ScrollPane spIconesHS2 = new ScrollPane(grillePhoto);
         spIconesHS2.setLayoutX(10);
-        spIconesHS2.setLayoutY(10);
+        spIconesHS2.setLayoutY(45);
         spIconesHS2.setPrefWidth(largeur - 20);
-        spIconesHS2.setMaxHeight(200);  // Hauteur maximale pour éviter le débordement
+        spIconesHS2.setPrefHeight(165);
+        spIconesHS2.setMaxHeight(165);  // 45 + 165 = 210 : les contrôles suivants commencent à 220
         spIconesHS2.setFitToWidth(true);
         spIconesHS2.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
         spIconesHS2.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
@@ -9231,7 +9355,7 @@ public class GestionnaireInterfaceController {
         // Pas de hauteur fixe - s'adapte au contenu
         apHotSpots2 = new AnchorPane();
         
-        apHotSpots2.getChildren().add(spIconesHS2);
+        apHotSpots2.getChildren().addAll(btnImportePhoto, spIconesHS2);
         
         // Conteneur dédié pour la vignette de prévisualisation
         paneVignetteImage = new Pane();
@@ -9333,84 +9457,22 @@ public class GestionnaireInterfaceController {
          * *************************************************
         
          */
-        // AnchorPane pour les icônes seulement
-        AnchorPane apIconesHS3Content = new AnchorPane();
-        // Calcul correct du nombre de lignes : arrondi supérieur de (nombre / par ligne)
-        int iNombreLignesHTML = (int) Math.ceil((double) iNombreHotSpotsHTML / iIconesParLigne);
-        apIconesHS3Content.setPrefHeight(45.d * iNombreLignesHTML + 50);
-        apIconesHS3Content.setPadding(new Insets(PANEL_TOP_MARGIN, 5, 5, 15));  // Espacement haut + décalage gauche
-        
         // Déterminer la couleur de fond selon le thème
         boolean estThemeSombre3 = ThemeManager.getCurrentTheme().isDark();
         String couleurFond3 = estThemeSombre3 ? "#3a3a3a" : "#e8e8e8";
-        apIconesHS3Content.setStyle("-fx-background-color: " + couleurFond3 + "; -fx-background-radius: 5px;");
-        
-        i = 0;
-        for (String strNomHTML : strListeHotSpotsHTML) {
-            String strExtension = strNomHTML.substring(strNomHTML.length() - 3, strNomHTML.length());
-            Pane paneFond = new Pane();
-            ivHotspotsHTML[i] = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + strNomHTML, -1, 30, true, true, true));
-            int iCol = i % iIconesParLigne;
-            int iRow = i / iIconesParLigne;
-            xHS = iCol * 50 + 5;
-            yHS = (iRow) * 45 + 25;
-            paneFond.setLayoutX(xHS);
-            paneFond.setLayoutY(yHS);
-            paneFond.setOnMouseClicked((me) -> {
-                apVisualisation.getChildren().remove(hbbarreBoutons);
-                // Ne supprimer que l'ImageView HTML qui va être recréée
-                apVisualisation.getChildren().remove(ivHotSpotHTML);
-                strTypeHSHTML = strExtension.toLowerCase();
-                cpCouleurHotspotsHTML.setDisable(strTypeHSHTML.equals("gif"));
-                strNomfichierHSHTML = strNomHTML;
-                setStrStyleHotSpotHTML(strNomHTML);
-                // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
-                chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
-                
-                changeCouleurHSHTML(couleurHotspotsHTML.getHue(), couleurHotspotsHTML.getSaturation(), couleurHotspotsHTML.getBrightness());
-                // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
-                if (!strTypeHSHTML.equals("gif")) {
-                    ivHotSpotHTML = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
-                    ivHotSpotHTML.setSmooth(true);
-                } else {
-                    ivHotSpotHTML = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + strNomHTML));
-                    ivHotSpotHTML.setSmooth(true);
-                }
-                ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
-                ivHotSpotHTML.setPreserveRatio(true);
-                ivHotSpotHTML.setLayoutX(940);
-                ivHotSpotHTML.setLayoutY(260);
-                apVisualisation.getChildren().add(ivHotSpotHTML);
-                
-                // Recréer la vignette du panel de configuration
-                paneVignetteHTML.getChildren().clear();
-                if (!strTypeHSHTML.equals("gif")) {
-                    ivVignetteHTMLConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
-                } else {
-                    ivVignetteHTMLConfig = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + strNomHTML));
-                }
-                ivVignetteHTMLConfig.setSmooth(true);
-                ivVignetteHTMLConfig.setPreserveRatio(true);
-                ivVignetteHTMLConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
-                paneVignetteHTML.getChildren().add(ivVignetteHTMLConfig);
-                
-                // Remettre la barre de boutons
-                apVisualisation.getChildren().add(hbbarreBoutons);
-                
-                // Réappliquer l'animation
-                previsualiserAnimation(ivVignetteHTMLConfig, strTypeAnimationHTMLDefaut, "html");
-            });
-            paneFond.getChildren().add(ivHotspotsHTML[i]);
-            apIconesHS3Content.getChildren().add(paneFond);
-            i++;
-        }
-        
+        grilleHTML = creeGrille(TypeIcone.HTML, iIconesParLigne, 50, 30, strListeHotSpotsHTML, this::choisitIconeHTML);
+        grilleHTML.setStyle("-fx-background-color: " + couleurFond3 + "; -fx-background-radius: 5px;");
+        Button btnImporteHTML = creeBoutonImport(TypeIcone.HTML, grilleHTML, this::choisitIconeHTML);
+        btnImporteHTML.setLayoutX(10);
+        btnImporteHTML.setLayoutY(8);
+
         // ScrollPane pour limiter la hauteur et éviter que le contenu passe derrière les autres contrôles
-        ScrollPane spIconesHS3 = new ScrollPane(apIconesHS3Content);
+        ScrollPane spIconesHS3 = new ScrollPane(grilleHTML);
         spIconesHS3.setLayoutX(10);
-        spIconesHS3.setLayoutY(10);
+        spIconesHS3.setLayoutY(45);
         spIconesHS3.setPrefWidth(largeur - 20);
-        spIconesHS3.setMaxHeight(200);  // Hauteur maximale pour éviter le débordement
+        spIconesHS3.setPrefHeight(165);
+        spIconesHS3.setMaxHeight(165);  // 45 + 165 = 210 : les contrôles suivants commencent à 220
         spIconesHS3.setFitToWidth(true);
         spIconesHS3.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
         spIconesHS3.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
@@ -9419,7 +9481,7 @@ public class GestionnaireInterfaceController {
         // Pas de hauteur fixe - s'adapte au contenu
         apHotSpots3 = new AnchorPane();
         
-        apHotSpots3.getChildren().add(spIconesHS3);
+        apHotSpots3.getChildren().addAll(btnImporteHTML, spIconesHS3);
         
         // Conteneur dédié pour la vignette de prévisualisation
         paneVignetteHTML = new Pane();
@@ -9986,36 +10048,19 @@ public class GestionnaireInterfaceController {
 
         apBouss1.getChildren().add(lblChoixBoussole);
 
-        int iNombreBoussoles = strListeBoussoles.size();
-        ImageView[] ivBoussoles = new ImageView[iNombreBoussoles];
-        i = 0;
         int iCol;
         int iRow;
-        for (String strNomImage : strListeBoussoles) {
-            Pane paneFond = new Pane();
-            ivBoussoles[i] = new ImageView(new Image("file:" + strRepertBoussoles + File.separator + strNomImage, -1, 50, true, true, true));
-            iCol = i % 4;
-            iRow = i / 4;
-            xHS = iCol * 60 + 95;
-            yHS = iRow * 60 + 60;
-            paneFond.setLayoutX(xHS);
-            paneFond.setLayoutY(yHS);
-            paneFond.setPrefHeight(60);
-            paneFond.setPrefWidth(60);
-            paneFond.setOpacity(1);
-            paneFond.setUserData(strNomImage);
-            paneFond.setStyle("-fx-background-color : rgba(255,255,255,0)");
-            paneFond.setOnMouseClicked((me) -> {
-                setStrImageBoussole((String) ((Pane) me.getSource()).getUserData());
-                afficheBoussole();
-            });
-            paneFond.getChildren().add(ivBoussoles[i]);
-
-            apBouss1.getChildren().add(paneFond);
-            i++;
-
-        }
-        yHS += 60;
+        grilleBoussole = creeGrille(TypeIcone.BOUSSOLE, 4, 60, 50, strListeBoussoles, this::choisitBoussole);
+        Button btnImporteBoussole = creeBoutonImport(TypeIcone.BOUSSOLE, grilleBoussole, this::choisitBoussole);
+        btnImporteBoussole.setLayoutX(largeur - 110);
+        btnImporteBoussole.setLayoutY(36);
+        ScrollPane spBoussoles = new ScrollPane(grilleBoussole);
+        spBoussoles.setLayoutX(80);
+        spBoussoles.setLayoutY(66);
+        spBoussoles.setPrefSize(270, 134); // deux lignes visibles, les six boussoles livrées
+        spBoussoles.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        apBouss1.getChildren().addAll(btnImporteBoussole, spBoussoles);
+        yHS = 205;
         Label lblPositBoussole = new Label(rbLocalisation.getString("interface.choixPositBoussole"));
         lblPositBoussole.setLayoutX(10);
         lblPositBoussole.setLayoutY(yHS);
@@ -11344,7 +11389,7 @@ public class GestionnaireInterfaceController {
                 ivHotSpotPanoramique = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
                 ivHotSpotPanoramique.setSmooth(true);
             } else {
-                ivHotSpotPanoramique = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strNomfichierHS));
+                ivHotSpotPanoramique = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strNomfichierHS)));
                 ivHotSpotPanoramique.setSmooth(true);
             }
             ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
@@ -11358,7 +11403,7 @@ public class GestionnaireInterfaceController {
             if (!strTypeHS.equals("gif")) {
                 ivVignettePanoConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 2]);
             } else {
-                ivVignettePanoConfig = new ImageView(new Image("file:" + strRepertHotSpots + File.separator + strNomfichierHS));
+                ivVignettePanoConfig = new ImageView(new Image(urlIcone(TypeIcone.PANORAMIQUE, strNomfichierHS)));
             }
             ivVignettePanoConfig.setSmooth(true);
             ivVignettePanoConfig.setPreserveRatio(true);
@@ -11388,7 +11433,7 @@ public class GestionnaireInterfaceController {
                 ivHotSpotImage = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
                 ivHotSpotImage.setSmooth(true);
             } else {
-                ivHotSpotImage = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + strNomfichierHSImage));
+                ivHotSpotImage = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, strNomfichierHSImage)));
                 ivHotSpotImage.setSmooth(true);
             }
             ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
@@ -11402,7 +11447,7 @@ public class GestionnaireInterfaceController {
             if (!strTypeHSImage.equals("gif")) {
                 ivVignetteImageConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() - 1]);
             } else {
-                ivVignetteImageConfig = new ImageView(new Image("file:" + strRepertHotSpotsPhoto + File.separator + strNomfichierHSImage));
+                ivVignetteImageConfig = new ImageView(new Image(urlIcone(TypeIcone.PHOTO, strNomfichierHSImage)));
             }
             ivVignetteImageConfig.setSmooth(true);
             ivVignetteImageConfig.setPreserveRatio(true);
@@ -11433,7 +11478,7 @@ public class GestionnaireInterfaceController {
                 ivHotSpotHTML = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
                 ivHotSpotHTML.setSmooth(true);
             } else {
-                ivHotSpotHTML = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + strNomfichierHSHTML));
+                ivHotSpotHTML = new ImageView(new Image(urlIcone(TypeIcone.HTML, strNomfichierHSHTML)));
                 ivHotSpotHTML.setSmooth(true);
             }
             ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
@@ -11447,7 +11492,7 @@ public class GestionnaireInterfaceController {
             if (!strTypeHSHTML.equals("gif")) {
                 ivVignetteHTMLConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
             } else {
-                ivVignetteHTMLConfig = new ImageView(new Image("file:" + strRepertHotSpotsHTML + File.separator + strNomfichierHSHTML));
+                ivVignetteHTMLConfig = new ImageView(new Image(urlIcone(TypeIcone.HTML, strNomfichierHSHTML)));
             }
             ivVignetteHTMLConfig.setSmooth(true);
             ivVignetteHTMLConfig.setPreserveRatio(true);
