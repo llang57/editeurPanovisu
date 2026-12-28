@@ -35,6 +35,7 @@ import java.net.URISyntaxException;
 import java.net.URL;
 import java.net.URLConnection;
 import java.nio.file.Files;
+import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
@@ -49,6 +50,8 @@ import java.util.Properties;
 import java.util.ResourceBundle;
 import java.util.Set;
 import java.util.TreeSet;
+import java.util.concurrent.Callable;
+import java.util.function.Consumer;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.stream.Collectors;
@@ -2029,6 +2032,7 @@ public class EditeurPanovisu extends Application {
     private static MenuItem mniFermerProjet;
 
     private static MenuItem mniSauveSousProjet;
+    private static MenuItem mniExporteProjet;
     private static MenuItem mniVisiteGenere;
     private static MenuItem mniCreerZipVisite;
     private static MenuItem mniChargeProjet;
@@ -4543,6 +4547,7 @@ public class EditeurPanovisu extends Application {
 
                 mniSauveProjet.setDisable(false);
                 mniSauveSousProjet.setDisable(false);
+                mniExporteProjet.setDisable(false);
                 mniVisiteGenere.setDisable(false);
                 mniCreerZipVisite.setDisable(false);
 
@@ -4720,6 +4725,7 @@ public class EditeurPanovisu extends Application {
 
                 mniSauveProjet.setDisable(false);
                 mniSauveSousProjet.setDisable(false);
+                mniExporteProjet.setDisable(false);
                 mniVisiteGenere.setDisable(false);
                 mniCreerZipVisite.setDisable(false);
 
@@ -5156,6 +5162,80 @@ public class EditeurPanovisu extends Application {
 
     }
 
+    /** Exporte le projet ouvert, tel qu'il est à l'écran, sans l'enregistrer ni le modifier. */
+    private static void exporterProjet() {
+        ArchiveProjet.Contenu contenu = ArchiveProjet.prepare(contenuProjet());
+        if (!contenu.introuvables().isEmpty()
+                && affiche(AlertType.CONFIRMATION, rbLocalisation.getString("main.exportFichiersAbsents") + "\n\n"
+                        + listeCourte(contenu.introuvables())).filter(b -> b == ButtonType.OK).isEmpty()) {
+            return;
+        }
+        String nom = fileProjet == null ? "projet" : fileProjet.getName().replaceFirst("(?i)\\.pvu$", "");
+        FileChooser choix = new FileChooser();
+        choix.setTitle(rbLocalisation.getString("exporterProjet"));
+        choix.getExtensionFilters().add(new FileChooser.ExtensionFilter("ZIP (*.zip)", "*.zip"));
+        choix.setInitialDirectory(dossierDeDepart());
+        choix.setInitialFileName(nom + ".zip");
+        File zip = choix.showSaveDialog(getStPrincipal());
+        if (zip == null) {
+            return;
+        }
+        Map<TypeIcone, Set<String>> icones = iconesUtilisees();
+        BibliothequeIcones bibliotheque = GestionnaireInterfaceController.getBibliothequeIcones();
+        lanceTache(zip.getName(), () -> {
+            Path provisoire = Files.createTempDirectory("panovisu-export");
+            try {
+                bibliotheque.copieVersProjet(provisoire, icones);
+                ArchiveProjet.exporte(contenu, nom + ".pvu", provisoire, zip.toPath());
+            } finally {
+                ArchiveProjet.supprime(provisoire);
+            }
+            return zip;
+        }, fichier -> affiche(AlertType.INFORMATION,
+                rbLocalisation.getString("main.exportReussi") + "\n\n" + fichier.getAbsolutePath()),
+                "main.exportErreur");
+    }
+
+    private static File dossierDeDepart() {
+        File dossier = new File(bRepertSauveChoisi ? getStrRepertoireProjet() : getStrCurrentDir());
+        return dossier.isDirectory() ? dossier : new File(System.getProperty("user.home"));
+    }
+
+    /** Exécute un travail long hors du fil JavaFX, l'interface étant bloquée derrière le panneau d'attente. */
+    private static <T> void lanceTache(String nom, Callable<T> travail, Consumer<T> reussite, String cleErreur) {
+        Task<T> tache = new Task<>() {
+            @Override
+            protected T call() throws Exception {
+                return travail.call();
+            }
+        };
+        tache.setOnSucceeded(e -> {
+            bloqueInterface(false);
+            reussite.accept(tache.getValue());
+        });
+        tache.setOnFailed(e -> {
+            bloqueInterface(false);
+            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.SEVERE, null, tache.getException());
+            affiche(AlertType.ERROR, rbLocalisation.getString(cleErreur) + "\n\n"
+                    + tache.getException().getMessage());
+        });
+        lblCharge.setText(nom);
+        lblNiveaux.setText("");
+        pbarAvanceChargement.setProgress(-1);
+        bloqueInterface(true);
+        Thread fil = new Thread(tache);
+        fil.setDaemon(true);
+        fil.start();
+    }
+
+    private static void bloqueInterface(boolean bloque) {
+        getApAttends().setVisible(bloque);
+        mbarPrincipal.setDisable(bloque);
+        bbarPrincipal.setDisable(bloque);
+        hbBarreBouton.setDisable(bloque);
+        tpEnvironnement.setDisable(bloque);
+    }
+
     /**
      *
      */
@@ -5270,6 +5350,7 @@ public class EditeurPanovisu extends Application {
             ivSauveProjet.setOpacity(1.0);
             mniSauveProjet.setDisable(false);
             mniSauveSousProjet.setDisable(false);
+                mniExporteProjet.setDisable(false);
             mniVisiteGenere.setDisable(false);
             mniCreerZipVisite.setDisable(false);
 
@@ -13438,6 +13519,10 @@ public class EditeurPanovisu extends Application {
         mniSauveSousProjet.setAccelerator(
                 new KeyCodeCombination(KeyCode.S, KeyCombination.SHORTCUT_DOWN, KeyCodeCombination.SHIFT_DOWN));
         mnuProjet.getItems().add(mniSauveSousProjet);
+        mniExporteProjet = new MenuItem(rbLocalisation.getString("exporterProjet"));
+        mniExporteProjet.setDisable(true);
+        mniExporteProjet.setOnAction((e) -> exporterProjet());
+        mnuProjet.getItems().add(mniExporteProjet);
         mnuDerniersProjets = new Menu(rbLocalisation.getString("derniersProjets"));
         mnuProjet.getItems().add(mnuDerniersProjets);
         fileHistoFichiers = new File(fileRepertConfig.getAbsolutePath() + File.separator + "derniersprojets.cfg");
