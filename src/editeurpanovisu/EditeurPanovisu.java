@@ -58,6 +58,7 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.concurrent.Task;
 import javafx.event.ActionEvent;
+import javafx.geometry.Bounds;
 import javafx.geometry.Insets;
 import javafx.geometry.Orientation;
 import javafx.geometry.Pos;
@@ -112,9 +113,6 @@ import javafx.scene.input.MouseButton;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.input.TransferMode;
 import javafx.scene.layout.AnchorPane;
-import javafx.scene.layout.Background;
-import javafx.scene.layout.BackgroundFill;
-import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.FlowPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Pane;
@@ -130,6 +128,7 @@ import javafx.scene.shape.StrokeLineJoin;
 import javafx.scene.shape.StrokeType;
 import javafx.scene.text.Font;
 import javafx.scene.text.TextAlignment;
+import javafx.scene.transform.Scale;
 import javafx.scene.web.WebEngine;
 import javafx.scene.web.WebView;
 import javafx.stage.DirectoryChooser;
@@ -6646,6 +6645,24 @@ public class EditeurPanovisu extends Application {
     }
 
     /**
+     * Affiche un panneau au centre de la partie visible du panoramique, réduit s'il n'y tient pas.
+     *
+     * @param apPanneau panneau à afficher, dont la taille préférée est fixée
+     */
+    private static void affichePanneauCentre(AnchorPane apPanneau) {
+        Bounds bndVue = spVuePanoramique.getViewportBounds();
+        // Le ScrollPane peut dépasser le bas de la fenêtre : seule compte la partie affichée.
+        double hautVue = spVuePanoramique.localToScene(0, 0).getY();
+        double hauteurVisible = Math.min(bndVue.getHeight(), getScnPrincipale().getHeight() - hautVue);
+        PlacementPanneau placement = PlacementPanneau.centre(bndVue.getWidth(), hauteurVisible,
+                apPanneau.getPrefWidth(), apPanneau.getPrefHeight());
+        apPanneau.getTransforms().setAll(new Scale(placement.echelle(), placement.echelle()));
+        apPanneau.setLayoutX(placement.x() - bndVue.getMinX());
+        apPanneau.setLayoutY(placement.y() - bndVue.getMinY());
+        apPanneauPrincipal.getChildren().add(apPanneau);
+    }
+
+    /**
      *
      * @param iNumHS
      * @return
@@ -6767,8 +6784,8 @@ public class EditeurPanovisu extends Application {
         final Label lblPanoSelectionne = new Label("");
         lblPanoSelectionne.setStyle("-fx-font-size: 12px; -fx-text-fill: #666;");
         lblPanoSelectionne.setLayoutX(50);
-        lblPanoSelectionne.setLayoutY(703);
-        lblPanoSelectionne.setPrefWidth(760);
+        lblPanoSelectionne.setLayoutY(735); // Sous les boutons du visualiseur, à gauche de btnValide
+        lblPanoSelectionne.setPrefWidth(470);
         paneFond.getChildren().add(lblPanoSelectionne);
 
         // Pane pour contenir les vignettes dans un FlowPane
@@ -6973,8 +6990,8 @@ public class EditeurPanovisu extends Application {
         paneFond.getChildren().add(apVisuPanoHSArray[0]);
 
         // Positionner et styler le bouton Valider (déjà déclaré plus haut)
-        btnValide.setLayoutX(550);
-        btnValide.setLayoutY(733); // Après label: 703 + 30 = 733
+        btnValide.setLayoutX(530); // 10 px avant btnAnnuler : 660 - 120 - 10
+        btnValide.setLayoutY(733);
         btnValide.setStyle("-fx-background-color: #4CAF50; " +
                 "-fx-text-fill: white; " +
                 "-fx-font-size: 14px; " +
@@ -8981,11 +8998,7 @@ public class EditeurPanovisu extends Application {
                 if (!bDragDrop) {
                     if (getiNombrePanoramiques() > 1) {
                         AnchorPane apListePanoVig = apAfficherListePanosVignettes(numeroPoint);
-                        double positX = (panePanoramique.getPrefWidth() - apListePanoVig.getPrefWidth()) / 2.d;
-                        double positY = (panePanoramique.getPrefHeight() - apListePanoVig.getPrefHeight()) / 2.d;
-                        apListePanoVig.setLayoutX(positX);
-                        apListePanoVig.setLayoutY(positY);
-                        apPanneauPrincipal.getChildren().add(apListePanoVig);
+                        affichePanneauCentre(apListePanoVig);
                     }
                 } else {
                     bDragDrop = false;
@@ -9752,11 +9765,7 @@ public class EditeurPanovisu extends Application {
 
                     AnchorPane apListePanoVig = apAfficherListePanosVignettes(
                             getPanoramiquesProjet()[getiPanoActuel()].getNombreHotspots() - 1);
-                    double positX = (panePanoramique.getPrefWidth() - apListePanoVig.getPrefWidth()) / 2.d;
-                    double positY = (panePanoramique.getPrefHeight() - apListePanoVig.getPrefHeight()) / 2.d;
-                    apListePanoVig.setLayoutX(positX);
-                    apListePanoVig.setLayoutY(positY);
-                    apPanneauPrincipal.getChildren().add(apListePanoVig);
+                    affichePanneauCentre(apListePanoVig);
                     valideHS();
                 }
                 circPoint.setOnDragDetected((mouseEvent1) -> {
@@ -9862,12 +9871,7 @@ public class EditeurPanovisu extends Application {
                             int iNumeroPoint = Integer.parseInt(strPoint);
                             if (getiNombrePanoramiques() > 1) {
                                 AnchorPane apListePanoVig = apAfficherListePanosVignettes(iNumeroPoint);
-                                double positX = (panePanoramique.getPrefWidth() - apListePanoVig.getPrefWidth()) / 2.d;
-                                double positY = (panePanoramique.getPrefHeight() - apListePanoVig.getPrefHeight())
-                                        / 2.d;
-                                apListePanoVig.setLayoutX(positX);
-                                apListePanoVig.setLayoutY(positY);
-                                apPanneauPrincipal.getChildren().add(apListePanoVig);
+                                affichePanneauCentre(apListePanoVig);
                             }
                         } else {
                             bDragDrop = false;
@@ -10617,8 +10621,6 @@ public class EditeurPanovisu extends Application {
                     double largeur = (double) newSceneWidth - largeurOutils - 20;
                     apPanovisu.setLayoutX((double) newSceneWidth - largeurOutils);
                     spVuePanoramique.setPrefWidth(largeur);
-                    spVuePanoramique.setBackground(
-                            new Background(new BackgroundFill(Color.BLUE, CornerRadii.EMPTY, Insets.EMPTY)));
                     gestionnaireInterface.getApVis().setPrefWidth((double) newSceneWidth - largeurOutils - 20);
                     if ((double) newSceneWidth - largeurOutils - 20 < gestionnaireInterface.getApVis().getMaxWidth()) {
                         gestionnaireInterface.getApVis().setMinWidth((double) newSceneWidth - largeurOutils - 20);
@@ -10637,8 +10639,6 @@ public class EditeurPanovisu extends Application {
                     spVuePanoramique.setPrefHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
                     spPanneauOutils.setPrefHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
 
-                    spVuePanoramique.setBackground(
-                            new Background(new BackgroundFill(Color.BLUE, CornerRadii.EMPTY, Insets.EMPTY)));
                     if ((double) newSceneHeight - 130.0d - getiDecalageMac() < gestionnaireInterface.getSpOutils()
                             .getMaxHeight()) {
                         gestionnaireInterface.getSpOutils()
