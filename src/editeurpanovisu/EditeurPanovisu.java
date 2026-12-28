@@ -5196,6 +5196,36 @@ public class EditeurPanovisu extends Application {
                 "main.exportErreur");
     }
 
+    /** Extrait un projet exporté dans un nouveau dossier, puis l'ouvre. */
+    private static void importerProjet() {
+        FileChooser choixZip = new FileChooser();
+        choixZip.setTitle(rbLocalisation.getString("importerProjet"));
+        choixZip.getExtensionFilters().add(new FileChooser.ExtensionFilter("ZIP (*.zip)", "*.zip"));
+        choixZip.setInitialDirectory(dossierDeDepart());
+        File zip = choixZip.showOpenDialog(getStPrincipal());
+        if (zip == null) {
+            return;
+        }
+        DirectoryChooser choixDossier = new DirectoryChooser();
+        choixDossier.setTitle(rbLocalisation.getString("main.importChoixDossier"));
+        choixDossier.setInitialDirectory(dossierDeDepart());
+        File parent = choixDossier.showDialog(getStPrincipal());
+        if (parent == null) {
+            return;
+        }
+        if (!ArchiveProjet.cheminUtilisable(parent.toPath())) {
+            affiche(AlertType.ERROR, rbLocalisation.getString("main.importDossierRefuse") + "\n\n" + parent);
+            return;
+        }
+        lanceTache(zip.getName(), () -> ArchiveProjet.importe(zip.toPath(), parent.toPath()), pvu -> {
+            try {
+                projetChargeNom(pvu.toString());
+            } catch (IOException | InterruptedException ex) {
+                Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.SEVERE, null, ex);
+            }
+        }, "main.importErreur");
+    }
+
     private static File dossierDeDepart() {
         File dossier = new File(bRepertSauveChoisi ? getStrRepertoireProjet() : getStrCurrentDir());
         return dossier.isDirectory() ? dossier : new File(System.getProperty("user.home"));
@@ -13523,6 +13553,9 @@ public class EditeurPanovisu extends Application {
         mniExporteProjet.setDisable(true);
         mniExporteProjet.setOnAction((e) -> exporterProjet());
         mnuProjet.getItems().add(mniExporteProjet);
+        MenuItem mniImporteProjet = new MenuItem(rbLocalisation.getString("importerProjet"));
+        mniImporteProjet.setOnAction((e) -> importerProjet());
+        mnuProjet.getItems().add(mniImporteProjet);
         mnuDerniersProjets = new Menu(rbLocalisation.getString("derniersProjets"));
         mnuProjet.getItems().add(mnuDerniersProjets);
         fileHistoFichiers = new File(fileRepertConfig.getAbsolutePath() + File.separator + "derniersprojets.cfg");

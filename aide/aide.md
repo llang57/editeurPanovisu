@@ -102,6 +102,7 @@ Ce menu gère les fichiers de projet (`.pvu`). Un projet contient toute la confi
 - **Enregistrer le Projet** (Ctrl+S) : enregistre les modifications en cours.
 - **Enregistrer le Projet Sous...** (Ctrl+Shift+S) : enregistre sous un autre nom ou à un autre endroit, pratique pour créer une variante.
 - **Exporter le projet (ZIP)...** : réunit dans un seul fichier le projet et toutes les images qu'il utilise, où qu'elles soient rangées. Votre projet n'est pas modifié. Ne le confondez pas avec le ZIP de la visite, qui sert à la publier.
+- **Importer un projet (ZIP)...** : choisissez le ZIP, puis un dossier. Le projet est placé dans un nouveau sous-dossier et s'ouvre aussitôt.
 - **Projets récents** : rouvre l'un des dix derniers projets.
 - **Quitter l'application** (Ctrl+Q) : ferme PanoVisu.
 
