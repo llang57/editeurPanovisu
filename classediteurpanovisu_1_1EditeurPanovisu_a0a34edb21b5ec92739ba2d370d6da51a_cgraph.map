@@ -1,0 +1,13 @@
+<map id="editeurpanovisu.EditeurPanovisu.fichierIcone" name="editeurpanovisu.EditeurPanovisu.fichierIcone">
+<area shape="rect" id="Node000001" title="Icône d&#39;un hotspot ; si elle manque, elle est signalée et remplacée par celle par défaut." alt="" coords="5,134,284,178"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="332,5,581,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,131,331,76,351,71,346,74,333,81,199,136"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a49e3dc28c09c97de9381b25bebf9724d" title=" " alt="" coords="342,91,570,152"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="284,138,329,135,324,137,285,143"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3" title="Cherche une icône dans theme/, puis dans la bibliothèque." alt="" coords="629,198,841,242"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="284,169,615,205,612,209,284,174"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3" title="Fichier de l&#39;icône, ou de l&#39;icône par défaut du type si elle est introuvable." alt="" coords="350,227,562,272"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="222,176,367,221,362,223,221,182"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="683,196,681,188,690,179,708,173,735,171,765,174,784,183,779,182,764,179,735,176,709,178,693,183,686,189,687,199"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="563,236,611,233,616,233,563,241"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.rafraichitIconesImportees" name="editeurpanovisu.GestionnaireInterfaceController.rafraichitIconesImportees">
+<area shape="rect" id="Node000001" title="À appeler après l&#39;ouverture d&#39;un projet, qui a pu enrichir la bibliothèque." alt="" coords="5,58,253,119"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad9125fef85399b1c686aac5e3b33ea35" title=" " alt="" coords="301,66,554,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,86,288,88,283,89,254,91"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c" title="Ajoute une icône en fin de grille ; sans effet si elle y est déjà." alt="" coords="602,5,854,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="519,63,601,43,645,36,640,37,603,48,520,68"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a03c88ef3500045337e6c32af74d0b6a5" title=" " alt="" coords="614,58,843,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="554,86,601,88,596,89,554,91"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="604,143,853,205"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="509,109,605,138,600,138,509,114"/>
+</map>

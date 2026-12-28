@@ -1,0 +1,10 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.urlIcone" name="editeurpanovisu.GestionnaireInterfaceController.urlIcone">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,52,219,97"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="267,5,516,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,57,254,55,248,56,220,63"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3" title="Fichier de l&#39;icône, ou de l&#39;icône par défaut du type si elle est introuvable." alt="" coords="285,91,498,136"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,87,273,96,267,97,219,92"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3" title="Cherche une icône dans theme/, puis dans la bibliothèque." alt="" coords="564,91,776,136"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="498,111,551,113,546,114,498,116"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="618,89,616,81,625,72,643,66,670,65,700,67,719,76,714,75,699,72,670,70,644,72,628,77,621,83,622,92"/>
+</map>

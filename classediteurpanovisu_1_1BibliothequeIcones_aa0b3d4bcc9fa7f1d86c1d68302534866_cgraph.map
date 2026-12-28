@@ -1,0 +1,8 @@
+<map id="editeurpanovisu.BibliothequeIcones.copieVersProjet" name="editeurpanovisu.BibliothequeIcones.copieVersProjet">
+<area shape="rect" id="Node000001" title="Copie à côté du projet les icônes importées qu&#39;il utilise ; celles de theme/ sont ignorées." alt="" coords="5,52,218,97"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a" title=" " alt="" coords="266,5,478,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,53,253,49,248,50,219,58"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3" title="Cherche une icône dans theme/, puis dans la bibliothèque." alt="" coords="266,99,478,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,91,253,99,247,99,218,96"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="323,97,321,88,329,80,346,74,372,72,400,74,418,84,413,83,399,80,372,77,347,79,332,84,326,90,327,100"/>
+</map>

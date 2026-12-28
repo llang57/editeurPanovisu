@@ -1,0 +1,9 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.ajouteImportees" name="editeurpanovisu.GestionnaireInterfaceController.ajouteImportees">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,66,259,111"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c" title="Ajoute une icône en fin de grille ; sans effet si elle y est déjà." alt="" coords="307,5,559,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,63,306,43,350,36,345,38,307,48,225,68"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a03c88ef3500045337e6c32af74d0b6a5" title=" " alt="" coords="318,58,548,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="258,86,305,88,300,89,259,91"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="308,143,558,205"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="214,109,310,138,305,139,213,114"/>
+</map>

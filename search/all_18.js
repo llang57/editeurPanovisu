@@ -48,10 +48,11 @@ var searchData=
   ['updateprojectproperties_45',['updateProjectProperties',['../classediteurpanovisu_1_1BuildNumberIncrementer.html#a823f76660a76098926285b92bb70485a',1,'editeurpanovisu::BuildNumberIncrementer']]],
   ['uppercaseobject_46',['upperCaseObject',['../OpenLayers_8js.html#abf08d0676e3297c29fa596826cd5c990',1,'OpenLayers.js']]],
   ['urlappend_47',['urlAppend',['../OpenLayers_8js.html#a87b6526d28a019d3f8890c3a133ff474',1,'OpenLayers.js']]],
-  ['usehuggingface_48',['useHuggingFace',['../classediteurpanovisu_1_1OllamaService.html#a7bece4a4ec3ae1fd12e69d980261037c',1,'editeurpanovisu::OllamaService']]],
-  ['ut_49',['Ut',['../leaflet_8js.html#a16fa269fdb5cd7b001595c6dc9e583b5',1,'leaflet.js']]],
-  ['ut_50',['ut',['../leaflet_8js.html#af1b289c03d72c135e55c1b86f834ab42',1,'leaflet.js']]],
-  ['util_51',['Util',['../OpenLayers_8js.html#aebbe566dd2a5b83d154ad7586b7fe444',1,'OpenLayers.js']]],
-  ['utils_52',['Utils',['../three_8min1_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min1.js'],['../three_8min2_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min2.js'],['../three_8min3_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min3.js']]],
-  ['uvmapping_53',['UVMapping',['../three_8min1_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min1.js'],['../three_8min2_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min2.js'],['../three_8min3_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min3.js']]]
+  ['urlicone_48',['urlIcone',['../classediteurpanovisu_1_1GestionnaireInterfaceController.html#a5e023b7788c906ec1f26c0e2ba39f4e0',1,'editeurpanovisu::GestionnaireInterfaceController']]],
+  ['usehuggingface_49',['useHuggingFace',['../classediteurpanovisu_1_1OllamaService.html#a7bece4a4ec3ae1fd12e69d980261037c',1,'editeurpanovisu::OllamaService']]],
+  ['ut_50',['Ut',['../leaflet_8js.html#a16fa269fdb5cd7b001595c6dc9e583b5',1,'leaflet.js']]],
+  ['ut_51',['ut',['../leaflet_8js.html#af1b289c03d72c135e55c1b86f834ab42',1,'leaflet.js']]],
+  ['util_52',['Util',['../OpenLayers_8js.html#aebbe566dd2a5b83d154ad7586b7fe444',1,'OpenLayers.js']]],
+  ['utils_53',['Utils',['../three_8min1_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min1.js'],['../three_8min2_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min2.js'],['../three_8min3_8js.html#afc0b1a38071282ff68413b1233ebc838',1,'Utils:&#160;three.min3.js']]],
+  ['uvmapping_54',['UVMapping',['../three_8min1_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min1.js'],['../three_8min2_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min2.js'],['../three_8min3_8js.html#a4b113e3a68a68ea048c0112691fca8f0',1,'UVMapping:&#160;three.min3.js']]]
 ];

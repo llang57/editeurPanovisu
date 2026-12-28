@@ -1,0 +1,36 @@
+<map id="editeurpanovisu.EditeurPanovisu.iconesUtilisees" name="editeurpanovisu.EditeurPanovisu.iconesUtilisees">
+<area shape="rect" id="Node000001" title="Noms des icônes dont dépend le projet : modèle d&#39;interface et hotspots personnalisés." alt="" coords="5,454,286,499"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a050d2218e95be5f3f833d24a99eb91d2" title=" " alt="" coords="334,5,644,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,453,160,373,173,320,191,261,215,201,246,142,285,88,332,42,339,39,336,44,335,47,289,92,250,145,220,203,196,263,178,321,165,375,152,454"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ae36b51d8b05bffca34e8ba29c2f71ba4" title="Retourne la valeur de gestionnaireInterface." alt="" coords="359,57,618,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="149,453,167,386,202,293,226,243,256,195,291,150,332,112,347,104,344,108,335,116,295,154,260,198,231,246,206,295,172,387,154,455"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1Panoramique.html#ab34130d2e38e5d05e9eab0acf1b0c0d1" title=" " alt="" coords="369,126,609,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="152,453,176,398,213,327,265,252,297,217,332,188,356,175,353,179,335,192,301,221,270,255,218,329,180,401,157,455"/>
+<area shape="rect" id="Node000005" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="692,225,730,253"/>
+<area shape="poly" id="edge17_Node000001_Node000005" title=" " alt="" coords="153,453,177,403,215,341,239,309,267,279,298,253,332,231,378,214,426,204,475,200,523,201,611,211,679,228,674,230,610,217,523,206,475,205,427,209,379,219,335,236,301,257,270,283,243,312,219,344,182,406,158,455"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1Panoramique.html#a3e92b036b3d27ca36b40e2b14bd77489" title=" " alt="" coords="369,246,609,291"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="162,453,191,418,231,377,279,336,332,301,356,292,352,296,335,306,282,340,235,381,195,422,167,455"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1Panoramique.html#a1361cd34e199c524859957e11a0196e2" title=" " alt="" coords="369,316,609,360"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="179,452,249,410,333,370,357,363,353,367,335,375,251,415,183,455"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1EditeurPanovisu.html#adcf74104f9692923e2231e2eda044c61" title="Retourne la valeur de iNombrePanoramiques." alt="" coords="357,385,620,430"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="258,451,362,431,358,435,261,456"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1Panoramique.html#abc36228b7220894bf3bac39f2b2de308" title="Retourne la valeur de nombreHotspotHTML." alt="" coords="369,454,609,499"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="285,474,356,475,351,478,287,479"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1Panoramique.html#a922d548ac5f022ce7928dacb1abcdcec" title="Retourne la valeur de nombreHotspotImage." alt="" coords="369,524,609,568"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="259,497,362,519,358,521,261,502"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1Panoramique.html#a10fc372ca29d83635a36fac8b2953108" title="Retourne la valeur de nombreHotspots." alt="" coords="369,593,609,638"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="180,497,251,538,335,578,358,587,353,589,333,583,249,543,181,502"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a95e78d275440537393c4e23b1d0c42bb" title="Retourne la valeur de panoramiquesProjet." alt="" coords="359,662,618,707"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="164,496,195,531,235,572,282,613,335,648,349,655,344,656,332,652,279,617,231,576,191,535,165,502"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1HotSpot.html#a44bd14acc9c516f65318200ae66b0420" title="Retourne le nom du fichier icône source original." alt="" coords="385,732,592,776"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="157,496,185,545,223,605,274,666,303,693,335,717,373,736,367,737,332,721,300,697,270,669,219,608,180,547,157,502"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1HotspotHTML.html#aaa5c8334539197d3ad6252ea80dd7667" title="Retourne la valeur de strNomIconeSource." alt="" coords="367,801,610,846"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="154,497,177,557,213,636,238,677,266,718,298,755,335,786,355,800,350,800,332,791,295,759,262,721,233,680,209,638,172,559,153,502"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1HotspotImage.html#a291f3a7b4f9b6fe4cf0f3ff6b21c2a0f" title="Retourne la valeur de strNomIconeSource." alt="" coords="365,870,612,915"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="151,497,170,569,204,666,228,718,258,769,293,816,335,856,354,869,348,869,332,860,289,819,253,772,223,721,199,668,165,571,151,502"/>
+<area shape="rect" id="Node000016" href="$leaflet_8js.html#afa3c32d9f7f168b0e59ddc33ec31bb84" title=" " alt="" coords="470,939,508,966"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="149,497,163,581,176,637,193,698,217,761,248,822,287,878,335,925,363,941,394,950,457,956,451,956,394,955,361,946,332,929,283,881,244,825,212,763,188,700,170,638,158,582,148,502"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="596,169,645,187,685,215,680,216,643,192,597,174"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="608,250,679,242,674,245,611,255"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="608,316,643,301,667,283,692,263,688,267,671,287,645,305,611,320"/>
+</map>

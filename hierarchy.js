@@ -9,6 +9,7 @@ var hierarchy =
     [ "AttributeProvider", null, [
       [ "editeurpanovisu.MarkdownViewer.CustomAttributeProvider", "classediteurpanovisu_1_1MarkdownViewer_1_1CustomAttributeProvider.html", null ]
     ] ],
+    [ "editeurpanovisu.BibliothequeIcones", "classediteurpanovisu_1_1BibliothequeIcones.html", null ],
     [ "BufferedImageFactory", null, [
       [ "editeurpanovisu.ReadWriteImage.ManagedImageBufferedImageFactory", "classediteurpanovisu_1_1ReadWriteImage_1_1ManagedImageBufferedImageFactory.html", null ]
     ] ],
@@ -78,6 +79,9 @@ var hierarchy =
     [ "editeurpanovisu.OllamaService", "classediteurpanovisu_1_1OllamaService.html", null ],
     [ "editeurpanovisu.OpenRouterClient", "classediteurpanovisu_1_1OpenRouterClient.html", null ],
     [ "editeurpanovisu.OrdrePanoramique", "classediteurpanovisu_1_1OrdrePanoramique.html", null ],
+    [ "Pane", null, [
+      [ "editeurpanovisu.GrilleIcones", "classediteurpanovisu_1_1GrilleIcones.html", null ]
+    ] ],
     [ "editeurpanovisu.PaneOutil", "classediteurpanovisu_1_1PaneOutil.html", null ],
     [ "editeurpanovisu.Panoramique", "classediteurpanovisu_1_1Panoramique.html", null ],
     [ "editeurpanovisu.PanoramiqueCellule", "classediteurpanovisu_1_1PanoramiqueCellule.html", null ],
@@ -105,6 +109,7 @@ var hierarchy =
     [ "editeurpanovisu.ThemeManager.ThemeProvider", "enumediteurpanovisu_1_1ThemeManager_1_1ThemeProvider.html", null ],
     [ "editeurpanovisu.TransformationsPanoramique", "classediteurpanovisu_1_1TransformationsPanoramique.html", null ],
     [ "editeurpanovisu.TransformationsPanoramiqueGPU", "classediteurpanovisu_1_1TransformationsPanoramiqueGPU.html", null ],
+    [ "editeurpanovisu.TypeIcone", "enumediteurpanovisu_1_1TypeIcone.html", null ],
     [ "editeurpanovisu.VerificationDescription", "classediteurpanovisu_1_1VerificationDescription.html", null ],
     [ "editeurpanovisu.VisualiseurImagesPanoramiques", "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html", null ],
     [ "editeurpanovisu.ZoneTelecommande", "classediteurpanovisu_1_1ZoneTelecommande.html", null ]

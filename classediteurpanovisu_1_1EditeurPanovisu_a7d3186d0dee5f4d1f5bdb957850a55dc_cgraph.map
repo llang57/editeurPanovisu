@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.EditeurPanovisu.avertitIconesManquantes" name="editeurpanovisu.EditeurPanovisu.avertitIconesManquantes">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,287,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acf3c0ed89979b5a30e1b6e215cc87c07" title="Retourne la valeur de stPrincipal." alt="" coords="353,5,612,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,45,341,42,336,43,288,50"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a22daba276184dbbea2c0ba639a30d938" title="Rend les noms signalés depuis le dernier appel, puis les oublie." alt="" coords="335,75,631,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="287,74,322,80,316,80,287,80"/>
+</map>

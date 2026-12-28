@@ -14,6 +14,7 @@ var searchData=
   ['verifieropenrouterdisponible_11',['verifierOpenRouterDisponible',['../classediteurpanovisu_1_1OllamaService.html#a50b80b49802b9af498341b60acd05fa0',1,'editeurpanovisu::OllamaService']]],
   ['verifyollamamodels_12',['verifyOllamaModels',['../classediteurpanovisu_1_1config_1_1ModelConfigManager.html#a47f3d7e6c91e113224147578fbf658c7',1,'editeurpanovisu::config::ModelConfigManager']]],
   ['verifyopenroutermodels_13',['verifyOpenRouterModels',['../classediteurpanovisu_1_1config_1_1ModelConfigManager.html#ade55ef6889e37e05fab56e051d9c9444',1,'editeurpanovisu::config::ModelConfigManager']]],
-  ['viderliste_14',['viderListe',['../classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a517922ac159e2ec6c321299996157ae6',1,'editeurpanovisu::RedimensionnementImagesDialogController']]],
-  ['visualiseurimagespanoramiques_15',['VisualiseurImagesPanoramiques',['../classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#a32bc46de28fbd0cfb3671aec24081b5a',1,'editeurpanovisu::VisualiseurImagesPanoramiques']]]
+  ['videiconesmanquantes_14',['videIconesManquantes',['../classediteurpanovisu_1_1GestionnaireInterfaceController.html#a22daba276184dbbea2c0ba639a30d938',1,'editeurpanovisu::GestionnaireInterfaceController']]],
+  ['viderliste_15',['viderListe',['../classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a517922ac159e2ec6c321299996157ae6',1,'editeurpanovisu::RedimensionnementImagesDialogController']]],
+  ['visualiseurimagespanoramiques_16',['VisualiseurImagesPanoramiques',['../classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html#a32bc46de28fbd0cfb3671aec24081b5a',1,'editeurpanovisu::VisualiseurImagesPanoramiques']]]
 ];

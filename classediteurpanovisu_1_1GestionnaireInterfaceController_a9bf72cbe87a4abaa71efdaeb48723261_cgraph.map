@@ -1,23 +1,32 @@
 <map id="editeurpanovisu.GestionnaireInterfaceController.afficheBoussole" name="editeurpanovisu.GestionnaireInterfaceController.afficheBoussole">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,349,255,394"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,392,255,437"/>
 <area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b91452936c46c593b35d261360382b0" title="Retourne le décalage horizontal de la boussole par rapport à sa position de référence." alt="" coords="310,5,584,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,348,153,290,186,211,208,170,235,130,266,92,301,60,310,56,307,60,304,64,269,96,239,133,213,173,191,214,158,291,140,350"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,391,149,325,180,236,202,188,230,141,262,98,301,60,310,56,306,60,304,64,266,101,234,144,207,190,185,238,154,327,138,392"/>
 <area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#acea8ea135cd5407267fc558353d2e88a" title="Retourne le décalage vertical de la boussole par rapport à sa position de référence." alt="" coords="311,75,584,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,348,161,301,196,242,243,181,271,153,301,129,312,125,308,129,304,134,274,157,247,185,200,245,166,304,143,350"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,391,156,337,190,266,238,192,268,158,301,130,311,125,307,129,304,134,271,162,242,195,194,268,161,339,141,392"/>
 <area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a9c35f152ebe023b5949ad5813c70db2d" title="Retourne l&#39;opacité de la boussole." alt="" coords="309,144,586,189"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="145,347,208,274,252,233,301,199,316,193,312,197,304,203,255,237,212,277,150,350"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="140,390,165,349,200,297,246,244,273,219,301,199,313,194,310,198,304,203,276,224,250,247,205,300,169,352,145,393"/>
 <area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a5a71408068b7d9d4399d9feabfafacd2" title="Retourne le nom du fichier image de la boussole utilisée." alt="" coords="334,213,560,274"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="171,347,232,315,302,284,322,278,317,282,304,289,234,320,174,351"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="153,390,218,337,258,309,301,284,322,277,318,280,304,289,261,313,221,341,158,393"/>
 <area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#af26fc5b565b6c001a751b2265d85c9c9" title="Retourne la position de la boussole dans l&#39;interface." alt="" coords="329,298,566,360"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="254,353,316,345,312,348,256,357"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="215,389,317,362,314,366,218,394"/>
 <area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#aad213d32e70a9615a44560a36da5c799" title="Retourne la position des vignettes dans l&#39;interface." alt="" coords="329,384,566,445"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="254,386,316,395,311,398,256,391"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="254,412,315,413,311,416,256,417"/>
 <area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#abde2c903b28e1e998ad337007594034a" title="Retourne la taille de la boussole en pixels." alt="" coords="317,469,578,514"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="171,392,233,424,304,455,327,464,322,465,302,459,231,429,171,397"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="222,435,303,454,338,464,334,466,302,460,224,440"/>
 <area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a2cfb9c2807597994d00b97fde8d37b28" title="Retourne la hauteur réelle de l&#39;image de visualisation affichée." alt="" coords="322,538,573,600"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="151,392,216,458,258,493,304,524,314,531,309,531,301,529,255,498,212,462,150,397"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="160,434,225,479,304,524,318,531,313,533,301,529,222,484,160,440"/>
 <area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a9e850d024075a94fade7333821a909b5" title="Retourne la largeur réelle de l&#39;image de visualisation affichée." alt="" coords="303,624,592,669"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="141,392,166,439,200,498,247,559,274,586,304,609,313,617,308,616,301,614,271,590,243,562,196,501,161,442,141,397"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="144,435,172,474,207,521,252,569,304,609,315,617,310,617,301,614,248,573,203,525,167,477,145,440"/>
 <area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a16a97236ba786316c2265d2cab22b0b0" title="Indique si la boussole est affichée dans la visualisation." alt="" coords="313,693,582,738"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="138,392,158,452,191,530,213,571,239,611,269,647,304,679,311,686,306,684,301,683,266,651,235,614,208,573,186,532,153,454,137,397"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="139,434,163,487,197,553,244,621,272,652,304,679,312,685,307,685,301,683,269,656,240,625,192,556,158,489,139,440"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a5e023b7788c906ec1f26c0e2ba39f4e0" title=" " alt="" coords="341,763,554,807"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="136,435,156,499,187,584,209,629,236,673,268,713,304,748,329,765,324,765,301,752,264,717,232,676,205,632,182,586,150,501,136,440"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="640,716,889,777"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="554,769,627,763,622,764,555,775"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3" title="Fichier de l&#39;icône, ou de l&#39;icône par défaut du type si elle est introuvable." alt="" coords="658,801,871,846"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="554,795,646,809,640,809,554,801"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3" title="Cherche une icône dans theme/, puis dans la bibliothèque." alt="" coords="937,801,1150,846"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="871,821,924,824,919,824,871,826"/>
+<area shape="poly" id="edge15_Node000015_Node000015" title=" " alt="" coords="991,799,989,791,998,782,1016,777,1044,775,1073,777,1093,786,1087,786,1072,782,1043,780,1017,782,1001,787,994,793,995,802"/>
 </map>

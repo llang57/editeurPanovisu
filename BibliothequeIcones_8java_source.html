@@ -1,0 +1,308 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu:  Fichier source de src/editeurpanovisu/BibliothequeIcones.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('BibliothequeIcones_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">BibliothequeIcones.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="BibliothequeIcones_8java.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>editeurpanovisu;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.awt.image.BufferedImage;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.io.IOException;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.nio.file.Files;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> java.nio.file.Path;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> java.security.MessageDigest;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> java.security.NoSuchAlgorithmException;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> java.text.Normalizer;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> java.util.Collection;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> java.util.HexFormat;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> java.util.Iterator;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> java.util.List;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">import</span> java.util.Locale;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">import</span> java.util.Map;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">import</span> java.util.Optional;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">import</span> java.util.stream.Stream;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">import</span> javax.imageio.ImageIO;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">import</span> javax.imageio.ImageReader;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">import</span> javax.imageio.stream.ImageInputStream;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">import</span> net.coobird.thumbnailator.Thumbnails;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html">   29</a></span><span class="keyword">final</span> <span class="keyword">class </span><a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a864e038e34dd816c822745dc28bdaa42">BibliothequeIcones</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5">   32</a></span>    <span class="keyword">static</span> <span class="keyword">final</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5">DOSSIER_PROJET</a> = <span class="stringliteral">&quot;icones&quot;</span>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a40b180a8f76e3d08552bb21d9fbaa160">   34</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keyword">final</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a40b180a8f76e3d08552bb21d9fbaa160">NOM_IMPORTE</a> = <span class="stringliteral">&quot;[A-Za-z0-9_-]+-[0-9a-f]{8}\\.(png|gif)&quot;</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">   36</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">theme</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">   37</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a864e038e34dd816c822745dc28bdaa42">   39</a></span>    <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a864e038e34dd816c822745dc28bdaa42">BibliothequeIcones</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">theme</a>, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        this.theme = <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">theme</a>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        this.bibliotheque = <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    }</div>
+</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a774116be8e83d3022c8ad185f5613fe0">   50</a></span>    <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a774116be8e83d3022c8ad185f5613fe0">importe</a>(<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a> type, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> source) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a> = <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>(source);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>.equals(<span class="stringliteral">&quot;png&quot;</span>) &amp;&amp; !(<a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>.equals(<span class="stringliteral">&quot;gif&quot;</span>) &amp;&amp; type.accepteGif)) {</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;Format non accepté : &quot;</span> + source.getFileName());</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        BufferedImage image = ImageIO.read(source.toFile());</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordflow">if</span> (image == <span class="keyword">null</span>) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;Image illisible : &quot;</span> + source.getFileName());</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordtype">byte</span>[] contenu = Files.readAllBytes(source);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf">nomPropre</a>(source) + <span class="stringliteral">&quot;-&quot;</span> + <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae">empreinte</a>(contenu) + <span class="stringliteral">&quot;.&quot;</span> + <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> cible = <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>.resolve(type.dossier).resolve(nom);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordflow">if</span> (Files.exists(cible)) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>            <span class="keywordflow">return</span> nom;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        Files.createDirectories(cible.getParent());</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>.equals(<span class="stringliteral">&quot;png&quot;</span>) &amp;&amp; <a class="code hl_variable" href="three_8min1_8js.html#addeb8ea37ca97df3c2c1331ba52a0b6d">Math</a>.max(image.getWidth(), image.getHeight()) &gt; type.tailleMax) {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>            BufferedImage reduite = Thumbnails.of(image).size(type.tailleMax, type.tailleMax)</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                    .imageType(BufferedImage.TYPE_INT_ARGB).asBufferedImage();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>            ImageIO.write(reduite, <span class="stringliteral">&quot;png&quot;</span>, cible.toFile());</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            Files.write(cible, contenu);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">return</span> nom;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    }</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="foldopen" id="foldopen00080" data-start="{" data-end="}">
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">   80</a></span>    Optional&lt;Path&gt; <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">trouve</a>(<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a> type, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom) {</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        <span class="keywordflow">if</span> (nom == <span class="keyword">null</span> || nom.isBlank() || nom.contains(<span class="stringliteral">&quot;/&quot;</span>) || nom.contains(<span class="stringliteral">&quot;\\&quot;</span>) || nom.contains(<span class="stringliteral">&quot;:&quot;</span>)) {</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            <span class="keywordflow">return</span> Optional.empty();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        }</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keywordflow">for</span> (<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> racine : List.of(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">theme</a>, <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>)) {</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> fichier = racine.resolve(type.<a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#acb67fc44e74eef579c60b8a933f86058">dossier</a>).resolve(nom);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            <span class="keywordflow">if</span> (Files.isRegularFile(fichier)) {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>                <span class="keywordflow">return</span> Optional.of(fichier);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            }</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        }</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        <span class="keywordflow">return</span> type == <a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#aefc7d7a789846730da31d5855c96fb62">TypeIcone.PHOTO</a> || type == <a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#a0d56fd84222adf5510d956c6b2070b81">TypeIcone.HTML</a></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>                ? <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">trouve</a>(<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a>.<a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#ad97fd9654177d4a96e70d8ef3c011381">PANORAMIQUE</a>, nom) : Optional.empty();</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    }</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span></div>
+<div class="foldopen" id="foldopen00095" data-start="{" data-end="}">
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3">   95</a></span>    <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3">trouveOuDefaut</a>(<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a> type, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom) {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">trouve</a>(type, nom).orElse(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">theme</a>.resolve(type.<a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#acb67fc44e74eef579c60b8a933f86058">dossier</a>).resolve(type.<a class="code hl_variable" href="enumediteurpanovisu_1_1TypeIcone.html#a541feedf4b6598da6789a311453de7e2">nomDefaut</a>));</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    }</div>
+</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="}">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#aaafba1f873ff8744525be07748feb368">  100</a></span>    List&lt;String&gt; <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#aaafba1f873ff8744525be07748feb368">importees</a>(<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a> type) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52">nomsImportes</a>(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>.resolve(type.dossier));</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    }</div>
+</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span></div>
+<div class="foldopen" id="foldopen00105" data-start="{" data-end="}">
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#aa0b3d4bcc9fa7f1d86c1d68302534866">  105</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#aa0b3d4bcc9fa7f1d86c1d68302534866">copieVersProjet</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossierProjet, <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a>&lt;<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a>, ? extends <a class="code hl_variable" href="OpenLayers_8js.html#a5c3d62672a0de49c5e14d7352e6368cd">Collection&lt;String&gt;</a>&gt; utilisees)</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>            <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="keywordflow">for</span> (var entree : utilisees.entrySet()) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>            <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom : entree.getValue()) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                Optional&lt;Path&gt; fichier = <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">trouve</a>(entree.getKey(), nom).filter(<a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a> -&gt; <a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a>.startsWith(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>));</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>                <span class="keywordflow">if</span> (fichier.isPresent()) {</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>                    <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a">copieSiAbsente</a>(fichier.get(), dossierProjet.resolve(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5">DOSSIER_PROJET</a>)</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                            .resolve(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>.relativize(fichier.get())));</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>                }</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>            }</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        }</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    }</div>
+</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span></div>
+<div class="foldopen" id="foldopen00119" data-start="{" data-end="}">
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a57c68d2dd78794a9376e199d2b68e3e6">  119</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a57c68d2dd78794a9376e199d2b68e3e6">recupereDuProjet</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossierProjet) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a> type : <a class="code hl_class" href="enumediteurpanovisu_1_1TypeIcone.html">TypeIcone</a>.values()) {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>            <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier = dossierProjet.resolve(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5">DOSSIER_PROJET</a>).resolve(type.dossier);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>            <span class="keywordflow">for</span> (<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom : <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52">nomsImportes</a>(dossier)) {</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>                <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a">copieSiAbsente</a>(dossier.resolve(nom), <a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">bibliotheque</a>.resolve(type.dossier).resolve(nom));</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>            }</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        }</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    }</div>
+</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="foldopen" id="foldopen00128" data-start="{" data-end="}">
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a">  128</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a">copieSiAbsente</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> source, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> cible) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        <span class="keywordflow">if</span> (!Files.exists(cible)) {</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>            Files.createDirectories(cible.getParent());</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>            Files.copy(source, cible);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        }</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    }</div>
+</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="foldopen" id="foldopen00135" data-start="{" data-end="}">
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52">  135</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> List&lt;String&gt; <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52">nomsImportes</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> dossier) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        <span class="keywordflow">if</span> (!Files.isDirectory(dossier)) {</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>            <span class="keywordflow">return</span> List.of();</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        }</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        <span class="keywordflow">try</span> (Stream&lt;Path&gt; fichiers = Files.list(dossier)) {</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>            <span class="keywordflow">return</span> fichiers.filter(Files::isRegularFile).map(<a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a> -&gt; <a class="code hl_variable" href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a>.getFileName().toString())</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>                    .filter(<a class="code hl_variable" href="leaflet_8js.html#a3c7365c007156a2a63223e3c9909fbf8">n</a> -&gt; <a class="code hl_variable" href="leaflet_8js.html#a3c7365c007156a2a63223e3c9909fbf8">n</a>.matches(<a class="code hl_variable" href="classediteurpanovisu_1_1BibliothequeIcones.html#a40b180a8f76e3d08552bb21d9fbaa160">NOM_IMPORTE</a>)).sorted().toList();</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        }</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    }</div>
+</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span></div>
+<div class="foldopen" id="foldopen00146" data-start="{" data-end="}">
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">  146</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">format</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> source) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        <span class="keywordflow">try</span> (ImageInputStream flux = ImageIO.createImageInputStream(source.toFile())) {</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>            Iterator&lt;ImageReader&gt; lecteurs = flux == <span class="keyword">null</span> ? null : ImageIO.getImageReaders(flux);</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>            <span class="keywordflow">return</span> lecteurs != <span class="keyword">null</span> &amp;&amp; lecteurs.hasNext()</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>                    ? lecteurs.next().getFormatName().toLowerCase(Locale.ROOT) : <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>        }</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    }</div>
+</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span></div>
+<div class="foldopen" id="foldopen00155" data-start="{" data-end="}">
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf">  155</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf">nomPropre</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> source) {</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = source.getFileName().toString().replaceFirst(<span class="stringliteral">&quot;\\.[^.]*$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>        nom = Normalizer.normalize(nom, Normalizer.Form.NFD).replaceAll(<span class="stringliteral">&quot;\\p{M}&quot;</span>, <span class="stringliteral">&quot;&quot;</span>)</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>                .replaceAll(<span class="stringliteral">&quot;[^A-Za-z0-9_-]+&quot;</span>, <span class="stringliteral">&quot;-&quot;</span>).replaceAll(<span class="stringliteral">&quot;^-+|-+$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>        <span class="keywordflow">return</span> nom.isEmpty() ? <span class="stringliteral">&quot;icone&quot;</span> : nom.substring(0, <a class="code hl_variable" href="three_8min1_8js.html#addeb8ea37ca97df3c2c1331ba52a0b6d">Math</a>.min(40, nom.length()));</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    }</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span> </div>
+<div class="foldopen" id="foldopen00162" data-start="{" data-end="}">
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae">  162</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae">empreinte</a>(<span class="keywordtype">byte</span>[] contenu) {</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>            <span class="keywordtype">byte</span>[] sha = MessageDigest.getInstance(<span class="stringliteral">&quot;SHA-256&quot;</span>).digest(contenu);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>            <span class="keywordflow">return</span> HexFormat.of().formatHex(sha, 0, 4);</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        } <span class="keywordflow">catch</span> (NoSuchAlgorithmException impossible) {</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IllegalStateException(impossible);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        }</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    }</div>
+</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>}</div>
+</div>
+<div class="ttc" id="aOpenLayers_8js_html_a4ca754488880c6622cdd0e257fe5f5ea"><div class="ttname"><a href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></div><div class="ttdeci">OpenLayers String</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00059">OpenLayers.js:59</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_a5c3d62672a0de49c5e14d7352e6368cd"><div class="ttname"><a href="OpenLayers_8js.html#a5c3d62672a0de49c5e14d7352e6368cd">Collection</a></div><div class="ttdeci">OpenLayers Geometry Collection</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00351">OpenLayers.js:351</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_aa8a59085f9fc9a3b74d2e1e2281b3b06"><div class="ttname"><a href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a></div><div class="ttdeci">OpenLayers Map</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00159">OpenLayers.js:159</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_ad5a69a22a09c1158b06b6f2c53bf04f1"><div class="ttname"><a href="OpenLayers_8js.html#ad5a69a22a09c1158b06b6f2c53bf04f1">f</a></div><div class="ttdeci">function f</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00159">OpenLayers.js:159</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a0ad5086333d37cd1cc537b1ad556f7ae"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae">editeurpanovisu.BibliothequeIcones.empreinte</a></div><div class="ttdeci">static String empreinte(byte[] contenu)</div><div class="ttdef"><b>Definition</b> <a href="#l00162">BibliothequeIcones.java:162</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a12c25c531fefa81b03b0e6203feb4af3"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3">editeurpanovisu.BibliothequeIcones.trouve</a></div><div class="ttdeci">Optional&lt; Path &gt; trouve(TypeIcone type, String nom)</div><div class="ttdoc">Cherche une icône dans theme/, puis dans la bibliothèque.</div><div class="ttdef"><b>Definition</b> <a href="#l00080">BibliothequeIcones.java:80</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a32aef6fb82153eb9f0f25e7d3b42865a"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a">editeurpanovisu.BibliothequeIcones.copieSiAbsente</a></div><div class="ttdeci">static void copieSiAbsente(Path source, Path cible)</div><div class="ttdef"><b>Definition</b> <a href="#l00128">BibliothequeIcones.java:128</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a3fc481cfe12a3468453fa7d3dec3f7f3"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3">editeurpanovisu.BibliothequeIcones.trouveOuDefaut</a></div><div class="ttdeci">Path trouveOuDefaut(TypeIcone type, String nom)</div><div class="ttdoc">Fichier de l&#39;icône, ou de l&#39;icône par défaut du type si elle est introuvable.</div><div class="ttdef"><b>Definition</b> <a href="#l00095">BibliothequeIcones.java:95</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a40b180a8f76e3d08552bb21d9fbaa160"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a40b180a8f76e3d08552bb21d9fbaa160">editeurpanovisu.BibliothequeIcones.NOM_IMPORTE</a></div><div class="ttdeci">static final String NOM_IMPORTE</div><div class="ttdef"><b>Definition</b> <a href="#l00034">BibliothequeIcones.java:34</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a57c68d2dd78794a9376e199d2b68e3e6"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a57c68d2dd78794a9376e199d2b68e3e6">editeurpanovisu.BibliothequeIcones.recupereDuProjet</a></div><div class="ttdeci">void recupereDuProjet(Path dossierProjet)</div><div class="ttdoc">Ajoute à la bibliothèque les icônes d&#39;un projet venu d&#39;un autre poste.</div><div class="ttdef"><b>Definition</b> <a href="#l00119">BibliothequeIcones.java:119</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a6ee1102f79fdc21f1ad0e18f27ff3152"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152">editeurpanovisu.BibliothequeIcones.format</a></div><div class="ttdeci">static String format(Path source)</div><div class="ttdoc">Format réel du fichier, lu dans son contenu et non dans son extension ; vide si inconnu.</div><div class="ttdef"><b>Definition</b> <a href="#l00146">BibliothequeIcones.java:146</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a774116be8e83d3022c8ad185f5613fe0"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a774116be8e83d3022c8ad185f5613fe0">editeurpanovisu.BibliothequeIcones.importe</a></div><div class="ttdeci">String importe(TypeIcone type, Path source)</div><div class="ttdoc">Copie une image dans la bibliothèque, réduite si besoin.</div><div class="ttdef"><b>Definition</b> <a href="#l00050">BibliothequeIcones.java:50</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a864e038e34dd816c822745dc28bdaa42"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a864e038e34dd816c822745dc28bdaa42">editeurpanovisu.BibliothequeIcones.BibliothequeIcones</a></div><div class="ttdeci">BibliothequeIcones(Path theme, Path bibliotheque)</div><div class="ttdef"><b>Definition</b> <a href="#l00039">BibliothequeIcones.java:39</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a9149aff10ae72ed0da9fc43df6864c52"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52">editeurpanovisu.BibliothequeIcones.nomsImportes</a></div><div class="ttdeci">static List&lt; String &gt; nomsImportes(Path dossier)</div><div class="ttdef"><b>Definition</b> <a href="#l00135">BibliothequeIcones.java:135</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_a9d568d6c31fe12a916866df10cce3d48"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#a9d568d6c31fe12a916866df10cce3d48">editeurpanovisu.BibliothequeIcones.theme</a></div><div class="ttdeci">final Path theme</div><div class="ttdef"><b>Definition</b> <a href="#l00036">BibliothequeIcones.java:36</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_aa0b3d4bcc9fa7f1d86c1d68302534866"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#aa0b3d4bcc9fa7f1d86c1d68302534866">editeurpanovisu.BibliothequeIcones.copieVersProjet</a></div><div class="ttdeci">void copieVersProjet(Path dossierProjet, Map&lt; TypeIcone, ? extends Collection&lt; String &gt; &gt; utilisees)</div><div class="ttdoc">Copie à côté du projet les icônes importées qu&#39;il utilise ; celles de theme/ sont ignorées.</div><div class="ttdef"><b>Definition</b> <a href="#l00105">BibliothequeIcones.java:105</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_aaafba1f873ff8744525be07748feb368"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#aaafba1f873ff8744525be07748feb368">editeurpanovisu.BibliothequeIcones.importees</a></div><div class="ttdeci">List&lt; String &gt; importees(TypeIcone type)</div><div class="ttdoc">Noms des icônes importées d&#39;un type, triés.</div><div class="ttdef"><b>Definition</b> <a href="#l00100">BibliothequeIcones.java:100</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_aab871aabc301f7d514cc09d22793a993"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#aab871aabc301f7d514cc09d22793a993">editeurpanovisu.BibliothequeIcones.bibliotheque</a></div><div class="ttdeci">final Path bibliotheque</div><div class="ttdef"><b>Definition</b> <a href="#l00037">BibliothequeIcones.java:37</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_aaf0cbff25fb241cde3eee5465c04bfcf"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf">editeurpanovisu.BibliothequeIcones.nomPropre</a></div><div class="ttdeci">static String nomPropre(Path source)</div><div class="ttdoc">Nom sans accent ni ponctuation : « : » et « ; » sont des séparateurs du format .pvu.</div><div class="ttdef"><b>Definition</b> <a href="#l00155">BibliothequeIcones.java:155</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1BibliothequeIcones_html_ac32eb61558d2b60ea6979289d58397a5"><div class="ttname"><a href="classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5">editeurpanovisu.BibliothequeIcones.DOSSIER_PROJET</a></div><div class="ttdeci">static final String DOSSIER_PROJET</div><div class="ttdoc">Dossier des icônes importées, à côté du fichier .pvu.</div><div class="ttdef"><b>Definition</b> <a href="#l00032">BibliothequeIcones.java:32</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html">editeurpanovisu.TypeIcone</a></div><div class="ttdoc">Familles d&#39;icônes personnalisables ; dossier vaut dans theme/, la bibliothèque et le projet.</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00004">TypeIcone.java:4</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html_a0d56fd84222adf5510d956c6b2070b81"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html#a0d56fd84222adf5510d956c6b2070b81">editeurpanovisu.TypeIcone.HTML</a></div><div class="ttdeci">HTML</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00007">TypeIcone.java:7</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html_a541feedf4b6598da6789a311453de7e2"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html#a541feedf4b6598da6789a311453de7e2">editeurpanovisu.TypeIcone.nomDefaut</a></div><div class="ttdeci">final String nomDefaut</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00011">TypeIcone.java:11</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html_acb67fc44e74eef579c60b8a933f86058"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html#acb67fc44e74eef579c60b8a933f86058">editeurpanovisu.TypeIcone.dossier</a></div><div class="ttdeci">final String dossier</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00010">TypeIcone.java:10</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html_ad97fd9654177d4a96e70d8ef3c011381"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html#ad97fd9654177d4a96e70d8ef3c011381">editeurpanovisu.TypeIcone.PANORAMIQUE</a></div><div class="ttdeci">PANORAMIQUE</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00005">TypeIcone.java:5</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1TypeIcone_html_aefc7d7a789846730da31d5855c96fb62"><div class="ttname"><a href="enumediteurpanovisu_1_1TypeIcone.html#aefc7d7a789846730da31d5855c96fb62">editeurpanovisu.TypeIcone.PHOTO</a></div><div class="ttdeci">PHOTO</div><div class="ttdef"><b>Definition</b> <a href="TypeIcone_8java_source.html#l00006">TypeIcone.java:6</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_a3c7365c007156a2a63223e3c9909fbf8"><div class="ttname"><a href="leaflet_8js.html#a3c7365c007156a2a63223e3c9909fbf8">n</a></div><div class="ttdeci">var n</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_a930e3162b7618d0d27ee5b4e543a58b8"><div class="ttname"><a href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a></div><div class="ttdeci">THREE Path</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00625">three.min1.js:625</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_addeb8ea37ca97df3c2c1331ba52a0b6d"><div class="ttname"><a href="three_8min1_8js.html#addeb8ea37ca97df3c2c1331ba52a0b6d">Math</a></div><div class="ttdeci">THREE Math</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00135">three.min1.js:135</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="BibliothequeIcones_8java.html">BibliothequeIcones.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

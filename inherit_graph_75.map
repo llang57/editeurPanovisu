@@ -1,9 +1,7 @@
 <map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,83,72,111"/>
-<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1NavigateurCarte.html" title=" " alt="" coords="120,5,322,50"/>
-<area shape="poly" id="edge13_Node000000_Node000001" title=" " alt="" coords="84,74,119,60,154,49,149,52,121,65,87,79"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1NavigateurCarteGluon.html" title="NavigateurCarte utilisant JMapViewer (OpenStreetMap pour Java Desktop) Remplace Gluon Maps qui crasha..." alt="" coords="120,75,322,119"/>
-<area shape="poly" id="edge14_Node000000_Node000002" title=" " alt="" coords="86,94,121,96,117,98,88,100"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1NavigateurCarteSeul.html" title=" " alt="" coords="120,144,322,189"/>
-<area shape="poly" id="edge15_Node000000_Node000003" title=" " alt="" coords="86,115,121,129,154,143,149,144,119,134,85,120"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,61,75,89"/>
+<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1EquiCubeDialogController_1_1ListeTransformationCouleur.html" title="Colorisation de la ListView des images à transformer." alt="" coords="123,5,382,67"/>
+<area shape="poly" id="edge10_Node000000_Node000001" title=" " alt="" coords="89,63,124,59,120,61,91,68"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ListePanoramiqueCellule.html" title=" " alt="" coords="129,91,376,136"/>
+<area shape="poly" id="edge11_Node000000_Node000002" title=" " alt="" coords="90,81,131,90,126,92,90,86"/>
 </map>

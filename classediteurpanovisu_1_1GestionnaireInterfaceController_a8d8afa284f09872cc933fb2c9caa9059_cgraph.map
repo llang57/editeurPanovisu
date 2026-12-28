@@ -1,79 +1,88 @@
 <map id="editeurpanovisu.GestionnaireInterfaceController.chargeBarre" name="editeurpanovisu.GestionnaireInterfaceController.chargeBarre">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,665,231,709"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#abbb77b6252a0951b9922aed46a4d67c9" title=" " alt="" coords="292,161,536,223"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,664,128,584,153,472,174,410,201,349,235,291,277,240,291,230,288,235,281,243,239,294,205,351,179,412,158,473,133,585,124,664"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,700,231,744"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#abbb77b6252a0951b9922aed46a4d67c9" title=" " alt="" coords="292,162,536,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,699,126,615,135,557,149,493,169,426,197,359,232,296,277,240,290,230,288,235,281,244,237,299,201,361,174,427,154,494,140,558,131,616,123,700"/>
 <area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a983d74a7f753792b5fdc241d07e7153e" title="Retourne la valeur de imgBoutons." alt="" coords="610,126,855,171"/>
-<area shape="poly" id="edge36_Node000001_Node000003" title=" " alt="" coords="119,664,136,545,168,376,189,289,214,211,244,148,260,125,277,107,324,81,375,66,428,61,482,64,536,73,586,86,672,118,668,120,584,91,534,78,482,69,428,66,376,71,326,86,280,112,264,128,248,151,219,213,194,291,173,377,141,546,125,664"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a79db307bf3dc80979bb8d62ef7843ea4" title="Retourne la valeur de iNombreImagesBouton." alt="" coords="597,195,868,256"/>
-<area shape="poly" id="edge38_Node000001_Node000004" title=" " alt="" coords="120,664,138,553,171,396,192,315,217,243,245,185,261,163,277,147,312,125,345,112,376,106,407,107,473,122,550,147,565,154,575,163,598,181,611,187,606,189,596,185,572,167,562,159,548,152,471,127,407,112,376,111,346,117,314,130,280,152,265,167,250,188,222,245,197,317,176,397,143,554,125,665"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a51203c9ecf97b1e3f057e0d3471a57b7" title="Retourne la valeur de prLisBoutons." alt="" coords="607,281,858,325"/>
-<area shape="poly" id="edge39_Node000001_Node000005" title=" " alt="" coords="117,664,125,588,135,536,149,481,169,425,196,371,232,323,277,283,301,273,332,266,411,262,502,267,594,278,589,281,501,272,411,267,333,271,302,278,280,288,236,327,201,374,174,427,154,483,140,538,131,588,123,665"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a26a8714c1be2bd8f02fcb958b4e9fbf7" title="Retourne la valeur de pwNouveauxBoutons." alt="" coords="606,349,859,411"/>
-<area shape="poly" id="edge40_Node000001_Node000006" title=" " alt="" coords="143,662,202,616,239,593,278,574,318,561,355,556,420,559,451,559,481,556,513,545,547,523,559,512,565,501,571,475,577,449,584,435,595,422,604,418,600,422,599,426,588,438,582,451,576,476,570,503,563,515,551,528,515,550,482,561,451,565,420,564,355,562,319,566,280,579,241,598,205,621,147,665"/>
-<area shape="rect" id="Node000007" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="713,33,752,61"/>
-<area shape="poly" id="edge46_Node000001_Node000007" title=" " alt="" coords="119,664,135,538,166,357,187,263,213,179,242,111,259,85,277,66,328,34,385,15,445,5,505,3,563,7,617,15,701,35,696,38,616,20,563,13,505,8,445,10,386,20,330,39,280,70,263,88,247,113,218,181,192,265,171,358,140,539,124,664"/>
+<area shape="poly" id="edge36_Node000001_Node000003" title=" " alt="" coords="119,699,134,574,165,394,186,302,212,219,242,151,259,126,277,108,323,81,374,66,428,61,482,64,536,73,586,86,673,119,668,121,585,91,534,78,482,69,428,66,375,71,326,86,280,112,263,130,247,154,217,220,192,303,170,395,140,575,124,700"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a79db307bf3dc80979bb8d62ef7843ea4" title="Retourne la valeur de iNombreImagesBouton." alt="" coords="597,195,868,257"/>
+<area shape="poly" id="edge38_Node000001_Node000004" title=" " alt="" coords="119,699,136,582,168,414,190,328,215,251,244,188,260,165,277,148,312,125,344,112,376,106,407,107,473,122,550,148,565,155,575,163,598,181,611,188,606,190,596,186,572,167,562,159,548,153,471,127,406,112,376,111,346,117,314,130,280,152,264,168,248,191,220,252,195,329,173,415,141,583,125,700"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a51203c9ecf97b1e3f057e0d3471a57b7" title="Retourne la valeur de prLisBoutons." alt="" coords="607,281,858,326"/>
+<area shape="poly" id="edge39_Node000001_Node000005" title=" " alt="" coords="117,699,122,617,130,561,144,501,164,440,192,380,229,327,252,304,277,284,301,273,332,266,411,262,502,267,594,279,589,282,501,272,411,267,332,271,302,278,280,288,255,308,233,331,197,383,169,442,149,502,136,562,128,617,122,699"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a26a8714c1be2bd8f02fcb958b4e9fbf7" title="Retourne la valeur de pwNouveauxBoutons." alt="" coords="606,350,859,412"/>
+<area shape="poly" id="edge40_Node000001_Node000006" title=" " alt="" coords="135,698,194,635,233,602,277,574,317,559,353,554,419,556,450,558,481,555,513,545,547,524,559,513,565,501,571,476,577,449,584,436,595,423,604,418,601,423,599,427,588,439,582,451,576,477,570,503,563,516,551,528,515,550,482,560,450,563,418,562,354,559,318,564,280,579,236,606,197,639,140,700"/>
+<area shape="rect" id="Node000007" href="$leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="713,34,752,61"/>
+<area shape="poly" id="edge46_Node000001_Node000007" title=" " alt="" coords="119,699,133,568,163,375,184,276,210,187,241,114,258,87,277,67,328,35,385,15,444,5,505,3,563,7,617,15,701,36,696,38,616,20,562,13,505,8,445,10,386,20,330,39,280,71,262,90,246,117,215,188,189,278,168,376,138,568,124,700"/>
 <area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a9ef235c84ca4c7f9ba5599d6ca9d0eaf" title=" " alt="" coords="283,298,544,343"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="121,664,136,602,165,518,185,473,211,429,241,388,277,353,285,349,283,353,280,357,245,392,215,432,190,475,170,520,141,603,126,665"/>
-<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0b28da09c00fb7fa4d7cc086b78d8ea0" title=" " alt="" coords="292,367,536,428"/>
-<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="125,663,146,616,178,556,222,493,248,464,277,438,285,435,282,439,280,442,252,467,226,496,183,558,151,618,130,665"/>
-<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#acf735a6a656f2cb7af5957d45b6f6737" title=" " alt="" coords="292,452,536,514"/>
-<area shape="poly" id="edge23_Node000001_Node000012" title=" " alt="" coords="135,663,194,598,234,562,277,530,301,519,297,523,280,534,237,566,198,602,139,666"/>
-<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#aa9dfb9dc76509970b124ec2919b291f5" title=" " alt="" coords="292,588,536,650"/>
-<area shape="poly" id="edge30_Node000001_Node000013" title=" " alt="" coords="216,662,279,648,275,652,220,666"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="120,699,133,631,160,538,181,488,207,439,239,393,277,353,285,349,282,354,280,357,243,396,211,441,186,490,165,540,138,633,125,700"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0b28da09c00fb7fa4d7cc086b78d8ea0" title=" " alt="" coords="292,367,536,429"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="123,699,142,645,173,576,218,502,246,468,277,439,284,435,281,440,280,443,249,472,222,505,178,578,147,647,128,700"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#acf735a6a656f2cb7af5957d45b6f6737" title=" " alt="" coords="292,453,536,514"/>
+<area shape="poly" id="edge23_Node000001_Node000012" title=" " alt="" coords="130,698,188,617,229,571,277,531,298,519,295,524,280,535,233,575,192,621,135,701"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#aa9dfb9dc76509970b124ec2919b291f5" title=" " alt="" coords="292,589,536,650"/>
+<area shape="poly" id="edge30_Node000001_Node000013" title=" " alt="" coords="183,697,310,654,307,658,187,701"/>
 <area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#afc1fe32f830791ed641d875b89427aca" title="Retourne la valeur de imgMasque." alt="" coords="611,694,854,739"/>
-<area shape="poly" id="edge37_Node000001_Node000014" title=" " alt="" coords="230,690,597,708,594,712,232,695"/>
-<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#af4e73210233b6a9730d6f5eb672cbf91" title="Retourne la valeur de strNomImagesBoutons." alt="" coords="282,724,546,786"/>
-<area shape="poly" id="edge41_Node000001_Node000017" title=" " alt="" coords="217,707,269,720,265,723,219,712"/>
-<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad69bc2d0d777973a8ea7c53220f127c2" title="Retourne la valeur de strStyleHotSpotHTML." alt="" coords="305,809,523,871"/>
-<area shape="poly" id="edge42_Node000001_Node000018" title=" " alt="" coords="146,707,207,751,280,795,292,802,287,804,277,800,204,756,147,712"/>
-<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ae631993ff4462fb817aaec51d7fc960d" title="Retourne la valeur de strStyleHotSpotImages." alt="" coords="305,895,523,956"/>
-<area shape="poly" id="edge43_Node000001_Node000019" title=" " alt="" coords="131,707,157,745,190,792,232,840,280,881,293,890,288,891,277,885,228,843,186,795,152,748,132,712"/>
-<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a95c174c4737c49758cc59909bd9cc7ca" title="Retourne la valeur de wiNouveauxBoutons." alt="" coords="289,980,539,1042"/>
-<area shape="poly" id="edge44_Node000001_Node000020" title=" " alt="" coords="126,707,147,761,178,831,222,904,249,937,280,966,285,971,280,972,277,970,246,941,218,907,173,833,142,763,126,712"/>
-<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0d212df90e4eac2527f57d783a8caada" title="Retourne la valeur de wiNouveauxMasque." alt="" coords="289,1065,539,1127"/>
-<area shape="poly" id="edge45_Node000001_Node000021" title=" " alt="" coords="123,707,139,776,167,868,187,918,213,966,244,1012,281,1052,284,1056,279,1057,277,1055,239,1015,208,969,182,920,162,870,134,777,123,712"/>
-<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad15adfa3b77eb7f8e2bbb775d1138bc0" title="Définit la valeur de imgMasque." alt="" coords="293,1151,535,1196"/>
-<area shape="poly" id="edge47_Node000001_Node000022" title=" " alt="" coords="120,707,131,791,140,846,154,906,174,969,202,1030,237,1087,281,1137,285,1142,280,1143,277,1141,232,1091,197,1033,169,971,149,908,135,847,126,791,120,712"/>
-<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a79757c15391f43b5f0b86c0727cb24fe" title="Définit la valeur de iNombreImagesBouton." alt="" coords="279,1220,549,1282"/>
-<area shape="poly" id="edge48_Node000001_Node000023" title=" " alt="" coords="119,707,127,801,135,864,148,934,168,1007,196,1079,233,1147,281,1206,283,1210,278,1210,277,1210,228,1150,191,1081,163,1009,143,935,130,865,122,801,119,713"/>
+<area shape="poly" id="edge37_Node000001_Node000014" title=" " alt="" coords="230,713,279,710,443,708,598,711,593,714,443,714,279,715,233,717"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#af4e73210233b6a9730d6f5eb672cbf91" title="Retourne la valeur de strNomImagesBoutons." alt="" coords="282,725,546,786"/>
+<area shape="poly" id="edge41_Node000001_Node000017" title=" " alt="" coords="230,732,269,737,264,740,232,737"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad69bc2d0d777973a8ea7c53220f127c2" title="Retourne la valeur de strStyleHotSpotHTML." alt="" coords="305,810,523,872"/>
+<area shape="poly" id="edge42_Node000001_Node000018" title=" " alt="" coords="162,742,280,796,297,803,292,805,278,800,164,747"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ae631993ff4462fb817aaec51d7fc960d" title="Retourne la valeur de strStyleHotSpotImages." alt="" coords="305,895,523,957"/>
+<area shape="poly" id="edge43_Node000001_Node000019" title=" " alt="" coords="135,742,196,811,236,849,280,881,293,889,288,891,277,886,232,853,192,815,136,747"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a95c174c4737c49758cc59909bd9cc7ca" title="Retourne la valeur de wiNouveauxBoutons." alt="" coords="289,981,539,1042"/>
+<area shape="poly" id="edge44_Node000001_Node000020" title=" " alt="" coords="128,742,151,790,183,851,226,913,252,942,280,967,286,971,281,973,277,971,248,945,222,916,178,853,146,793,128,747"/>
+<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0d212df90e4eac2527f57d783a8caada" title="Retourne la valeur de wiNouveauxMasque." alt="" coords="289,1066,539,1128"/>
+<area shape="poly" id="edge45_Node000001_Node000021" title=" " alt="" coords="124,742,142,805,171,888,192,933,216,976,246,1017,280,1052,284,1056,279,1057,277,1056,242,1020,212,979,187,935,166,890,137,807,124,747"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad15adfa3b77eb7f8e2bbb775d1138bc0" title="Définit la valeur de imgMasque." alt="" coords="293,1152,535,1196"/>
+<area shape="poly" id="edge47_Node000001_Node000022" title=" " alt="" coords="121,742,134,820,159,926,179,984,205,1040,239,1092,281,1137,285,1142,280,1143,277,1141,235,1095,201,1042,174,986,154,928,128,821,121,747"/>
+<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a79757c15391f43b5f0b86c0727cb24fe" title="Définit la valeur de iNombreImagesBouton." alt="" coords="279,1221,549,1282"/>
+<area shape="poly" id="edge48_Node000001_Node000023" title=" " alt="" coords="120,742,129,830,138,889,152,954,172,1022,199,1089,235,1152,281,1207,283,1210,278,1211,277,1211,231,1155,194,1091,167,1024,147,955,133,890,124,831,120,747"/>
 <area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a6c982e4270e8aa10ec335dbc300cfed9" title="Définit la valeur de prLisMasque." alt="" coords="290,1306,538,1351"/>
-<area shape="poly" id="edge49_Node000001_Node000024" title=" " alt="" coords="122,707,143,830,176,1006,197,1097,222,1179,250,1247,265,1272,281,1292,284,1296,279,1296,277,1295,261,1275,245,1249,217,1181,192,1098,170,1007,137,831,122,712"/>
-<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0766192e970e5831e943d4a446e1049c" title="Définit la valeur de pwNouveauxMasque." alt="" coords="288,1375,540,1436"/>
-<area shape="poly" id="edge50_Node000001_Node000025" title=" " alt="" coords="122,707,141,843,173,1039,194,1140,219,1233,248,1310,264,1339,281,1361,282,1364,277,1364,277,1365,260,1342,244,1312,214,1235,189,1141,167,1040,136,843,122,713"/>
-<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a14ba6dce20a06c37064cb36c3839a7c5" title="Définit la valeur de wiNouveauxMasque." alt="" coords="289,1460,538,1522"/>
-<area shape="poly" id="edge51_Node000001_Node000026" title=" " alt="" coords="121,707,138,857,167,1079,189,1194,215,1300,245,1387,262,1421,281,1447,282,1450,277,1449,277,1450,258,1424,240,1390,209,1302,183,1195,162,1080,132,858,121,712"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="534,173,597,166,593,169,538,178"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="535,203,584,208,579,211,537,207"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="505,221,550,239,574,253,598,266,619,274,614,276,596,271,572,258,548,244,507,226"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="465,221,509,250,551,284,574,311,584,323,599,335,607,341,602,343,595,340,580,327,570,315,547,287,506,255,466,226"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="482,159,702,59,698,63,485,163"/>
-<area shape="rect" id="Node000008" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="713,488,752,515"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="478,221,518,249,551,284,565,311,571,337,571,385,570,407,572,429,581,451,599,473,621,488,647,497,700,503,695,505,645,502,619,493,595,477,577,454,567,431,564,408,565,385,566,337,560,313,547,287,515,253,480,226"/>
-<area shape="rect" id="Node000009" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="713,436,752,463"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="476,221,517,249,551,284,563,303,569,322,572,357,577,390,585,405,599,421,621,435,647,444,700,450,695,453,646,449,619,440,595,425,580,408,572,392,567,358,564,323,558,306,547,287,513,253,477,226"/>
-<area shape="poly" id="edge10_Node000010_Node000003" title=" " alt="" coords="455,296,501,267,547,233,561,219,570,206,580,193,596,181,609,175,605,179,598,185,583,197,574,209,565,222,551,237,504,271,459,299"/>
-<area shape="poly" id="edge11_Node000010_Node000004" title=" " alt="" coords="490,295,614,260,610,263,493,299"/>
-<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="544,311,593,309,589,312,547,315"/>
-<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="535,341,594,352,589,355,537,346"/>
-<area shape="poly" id="edge14_Node000010_Node000008" title=" " alt="" coords="532,341,551,353,564,368,571,384,575,415,579,445,586,459,599,473,622,487,648,495,700,502,696,505,646,500,619,492,595,477,582,462,574,447,570,416,566,385,559,371,547,357,533,346"/>
-<area shape="poly" id="edge15_Node000010_Node000009" title=" " alt="" coords="528,341,551,353,567,370,575,388,583,405,599,421,622,433,649,441,700,448,696,451,647,446,621,438,595,425,579,408,570,390,563,373,547,357,529,346"/>
-<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="534,365,547,353,562,332,569,311,570,268,571,225,579,203,595,181,602,178,599,182,599,185,583,205,576,226,575,268,574,312,567,335,551,357,538,368"/>
-<area shape="poly" id="edge18_Node000011_Node000004" title=" " alt="" coords="531,365,547,353,564,332,570,311,578,288,595,266,603,263,599,267,599,270,582,291,576,312,568,335,551,357,535,368"/>
-<area shape="poly" id="edge19_Node000011_Node000005" title=" " alt="" coords="513,364,548,352,596,335,626,328,622,331,598,340,550,357,517,368"/>
-<area shape="poly" id="edge20_Node000011_Node000006" title=" " alt="" coords="535,389,593,386,589,389,537,393"/>
-<area shape="poly" id="edge21_Node000011_Node000008" title=" " alt="" coords="523,427,550,438,574,456,598,473,650,489,700,498,696,500,649,494,596,477,571,460,548,443,525,432"/>
-<area shape="poly" id="edge22_Node000011_Node000009" title=" " alt="" coords="535,415,700,443,696,446,537,420"/>
-<area shape="poly" id="edge24_Node000012_Node000003" title=" " alt="" coords="534,451,547,439,567,407,575,375,574,343,569,311,565,279,564,246,573,214,595,181,600,179,597,183,599,185,578,216,569,247,570,278,575,310,580,343,580,375,572,409,551,442,538,454"/>
-<area shape="poly" id="edge25_Node000012_Node000004" title=" " alt="" coords="534,450,547,438,562,418,569,397,570,354,571,311,579,288,595,267,600,264,597,268,599,270,584,291,577,312,576,354,575,398,567,420,551,442,538,453"/>
-<area shape="poly" id="edge26_Node000012_Node000005" title=" " alt="" coords="532,450,547,438,558,426,565,414,570,388,576,362,583,348,595,336,603,332,600,336,599,340,588,351,581,363,575,389,570,416,563,429,551,442,536,453"/>
-<area shape="poly" id="edge27_Node000012_Node000006" title=" " alt="" coords="513,449,548,438,596,422,623,415,619,418,598,427,550,443,516,454"/>
-<area shape="poly" id="edge28_Node000012_Node000008" title=" " alt="" coords="535,488,700,498,695,501,537,492"/>
-<area shape="poly" id="edge29_Node000012_Node000009" title=" " alt="" coords="535,468,700,451,696,455,537,473"/>
-<area shape="poly" id="edge34_Node000013_Node000008" title=" " alt="" coords="512,586,548,567,561,557,571,546,580,535,596,525,648,507,700,501,696,504,650,512,598,529,584,539,575,549,565,560,550,572,515,589"/>
-<area shape="poly" id="edge35_Node000013_Node000009" title=" " alt="" coords="521,586,547,568,564,545,570,521,576,497,584,485,595,474,620,460,647,452,700,447,695,450,648,457,622,465,599,478,588,489,581,499,575,523,568,547,551,571,525,589"/>
-<area shape="poly" id="edge31_Node000013_Node000014" title=" " alt="" coords="501,648,598,679,627,688,622,690,596,684,502,653"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a59340fa9224b7f5b7f764833ced68bf6" title="Retourne la valeur de prLisMasque." alt="" coords="608,539,857,584"/>
-<area shape="poly" id="edge32_Node000013_Node000015" title=" " alt="" coords="535,595,595,585,590,588,538,599"/>
-<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#aa71013435a49b6180d667647ba290ce0" title="Retourne la valeur de pwNouveauxMasque." alt="" coords="606,608,859,670"/>
-<area shape="poly" id="edge33_Node000013_Node000016" title=" " alt="" coords="535,624,593,629,589,631,537,629"/>
+<area shape="poly" id="edge49_Node000001_Node000024" title=" " alt="" coords="123,742,144,859,178,1025,200,1110,224,1187,251,1250,266,1274,281,1292,284,1297,279,1297,277,1296,261,1277,247,1253,219,1189,195,1111,173,1026,139,860,123,747"/>
+<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a0766192e970e5831e943d4a446e1049c" title="Définit la valeur de pwNouveauxMasque." alt="" coords="288,1375,540,1437"/>
+<area shape="poly" id="edge50_Node000001_Node000025" title=" " alt="" coords="122,742,142,871,175,1057,196,1153,221,1241,250,1313,265,1341,281,1362,283,1365,278,1365,277,1365,260,1344,245,1315,216,1242,191,1154,169,1058,137,872,122,748"/>
+<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a14ba6dce20a06c37064cb36c3839a7c5" title="Définit la valeur de wiNouveauxMasque." alt="" coords="289,1461,538,1522"/>
+<area shape="poly" id="edge51_Node000001_Node000026" title=" " alt="" coords="121,742,139,886,169,1098,191,1207,217,1308,247,1391,263,1423,281,1447,282,1450,277,1450,277,1450,259,1426,242,1393,211,1310,186,1208,164,1098,134,887,121,747"/>
+<area shape="rect" id="Node000027" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a5e023b7788c906ec1f26c0e2ba39f4e0" title=" " alt="" coords="307,1546,520,1591"/>
+<area shape="poly" id="edge52_Node000001_Node000027" title=" " alt="" coords="121,742,135,901,163,1139,184,1263,210,1376,242,1470,261,1505,281,1532,296,1547,291,1546,277,1536,256,1508,237,1472,205,1378,179,1264,158,1140,130,902,120,747"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="534,174,597,166,593,169,538,178"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="535,203,584,209,579,212,537,208"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="505,222,550,240,574,253,598,266,619,275,614,277,596,271,572,258,548,244,507,227"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="465,221,509,251,551,284,574,312,584,324,599,336,607,342,602,343,595,340,580,328,570,315,547,288,506,255,466,227"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="482,159,702,60,698,64,485,163"/>
+<area shape="rect" id="Node000008" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="713,436,752,464"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="476,222,517,249,551,284,563,304,569,323,572,358,577,390,585,406,599,421,621,436,647,444,700,451,695,453,646,449,619,440,595,425,580,409,572,392,567,358,564,324,558,306,547,288,513,253,477,227"/>
+<area shape="rect" id="Node000009" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="713,488,752,516"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="478,222,518,249,551,284,565,311,571,337,571,385,570,408,572,430,581,452,599,473,621,488,647,497,700,503,695,506,645,502,619,493,595,477,577,454,567,431,564,408,565,385,566,338,560,313,547,288,515,253,480,227"/>
+<area shape="poly" id="edge10_Node000010_Node000003" title=" " alt="" coords="455,296,501,267,547,233,561,219,570,206,580,194,596,181,609,176,605,180,598,186,583,197,574,209,565,223,551,237,504,272,459,300"/>
+<area shape="poly" id="edge11_Node000010_Node000004" title=" " alt="" coords="490,296,613,260,610,264,493,300"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="544,311,593,309,589,313,547,316"/>
+<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="535,341,594,353,589,355,537,346"/>
+<area shape="poly" id="edge14_Node000010_Node000008" title=" " alt="" coords="528,341,551,353,567,371,575,389,583,406,599,421,622,433,649,441,700,449,696,451,647,446,621,438,595,426,579,409,570,391,563,374,547,357,529,346"/>
+<area shape="poly" id="edge15_Node000010_Node000009" title=" " alt="" coords="532,341,551,353,564,368,571,384,575,415,579,446,586,460,599,473,622,487,648,496,700,503,696,505,646,501,619,492,595,477,582,463,574,447,570,416,566,386,559,371,547,357,533,346"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="534,365,547,354,562,333,569,312,570,269,571,225,579,203,595,182,602,178,599,183,599,185,583,206,576,226,575,269,574,313,567,335,551,357,538,368"/>
+<area shape="poly" id="edge18_Node000011_Node000004" title=" " alt="" coords="531,365,547,353,564,333,570,311,578,289,595,267,603,264,599,268,599,271,582,291,576,313,568,335,551,357,535,368"/>
+<area shape="poly" id="edge19_Node000011_Node000005" title=" " alt="" coords="513,365,548,353,596,335,626,328,622,332,598,341,550,358,517,369"/>
+<area shape="poly" id="edge20_Node000011_Node000006" title=" " alt="" coords="535,389,593,387,589,390,537,394"/>
+<area shape="poly" id="edge21_Node000011_Node000008" title=" " alt="" coords="535,415,700,443,696,446,537,420"/>
+<area shape="poly" id="edge22_Node000011_Node000009" title=" " alt="" coords="523,427,550,438,574,456,598,473,650,489,700,498,696,501,649,494,596,478,571,461,548,443,525,432"/>
+<area shape="poly" id="edge24_Node000012_Node000003" title=" " alt="" coords="534,451,547,439,567,407,575,375,574,344,569,312,565,279,564,247,573,214,595,182,600,179,598,184,599,185,578,216,569,247,570,279,575,311,580,343,580,376,572,409,551,442,538,454"/>
+<area shape="poly" id="edge25_Node000012_Node000004" title=" " alt="" coords="534,451,547,439,562,418,569,397,570,355,571,311,579,289,595,267,600,265,597,269,599,270,584,291,577,312,576,355,575,398,567,420,551,442,538,454"/>
+<area shape="poly" id="edge26_Node000012_Node000005" title=" " alt="" coords="532,450,547,439,558,427,565,414,570,388,576,362,583,349,595,336,603,332,600,336,599,340,588,352,581,364,575,390,570,416,563,430,551,443,536,454"/>
+<area shape="poly" id="edge27_Node000012_Node000006" title=" " alt="" coords="512,450,548,438,596,422,623,415,619,419,598,427,550,443,516,454"/>
+<area shape="poly" id="edge28_Node000012_Node000008" title=" " alt="" coords="535,468,700,452,696,455,537,473"/>
+<area shape="poly" id="edge29_Node000012_Node000009" title=" " alt="" coords="535,488,700,499,695,502,537,493"/>
+<area shape="poly" id="edge34_Node000013_Node000008" title=" " alt="" coords="521,586,547,568,564,545,570,522,576,498,584,486,595,475,620,461,647,452,700,447,695,450,648,457,622,466,599,479,588,489,581,500,575,523,568,547,551,572,525,590"/>
+<area shape="poly" id="edge35_Node000013_Node000009" title=" " alt="" coords="512,586,548,568,561,557,571,546,580,535,596,525,648,508,700,502,696,505,650,513,598,530,584,539,575,550,565,561,550,572,515,590"/>
+<area shape="poly" id="edge31_Node000013_Node000014" title=" " alt="" coords="501,648,598,679,627,689,622,691,596,685,502,653"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a59340fa9224b7f5b7f764833ced68bf6" title="Retourne la valeur de prLisMasque." alt="" coords="608,540,857,584"/>
+<area shape="poly" id="edge32_Node000013_Node000015" title=" " alt="" coords="535,595,595,586,590,589,538,600"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#aa71013435a49b6180d667647ba290ce0" title="Retourne la valeur de pwNouveauxMasque." alt="" coords="606,609,859,670"/>
+<area shape="poly" id="edge33_Node000013_Node000016" title=" " alt="" coords="535,625,593,629,589,632,537,629"/>
+<area shape="rect" id="Node000028" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="608,1499,857,1561"/>
+<area shape="poly" id="edge53_Node000027_Node000028" title=" " alt="" coords="521,1553,595,1547,590,1547,521,1558"/>
+<area shape="rect" id="Node000029" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a3fc481cfe12a3468453fa7d3dec3f7f3" title="Fichier de l&#39;icône, ou de l&#39;icône par défaut du type si elle est introuvable." alt="" coords="626,1585,839,1630"/>
+<area shape="poly" id="edge54_Node000027_Node000029" title=" " alt="" coords="521,1579,614,1593,609,1593,521,1584"/>
+<area shape="rect" id="Node000030" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a12c25c531fefa81b03b0e6203feb4af3" title="Cherche une icône dans theme/, puis dans la bibliothèque." alt="" coords="916,1585,1129,1630"/>
+<area shape="poly" id="edge55_Node000029_Node000030" title=" " alt="" coords="839,1605,904,1607,898,1607,839,1610"/>
+<area shape="poly" id="edge56_Node000030_Node000030" title=" " alt="" coords="968,1583,966,1575,975,1566,994,1560,1023,1558,1053,1561,1073,1570,1068,1569,1052,1566,1022,1564,995,1566,978,1570,971,1576,973,1586"/>
 </map>

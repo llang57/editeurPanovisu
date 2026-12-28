@@ -1,0 +1,15 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.creeBoutonImport" name="editeurpanovisu.GestionnaireInterfaceController.creeBoutonImport">
+<area shape="rect" id="Node000001" title="Bouton « Importer… » : ajoute le fichier choisi à la bibliothèque et à la grille, puis le sélectionne..." alt="" coords="5,66,269,111"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c" title="Ajoute une icône en fin de grille ; sans effet si elle y est déjà." alt="" coords="317,5,569,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,63,316,43,360,36,356,38,317,48,233,68"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="318,58,568,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="268,86,305,88,300,89,270,91"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a774116be8e83d3022c8ad185f5613fe0" title="Copie une image dans la bibliothèque, réduite si besoin." alt="" coords="337,144,549,188"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="229,109,339,138,334,140,228,114"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae" title=" " alt="" coords="617,74,829,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="536,140,613,124,618,123,537,145"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152" title="Format réel du fichier, lu dans son contenu et non dans son extension ; vide si inconnu." alt="" coords="617,144,829,188"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="549,163,604,166,599,166,550,168"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf" title="Nom sans accent ni ponctuation : « : » et « ; » sont des séparateurs du format .pvu." alt="" coords="617,213,829,258"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="537,186,618,209,613,208,536,191"/>
+</map>

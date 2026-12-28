@@ -1,0 +1,170 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu:  Fichier source de src/editeurpanovisu/GrilleIcones.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('GrilleIcones_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">GrilleIcones.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="GrilleIcones_8java.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>editeurpanovisu;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.nio.file.Path;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.util.LinkedHashSet;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.util.Set;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> java.util.function.Consumer;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> javafx.scene.image.Image;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> javafx.scene.image.ImageView;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> javafx.scene.layout.Pane;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html">   12</a></span><span class="keyword">final</span> <span class="keyword">class </span><a class="code hl_function" href="classediteurpanovisu_1_1GrilleIcones.html#ae24bcdb9dd572614b6ed4d924b096221">GrilleIcones</a> <span class="keyword">extends</span> Pane {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">   14</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">   15</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">   16</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <span class="keywordtype">double</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">hauteurIcone</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">   17</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> Consumer&lt;String&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">auChoix</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">   18</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> Set&lt;String&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">noms</a> = <span class="keyword">new</span> LinkedHashSet&lt;&gt;();</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#ae24bcdb9dd572614b6ed4d924b096221">   26</a></span>    <a class="code hl_function" href="classediteurpanovisu_1_1GrilleIcones.html#ae24bcdb9dd572614b6ed4d924b096221">GrilleIcones</a>(<span class="keywordtype">int</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a>, <span class="keywordtype">double</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>, <span class="keywordtype">double</span> <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">hauteurIcone</a>, Consumer&lt;String&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">auChoix</a>) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        this.colonnes = <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        this.pas = <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        this.hauteurIcone = <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">hauteurIcone</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        this.auChoix = <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">auChoix</a>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    }</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c">   34</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c">ajoute</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom, <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> fichier) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">noms</a>.add(nom)) {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <span class="keywordtype">int</span> rang = <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">noms</a>.size() - 1;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        Pane caseIcone = <span class="keyword">new</span> Pane(<span class="keyword">new</span> ImageView(</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                <span class="keyword">new</span> Image(fichier.toUri().toString(), 0, <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">hauteurIcone</a>, <span class="keyword">true</span>, <span class="keyword">true</span>, <span class="keyword">true</span>)));</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        caseIcone.setPickOnBounds(<span class="keyword">true</span>);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        caseIcone.setPrefSize(<a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>, <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        caseIcone.setLayoutX(5 + (rang % <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a>) * <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        caseIcone.setLayoutY(5 + (rang / <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a>) * <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        caseIcone.setOnMouseClicked(<a class="code hl_variable" href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a> -&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">auChoix</a>.accept(nom));</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        getChildren().add(caseIcone);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        setPrefHeight(10 + (rang / <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">colonnes</a> + 1) * <a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">pas</a>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    }</div>
+</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1GrilleIcones.html#a9f26e99b8b88754818e6f61d94d41fae">   50</a></span>    Set&lt;String&gt; <a class="code hl_function" href="classediteurpanovisu_1_1GrilleIcones.html#a9f26e99b8b88754818e6f61d94d41fae">getNoms</a>() {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span> Set.copyOf(<a class="code hl_variable" href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">noms</a>);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
+</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="ttc" id="aOpenLayers_8js_html_a4ca754488880c6622cdd0e257fe5f5ea"><div class="ttname"><a href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></div><div class="ttdeci">OpenLayers String</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00059">OpenLayers.js:59</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_a1b1346a9e58f7037ec4632ea081b0a86"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#a1b1346a9e58f7037ec4632ea081b0a86">editeurpanovisu.GrilleIcones.auChoix</a></div><div class="ttdeci">final Consumer&lt; String &gt; auChoix</div><div class="ttdef"><b>Definition</b> <a href="#l00017">GrilleIcones.java:17</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_a8963c2aa452926d47349135697bda1c7"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#a8963c2aa452926d47349135697bda1c7">editeurpanovisu.GrilleIcones.colonnes</a></div><div class="ttdeci">final int colonnes</div><div class="ttdef"><b>Definition</b> <a href="#l00014">GrilleIcones.java:14</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_a94eb34f5a9694c8fe8684964ae28271e"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#a94eb34f5a9694c8fe8684964ae28271e">editeurpanovisu.GrilleIcones.hauteurIcone</a></div><div class="ttdeci">final double hauteurIcone</div><div class="ttdef"><b>Definition</b> <a href="#l00016">GrilleIcones.java:16</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_a9f26e99b8b88754818e6f61d94d41fae"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#a9f26e99b8b88754818e6f61d94d41fae">editeurpanovisu.GrilleIcones.getNoms</a></div><div class="ttdeci">Set&lt; String &gt; getNoms()</div><div class="ttdef"><b>Definition</b> <a href="#l00050">GrilleIcones.java:50</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_aa4026c56484a4e286082929f6a18033c"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#aa4026c56484a4e286082929f6a18033c">editeurpanovisu.GrilleIcones.ajoute</a></div><div class="ttdeci">void ajoute(String nom, Path fichier)</div><div class="ttdoc">Ajoute une icône en fin de grille ; sans effet si elle y est déjà.</div><div class="ttdef"><b>Definition</b> <a href="#l00034">GrilleIcones.java:34</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_abe3efc640dba66ecd865e8b659dc1c26"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#abe3efc640dba66ecd865e8b659dc1c26">editeurpanovisu.GrilleIcones.noms</a></div><div class="ttdeci">final Set&lt; String &gt; noms</div><div class="ttdef"><b>Definition</b> <a href="#l00018">GrilleIcones.java:18</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_ae24bcdb9dd572614b6ed4d924b096221"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#ae24bcdb9dd572614b6ed4d924b096221">editeurpanovisu.GrilleIcones.GrilleIcones</a></div><div class="ttdeci">GrilleIcones(int colonnes, double pas, double hauteurIcone, Consumer&lt; String &gt; auChoix)</div><div class="ttdef"><b>Definition</b> <a href="#l00026">GrilleIcones.java:26</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1GrilleIcones_html_ae6b5b192be6ef13982ea6df91a57b059"><div class="ttname"><a href="classediteurpanovisu_1_1GrilleIcones.html#ae6b5b192be6ef13982ea6df91a57b059">editeurpanovisu.GrilleIcones.pas</a></div><div class="ttdeci">final double pas</div><div class="ttdef"><b>Definition</b> <a href="#l00015">GrilleIcones.java:15</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_ab5902775854a8b8440bcd25e0fe1c120"><div class="ttname"><a href="leaflet_8js.html#ab5902775854a8b8440bcd25e0fe1c120">e</a></div><div class="ttdeci">var e</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_a930e3162b7618d0d27ee5b4e543a58b8"><div class="ttname"><a href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a></div><div class="ttdeci">THREE Path</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00625">three.min1.js:625</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="GrilleIcones_8java.html">GrilleIcones.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<map id="editeurpanovisu.BibliothequeIcones.importe" name="editeurpanovisu.BibliothequeIcones.importe">
+<area shape="rect" id="Node000001" title="Copie une image dans la bibliothèque, réduite si besoin." alt="" coords="5,75,218,119"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a0ad5086333d37cd1cc537b1ad556f7ae" title=" " alt="" coords="266,5,478,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,71,273,53,268,56,199,77"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a6ee1102f79fdc21f1ad0e18f27ff3152" title="Format réel du fichier, lu dans son contenu et non dans son extension ; vide si inconnu." alt="" coords="266,75,478,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,94,253,96,248,98,218,100"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BibliothequeIcones.html#aaf0cbff25fb241cde3eee5465c04bfcf" title="Nom sans accent ni ponctuation : « : » et « ; » sont des séparateurs du format .pvu." alt="" coords="266,144,478,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="199,117,273,139,268,140,198,123"/>
+</map>

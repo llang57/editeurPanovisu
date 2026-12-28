@@ -1,0 +1,13 @@
+<map id="editeurpanovisu.EditeurPanovisu.recupereIconesProjet" name="editeurpanovisu.EditeurPanovisu.recupereIconesProjet">
+<area shape="rect" id="Node000001" title="Avant l&#39;analyse du projet : ses icônes importées ailleurs rejoignent la bibliothèque." alt="" coords="5,91,301,136"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a4b448cc58c43a9d5d5fb7e22495e0dc1" title=" " alt="" coords="372,5,622,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="255,88,359,67,354,69,257,93"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a57c68d2dd78794a9376e199d2b68e3e6" title="Ajoute à la bibliothèque les icônes d&#39;un projet venu d&#39;un autre poste." alt="" coords="391,91,603,136"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="301,111,378,113,372,114,301,116"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a22daba276184dbbea2c0ba639a30d938" title="Rend les noms signalés depuis le dernier appel, puis les oublie." alt="" coords="349,160,645,205"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="268,134,370,156,365,157,267,139"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a32aef6fb82153eb9f0f25e7d3b42865a" title=" " alt="" coords="693,56,905,101"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="603,99,680,92,675,93,604,104"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1BibliothequeIcones.html#a9149aff10ae72ed0da9fc43df6864c52" title=" " alt="" coords="693,126,905,170"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="603,123,680,134,675,134,603,128"/>
+</map>
