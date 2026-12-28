@@ -104,6 +104,8 @@ Ce menu gère les fichiers de projet (`.pvu`). Un projet contient toute la confi
 - **Projets récents** : rouvre l'un des dix derniers projets.
 - **Quitter l'application** (Ctrl+Q) : ferme PanoVisu.
 
+**Déplacer un projet.** Rangez vos images dans le dossier du projet, ou dans ses sous-dossiers : vous pourrez déplacer le dossier entier sans rien corriger. Les images rangées ailleurs restent à leur place et sont retrouvées par leur chemin complet. Si des fichiers manquent à l'ouverture, PanoVisu en affiche la liste. Un projet enregistré ainsi ne retrouve pas ses images dans la version 3.4.20 ou une version antérieure.
+
 ### Menu Affichage
 
 ![Menu Affichage](images/menuAffichage.jpg)

@@ -130,6 +130,10 @@ Despite the `*Controller` naming, the UI is built **programmatically**, not from
 **`&pv`** (`;`) and **`&nl`** (newline). Any new field must honour this on both the write and the parse
 side, or previously saved projects break.
 
+**File paths are relative on disk, absolute in memory.** `ReferencesProjet` rewrites them in the project text:
+`ecrit()` just before saving, `lit()` just before parsing. Files outside the project folder stay absolute. Any new
+field that holds a user file path must be added to its patterns, otherwise it breaks when the project is moved.
+
 ### Export pipeline (editor → published visit)
 
 The editor is essentially a generator for the **`panovisu/` HTML5 viewer** (Three.js + jQuery,

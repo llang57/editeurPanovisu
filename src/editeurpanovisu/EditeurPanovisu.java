@@ -51,6 +51,7 @@ import java.util.Set;
 import java.util.TreeSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import java.util.stream.Collectors;
 import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
 import javafx.application.Application;
@@ -120,6 +121,7 @@ import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.FlowPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Pane;
+import javafx.scene.layout.Region;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
@@ -4562,7 +4564,7 @@ public class EditeurPanovisu extends Application {
                     @SuppressWarnings("rawtypes")
                     Task taskAnalysePVU;
                     recupereIconesProjet();
-                    taskAnalysePVU = tskAnalyseFichierPVU(strTexte);
+                    taskAnalysePVU = tskAnalyseFichierPVU(rendCheminsAbsolus(strTexte));
                     Thread thrAnalysePVU = new Thread(taskAnalysePVU);
                     thrAnalysePVU.setDaemon(true);
                     thrAnalysePVU.start();
@@ -4739,7 +4741,7 @@ public class EditeurPanovisu extends Application {
                     @SuppressWarnings("rawtypes")
                     Task taskAnalysePVU;
                     recupereIconesProjet();
-                    taskAnalysePVU = tskAnalyseFichierPVU(strTexte);
+                    taskAnalysePVU = tskAnalyseFichierPVU(rendCheminsAbsolus(strTexte));
                     Thread thrAnalysePVU = new Thread(taskAnalysePVU);
                     thrAnalysePVU.setDaemon(true);
                     thrAnalysePVU.start();
@@ -4794,16 +4796,45 @@ public class EditeurPanovisu extends Application {
         }
     }
 
-    private static void avertitIconesManquantes() {
-        Set<String> noms = GestionnaireInterfaceController.videIconesManquantes();
-        if (!noms.isEmpty()) {
-            Alert alerte = new Alert(AlertType.WARNING);
-            alerte.initOwner(getStPrincipal());
-            alerte.setHeaderText(null);
-            alerte.setContentText(rbLocalisation.getString("main.iconesManquantes") + "\n\n"
-                    + String.join("\n", new TreeSet<>(noms)));
-            alerte.showAndWait();
+    /** Fichiers du projet ouvert qui n'ont pas été retrouvés ; vidé une fois signalés. */
+    private static Set<String> fichiersIntrouvables = Set.of();
+
+    private static String rendCheminsAbsolus(String texte) {
+        ReferencesProjet.Lecture lecture = ReferencesProjet.lit(texte,
+                fileProjet.getAbsoluteFile().getParentFile().toPath());
+        fichiersIntrouvables = lecture.introuvables();
+        return lecture.texte();
+    }
+
+    private static void avertitElementsManquants() {
+        List<String> messages = new ArrayList<>();
+        if (!fichiersIntrouvables.isEmpty()) {
+            messages.add(rbLocalisation.getString("main.fichiersIntrouvables") + "\n\n"
+                    + listeCourte(fichiersIntrouvables));
+            fichiersIntrouvables = Set.of();
         }
+        Set<String> icones = GestionnaireInterfaceController.videIconesManquantes();
+        if (!icones.isEmpty()) {
+            messages.add(rbLocalisation.getString("main.iconesManquantes") + "\n\n" + listeCourte(icones));
+        }
+        if (!messages.isEmpty()) {
+            affiche(AlertType.WARNING, String.join("\n\n", messages));
+        }
+    }
+
+    /** Une liste trop longue ferait sortir les boutons de l'écran. */
+    private static String listeCourte(Set<String> noms) {
+        String liste = new TreeSet<>(noms).stream().limit(15).collect(Collectors.joining("\n"));
+        return noms.size() > 15 ? liste + "\n… (+" + (noms.size() - 15) + ")" : liste;
+    }
+
+    private static Optional<ButtonType> affiche(AlertType type, String message) {
+        Alert alerte = new Alert(type);
+        alerte.initOwner(getStPrincipal());
+        alerte.setHeaderText(null);
+        alerte.setContentText(message);
+        alerte.getDialogPane().setMinHeight(Region.USE_PREF_SIZE);
+        return alerte.showAndWait();
     }
 
     /** Icône d'un hotspot ; si elle manque, elle est signalée et remplacée par celle par défaut. */
@@ -4834,6 +4865,32 @@ public class EditeurPanovisu extends Application {
         setbDejaSauve(true);
         getStPrincipal().setTitle("Panovisu v" + strNumVersion.split("-")[0] + " : " + fileProjet.getAbsolutePath());
 
+        String strContenuFichier = ReferencesProjet.ecrit(contenuProjet(),
+                fileProjet.getAbsoluteFile().getParentFile().toPath());
+        fileProjet.setWritable(true);
+        OutputStreamWriter oswFichierPVU = new OutputStreamWriter(new FileOutputStream(fileProjet), "UTF-8");
+        try (BufferedWriter bwFichierPVU = new BufferedWriter(oswFichierPVU)) {
+            bwFichierPVU.write(strContenuFichier);
+        }
+        try {
+            GestionnaireInterfaceController.getBibliothequeIcones()
+                    .copieVersProjet(fileProjet.getAbsoluteFile().getParentFile().toPath(), iconesUtilisees());
+        } catch (IOException ex) {
+            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.WARNING, null, ex);
+            Alert alerteIcones = new Alert(AlertType.WARNING);
+            alerteIcones.setHeaderText(null);
+            alerteIcones.setContentText(rbLocalisation.getString("main.iconesNonCopiees"));
+            alerteIcones.showAndWait();
+        }
+        Alert alert = new Alert(AlertType.INFORMATION);
+        alert.setTitle(rbLocalisation.getString("main.dialog.sauveProjet"));
+        alert.setHeaderText(null);
+        alert.setContentText(rbLocalisation.getString("main.dialog.sauveProjetMessage"));
+        alert.showAndWait();
+    }
+
+    /** Texte du projet ouvert, avec des chemins absolus. */
+    private static String contenuProjet() {
         String strContenuFichier = "";
         TextField tfVisite = (TextField) getVbChoixPanoramique().lookup("#titreVisite");
         if (!tfVisite.getText().equals("")) {
@@ -4853,11 +4910,13 @@ public class EditeurPanovisu extends Application {
         ordPano.getStrPanos().stream().forEach((strOrd) -> {
             strOrdrePanos += strOrd + ",";
         });
-        strOrdrePanos = strOrdrePanos.substring(0, strOrdrePanos.length() - 1);
+        if (!strOrdrePanos.isEmpty()) {
+            strOrdrePanos = strOrdrePanos.substring(0, strOrdrePanos.length() - 1);
+        }
         strContenuFichier += "[OrdrePanos=>" + strOrdrePanos + "]\n";
         for (int i = 0; i < getiNombrePanoramiques(); i++) {
             strContenuFichier += "[Panoramique=>"
-                    + "fichier:" + strEncodeFichier(getPanoramiquesProjet()[i].getStrNomFichier())
+                    + "fichier:" + ReferencesProjet.encode(getPanoramiquesProjet()[i].getStrNomFichier())
                     + ";nb:" + getPanoramiquesProjet()[i].getNombreHotspots()
                     + ";nbImg:" + getPanoramiquesProjet()[i].getNombreHotspotImage()
                     + ";nbHTML:" + getPanoramiquesProjet()[i].getNombreHotspotHTML()
@@ -5007,26 +5066,7 @@ public class EditeurPanovisu extends Application {
                 }
             }
         }
-        fileProjet.setWritable(true);
-        OutputStreamWriter oswFichierPVU = new OutputStreamWriter(new FileOutputStream(fileProjet), "UTF-8");
-        try (BufferedWriter bwFichierPVU = new BufferedWriter(oswFichierPVU)) {
-            bwFichierPVU.write(strContenuFichier);
-        }
-        try {
-            GestionnaireInterfaceController.getBibliothequeIcones()
-                    .copieVersProjet(fileProjet.getAbsoluteFile().getParentFile().toPath(), iconesUtilisees());
-        } catch (IOException ex) {
-            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.WARNING, null, ex);
-            Alert alerteIcones = new Alert(AlertType.WARNING);
-            alerteIcones.setHeaderText(null);
-            alerteIcones.setContentText(rbLocalisation.getString("main.iconesNonCopiees"));
-            alerteIcones.showAndWait();
-        }
-        Alert alert = new Alert(AlertType.INFORMATION);
-        alert.setTitle(rbLocalisation.getString("main.dialog.sauveProjet"));
-        alert.setHeaderText(null);
-        alert.setContentText(rbLocalisation.getString("main.dialog.sauveProjetMessage"));
-        alert.showAndWait();
+        return strContenuFichier;
     }
 
     /**
@@ -5458,23 +5498,6 @@ public class EditeurPanovisu extends Application {
         return strChaine;
     }
 
-    static String[] strEncode = { "&lbrack", "&rbrack", "&pv", "&sp" };
-    static String[] strDecode = { "[", "]", ";", " " };
-
-    private static String strEncodeFichier(String strFichier) {
-        for (int i = 0; i < strEncode.length; i++) {
-            strFichier = strFichier.replace(strDecode[i], strEncode[i]);
-        }
-        return strFichier;
-    }
-
-    private static String strDecodeFichier(String strFichier) {
-        for (int i = 0; i < strEncode.length; i++) {
-            strFichier = strFichier.replace(strEncode[i], strDecode[i]);
-        }
-        return strFichier;
-    }
-
     /**
      *
      * @param strLigComplete
@@ -5516,7 +5539,7 @@ public class EditeurPanovisu extends Application {
                             }
                             switch (strValeur[0]) {
                                 case "fichier":
-                                    String nmFich = strDecodeFichier(strValeur[1]);
+                                    String nmFich = ReferencesProjet.decode(strValeur[1]);
                                     File fileImgPano = new File(nmFich);
                                     if (!fileImgPano.exists()) {
                                         fileImgPano = new File(getStrRepertAppli() + File.separator + "images"
@@ -6359,7 +6382,7 @@ public class EditeurPanovisu extends Application {
                 }
                 getGestionnaireInterface().rafraichitIconesImportees();
                 getGestionnaireInterface().rafraichit();
-                Platform.runLater(EditeurPanovisu::avertitIconesManquantes);
+                Platform.runLater(EditeurPanovisu::avertitElementsManquants);
 
                 // Vérifier que la liste n'est pas vide avant d'accéder aux éléments
                 if (!ordPano.getStrPanos().isEmpty()) {
@@ -12014,7 +12037,7 @@ public class EditeurPanovisu extends Application {
                 getGestionnaireInterface().setTemplate(strListTemplate);
                 boolean bSauve = isbDejaSauve();
                 getGestionnaireInterface().afficheTemplate();
-                avertitIconesManquantes();
+                avertitElementsManquants();
                 setbDejaSauve(bSauve);
                 if (bSauve) {
                     getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", ""));
