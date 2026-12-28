@@ -10,5 +10,6 @@ var searchData=
   ['formatbuildnumber_7',['formatBuildNumber',['../classediteurpanovisu_1_1BuildNumberIncrementer.html#a4fe00236345fc2a0ac8562a5c92281ad',1,'editeurpanovisu::BuildNumberIncrementer']]],
   ['formaterhtml_8',['formaterHTML',['../classediteurpanovisu_1_1EditeurHTML.html#afaa102e8bf1228da273c9947018fb259',1,'editeurpanovisu::EditeurHTML']]],
   ['formattaillefichier_9',['formatTailleFichier',['../classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a41ea34baa6ae8ebb64d784ebb071e5b3',1,'editeurpanovisu.ConversionRatio2to1DialogController.formatTailleFichier()'],['../classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a030afbb234e7a7e8e393b8272f3270dd',1,'editeurpanovisu.RedimensionnementImagesDialogController.formatTailleFichier()']]],
-  ['fromdms_10',['fromDMS',['../classediteurpanovisu_1_1CoordonneesGeographiques.html#a18a6b7567ef6f073fae36045398fcb8b',1,'editeurpanovisu::CoordonneesGeographiques']]]
+  ['fragmentimagehtml_10',['FragmentImageHTML',['../classediteurpanovisu_1_1FragmentImageHTML.html#a2faf3f0ab41bbe5667394da68861303f',1,'editeurpanovisu::FragmentImageHTML']]],
+  ['fromdms_11',['fromDMS',['../classediteurpanovisu_1_1CoordonneesGeographiques.html#a18a6b7567ef6f073fae36045398fcb8b',1,'editeurpanovisu::CoordonneesGeographiques']]]
 ];

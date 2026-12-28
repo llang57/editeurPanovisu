@@ -1,23 +1,25 @@
 <map id="editeurpanovisu.GestionnaireInterfaceController" name="editeurpanovisu.GestionnaireInterfaceController">
-<area shape="rect" id="Node000001" title="Gestion de l&#39;interface de visualition de la visite virtuelle." alt="" coords="616,467,830,512"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ExtensionsFilter.html" title="Génération de listes FileFilter." alt="" coords="164,50,366,94"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="380,51,435,50,491,56,545,72,571,85,594,100,634,140,664,188,687,240,703,293,714,346,721,394,724,468,720,465,715,394,709,347,698,295,682,242,660,190,629,144,591,105,568,89,543,77,490,62,435,56,383,56"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="6,58,84,86"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,70,166,70,162,74,101,74"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ImageFond.html" title=" " alt="" coords="164,118,366,146"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="381,127,505,134,558,144,594,159,629,192,657,231,679,274,695,319,715,403,723,468,718,465,710,404,690,320,674,276,652,234,625,195,591,163,556,149,505,139,383,132"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1PaneOutil.html" title=" " alt="" coords="169,197,361,224"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="376,207,502,214,556,223,594,238,622,261,647,289,667,321,684,353,707,417,720,468,715,465,702,418,679,356,662,323,642,293,619,265,591,242,555,228,502,219,378,212"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1BigDecimalField.html" title="Classe de remplacement pour jfxtras.labs.scene.control.BigDecimalField qui n&#39;est plus disponible dans..." alt="" coords="162,463,368,508"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="383,485,420,486,618,488,613,490,420,491,384,490"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="5,471,85,499"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="99,483,164,483,160,487,101,488"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1ZoneTelecommande.html" title=" " alt="" coords="134,531,396,559"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="411,536,501,528,592,517,634,512,629,513,593,522,501,534,412,541"/>
-<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html" title=" " alt="" coords="158,583,373,628"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="388,601,489,590,541,579,591,565,645,540,690,513,695,511,648,544,593,570,542,585,490,595,389,606"/>
-<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1NavigateurCarte.html" title=" " alt="" coords="164,652,366,697"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="382,675,433,671,487,663,541,649,591,628,628,602,660,571,706,513,711,510,664,574,632,607,594,633,542,654,488,668,434,677,382,680"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="12,661,78,688"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="93,672,166,673,161,676,93,677"/>
+<area shape="rect" id="Node000001" title="Gestion de l&#39;interface de visualition de la visite virtuelle." alt="" coords="616,382,830,427"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ExtensionsFilter.html" title="Génération de listes FileFilter." alt="" coords="164,48,366,92"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="380,51,434,50,490,57,545,72,594,98,627,128,654,164,675,204,692,245,713,323,722,383,717,381,708,324,687,246,670,206,649,167,623,132,591,103,543,77,489,62,434,56,383,56"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="6,56,84,84"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,68,166,68,162,72,101,72"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1ImageFond.html" title=" " alt="" coords="164,116,366,144"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="381,126,505,133,557,143,594,157,622,180,646,208,666,238,683,271,707,333,720,383,715,381,702,334,678,273,662,241,642,211,618,184,591,162,556,148,504,139,383,131"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1PaneOutil.html" title=" " alt="" coords="169,193,361,221"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="376,207,501,216,555,225,594,238,635,269,669,308,696,347,714,382,709,381,691,350,665,311,631,273,591,243,554,230,501,221,378,212"/>
+<area shape="rect" id="Node000006" href="$enumediteurpanovisu_1_1ModeSourisDemarrage.html" title="Mode de déplacement à la souris actif au chargement de la visite exportée." alt="" coords="162,245,368,290"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="383,267,504,274,556,281,593,291,627,310,658,333,706,382,701,382,655,337,625,314,591,296,555,287,503,280,385,272"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1BigDecimalField.html" title="Classe de remplacement pour jfxtras.labs.scene.control.BigDecimalField qui n&#39;est plus disponible dans..." alt="" coords="162,517,368,562"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="383,560,434,564,487,563,541,556,591,540,629,517,661,487,687,454,706,429,711,426,692,458,665,490,632,521,593,545,542,561,488,569,434,569,384,565"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="5,525,85,553"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="99,537,164,537,160,541,101,542"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1ZoneTelecommande.html" title=" " alt="" coords="134,585,396,613"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="412,609,517,609,561,605,591,595,615,579,636,560,671,513,696,465,713,429,716,425,701,468,676,516,640,563,618,583,593,600,562,610,518,615,412,614"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1CoordonneesGeographiques.html" title=" " alt="" coords="158,637,373,682"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="388,678,439,679,492,675,544,663,591,641,618,619,642,593,661,564,678,534,701,474,715,429,719,425,707,476,683,536,666,567,646,597,622,623,594,645,545,668,493,680,439,685,389,683"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1NavigateurCarte.html" title=" " alt="" coords="164,706,366,751"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="382,749,435,751,489,747,543,735,591,710,624,681,650,646,672,606,688,565,709,487,718,429,722,425,714,488,693,567,677,609,655,649,628,685,594,714,544,740,490,753,435,757,382,754"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="12,715,78,742"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="93,726,166,727,161,730,93,731"/>
 </map>

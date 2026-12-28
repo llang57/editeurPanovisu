@@ -1,20 +1,12 @@
 <map id="editeurpanovisu.GestionnaireInterfaceController.ajoutImageFond" name="editeurpanovisu.GestionnaireInterfaceController.ajoutImageFond">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,288,257,333"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,150,257,194"/>
 <area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a1e451bccc11cb6a7fc94d34988b86045" title=" " alt="" coords="337,29,575,91"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,287,167,247,203,196,249,145,303,101,324,91,320,95,306,105,253,149,208,200,172,250,147,290"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,147,304,100,328,95,323,97,306,105,186,152"/>
 <area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a81fc8be3be405d5f63ce263dec29d665" title="Retourne la valeur de imagesFond." alt="" coords="333,115,579,160"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="152,286,216,227,258,196,303,170,321,164,317,167,306,175,261,201,220,232,156,290"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="256,156,320,151,315,153,258,161"/>
 <area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a7b2d1d574b7036451a7d0189bf3af83d" title="Retourne la valeur de iNombreImagesFond." alt="" coords="305,184,607,229"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="182,286,304,239,334,232,330,235,306,244,185,290"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1ImageFond.html#a9752331d34a2d8f04795b75283484b79" title="Définit la valeur de imgFond." alt="" coords="343,254,569,298"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="256,295,330,288,325,291,258,300"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#af01b83ee27a515ea0602e093ce87c3cd" title="Définit la valeur de iNombreImagesFond." alt="" coords="305,323,606,368"/>
-<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="256,322,292,327,287,329,258,327"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1ImageFond.html#a0595fbee0ad960f12ab85053888c7484" title="Définit la valeur de fichierImage." alt="" coords="343,392,569,437"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="183,331,306,378,334,388,329,389,304,383,183,336"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1ImageFond.html#a6ba733b7f0babedcc908eaeac42fb92b" title="Définit la valeur de tailleX." alt="" coords="343,462,569,506"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="154,331,220,390,261,421,306,447,330,459,325,459,303,452,258,425,216,394,154,336"/>
-<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1ImageFond.html#a4458659c8d7d6f24eb3eb84701cf7bde" title="Définit la valeur de tailleY." alt="" coords="343,531,569,576"/>
-<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="145,331,171,373,207,423,252,474,306,517,331,531,325,530,303,521,249,478,203,426,167,376,144,336"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="393,28,395,19,406,10,427,5,456,3,490,6,513,15,507,16,489,11,456,8,428,10,409,15,399,21,398,30"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="257,183,292,189,287,190,257,188"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#af01b83ee27a515ea0602e093ce87c3cd" title="Définit la valeur de iNombreImagesFond." alt="" coords="305,254,606,298"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="184,192,306,239,334,249,329,249,304,244,183,198"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="393,28,395,19,406,10,427,5,456,3,490,6,513,15,507,16,489,11,456,8,428,10,409,15,399,21,398,31"/>
 </map>

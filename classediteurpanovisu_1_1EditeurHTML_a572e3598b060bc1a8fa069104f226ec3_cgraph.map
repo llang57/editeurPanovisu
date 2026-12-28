@@ -1,5 +1,9 @@
 <map id="editeurpanovisu.EditeurHTML.ajouterAncresAuxImages" name="editeurpanovisu.EditeurHTML.ajouterAncresAuxImages">
-<area shape="rect" id="Node000001" title="Ajoute des ancres d&#39;édition aux balises img dans le HTML Cette méthode parse le HTML et insère une an..." alt="" coords="5,5,269,45"/>
-<area shape="rect" id="Node000002" href="$leaflet_8js.html#a2ecc0b03b1eaf4f1ca537029a6f89ac0" title=" " alt="" coords="317,13,356,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,23,304,23,304,28,270,28"/>
+<area shape="rect" id="Node000001" title="Ajoute des ancres d&#39;édition aux balises img dans le HTML Cette méthode parse le HTML et insère une an..." alt="" coords="5,36,269,81"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1FragmentImageHTML.html#a858f7bfd3af02fedb0bdfde462d15870" title="Réinjecte une ancre ⚓ devant chaque image d&#39;un HTML enregistré (ancres et data&#45;image&#45;id sont retirés ..." alt="" coords="317,36,509,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,56,304,58,298,59,269,61"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb" title="Ancre d&#39;édition (bouton ⚓) placée devant l&#39;image ; retirée à la validation." alt="" coords="557,5,749,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="509,43,539,42,544,42,510,49"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993" title=" " alt="" coords="634,74,672,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="510,67,621,84,616,84,509,73"/>
 </map>

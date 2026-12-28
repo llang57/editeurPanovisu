@@ -32,6 +32,7 @@ var hierarchy =
     [ "FileFilter", null, [
       [ "editeurpanovisu.ExtensionsFilter", "classediteurpanovisu_1_1ExtensionsFilter.html", null ]
     ] ],
+    [ "editeurpanovisu.FragmentImageHTML", "classediteurpanovisu_1_1FragmentImageHTML.html", null ],
     [ "editeurpanovisu.GestionnaireDiaporamaController", "classediteurpanovisu_1_1GestionnaireDiaporamaController.html", null ],
     [ "editeurpanovisu.GestionnaireInterfaceController", "classediteurpanovisu_1_1GestionnaireInterfaceController.html", null ],
     [ "editeurpanovisu.GestionnairePlanController", "classediteurpanovisu_1_1GestionnairePlanController.html", null ],
@@ -70,6 +71,7 @@ var hierarchy =
     [ "editeurpanovisu.config.ModelConfig.ModelEntry", "classediteurpanovisu_1_1config_1_1ModelConfig_1_1ModelEntry.html", null ],
     [ "editeurpanovisu.ModelsConfigController.ModelEntryWrapper", "classediteurpanovisu_1_1ModelsConfigController_1_1ModelEntryWrapper.html", null ],
     [ "editeurpanovisu.ModelsConfigController", "classediteurpanovisu_1_1ModelsConfigController.html", null ],
+    [ "editeurpanovisu.ModeSourisDemarrage", "enumediteurpanovisu_1_1ModeSourisDemarrage.html", null ],
     [ "editeurpanovisu.NavigateurOpenLayers", "classediteurpanovisu_1_1NavigateurOpenLayers.html", null ],
     [ "editeurpanovisu.NavigateurOpenLayersSeul", "classediteurpanovisu_1_1NavigateurOpenLayersSeul.html", null ],
     [ "editeurpanovisu.NavigateurPanoramique", "classediteurpanovisu_1_1NavigateurPanoramique.html", null ],
@@ -81,6 +83,7 @@ var hierarchy =
     [ "editeurpanovisu.PanoramiqueCellule", "classediteurpanovisu_1_1PanoramiqueCellule.html", null ],
     [ "editeurpanovisu.Plan", "classediteurpanovisu_1_1Plan.html", null ],
     [ "editeurpanovisu.PopUpDialogController", "classediteurpanovisu_1_1PopUpDialogController.html", null ],
+    [ "editeurpanovisu.PositionImage", "enumediteurpanovisu_1_1PositionImage.html", null ],
     [ "editeurpanovisu.PrevisualiserConversionDialog", "classediteurpanovisu_1_1PrevisualiserConversionDialog.html", null ],
     [ "editeurpanovisu.ReadWriteImage", "classediteurpanovisu_1_1ReadWriteImage.html", null ],
     [ "editeurpanovisu.RedimensionnementImagesDialogController", "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html", null ],

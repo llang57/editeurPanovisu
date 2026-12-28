@@ -1,0 +1,269 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu:  Fichier source de src/editeurpanovisu/FragmentImageHTML.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('FragmentImageHTML_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">FragmentImageHTML.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="FragmentImageHTML_8java.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>editeurpanovisu;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html">   15</a></span><span class="keyword">public</span> <span class="keyword">final</span> <span class="keyword">class </span><a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a2faf3f0ab41bbe5667394da68861303f">FragmentImageHTML</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a1b8bc22c83d045c4b10edaa7d6486b86">   18</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">final</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_variable" href="classediteurpanovisu_1_1FragmentImageHTML.html#a1b8bc22c83d045c4b10edaa7d6486b86">CLASSE_CONTENEUR</a> = <span class="stringliteral">&quot;pv-image-legendee&quot;</span>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#ad3d54fa104856a113fbd522ec9f2efec">   20</a></span>    <span class="keyword">private</span> <span class="keyword">static</span> <span class="keyword">final</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_variable" href="classediteurpanovisu_1_1FragmentImageHTML.html#ad3d54fa104856a113fbd522ec9f2efec">STYLE_LEGENDE</a> =</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>            <span class="stringliteral">&quot;display:block;text-align:center;font-style:italic;font-size:0.85em;&quot;</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a2faf3f0ab41bbe5667394da68861303f">   23</a></span>    <span class="keyword">private</span> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a2faf3f0ab41bbe5667394da68861303f">FragmentImageHTML</a>() {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    }</div>
+</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb">   32</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb">ancre</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> imageId) {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;&lt;button class=&#39;image-anchor&#39; data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; &quot;</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                + <span class="stringliteral">&quot;type=&#39;button&#39; &quot;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>                + <span class="stringliteral">&quot;style=&#39;display:inline-block; position:relative; &quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>                + <span class="stringliteral">&quot;margin:2px 5px; cursor:pointer; border:none; outline:none; &quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                + <span class="stringliteral">&quot;background:#4CAF50; color:white; padding:8px 12px; &quot;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                + <span class="stringliteral">&quot;border-radius:50%; font-size:18px; font-weight:bold; &quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                + <span class="stringliteral">&quot;box-shadow: 0 2px 6px rgba(0,0,0,0.4); &quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                + <span class="stringliteral">&quot;user-select:none; -webkit-user-select:none;&#39; &quot;</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                + <span class="stringliteral">&quot;title=&#39;Cliquer pour supprimer cette image&#39;&gt;&quot;</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                + <span class="stringliteral">&quot;⚓&quot;</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>                + <span class="stringliteral">&quot;&lt;/button&gt;&quot;</span>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a00900487d88c6c050cc7a078771f3879">   56</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a00900487d88c6c050cc7a078771f3879">construire</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> imageId, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> cheminImage, <span class="keywordtype">int</span> largeur,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                                    <a class="code hl_class" href="enumediteurpanovisu_1_1PositionImage.html">PositionImage</a> <a class="code hl_variable" href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a>, <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> legende) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strAncre = <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb">ancre</a>(imageId);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strLegende = legende == <span class="keyword">null</span> ? <span class="stringliteral">&quot;&quot;</span> : legende.trim();</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordflow">if</span> (strLegende.isEmpty()) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>            <span class="keywordflow">return</span> <span class="keywordflow">switch</span> (<a class="code hl_variable" href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a>) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                <span class="keywordflow">case</span> CENTRE -&gt; <span class="stringliteral">&quot;&lt;/p&gt;&lt;p style=&#39;text-align : center;&#39;&gt;&quot;</span> + strAncre</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                        + <span class="stringliteral">&quot;&lt;img data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; width=&#39;&quot;</span> + largeur</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                        + <span class="stringliteral">&quot;&#39; src=&#39;file:////&quot;</span> + cheminImage + <span class="stringliteral">&quot;&#39;/&gt;&quot;</span> + <span class="stringliteral">&quot;&lt;/p&gt;&lt;p&gt;&quot;</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>                <span class="keywordflow">case</span> GAUCHE -&gt; strAncre</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                        + <span class="stringliteral">&quot;&lt;img data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; style=&#39;position=absolute;left: 0px;float:left;padding : 10px;padding-left : 0px;&#39; width=&#39;&quot;</span> + largeur</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                        + <span class="stringliteral">&quot;&#39; src=&#39;file:////&quot;</span> + cheminImage + <span class="stringliteral">&quot;&#39;/&gt;&quot;</span> + <span class="stringliteral">&quot;&lt;br/&gt;&quot;</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                <span class="keywordflow">case</span> DROITE -&gt; strAncre</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                        + <span class="stringliteral">&quot;&lt;img data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; width=&#39;&quot;</span> + largeur + <span class="stringliteral">&quot;&#39; style=&#39;position=absolute;right: 0px;float:right;padding : 10px;padding-right : 0px;&#39;&quot;</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>                        + <span class="stringliteral">&quot; src=&#39;file:////&quot;</span> + cheminImage + <span class="stringliteral">&quot;&#39;/&gt;&quot;</span> + <span class="stringliteral">&quot;&lt;br/&gt;&quot;</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                <span class="keywordflow">case</span> TEXTE -&gt; strAncre</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>                        + <span class="stringliteral">&quot;&lt;img data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; width=&#39;&quot;</span> + largeur + <span class="stringliteral">&quot;&#39; style=&#39;padding : 10px;padding-left : 0px;&#39;&quot;</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>                        + <span class="stringliteral">&quot; src=&#39;file:////&quot;</span> + cheminImage + <span class="stringliteral">&quot;&#39;/&gt;&quot;</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>            };</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        }</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strStylePosition = <span class="keywordflow">switch</span> (<a class="code hl_variable" href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a>) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            <span class="keywordflow">case</span> GAUCHE -&gt; <span class="stringliteral">&quot;display:inline-block;float:left;width:&quot;</span> + largeur + <span class="stringliteral">&quot;px;margin:0 10px 10px 0;&quot;</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            <span class="keywordflow">case</span> DROITE -&gt; <span class="stringliteral">&quot;display:inline-block;float:right;width:&quot;</span> + largeur + <span class="stringliteral">&quot;px;margin:0 0 10px 10px;&quot;</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            <span class="keywordflow">case</span> CENTRE -&gt; <span class="stringliteral">&quot;display:inline-block;width:&quot;</span> + largeur + <span class="stringliteral">&quot;px;&quot;</span>;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            <span class="keywordflow">case</span> TEXTE -&gt; <span class="stringliteral">&quot;display:inline-block;width:&quot;</span> + largeur + <span class="stringliteral">&quot;px;vertical-align:bottom;margin:0 10px 0 0;&quot;</span>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        };</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strConteneur = <span class="stringliteral">&quot;&lt;span class=&#39;&quot;</span> + <a class="code hl_variable" href="classediteurpanovisu_1_1FragmentImageHTML.html#a1b8bc22c83d045c4b10edaa7d6486b86">CLASSE_CONTENEUR</a> + <span class="stringliteral">&quot;&#39; style=&#39;&quot;</span> + strStylePosition + <span class="stringliteral">&quot;&#39;&gt;&quot;</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>                + <span class="stringliteral">&quot;&lt;img data-image-id=&#39;&quot;</span> + imageId + <span class="stringliteral">&quot;&#39; width=&#39;&quot;</span> + largeur + <span class="stringliteral">&quot;&#39; src=&#39;file:////&quot;</span> + cheminImage + <span class="stringliteral">&quot;&#39;/&gt;&quot;</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>                + <span class="stringliteral">&quot;&lt;span class=&#39;pv-legende&#39; style=&#39;&quot;</span> + <a class="code hl_variable" href="classediteurpanovisu_1_1FragmentImageHTML.html#ad3d54fa104856a113fbd522ec9f2efec">STYLE_LEGENDE</a> + <span class="stringliteral">&quot;&#39;&gt;&quot;</span> + <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a8972362773c042a3fa1686f65712afd9">echappe</a>(strLegende) + <span class="stringliteral">&quot;&lt;/span&gt;&quot;</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>                + <span class="stringliteral">&quot;&lt;/span&gt;&quot;</span>;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keywordflow">return</span> <span class="keywordflow">switch</span> (<a class="code hl_variable" href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a>) {</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>            <span class="keywordflow">case</span> CENTRE -&gt; <span class="stringliteral">&quot;&lt;/p&gt;&lt;p style=&#39;text-align : center;&#39;&gt;&quot;</span> + strAncre + strConteneur + <span class="stringliteral">&quot;&lt;/p&gt;&lt;p&gt;&quot;</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            <span class="keywordflow">case</span> GAUCHE, DROITE -&gt; strAncre + strConteneur + <span class="stringliteral">&quot;&lt;br/&gt;&quot;</span>;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            <span class="keywordflow">case</span> TEXTE -&gt; strAncre + strConteneur;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        };</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    }</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span></div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a858f7bfd3af02fedb0bdfde462d15870">  107</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a858f7bfd3af02fedb0bdfde462d15870">ajouteAncres</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> html) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keywordflow">if</span> (html == <span class="keyword">null</span> || html.isEmpty()) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>            <span class="keywordflow">return</span> html;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        }</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        java.util.regex.Matcher <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a> = java.util.regex.Pattern.compile(</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                <span class="stringliteral">&quot;&lt;img\\s+([^&gt;]*?)\\s*/?&gt;&quot;</span>,</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>                java.util.regex.Pattern.CASE_INSENSITIVE | java.util.regex.Pattern.DOTALL).matcher(html);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        StringBuilder sb = <span class="keyword">new</span> StringBuilder();</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        <span class="keywordtype">int</span> iPos = 0;</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        <span class="keywordtype">int</span> iCompteur = 0;</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        <span class="keywordflow">while</span> (<a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>.find()) {</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>            sb.append(html, iPos, <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>.start());</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>            <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strAttributs = <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>.group(1);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>            <span class="keywordflow">if</span> (strAttributs.contains(<span class="stringliteral">&quot;data-image-id&quot;</span>)) {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>                sb.append(<a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>.group());</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>                <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strId = <span class="stringliteral">&quot;img_&quot;</span> + System.currentTimeMillis() + <span class="stringliteral">&quot;_&quot;</span> + (int) (<a class="code hl_variable" href="three_8min1_8js.html#addeb8ea37ca97df3c2c1331ba52a0b6d">Math</a>.random() * 1000) + <span class="stringliteral">&quot;_&quot;</span> + iCompteur++;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>                sb.append(<a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb">ancre</a>(strId)).append(<span class="stringliteral">&quot;&lt;img &quot;</span>).append(strAttributs)</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>                        .append(<span class="stringliteral">&quot; data-image-id=\&quot;&quot;</span>).append(strId).append(<span class="stringliteral">&quot;\&quot;&gt;&quot;</span>);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>            }</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>            iPos = <a class="code hl_function" href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a>.end();</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        }</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>        sb.append(html.substring(iPos));</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>        <span class="keywordflow">return</span> sb.toString();</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    }</div>
+</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span></div>
+<div class="foldopen" id="foldopen00141" data-start="{" data-end="}">
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a744dcb4fed9dff1e3a4f3b01f3b1b32e">  141</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a744dcb4fed9dff1e3a4f3b01f3b1b32e">nettoieHTML</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> html) {</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> strHtml = html;</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        strHtml = strHtml.replaceAll(<span class="stringliteral">&quot;&lt;button[^&gt;]*class=[&#39;\&quot;]image-anchor[&#39;\&quot;][^&gt;]*&gt;.*?&lt;/button&gt;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>        strHtml = strHtml.replaceAll(<span class="stringliteral">&quot;&lt;span[^&gt;]*class=[&#39;\&quot;]image-anchor[&#39;\&quot;][^&gt;]*&gt;.*?&lt;/span&gt;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>        strHtml = strHtml.replaceAll(<span class="stringliteral">&quot;&lt;div[^&gt;]*contenteditable=[&#39;\&quot;]false[&#39;\&quot;][^&gt;]*&gt;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        strHtml = strHtml.replaceAll(<span class="stringliteral">&quot;&lt;/div&gt;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        strHtml = strHtml.replaceAll(<span class="stringliteral">&quot;\\s*data-image-id=[&#39;\&quot;][^&#39;\&quot;]*[&#39;\&quot;]&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>        <span class="comment">// &amp;#91;/&amp;#93; = crochets ([ ]) ; &amp;lbrace;/&amp;rbrace; étaient des accolades ({ }).</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>        <span class="keywordflow">return</span> strHtml.replace(<span class="stringliteral">&quot;[&quot;</span>, <span class="stringliteral">&quot;&amp;#91;&quot;</span>).replace(<span class="stringliteral">&quot;]&quot;</span>, <span class="stringliteral">&quot;&amp;#93;&quot;</span>).replace(<span class="stringliteral">&quot;contenteditable=\&quot;true\&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    }</div>
+</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span></div>
+<div class="foldopen" id="foldopen00159" data-start="{" data-end="}">
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a281ccdefa7ca5f9d035f4274a2a6856e">  159</a></span>    <span class="keyword">public</span> <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a281ccdefa7ca5f9d035f4274a2a6856e">scriptSuppression</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> imageId) {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        <span class="keywordflow">return</span> <span class="stringliteral">&quot;(function(){&quot;</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>                + <span class="stringliteral">&quot;var img = document.querySelector(&#39;img[data-image-id=\&quot;&quot;</span> + imageId + <span class="stringliteral">&quot;\&quot;]&#39;);&quot;</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>                + <span class="stringliteral">&quot;var anchor = document.querySelector(&#39;.image-anchor[data-image-id=\&quot;&quot;</span> + imageId + <span class="stringliteral">&quot;\&quot;]&#39;);&quot;</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>                + <span class="stringliteral">&quot;if (anchor) { anchor.remove(); }&quot;</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>                + <span class="stringliteral">&quot;if (img) {&quot;</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>                <span class="comment">// Parent direct seulement : une image insérée dans une légende ne doit pas</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>                <span class="comment">// emporter l&#39;image voisine et sa légende.</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>                + <span class="stringliteral">&quot; var parent = img.parentElement;&quot;</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>                + <span class="stringliteral">&quot; (parent &amp;&amp; parent.classList.contains(&#39;&quot;</span> + <a class="code hl_variable" href="classediteurpanovisu_1_1FragmentImageHTML.html#a1b8bc22c83d045c4b10edaa7d6486b86">CLASSE_CONTENEUR</a> + <span class="stringliteral">&quot;&#39;) ? parent : img).remove();&quot;</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>                + <span class="stringliteral">&quot;}&quot;</span></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>                + <span class="stringliteral">&quot;})();&quot;</span>;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    }</div>
+</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span></div>
+<div class="foldopen" id="foldopen00179" data-start="{" data-end="}">
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FragmentImageHTML.html#a8972362773c042a3fa1686f65712afd9">  179</a></span>    <span class="keyword">static</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FragmentImageHTML.html#a8972362773c042a3fa1686f65712afd9">echappe</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> texte) {</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>        StringBuilder sb = <span class="keyword">new</span> StringBuilder(texte.length());</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>        <span class="keywordflow">for</span> (<span class="keywordtype">char</span> <a class="code hl_variable" href="three_8min1_8js.html#abce695e0af988ece0826d9ad59b8160d">c</a> : texte.toCharArray()) {</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>            <span class="keywordflow">switch</span> (<a class="code hl_variable" href="three_8min1_8js.html#abce695e0af988ece0826d9ad59b8160d">c</a>) {</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>                <span class="keywordflow">case</span> <span class="charliteral">&#39;&amp;&#39;</span> -&gt; sb.append(<span class="stringliteral">&quot;&amp;amp;&quot;</span>);</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>                <span class="keywordflow">case</span> <span class="charliteral">&#39;&lt;&#39;</span> -&gt; sb.append(<span class="stringliteral">&quot;&amp;lt;&quot;</span>);</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>                <span class="keywordflow">case</span> <span class="charliteral">&#39;&gt;&#39;</span> -&gt; sb.append(<span class="stringliteral">&quot;&amp;gt;&quot;</span>);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>                <span class="keywordflow">case</span> <span class="charliteral">&#39;&quot;&#39;</span> -&gt; sb.append(<span class="stringliteral">&quot;&amp;quot;&quot;</span>);</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>                <span class="keywordflow">case</span> <span class="charliteral">&#39;\&#39;&#39;</span> -&gt; sb.append(<span class="stringliteral">&quot;&amp;#39;&quot;</span>);</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>                <span class="keywordflow">default</span> -&gt; sb.append(<a class="code hl_variable" href="three_8min1_8js.html#abce695e0af988ece0826d9ad59b8160d">c</a>);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            }</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>        }</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>        <span class="keywordflow">return</span> sb.toString();</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    }</div>
+</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>}</div>
+</div>
+<div class="ttc" id="aOpenLayers_8js_html_a4ca754488880c6622cdd0e257fe5f5ea"><div class="ttname"><a href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></div><div class="ttdeci">OpenLayers String</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00059">OpenLayers.js:59</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a00900487d88c6c050cc7a078771f3879"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a00900487d88c6c050cc7a078771f3879">editeurpanovisu.FragmentImageHTML.construire</a></div><div class="ttdeci">static String construire(String imageId, String cheminImage, int largeur, PositionImage position, String legende)</div><div class="ttdoc">Fragment complet à insérer à la position du curseur.</div><div class="ttdef"><b>Definition</b> <a href="#l00056">FragmentImageHTML.java:56</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a1b8bc22c83d045c4b10edaa7d6486b86"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a1b8bc22c83d045c4b10edaa7d6486b86">editeurpanovisu.FragmentImageHTML.CLASSE_CONTENEUR</a></div><div class="ttdeci">static final String CLASSE_CONTENEUR</div><div class="ttdoc">Classe CSS du conteneur image + légende.</div><div class="ttdef"><b>Definition</b> <a href="#l00018">FragmentImageHTML.java:18</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a281ccdefa7ca5f9d035f4274a2a6856e"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a281ccdefa7ca5f9d035f4274a2a6856e">editeurpanovisu.FragmentImageHTML.scriptSuppression</a></div><div class="ttdeci">static String scriptSuppression(String imageId)</div><div class="ttdoc">Script exécuté dans l&#39;éditeur quand on clique sur l&#39;ancre ⚓ : retire l&#39;ancre, puis le conteneur image...</div><div class="ttdef"><b>Definition</b> <a href="#l00159">FragmentImageHTML.java:159</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a2faf3f0ab41bbe5667394da68861303f"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a2faf3f0ab41bbe5667394da68861303f">editeurpanovisu.FragmentImageHTML.FragmentImageHTML</a></div><div class="ttdeci">FragmentImageHTML()</div><div class="ttdef"><b>Definition</b> <a href="#l00023">FragmentImageHTML.java:23</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a744dcb4fed9dff1e3a4f3b01f3b1b32e"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a744dcb4fed9dff1e3a4f3b01f3b1b32e">editeurpanovisu.FragmentImageHTML.nettoieHTML</a></div><div class="ttdeci">static String nettoieHTML(String html)</div><div class="ttdoc">Nettoie le HTML de l&#39;éditeur avant enregistrement : retire les ancres ⚓, les anciennes enveloppes &lt;di...</div><div class="ttdef"><b>Definition</b> <a href="#l00141">FragmentImageHTML.java:141</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a858f7bfd3af02fedb0bdfde462d15870"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a858f7bfd3af02fedb0bdfde462d15870">editeurpanovisu.FragmentImageHTML.ajouteAncres</a></div><div class="ttdeci">static String ajouteAncres(String html)</div><div class="ttdoc">Réinjecte une ancre ⚓ devant chaque image d&#39;un HTML enregistré (ancres et data-image-id sont retirés ...</div><div class="ttdef"><b>Definition</b> <a href="#l00107">FragmentImageHTML.java:107</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a8972362773c042a3fa1686f65712afd9"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a8972362773c042a3fa1686f65712afd9">editeurpanovisu.FragmentImageHTML.echappe</a></div><div class="ttdeci">static String echappe(String texte)</div><div class="ttdoc">Échappe un texte pour l&#39;insérer comme contenu HTML (y compris entre apostrophes).</div><div class="ttdef"><b>Definition</b> <a href="#l00179">FragmentImageHTML.java:179</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_a9812d1441b5412229b8348aba7d348fb"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#a9812d1441b5412229b8348aba7d348fb">editeurpanovisu.FragmentImageHTML.ancre</a></div><div class="ttdeci">static String ancre(String imageId)</div><div class="ttdoc">Ancre d&#39;édition (bouton ⚓) placée devant l&#39;image ; retirée à la validation.</div><div class="ttdef"><b>Definition</b> <a href="#l00032">FragmentImageHTML.java:32</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FragmentImageHTML_html_ad3d54fa104856a113fbd522ec9f2efec"><div class="ttname"><a href="classediteurpanovisu_1_1FragmentImageHTML.html#ad3d54fa104856a113fbd522ec9f2efec">editeurpanovisu.FragmentImageHTML.STYLE_LEGENDE</a></div><div class="ttdeci">static final String STYLE_LEGENDE</div><div class="ttdef"><b>Definition</b> <a href="#l00020">FragmentImageHTML.java:20</a></div></div>
+<div class="ttc" id="aenumediteurpanovisu_1_1PositionImage_html"><div class="ttname"><a href="enumediteurpanovisu_1_1PositionImage.html">editeurpanovisu.PositionImage</a></div><div class="ttdoc">Position d&#39;une image insérée dans un hotspot HTML (boîte « Insertion d&#39;image »).</div><div class="ttdef"><b>Definition</b> <a href="PositionImage_8java_source.html#l00006">PositionImage.java:6</a></div></div>
+<div class="ttc" id="ajquery_8ui_8position_8js_html_a5ad443f923343165ca8f36e32eaaec1c"><div class="ttname"><a href="jquery_8ui_8position_8js.html#a5ad443f923343165ca8f36e32eaaec1c">position</a></div><div class="ttdeci">$ position</div><div class="ttdef"><b>Definition</b> <a href="jquery_8ui_8position_8js_source.html#l00067">jquery.ui.position.js:67</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_a1cabf6ae48cc55b616700aecc4371993"><div class="ttname"><a href="leaflet_8js.html#a1cabf6ae48cc55b616700aecc4371993">m</a></div><div class="ttdeci">function m(t, e, i)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_abce695e0af988ece0826d9ad59b8160d"><div class="ttname"><a href="three_8min1_8js.html#abce695e0af988ece0826d9ad59b8160d">c</a></div><div class="ttdeci">var c</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00151">three.min1.js:151</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_addeb8ea37ca97df3c2c1331ba52a0b6d"><div class="ttname"><a href="three_8min1_8js.html#addeb8ea37ca97df3c2c1331ba52a0b6d">Math</a></div><div class="ttdeci">THREE Math</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00135">three.min1.js:135</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="FragmentImageHTML_8java.html">FragmentImageHTML.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,5 +1,11 @@
 var NAVTREEINDEX2 =
 {
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a019215c86c72f1b676b692b72323a458":[2,0,0,9,19],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a0575029a4641dbea377f1b0ecd6484b6":[1,0,0,9,47],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a0575029a4641dbea377f1b0ecd6484b6":[2,0,0,9,47],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a07c89ed0f056abcf1efe27bf1e83a9e4":[1,0,0,9,58],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a07c89ed0f056abcf1efe27bf1e83a9e4":[2,0,0,9,58],
+"classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a17e9303f7ea1004154cff3f7b9115dff":[1,0,0,9,24],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a17e9303f7ea1004154cff3f7b9115dff":[2,0,0,9,24],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a18dc8cae381e56eab6fe47e50ee713e5":[1,0,0,9,53],
 "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a18dc8cae381e56eab6fe47e50ee713e5":[2,0,0,9,53],
@@ -243,11 +249,5 @@ var NAVTREEINDEX2 =
 "classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1":[2,0,0,12,3],
 "classediteurpanovisu_1_1DocumentationDialog.html#aa277278a9d2d851a6db938e0a845c57d":[1,0,0,12,10],
 "classediteurpanovisu_1_1DocumentationDialog.html#aa277278a9d2d851a6db938e0a845c57d":[2,0,0,12,10],
-"classediteurpanovisu_1_1DocumentationDialog.html#abfa02fd578e35a253fa3015754a8edab":[1,0,0,12,11],
-"classediteurpanovisu_1_1DocumentationDialog.html#abfa02fd578e35a253fa3015754a8edab":[2,0,0,12,11],
-"classediteurpanovisu_1_1DocumentationDialog.html#ac1870b3fbef3d6aa08f8ddbd316e157b":[1,0,0,12,9],
-"classediteurpanovisu_1_1DocumentationDialog.html#ac1870b3fbef3d6aa08f8ddbd316e157b":[2,0,0,12,9],
-"classediteurpanovisu_1_1DocumentationDialog.html#acd1fb5f8060ec24ffac1d214af9d8b74":[1,0,0,12,12],
-"classediteurpanovisu_1_1DocumentationDialog.html#acd1fb5f8060ec24ffac1d214af9d8b74":[2,0,0,12,12],
-"classediteurpanovisu_1_1DocumentationDialog.html#ae1f4b9b024ee12bb8cef3394076ea24c":[1,0,0,12,4]
+"classediteurpanovisu_1_1DocumentationDialog.html#abfa02fd578e35a253fa3015754a8edab":[1,0,0,12,11]
 };
