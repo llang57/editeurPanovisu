@@ -41,6 +41,15 @@ Do **not** use `mvn jpackage:jpackage`: the `jpackage-maven-plugin` block in `po
 `<mainJar>editeurPanovisu-3.3.2-SNAPSHOT.jar</mainJar>` and `<appVersion>2.0.0</appVersion>`, so it
 fails on any current build.
 
+### Maven Profiles
+
+| Profile | Use |
+|---------|-----|
+| `windows` | Windows MSI via jpackage |
+| `portable` | Linux portable archive |
+| `unix` | Auto-increments build number on Linux/macOS |
+| `ci-safe` | Disables auto-increment for CI environments |
+
 ### Build Number Auto-increment
 
 Maven's `initialize` phase runs `increment-build.ps1` (profile `windows`) or `increment-build.sh`
@@ -198,6 +207,27 @@ curl -s http://localhost:11434/api/tags       # models actually installed locall
 FlatLaf, custom CSS), falling back to Primer light/dark when a provider fails to load.
 `util/SvgIconLoader.java` rasterises SVG → PNG at runtime with Apache Batik, recolouring `currentColor`
 per theme; it reaches `ThemeManager` **by reflection** to avoid a package cycle.
+
+### Secondary Controllers
+
+| Controller | Role |
+|-----------|------|
+| `GestionnaireDiaporamaController.java` | Slideshow editor |
+| `GestionnairePlanController.java` | Floor plan / map editor |
+| `AideDialogController.java` | F1 help viewer (CommonMark Markdown) |
+| `ConfigDialogController.java` | Application settings dialog |
+
+### Runtime Configuration
+
+User/app state is persisted under `configPV/` (project root, not under `src/`):
+
+| File | Content |
+|------|---------|
+| `panovisu.cfg` | Application configuration |
+| `preferences.cfg` | User preferences |
+| `derniersprojets.cfg` | Recent projects list |
+| `ollama-models.json` | Local LLM model list |
+| `openrouter-models.json` | Remote API model list |
 
 ### Internationalization
 
