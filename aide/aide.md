@@ -327,6 +327,7 @@ Il ouvre une page. Deux choix sont possibles :
 
 - **Lien externe** : l'adresse d'une page existante.
 - **Editeur HTML Interne** : un texte que vous mettez en forme dans PanoVisu, avec images et liens. Le bouton *Code HTML* donne accès au code.
+  - Chaque image peut recevoir une **légende** facultative, par exemple un titre ou « © auteur ». Elle s'affiche sous l'image, suit sa position et se corrige directement dans l'éditeur. L'ancre ⚓ supprime l'image avec sa légende.
 
 Réglez aussi la position du panneau, sa largeur, son opacité, ses couleurs et le thème de la page.
 
