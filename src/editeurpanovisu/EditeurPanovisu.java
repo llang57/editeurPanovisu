@@ -44,6 +44,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 import java.util.EnumMap;
+import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Properties;
@@ -59,6 +60,7 @@ import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
 import javafx.application.Application;
 import javafx.application.Platform;
+import javafx.beans.binding.Bindings;
 import javafx.beans.property.DoubleProperty;
 import javafx.beans.property.SimpleDoubleProperty;
 import javafx.beans.value.ObservableValue;
@@ -623,39 +625,7 @@ public class EditeurPanovisu extends Application {
      * @see #setStrStyleCSS(String)
      */
     private static void rechargerIcones() {
-        if (ivNouveauProjet != null) {
-            ivNouveauProjet.setImage(loadSvgIcon("nouveau-projet", 32).getImage());
-        }
-        if (ivChargeProjet != null) {
-            ivChargeProjet.setImage(loadSvgIcon("ouvrir-projet", 32).getImage());
-        }
-        if (ivSauveProjet != null) {
-            ivSauveProjet.setImage(loadSvgIcon("sauve-projet", 32).getImage());
-        }
-        if (ivAjouterPano != null) {
-            ivAjouterPano.setImage(loadSvgIcon("ajoute-panoramique", 32).getImage());
-        }
-        if (getIvAjouterPlan() != null) {
-            getIvAjouterPlan().setImage(loadSvgIcon("ajoute-plan", 32).getImage());
-        }
-        if (ivVisiteGenere != null) {
-            ivVisiteGenere.setImage(loadSvgIcon("genere-visite", 32).getImage());
-        }
-        if (ivGenereZip != null) {
-            ivGenereZip.setImage(loadSvgIcon("genere-zip", 35).getImage());
-        }
-        if (ivEqui2Cube != null) {
-            ivEqui2Cube.setImage(loadSvgIcon("vue-sphere", 128, 64, null).getImage());
-        }
-        if (ivCube2Equi != null) {
-            ivCube2Equi.setImage(loadSvgIcon("vue-cube", 128, 64, null).getImage());
-        }
-        if (ivRedimensionnerImages != null) {
-            ivRedimensionnerImages.setImage(loadSvgIcon("redimensionner-images", 95, 48, null).getImage());
-        }
-        if (ivConvertirRatio2to1 != null) {
-            ivConvertirRatio2to1.setImage(loadSvgIcon("ratio-2to1", 128, 72, null).getImage());
-        }
+        iconesBarre.forEach(EditeurPanovisu::chargeIconeBarre);
     }
 
     /**
@@ -5162,6 +5132,53 @@ public class EditeurPanovisu extends Application {
 
     }
 
+    /** Icônes de la barre d'outils et nom de leur SVG, pour les recolorer au changement de thème. */
+    private static final Map<ImageView, String> iconesBarre = new LinkedHashMap<>();
+    /** SVG qui montrent une conversion (avant, flèche, après) : dessinés dans 54 x 24 au lieu de 24 x 24. */
+    private static final Set<String> ICONES_LARGES = Set.of("ratio-2to1", "vue-sphere", "vue-cube");
+
+    private static void chargeIconeBarre(ImageView icone, String nom) {
+        int largeur = ICONES_LARGES.contains(nom) ? 54 : 24;
+        // Image deux fois plus grande que son affichage : elle reste nette sur un écran agrandi.
+        icone.setImage(loadSvgIcon(nom, largeur * 2, 48, null).getImage());
+        icone.setFitWidth(largeur);
+        icone.setFitHeight(24);
+        icone.setSmooth(true);
+    }
+
+    /** Bouton de la barre d'outils : même hauteur et mêmes marges pour tous, fond visible au survol. */
+    private static StackPane boutonBarre(ImageView icone, String nom, String cleInfobulle) {
+        iconesBarre.put(icone, nom);
+        chargeIconeBarre(icone, nom);
+        StackPane bouton = new StackPane(icone);
+        bouton.setPrefSize(icone.getFitWidth() + 14, 38);
+        bouton.setMinSize(icone.getFitWidth() + 14, 38);
+        bouton.setMaxSize(icone.getFitWidth() + 14, 38);
+        bouton.styleProperty().bind(Bindings.when(bouton.hoverProperty().and(icone.disableProperty().not()))
+                .then("-fx-background-color: rgba(128,128,128,0.25); -fx-background-radius: 6;")
+                .otherwise("-fx-background-color: transparent;"));
+        // Le bouton reste actif pour montrer son infobulle, mais une icône grisée ne réagit pas au clic.
+        bouton.addEventFilter(MouseEvent.MOUSE_CLICKED, e -> {
+            if (icone.isDisable()) {
+                e.consume();
+            }
+        });
+        Tooltip infobulle = new Tooltip(rbLocalisation.getString(cleInfobulle));
+        infobulle.setStyle(getStrTooltipStyle());
+        Tooltip.install(bouton, infobulle);
+        return bouton;
+    }
+
+    /** Trait fin dessiné ici : l'aspect d'un Separator change trop d'un thème à l'autre. */
+    private static Region separateurBarre() {
+        Region separateur = new Region();
+        separateur.setMinWidth(1);
+        separateur.setMaxSize(1, 28);
+        separateur.setStyle("-fx-background-color: rgba(128,128,128,0.45);");
+        HBox.setMargin(separateur, new Insets(0, 8, 0, 8));
+        return separateur;
+    }
+
     /** Exporte le projet ouvert, tel qu'il est à l'écran, sans l'enregistrer ni le modifier. */
     private static void exporterProjet() {
         ArchiveProjet.Contenu contenu = ArchiveProjet.prepare(contenuProjet());
@@ -9019,95 +9036,91 @@ public class EditeurPanovisu extends Application {
         }
     }
 
-    /**
-     *
-     * @return
-     */
-    private static ScrollPane spAfficheLegende() {
-        double positionX;
-        double positionY;
-        AnchorPane apLegende = new AnchorPane();
-        ScrollPane spLegende = new ScrollPane(apLegende);
-        spLegende.getStyleClass().add("legendePane");
+    /** Légende sous le panoramique : une rangée de repères, une rangée de gestes, ancrées en bas de la zone. */
+    private static VBox creeLegende() {
+        Polygon croix = new Polygon(
+                8, 1.5, 1.5, 1.5, 1.5, 8, -1.5, 8, -1.5, 1.5, -8, 1.5,
+                -8, -1.5, -1.5, -1.5, -1.5, -8, 1.5, -8, 1.5, -1.5, 8, -1.5);
+        croix.setFill(Color.BLUEVIOLET);
+        croix.setStroke(Color.YELLOW);
+        Line nord = new Line(0, 0, 0, 16);
+        nord.setStroke(Color.RED);
+        nord.setStrokeWidth(3);
+        FlowPane reperes = rangeeLegende(
+                elementLegende(pointLegende(Color.YELLOW, Color.RED), "main.legendeHS"),
+                elementLegende(pointLegende(Color.BLUE, Color.YELLOW), "main.legendeHSImage"),
+                elementLegende(pointLegende(Color.GREEN, Color.YELLOW), "main.legendeHSHTML"),
+                elementLegende(croix, "main.legendePoV"),
+                elementLegende(nord, "main.legendeNord"));
 
-        apLegende.setMinWidth(1000);
-        apLegende.setMinHeight(150);
-        apLegende.setPrefWidth(1000);
-        apLegende.setPrefHeight(150);
-        apLegende.setMaxWidth(1000);
-        apLegende.setMaxHeight(150);
-        positionY = (spVuePanoramique.getPrefHeight() - apLegende.getPrefHeight() - 15);
+        String clicGauche = rbLocalisation.getString("main.clicGauche");
+        String clicDroit = rbLocalisation.getString("main.clicDroit");
+        FlowPane gestes = rangeeLegende(
+                elementLegende(toucheLegende(clicGauche), "main.gesteAjouter"),
+                elementLegende(toucheLegende((isMac() ? "Cmd" : "Ctrl") + " + " + clicGauche), "main.gesteSupprimer"),
+                elementLegende(toucheLegende(clicDroit), "main.gestePoV"),
+                elementLegende(toucheLegende("Shift + " + clicDroit), "main.gesteNord"));
 
-        Circle circPoint = new Circle(30, 20, 5);
-        circPoint.setFill(Color.YELLOW);
-        circPoint.setStroke(Color.RED);
-        circPoint.setCursor(Cursor.DEFAULT);
-        Circle circPoint2 = new Circle(30, 40, 5);
-        circPoint2.setFill(Color.BLUE);
-        circPoint2.setStroke(Color.YELLOW);
-        circPoint2.setCursor(Cursor.DEFAULT);
-        Circle circPoint3 = new Circle(30, 60, 5);
-        circPoint3.setFill(Color.GREEN);
-        circPoint3.setStroke(Color.YELLOW);
-        circPoint3.setCursor(Cursor.DEFAULT);
-        Polygon polygonCroix = new Polygon();
-        polygonCroix.getPoints().addAll(new Double[] {
-                15.0, 2.0,
-                2.0, 2.0,
-                2.0, 15.0,
-                -2.0, 15.0,
-                -2.0, 2.0,
-                -15.0, 2.0,
-                -15.0, -2.0,
-                -2.0, -2.0,
-                -2.0, -15.0,
-                2.0, -15.0,
-                2.0, -2.0,
-                15.0, -2.0
-        });
-        polygonCroix.setStrokeLineJoin(StrokeLineJoin.MITER);
-        polygonCroix.setFill(Color.BLUEVIOLET);
-        polygonCroix.setStroke(Color.YELLOW);
-        polygonCroix.setId("PoV");
-        polygonCroix.setLayoutX(500);
-        polygonCroix.setLayoutY(20);
-        Label lblHS = new Label(rbLocalisation.getString("main.legendeHS"));
-        Label lblHSImage = new Label(rbLocalisation.getString("main.legendeHSImage"));
-        Label lblHSHTML = new Label(rbLocalisation.getString("main.legendeHSHTML"));
-        Label lblPoV = new Label(rbLocalisation.getString("main.legendePoV"));
-        Label lblNord = new Label(rbLocalisation.getString("main.legendeNord"));
-        Line lineNord = new Line(500, 45, 500, 65);
-        lineNord.setStroke(Color.RED);
-        lineNord.setStrokeWidth(3);
-        lblHS.setLayoutX(50);
-        lblHS.setLayoutY(15);
-        lblHSImage.setLayoutX(50);
-        lblHSImage.setLayoutY(35);
-        lblHSHTML.setLayoutX(50);
-        lblHSHTML.setLayoutY(55);
-        lblPoV.setLayoutX(520);
-        lblPoV.setLayoutY(15);
-        lblNord.setLayoutX(520);
-        lblNord.setLayoutY(55);
-        apLegende.getChildren().addAll(lblHS, circPoint, lblHSImage, circPoint2, lblHSHTML, circPoint3, lblPoV,
-                polygonCroix, lblNord, lineNord);
-        apLegende.setId("legende");
-        apLegende.setVisible(true);
-        if (largeurMax - 50 < 1004) {
-            spLegende.setPrefWidth(largeurMax - 50);
-            spLegende.setMaxWidth(largeurMax - 50);
-            positionX = 25;
-        } else {
-            spLegende.setPrefWidth(1004);
-            spLegende.setMaxWidth(1004);
-            positionX = (largeurMax - 1004) / 2.d;
+        Region trait = new Region();
+        trait.setMinHeight(1);
+        trait.setMaxHeight(1);
+        trait.setStyle("-fx-background-color: rgba(128,128,128,0.25);");
+
+        VBox legende = new VBox(8, reperes, trait, gestes);
+        legende.setId("legende");
+        legende.setPadding(new Insets(10, 16, 10, 16));
+        legende.setStyle("-fx-background-color: rgba(128,128,128,0.08); -fx-background-radius: 8;"
+                + "-fx-border-color: rgba(128,128,128,0.35); -fx-border-radius: 8;");
+        // Après la mise en page : modifier la légende pendant celle-ci laisserait son contenu non placé.
+        javafx.beans.InvalidationListener suivi = o -> Platform.runLater(() -> placeLegende(legende));
+        spVuePanoramique.widthProperty().addListener(suivi);
+        spVuePanoramique.heightProperty().addListener(suivi);
+        getScnPrincipale().heightProperty().addListener(suivi);
+        ivImagePanoramique.imageProperty().addListener(suivi);
+        placeLegende(legende);
+        return legende;
+    }
+
+    /** En bas de la partie visible de la zone, qui peut dépasser de la fenêtre, et jamais sur le panoramique. */
+    private static void placeLegende(VBox legende) {
+        double largeur = Math.min(1100, spVuePanoramique.getWidth() - 50);
+        if (largeur <= 0) {
+            return;
         }
-        spLegende.setLayoutX(positionX);
-        spLegende.setLayoutY(positionY);
-        spLegende.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spLegende.setHbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+        legende.setMinWidth(largeur);
+        legende.setPrefWidth(largeur);
+        legende.setMaxWidth(largeur);
+        legende.applyCss();
+        double haut = apPanneauPrincipal.localToScene(0, 0).getY();
+        double visible = Math.min(spVuePanoramique.getHeight(), getScnPrincipale().getHeight() - haut);
+        double basImage = ivImagePanoramique.localToScene(ivImagePanoramique.getBoundsInLocal()).getMaxY() - haut;
+        legende.setLayoutX((spVuePanoramique.getWidth() - largeur) / 2);
+        legende.setLayoutY(Math.max(visible - legende.prefHeight(largeur) - 15, basImage + 10));
+    }
 
-        return spLegende;
+    private static FlowPane rangeeLegende(Node... elements) {
+        FlowPane rangee = new FlowPane(28, 6, elements);
+        rangee.setAlignment(Pos.CENTER);
+        return rangee;
+    }
+
+    private static HBox elementLegende(Node repere, String cle) {
+        HBox element = new HBox(8, repere, new Label(rbLocalisation.getString(cle)));
+        element.setAlignment(Pos.CENTER_LEFT);
+        return element;
+    }
+
+    private static Circle pointLegende(Color fond, Color contour) {
+        Circle point = new Circle(6, fond);
+        point.setStroke(contour);
+        return point;
+    }
+
+    private static Label toucheLegende(String texte) {
+        Label touche = new Label(texte);
+        touche.setStyle("-fx-background-color: rgba(128,128,128,0.2); -fx-background-radius: 4;"
+                + "-fx-padding: 2 8 2 8; -fx-font-weight: bold;");
+        return touche;
     }
 
     /**
@@ -13722,257 +13735,47 @@ public class EditeurPanovisu extends Application {
         /*
          * barre de boutons
          */
-        hbBarreBouton = new HBox();
+        hbBarreBouton = new HBox(4);
         hbBarreBouton.getStyleClass().add("menuBarreOutils1");
-
+        hbBarreBouton.setAlignment(Pos.CENTER_LEFT);
+        hbBarreBouton.setPadding(new Insets(0, 12, 0, 12));
         hbBarreBouton.setPrefHeight(50);
         hbBarreBouton.setMinHeight(50);
         hbBarreBouton.setPrefWidth(3000);
-        // Empêcher les icônes avec insets négatifs de déborder sur le menu
-        javafx.scene.shape.Rectangle clip = new javafx.scene.shape.Rectangle();
-        clip.widthProperty().bind(hbBarreBouton.widthProperty());
-        clip.heightProperty().bind(hbBarreBouton.heightProperty());
-        hbBarreBouton.setClip(clip);
-        /*
-         * Bouton nouveau Projet
-         */
-        ScrollPane spBtnNouvprojet = new ScrollPane();
-        spBtnNouvprojet.getStyleClass().add("menuBarreOutils");
-        spBtnNouvprojet.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnNouvprojet.setPrefHeight(35);
-        spBtnNouvprojet.setMaxHeight(35);
-        spBtnNouvprojet.setPadding(new Insets(2));
-        spBtnNouvprojet.setPrefWidth(35);
 
-        HBox.setMargin(spBtnNouvprojet, new Insets(5, 15, 0, 15));
-        ivNouveauProjet = loadSvgIcon("nouveau-projet", 32);
-        spBtnNouvprojet.setContent(ivNouveauProjet);
-        Tooltip tltpNouveauProjet = new Tooltip(rbLocalisation.getString("nouveauProjet"));
-        tltpNouveauProjet.setStyle(getStrTooltipStyle());
-        spBtnNouvprojet.setTooltip(tltpNouveauProjet);
-        hbBarreBouton.getChildren().add(spBtnNouvprojet);
-        /*
-         * Bouton ouvrir Projet
-         */
-        ScrollPane spBtnOuvrirProjet = new ScrollPane();
-        spBtnOuvrirProjet.getStyleClass().add("menuBarreOutils");
-        spBtnOuvrirProjet.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnOuvrirProjet.setPrefHeight(35);
-        spBtnOuvrirProjet.setMaxHeight(35);
-        spBtnOuvrirProjet.setPadding(new Insets(2));
-        spBtnOuvrirProjet.setPrefWidth(35);
-
-        HBox.setMargin(spBtnOuvrirProjet, new Insets(5, 15, 0, 0));
-        ivChargeProjet = loadSvgIcon("ouvrir-projet", 32);
-        spBtnOuvrirProjet.setContent(ivChargeProjet);
-        Tooltip tltpOuvrirProjet = new Tooltip(rbLocalisation.getString("ouvrirProjet"));
-        tltpOuvrirProjet.setStyle(getStrTooltipStyle());
-        spBtnOuvrirProjet.setTooltip(tltpOuvrirProjet);
-        hbBarreBouton.getChildren().add(spBtnOuvrirProjet);
-
-        /*
-         * Bouton sauve Projet
-         */
-        ScrollPane spBtnSauveProjet = new ScrollPane();
-        spBtnSauveProjet.getStyleClass().add("menuBarreOutils");
-        spBtnSauveProjet.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnSauveProjet.setPrefHeight(35);
-        spBtnSauveProjet.setMaxHeight(35);
-        spBtnSauveProjet.setPadding(new Insets(2));
-        spBtnSauveProjet.setPrefWidth(35);
-
-        HBox.setMargin(spBtnSauveProjet, new Insets(5, 15, 0, 0));
-        ivSauveProjet = loadSvgIcon("sauve-projet", 32);
-        spBtnSauveProjet.setContent(ivSauveProjet);
-        Tooltip tltpSauverProjet = new Tooltip(rbLocalisation.getString("sauverProjet"));
-        tltpSauverProjet.setStyle(getStrTooltipStyle());
-        spBtnSauveProjet.setTooltip(tltpSauverProjet);
-        hbBarreBouton.getChildren().add(spBtnSauveProjet);
-        Separator sepImages = new Separator(Orientation.VERTICAL);
-        sepImages.prefHeight(200);
-        hbBarreBouton.getChildren().add(sepImages);
-        ivSauveProjet.setDisable(true);
-        ivSauveProjet.setOpacity(0.3);
-        /*
-         * Bouton Ajoute Panoramique
-         */
-        ScrollPane spBtnAjoutePano = new ScrollPane();
-        spBtnAjoutePano.getStyleClass().add("menuBarreOutils");
-        spBtnAjoutePano.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnAjoutePano.setPrefHeight(35);
-        spBtnAjoutePano.setMaxHeight(35);
-        spBtnAjoutePano.setPadding(new Insets(2));
-        spBtnAjoutePano.setPrefWidth(35);
-
-        HBox.setMargin(spBtnAjoutePano, new Insets(5, 15, 0, 15));
-        ivAjouterPano = loadSvgIcon("ajoute-panoramique", 32);
-        spBtnAjoutePano.setContent(ivAjouterPano);
-        Tooltip tltpAjouterPano = new Tooltip(rbLocalisation.getString("ajouterPanoramiques"));
-        tltpAjouterPano.setStyle(getStrTooltipStyle());
-        spBtnAjoutePano.setTooltip(tltpAjouterPano);
-        hbBarreBouton.getChildren().add(spBtnAjoutePano);
-        ivAjouterPano.setDisable(true);
-        ivAjouterPano.setOpacity(0.3);
-
-        /*
-         * Bouton Ajoute Panoramique
-         */
-        ScrollPane spBtnAjoutePlan = new ScrollPane();
-        spBtnAjoutePlan.getStyleClass().add("menuBarreOutils");
-        spBtnAjoutePlan.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnAjoutePlan.setPrefHeight(35);
-        spBtnAjoutePlan.setMaxHeight(35);
-        spBtnAjoutePlan.setPadding(new Insets(2));
-        spBtnAjoutePlan.setPrefWidth(35);
-
-        HBox.setMargin(spBtnAjoutePlan, new Insets(5, 15, 0, 15));
-        setIvAjouterPlan(loadSvgIcon("ajoute-plan", 32));
-        spBtnAjoutePlan.setContent(getIvAjouterPlan());
-        Tooltip tltpAjouterPlan = new Tooltip(rbLocalisation.getString("ajouterPlan"));
-        tltpAjouterPlan.setStyle(getStrTooltipStyle());
-        spBtnAjoutePlan.setTooltip(tltpAjouterPlan);
-        hbBarreBouton.getChildren().add(spBtnAjoutePlan);
-        getIvAjouterPlan().setDisable(true);
-        getIvAjouterPlan().setOpacity(0.3);
-
-        /*
-         * Bouton Génère
-         */
-        ScrollPane spBtnGenereVisite = new ScrollPane();
-        spBtnGenereVisite.getStyleClass().add("menuBarreOutils");
-        spBtnGenereVisite.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnGenereVisite.setPrefHeight(35);
-        spBtnGenereVisite.setMaxHeight(35);
-        spBtnGenereVisite.setPadding(new Insets(2));
-        spBtnGenereVisite.setPrefWidth(70);
-
-        HBox.setMargin(spBtnGenereVisite, new Insets(5, 3, 0, 0));
-        ivVisiteGenere = loadSvgIcon("genere-visite", 32);
-        spBtnGenereVisite.setContent(ivVisiteGenere);
-        Tooltip tltpGenererVisite = new Tooltip(rbLocalisation.getString("genererVisite"));
-        tltpGenererVisite.setStyle(getStrTooltipStyle());
-        spBtnGenereVisite.setTooltip(tltpGenererVisite);
-        hbBarreBouton.getChildren().add(spBtnGenereVisite);
-        ivVisiteGenere.setDisable(true);
-        ivVisiteGenere.setOpacity(0.3);
-
-        /*
-         * Bouton Génère ZIP
-         */
-        ScrollPane spBtnGenereZip = new ScrollPane();
-        spBtnGenereZip.getStyleClass().add("menuBarreOutils");
-        spBtnGenereZip.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnGenereZip.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnGenereZip.setPrefHeight(30);
-        spBtnGenereZip.setMaxHeight(30);
-        spBtnGenereZip.setPadding(new Insets(0));
-        spBtnGenereZip.setPrefWidth(35);
-
-        HBox.setMargin(spBtnGenereZip, new Insets(5, 3, 0, -5));
-        ivGenereZip = loadSvgIcon("genere-zip", 35);
-        spBtnGenereZip.setContent(ivGenereZip);
-        Tooltip tltpGenererZip = new Tooltip(rbLocalisation.getString("creerZipVisite"));
-        tltpGenererZip.setStyle(getStrTooltipStyle());
-        spBtnGenereZip.setTooltip(tltpGenererZip);
-        hbBarreBouton.getChildren().add(spBtnGenereZip);
-        ivGenereZip.setDisable(true);
-        ivGenereZip.setOpacity(0.3);
-
-        Separator sepImages1 = new Separator(Orientation.VERTICAL);
-        sepImages1.prefHeight(200);
-        hbBarreBouton.getChildren().add(sepImages1);
-
-        /*
-         * Bouton Redimensionner/Compresser les images
-         */
-        ScrollPane spBtnRedimensionner = new ScrollPane();
-        spBtnRedimensionner.getStyleClass().add("menuBarreOutils");
-        spBtnRedimensionner.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnRedimensionner.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnRedimensionner.setPrefHeight(72);
-        spBtnRedimensionner.setMaxHeight(72);
-        spBtnRedimensionner.setPadding(new Insets(0));
-        spBtnRedimensionner.setPrefWidth(90);
-        spBtnRedimensionner.setMaxWidth(145);
-        spBtnRedimensionner.setFitToHeight(true);
-        spBtnRedimensionner.setFitToWidth(true);
-
-        HBox.setMargin(spBtnRedimensionner, new Insets(-3, -3, 0, 3));
-        ivRedimensionnerImages = loadSvgIcon("redimensionner-images", 95, 48, null);
-        spBtnRedimensionner.setContent(ivRedimensionnerImages);
-        Tooltip tltpRedimensionner = new Tooltip(rbLocalisation.getString("outilsRedimensionnement"));
-        tltpRedimensionner.setStyle(getStrTooltipStyle());
-        spBtnRedimensionner.setTooltip(tltpRedimensionner);
-        hbBarreBouton.getChildren().add(spBtnRedimensionner);
-
-        /*
-         * Bouton Convertir au ratio 2:1
-         */
-        ScrollPane spBtnRatio2to1 = new ScrollPane();
-        spBtnRatio2to1.getStyleClass().add("menuBarreOutils");
-        spBtnRatio2to1.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnRatio2to1.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnRatio2to1.setPrefHeight(72);
-        spBtnRatio2to1.setMaxHeight(72);
-        spBtnRatio2to1.setPadding(new Insets(0));
-        spBtnRatio2to1.setPrefWidth(100);
-        spBtnRatio2to1.setMaxWidth(145);
-        spBtnRatio2to1.setFitToHeight(true);
-        spBtnRatio2to1.setFitToWidth(true);
-
-        HBox.setMargin(spBtnRatio2to1, new Insets(-10, 3, 0, -5));
-        ivConvertirRatio2to1 = loadSvgIcon("ratio-2to1", 128, 72, null);
-        spBtnRatio2to1.setContent(ivConvertirRatio2to1);
-        Tooltip tltpRatio2to1 = new Tooltip(rbLocalisation.getString("outilsRatio2to1"));
-        tltpRatio2to1.setStyle(getStrTooltipStyle());
-        spBtnRatio2to1.setTooltip(tltpRatio2to1);
-        hbBarreBouton.getChildren().add(spBtnRatio2to1);
-
-        /*
-         * Bouton equi -> faces de Cube
-         */
-        ScrollPane spBtnEqui2Cube = new ScrollPane();
-        spBtnEqui2Cube.getStyleClass().add("menuBarreOutils");
-        spBtnEqui2Cube.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnEqui2Cube.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnEqui2Cube.setPrefHeight(72);
-        spBtnEqui2Cube.setMaxHeight(72);
-        spBtnEqui2Cube.setPadding(new Insets(0));
-        spBtnEqui2Cube.setPrefWidth(145);
-        spBtnEqui2Cube.setMaxWidth(145);
-        spBtnEqui2Cube.setFitToHeight(true);
-        spBtnEqui2Cube.setFitToWidth(true);
-
-        HBox.setMargin(spBtnEqui2Cube, new Insets(-4, 15, 0, 20));
-        ivEqui2Cube = loadSvgIcon("vue-sphere", 128, 64, null);
-        spBtnEqui2Cube.setContent(ivEqui2Cube);
-        Tooltip tltpEqui2Cube = new Tooltip(rbLocalisation.getString("outilsEqui2Cube"));
-        tltpEqui2Cube.setStyle(getStrTooltipStyle());
-        spBtnEqui2Cube.setTooltip(tltpEqui2Cube);
-        hbBarreBouton.getChildren().add(spBtnEqui2Cube);
-
-        /*
-         * Bouton faces de cube -> equi
-         */
-        ScrollPane spBtnCube2Equi = new ScrollPane();
-        spBtnCube2Equi.getStyleClass().add("menuBarreOutils");
-        spBtnCube2Equi.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnCube2Equi.setVbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        spBtnCube2Equi.setPrefHeight(72);
-        spBtnCube2Equi.setMaxHeight(72);
-        spBtnCube2Equi.setPadding(new Insets(0));
-        spBtnCube2Equi.setPrefWidth(145);
-        spBtnCube2Equi.setMaxWidth(145);
-        spBtnCube2Equi.setFitToHeight(true);
-        spBtnCube2Equi.setFitToWidth(true);
-
-        HBox.setMargin(spBtnCube2Equi, new Insets(-4, 25, 0, 5));
-        ivCube2Equi = loadSvgIcon("vue-cube", 128, 64, null);
-        spBtnCube2Equi.setContent(ivCube2Equi);
-        Tooltip tltpCube2Equi = new Tooltip(rbLocalisation.getString("outilsCube2Equi"));
-        tltpCube2Equi.setStyle(getStrTooltipStyle());
-        spBtnCube2Equi.setTooltip(tltpCube2Equi);
-        hbBarreBouton.getChildren().add(spBtnCube2Equi);
+        ivNouveauProjet = new ImageView();
+        StackPane spBtnNouvprojet = boutonBarre(ivNouveauProjet, "nouveau-projet", "nouveauProjet");
+        ivChargeProjet = new ImageView();
+        StackPane spBtnOuvrirProjet = boutonBarre(ivChargeProjet, "ouvrir-projet", "ouvrirProjet");
+        ivSauveProjet = new ImageView();
+        StackPane spBtnSauveProjet = boutonBarre(ivSauveProjet, "sauve-projet", "sauverProjet");
+        ivAjouterPano = new ImageView();
+        StackPane spBtnAjoutePano = boutonBarre(ivAjouterPano, "ajoute-panoramique", "ajouterPanoramiques");
+        setIvAjouterPlan(new ImageView());
+        StackPane spBtnAjoutePlan = boutonBarre(getIvAjouterPlan(), "ajoute-plan", "ajouterPlan");
+        ivVisiteGenere = new ImageView();
+        StackPane spBtnGenereVisite = boutonBarre(ivVisiteGenere, "genere-visite", "genererVisite");
+        ivGenereZip = new ImageView();
+        StackPane spBtnGenereZip = boutonBarre(ivGenereZip, "genere-zip", "creerZipVisite");
+        ivRedimensionnerImages = new ImageView();
+        StackPane spBtnRedimensionner = boutonBarre(ivRedimensionnerImages, "redimensionner-images",
+                "outilsRedimensionnement");
+        ivConvertirRatio2to1 = new ImageView();
+        StackPane spBtnRatio2to1 = boutonBarre(ivConvertirRatio2to1, "ratio-2to1", "outilsRatio2to1");
+        ivEqui2Cube = new ImageView();
+        StackPane spBtnEqui2Cube = boutonBarre(ivEqui2Cube, "vue-sphere", "outilsEqui2Cube");
+        ivCube2Equi = new ImageView();
+        StackPane spBtnCube2Equi = boutonBarre(ivCube2Equi, "vue-cube", "outilsCube2Equi");
+        for (ImageView icone : List.of(ivSauveProjet, ivAjouterPano, getIvAjouterPlan(), ivVisiteGenere,
+                ivGenereZip)) {
+            icone.setDisable(true);
+            icone.setOpacity(0.3);
+        }
+        hbBarreBouton.getChildren().addAll(
+                spBtnNouvprojet, spBtnOuvrirProjet, spBtnSauveProjet, separateurBarre(),
+                spBtnAjoutePano, spBtnAjoutePlan, separateurBarre(),
+                spBtnGenereVisite, spBtnGenereZip, separateurBarre(),
+                spBtnRedimensionner, spBtnRatio2to1, spBtnEqui2Cube, spBtnCube2Equi);
         if (isMac()) {
             mbarPrincipal.setMaxHeight(0);
             hbBarreBouton.setTranslateY(-30);
@@ -15454,7 +15257,7 @@ public class EditeurPanovisu extends Application {
         apLoupe.setLayoutY(35);
         apLoupe.setVisible(false);
 
-        apPanneauPrincipal.getChildren().addAll(lblDragDrop, spAfficheLegende(), apLoupe, apListeImagesPanoramiques);
+        apPanneauPrincipal.getChildren().addAll(lblDragDrop, creeLegende(), apLoupe, apListeImagesPanoramiques);
 
         apCreationBarre = new AnchorPane();
         apCreationBarre.setVisible(false);
