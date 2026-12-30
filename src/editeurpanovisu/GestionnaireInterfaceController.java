@@ -6442,6 +6442,7 @@ public class GestionnaireInterfaceController {
      * @see #afficheTemplate()
      */
     public String strGetTemplate() {
+        // Plusieurs instructions : en une seule chaîne, la compilation déborde de la pile (GitHub Actions).
         StringBuilder sb = new StringBuilder(8192);  // Pré-allocation pour performance
         CoordonneesGeographiques coords;
          if (getCoordCentreCarte() != null) {
@@ -6472,8 +6473,8 @@ public class GestionnaireInterfaceController {
                 .append("agrandissementHotspotsPano=").append(bHotspotsPanoAgrandisDefaut).append("\n")
                 .append("animationHotspotsPhoto=").append(strTypeAnimationPhotoDefaut).append("\n")
                 .append("agrandissementHotspotsPhoto=").append(bHotspotsPhotoAgrandisDefaut).append("\n")
-                .append("animationHotspotsHTML=").append(strTypeAnimationHTMLDefaut).append("\n")
-                .append("agrandissementHotspotsHTML=").append(bHotspotsHTMLAgrandisDefaut).append("\n")
+                .append("animationHotspotsHTML=").append(strTypeAnimationHTMLDefaut).append("\n");
+        sb.append("agrandissementHotspotsHTML=").append(bHotspotsHTMLAgrandisDefaut).append("\n")
                 .append("animationHotspotsPDF=").append(strTypeAnimationPDFDefaut).append("\n")
                 .append("agrandissementHotspotsPDF=").append(bHotspotsPDFAgrandisDefaut).append("\n")
                 .append("position=").append(getStrPositionBarreClassique()).append("\n")
@@ -6492,8 +6493,8 @@ public class GestionnaireInterfaceController {
                 .append("bCouleurOrigineBarrePersonnalisee=").append(isbCouleurOrigineBarrePersonnalisee()).append("\n")
                 .append("nombreZonesBarrePersonnalisee=").append(getiNombreZonesBarrePersonnalisee()).append("\n")
                 .append("offsetXBarrePersonnalisee=").append(getOffsetXBarrePersonnalisee()).append("\n")
-                .append("offsetYBarrePersonnalisee=").append(getOffsetYBarrePersonnalisee()).append("\n")
-                .append("tailleBarrePersonnalisee=").append(getTailleBarrePersonnalisee()).append("\n")
+                .append("offsetYBarrePersonnalisee=").append(getOffsetYBarrePersonnalisee()).append("\n");
+        sb.append("tailleBarrePersonnalisee=").append(getTailleBarrePersonnalisee()).append("\n")
                 .append("tailleIconesBarrePersonnalisee=").append(getTailleIconesBarrePersonnalisee()).append("\n")
                 .append("strPositionBarrePersonnalisee=").append(getStrPositionBarrePersonnalisee()).append("\n")
                 .append("strDeplacementsBarrePersonnalisee=").append(getStrDeplacementsBarrePersonnalisee()).append("\n")
@@ -6512,8 +6513,8 @@ public class GestionnaireInterfaceController {
                 .append("afficheTitre=").append(isbAfficheTitre()).append("\n")
                 .append("afficheTitreVisite=").append(isbTitreVisite()).append("\n")
                 .append("afficheTitrePanoramique=").append(isbTitrePanoramique()).append("\n")
-                .append("titreAdapte=").append(isbTitreAdapte()).append("\n")
-                .append("afficheDescription=").append(isbAfficheDescription()).append("\n")
+                .append("titreAdapte=").append(isbTitreAdapte()).append("\n");
+        sb.append("afficheDescription=").append(isbAfficheDescription()).append("\n")
                 .append("titrePosition=").append(getStrTitrePosition()).append("\n")
                 .append("titreDecalage=").append(Math.round(getTitreDecalage() * 100.d) / 100.d).append("\n")
                 .append("titrePolice=").append(getStrTitrePoliceNom()).append("\n")
@@ -6532,8 +6533,8 @@ public class GestionnaireInterfaceController {
                 .append("bordureIBLeft=").append(iTailleBordureLeft).append("\n")
                 .append("bordureIBRight=").append(iTailleBordureRight).append("\n")
                 .append("bordureIBTop=").append(iTailleBordureTop).append("\n")
-                .append("bordureIBBottom=").append(iTailleBordureBottom).append("\n")
-                .append("arrondiIBTL=").append(iArrondiTL).append("\n")
+                .append("bordureIBBottom=").append(iTailleBordureBottom).append("\n");
+        sb.append("arrondiIBTL=").append(iArrondiTL).append("\n")
                 .append("arrondiIBTR=").append(iArrondiTR).append("\n")
                 .append("arrondiIBBL=").append(iArrondiBL).append("\n")
                 .append("arrondiIBBR=").append(iArrondiBR).append("\n")
@@ -6552,8 +6553,8 @@ public class GestionnaireInterfaceController {
                 .append("strFenetreURL=").append(getStrFenetreURL()).append("\n")
                 .append("strFenetreTexteURL=").append(getStrFenetreTexteURL()).append("\n")
                 .append("strFenetreURLInfobulle=").append(getStrFenetreURLInfobulle()).append("\n")
-                .append("strFenetreURLCouleur=").append(getStrFenetreURLCouleur()).append("\n")
-                .append("strFenetrePolice=").append(getStrFenetrePolice()).append("\n")
+                .append("strFenetreURLCouleur=").append(getStrFenetreURLCouleur()).append("\n");
+        sb.append("strFenetrePolice=").append(getStrFenetrePolice()).append("\n")
                 .append("fenetrePoliceTaille=").append(getFenetrePoliceTaille()).append("\n")
                 .append("fenetreURLPosX=").append(getFenetreURLPosX()).append("\n")
                 .append("fenetreURLPosY=").append(getFenetreURLPosY()).append("\n")
@@ -6572,8 +6573,8 @@ public class GestionnaireInterfaceController {
                 .append("tailleMasque=").append(Math.round(getTailleMasque() * 10.d) / 10.d).append("\n")
                 .append("positionMasque=").append(getStrPositionMasque()).append("\n")
                 .append("dXMasque=").append(Math.round(getdXMasque())).append("\n")
-                .append("dYMasque=").append(Math.round(getdYMasque())).append("\n")
-                .append("opaciteMasque=").append(Math.round(getOpaciteMasque() * 100.d) / 100.d).append("\n")
+                .append("dYMasque=").append(Math.round(getdYMasque())).append("\n");
+        sb.append("opaciteMasque=").append(Math.round(getOpaciteMasque() * 100.d) / 100.d).append("\n")
                 .append("masqueNavigation=").append(isbMasqueNavigation()).append("\n")
                 .append("masqueBoussole=").append(isbMasqueBoussole()).append("\n")
                 .append("masqueTitre=").append(isbMasqueTitre()).append("\n")
@@ -6592,8 +6593,8 @@ public class GestionnaireInterfaceController {
                 .append("masqueTwitter=").append(isbReseauxSociauxTwitter()).append("\n")
                 .append("masqueMeta=").append(isbReseauxSociauxMeta()).append("\n")
                 .append("masqueEmail=").append(isbReseauxSociauxEmail()).append("\n")
-                .append("afficheVignettes=").append(isbAfficheVignettes()).append("\n")
-                .append("positionVignettes=").append(getStrPositionVignettes()).append("\n")
+                .append("afficheVignettes=").append(isbAfficheVignettes()).append("\n");
+        sb.append("positionVignettes=").append(getStrPositionVignettes()).append("\n")
                 .append("opaciteVignettes=").append(Math.round(getOpaciteVignettes() * 100.d) / 100.d).append("\n")
                 .append("tailleImageVignettes=").append(Math.round(getTailleImageVignettes())).append("\n")
                 .append("couleurFondVignettes=").append(getStrCouleurFondVignettes()).append("\n")
@@ -6612,8 +6613,8 @@ public class GestionnaireInterfaceController {
                 .append("offsetXBoutonVisiteAuto=").append(getOffsetXBoutonVisiteAuto()).append("\n")
                 .append("offsetYBoutonVisiteAuto=").append(getOffsetYBoutonVisiteAuto()).append("\n")
                 .append("affichePlan=").append(isbAffichePlan()).append("\n")
-                .append("positionPlan=").append(getStrPositionPlan()).append("\n")
-                .append("opacitePlan=").append(Math.round(getOpacitePlan() * 100.d) / 100.d).append("\n")
+                .append("positionPlan=").append(getStrPositionPlan()).append("\n");
+        sb.append("opacitePlan=").append(Math.round(getOpacitePlan() * 100.d) / 100.d).append("\n")
                 .append("largeurPlan=").append(Math.round(getLargeurPlan())).append("\n")
                 .append("couleurFondPlan=").append(getStrCouleurFondPlan()).append("\n")
                 .append("couleurTextePlan=").append(getStrCouleurTextePlan()).append("\n")
@@ -6632,8 +6633,8 @@ public class GestionnaireInterfaceController {
                 .append("largeurCarte=").append(Math.round(getLargeurCarte())).append("\n")
                 .append("hauteurCarte=").append(Math.round(getHauteurCarte())).append("\n")
                 .append("zoomCarte=").append(getiFacteurZoomCarte()).append("\n")
-                .append("couleurFondCarte=").append(getStrCouleurFondCarte()).append("\n")
-                .append("couleurTexteCarte=").append(getStrCouleurTexteCarte()).append("\n")
+                .append("couleurFondCarte=").append(getStrCouleurFondCarte()).append("\n");
+        sb.append("couleurTexteCarte=").append(getStrCouleurTexteCarte()).append("\n")
                 .append("afficheRadarCarte=").append(isbAfficheRadarCarte()).append("\n")
                 .append("opaciteRadarCarte=").append(Math.round(getOpaciteRadarCarte() * 100.d) / 100.d).append("\n")
                 .append("tailleRadarCarte=").append(Math.round(getTailleRadarCarte())).append("\n")
@@ -6652,8 +6653,8 @@ public class GestionnaireInterfaceController {
                 .append("calqueTitre=").append(getiCalqueTitre()).append("\n")
                 .append("calqueBarreClassique=").append(getiCalqueBarreClassique()).append("\n")
                 .append("calqueBarrePersonnalisee=").append(getiCalqueBarrePersonnalisee()).append("\n")
-                .append("calqueMasquage=").append(getiCalqueMasquage()).append("\n")
-                .append("calquePartage=").append(getiCalquePartage()).append("\n")
+                .append("calqueMasquage=").append(getiCalqueMasquage()).append("\n");
+        sb.append("calquePartage=").append(getiCalquePartage()).append("\n")
                 .append("calqueVisiteAuto=").append(getiCalqueVisiteAuto()).append("\n")
                 .append("calquePlan=").append(getiCalquePlan()).append("\n")
                 .append("calqueCarte=").append(getiCalqueCarte()).append("\n")
