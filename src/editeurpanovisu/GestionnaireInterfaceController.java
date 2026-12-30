@@ -359,9 +359,19 @@ public class GestionnaireInterfaceController {
     public static String strTypeHSHTML = "";
     
     /**
+     * Type du hotspot PDF sélectionné.
+     */
+    public static String strTypeHSPDF = "png";
+    
+    /**
      * Nom du fichier du hotspot HTML sélectionné.
      */
     public static String strNomfichierHSHTML = "";
+    
+    /**
+     * Nom du fichier du hotspot PDF sélectionné.
+     */
+    public static String strNomfichierHSPDF = "pdf1.png";
 
     /**
      * Style par défaut pour les hotspots de navigation.
@@ -378,6 +388,13 @@ public class GestionnaireInterfaceController {
      */
     private String strStyleHotSpotHTML = "html1.png";
     
+    /**
+     * Style par défaut pour les hotspots PDF.
+     */
+    private String strStyleHotSpotPDF = TypeIcone.PDF.nomDefaut;
+    
+    private static final Color COULEUR_PDF_DEFAUT = Color.web("#c62828");
+    private static final int TAILLE_PDF_DEFAUT = 25;
     /**
      * ResourceBundle pour la localisation de l'interface.
      */
@@ -2680,6 +2697,11 @@ public class GestionnaireInterfaceController {
     private ImageView ivHotSpotHTML;
     
     /**
+     * ImageView pour l'icône de hotspot PDF.
+     */
+    private ImageView ivHotSpotPDF;
+    
+    /**
      * ImageView pour la vignette de configuration des hotspots panoramiques.
      */
     private ImageView ivVignettePanoConfig;
@@ -2695,6 +2717,11 @@ public class GestionnaireInterfaceController {
     private ImageView ivVignetteHTMLConfig;
     
     /**
+     * ImageView pour la vignette de configuration des hotspots PDF.
+     */
+    private ImageView ivVignettePDFConfig;
+    
+    /**
      * AnchorPane pour le panel de configuration des hotspots panoramiques.
      */
     private AnchorPane apHotSpots1;
@@ -2708,6 +2735,7 @@ public class GestionnaireInterfaceController {
      * AnchorPane pour le panel de configuration des hotspots HTML.
      */
     private AnchorPane apHotSpots3;
+    private AnchorPane apHotSpots4;
     
     /**
      * Conteneur pour la vignette de hotspot panoramique.
@@ -2723,6 +2751,11 @@ public class GestionnaireInterfaceController {
      * Conteneur pour la vignette de hotspot HTML.
      */
     private Pane paneVignetteHTML;
+    
+    /**
+     * Conteneur pour la vignette de hotspot PDF.
+     */
+    private Pane paneVignettePDF;
 
     /**
      * Répertoire des boutons principaux.
@@ -2743,6 +2776,11 @@ public class GestionnaireInterfaceController {
      * Répertoire des icônes de hotspots HTML.
      */
     private String strRepertHotSpotsHTML = "";
+    
+    /**
+     * Répertoire des icônes de hotspots PDF.
+     */
+    private String strRepertHotSpotsPDF = "";
     
     /**
      * Répertoire des images de boussoles.
@@ -2885,6 +2923,11 @@ public class GestionnaireInterfaceController {
     private ColorPicker cpCouleurHotspotsHTML;
     
     /**
+     * ColorPicker pour la couleur des hotspots PDF.
+     */
+    private ColorPicker cpCouleurHotspotsPDF;
+    
+    /**
      * ColorPicker pour la couleur des masques.
      */
     private ColorPicker cpCouleurMasques;
@@ -2905,6 +2948,11 @@ public class GestionnaireInterfaceController {
     private Color couleurHotspotsHTML = Color.hsb(180, 0.39, 0.5);
     
     /**
+     * Couleur des hotspots PDF.
+     */
+    private Color couleurHotspotsPDF = COULEUR_PDF_DEFAUT;
+    
+    /**
      * Taille par défaut des hotspots panoramiques en pixels.
      */
     private int iTailleHotspotsPanoramique = 25;
@@ -2920,6 +2968,11 @@ public class GestionnaireInterfaceController {
     private int iTailleHotspotsHTML = 25;
     
     /**
+     * Taille par défaut des hotspots PDF en pixels.
+     */
+    private int iTailleHotspotsPDF = 25;
+    
+    /**
      * Slider pour ajuster la taille des hotspots panoramiques.
      */
     private Slider slTailleHotspotsPanoramique;
@@ -2933,6 +2986,11 @@ public class GestionnaireInterfaceController {
      * Slider pour ajuster la taille des hotspots HTML.
      */
     private Slider slTailleHotspotsHTML;
+    
+    /**
+     * Slider pour ajuster la taille des hotspots PDF.
+     */
+    private Slider slTailleHotspotsPDF;
     
     /**
      * Retourne la largeur réelle de l'image de visualisation affichée
@@ -2983,6 +3041,11 @@ public class GestionnaireInterfaceController {
     private String strTypeAnimationHTMLDefaut = "none";
     
     /**
+     * Type d'animation par défaut pour les hotspots PDF.
+     */
+    private String strTypeAnimationPDFDefaut = "none";
+    
+    /**
      * Indique si les hotspots panoramiques sont agrandis au survol par défaut.
      */
     private boolean bHotspotsPanoAgrandisDefaut = false;
@@ -2996,6 +3059,11 @@ public class GestionnaireInterfaceController {
      * Indique si les hotspots HTML sont agrandis au survol par défaut.
      */
     private boolean bHotspotsHTMLAgrandisDefaut = false;
+    
+    /**
+     * Indique si les hotspots PDF sont agrandis au survol par défaut.
+     */
+    private boolean bHotspotsPDFAgrandisDefaut = false;
     
     /**
      * ComboBox pour sélectionner le type d'animation des hotspots panoramiques.
@@ -3013,6 +3081,11 @@ public class GestionnaireInterfaceController {
     private ComboBox<String> cbTypeAnimationHTMLDefaut;
     
     /**
+     * ComboBox pour sélectionner le type d'animation des hotspots PDF.
+     */
+    private ComboBox<String> cbTypeAnimationPDFDefaut;
+    
+    /**
      * Animation en cours pour les hotspots panoramiques (pour pouvoir l'arrêter).
      */
     private javafx.animation.Animation animationPanoEnCours = null;
@@ -3028,6 +3101,11 @@ public class GestionnaireInterfaceController {
     private javafx.animation.Animation animationHTMLEnCours = null;
     
     /**
+     * Animation en cours pour les hotspots PDF (pour pouvoir l'arrêter).
+     */
+    private javafx.animation.Animation animationPDFEnCours = null;
+    
+    /**
      * CheckBox pour activer l'agrandissement des hotspots panoramiques au survol.
      */
     private CheckBox cbHotspotsPanoAgrandisDefaut;
@@ -3041,6 +3119,11 @@ public class GestionnaireInterfaceController {
      * CheckBox pour activer l'agrandissement des hotspots HTML au survol.
      */
     private CheckBox cbHotspotsHTMLAgrandisDefaut;
+    
+    /**
+     * CheckBox pour activer l'agrandissement des hotspots PDF au survol.
+     */
+    private CheckBox cbHotspotsPDFAgrandisDefaut;
     
     /**
      * Couleur des masques.
@@ -3077,17 +3160,17 @@ public class GestionnaireInterfaceController {
     /**
      * Tableau des PixelReader pour lire les pixels des boutons originaux.
      */
-    private PixelReader[] prLisBoutons = new PixelReader[25];
+    private PixelReader[] prLisBoutons = new PixelReader[50];
     
     /**
      * Tableau des nouvelles images de boutons modifiées.
      */
-    private WritableImage[] wiNouveauxBoutons = new WritableImage[25];
+    private WritableImage[] wiNouveauxBoutons = new WritableImage[50];
     
     /**
      * Tableau des PixelWriter pour écrire les pixels des nouveaux boutons.
      */
-    private PixelWriter[] pwNouveauxBoutons = new PixelWriter[25];
+    private PixelWriter[] pwNouveauxBoutons = new PixelWriter[50];
     
     /**
      * Nombre d'images de boutons chargées.
@@ -3121,6 +3204,7 @@ public class GestionnaireInterfaceController {
     private GrilleIcones grillePano;
     private GrilleIcones grillePhoto;
     private GrilleIcones grilleHTML;
+    private GrilleIcones grillePDF;
     private GrilleIcones grilleBoussole;
 
     static synchronized BibliothequeIcones getBibliothequeIcones() {
@@ -3216,15 +3300,32 @@ public class GestionnaireInterfaceController {
         ajouteImportees(TypeIcone.PANORAMIQUE, grillePano);
         ajouteImportees(TypeIcone.PHOTO, grillePhoto);
         ajouteImportees(TypeIcone.HTML, grilleHTML);
+        ajouteImportees(TypeIcone.PDF, grillePDF);
         ajouteImportees(TypeIcone.BOUSSOLE, grilleBoussole);
+    }
+
+    /** Avant chargeBarre, qui recrée les quatre aperçus : les anciens resteraient sinon sous les nouveaux. */
+    private void retireApercusHotspots() {
+        apVisualisation.getChildren().removeAll(ivHotSpotPanoramique, ivHotSpotImage, ivHotSpotHTML, ivHotSpotPDF);
+    }
+
+    private void placeApercusHotspots() {
+        ImageView[] apercus = {ivHotSpotPanoramique, ivHotSpotImage, ivHotSpotHTML, ivHotSpotPDF};
+        int[] tailles = {iTailleHotspotsPanoramique, iTailleHotspotsImage, iTailleHotspotsHTML, iTailleHotspotsPDF};
+        for (int i = 0; i < apercus.length; i++) {
+            apercus[i].setFitWidth(tailles[i]);
+            apercus[i].setPreserveRatio(true);
+            apercus[i].setLayoutX(700 + 120 * i);
+            apercus[i].setLayoutY(260);
+            apVisualisation.getChildren().add(apercus[i]);
+        }
     }
 
     /** Sélectionne l'icône des hotspots panoramiques et met à jour les aperçus. */
     private void choisitIconePano(String strNomImage) {
         String strExtension = strNomImage.substring(strNomImage.length() - 3);
         apVisualisation.getChildren().remove(hbbarreBoutons);
-        // Ne supprimer que l'ImageView panoramique qui va être recréée
-        apVisualisation.getChildren().remove(ivHotSpotPanoramique);
+        retireApercusHotspots();
         setStrStyleHotSpots(strNomImage);
         strTypeHS = strExtension.toLowerCase();
         cpCouleurHotspotsPanoramique.setDisable(strTypeHS.equals("gif"));
@@ -3247,7 +3348,7 @@ public class GestionnaireInterfaceController {
         ivHotSpotPanoramique.setPreserveRatio(true);
         ivHotSpotPanoramique.setLayoutX(700);
         ivHotSpotPanoramique.setLayoutY(260);
-        apVisualisation.getChildren().add(ivHotSpotPanoramique);
+        placeApercusHotspots();
         
         // Recréer la vignette du panel de configuration
         paneVignettePano.getChildren().clear();
@@ -3272,8 +3373,7 @@ public class GestionnaireInterfaceController {
     private void choisitIconePhoto(String strNomImage) {
         String strExtension = strNomImage.substring(strNomImage.length() - 3);
         apVisualisation.getChildren().remove(hbbarreBoutons);
-        // Ne supprimer que l'ImageView Image qui va être recréée
-        apVisualisation.getChildren().remove(ivHotSpotImage);
+        retireApercusHotspots();
         strTypeHSImage = strExtension.toLowerCase();
         cpCouleurHotspotsPhoto.setDisable(strTypeHSImage.equals("gif"));
         strNomfichierHSImage = strNomImage;
@@ -3294,7 +3394,7 @@ public class GestionnaireInterfaceController {
         ivHotSpotImage.setPreserveRatio(true);
         ivHotSpotImage.setLayoutX(820);
         ivHotSpotImage.setLayoutY(260);
-        apVisualisation.getChildren().add(ivHotSpotImage);
+        placeApercusHotspots();
         
         // Recréer la vignette du panel de configuration
         paneVignetteImage.getChildren().clear();
@@ -3315,12 +3415,23 @@ public class GestionnaireInterfaceController {
         previsualiserAnimation(ivVignetteImageConfig, strTypeAnimationPhotoDefaut, "photo");
     }
 
+    /** Applique un réglage aux hotspots PDF, ou aux hotspots HTML, de tous les panoramiques. */
+    static void appliqueATous(boolean pdf, Consumer<HotspotHTML> reglage) {
+        for (int i = 0; i < getiNombrePanoramiques(); i++) {
+            Panoramique pano = getPanoramiquesProjet()[i];
+            for (int j = 0; j < pano.getNombreHotspotHTML(); j++) {
+                if (pano.getHotspotHTML(j).isPDF() == pdf) {
+                    reglage.accept(pano.getHotspotHTML(j));
+                }
+            }
+        }
+    }
+
     /** Sélectionne l'icône des hotspots HTML et met à jour les aperçus. */
     private void choisitIconeHTML(String strNomHTML) {
         String strExtension = strNomHTML.substring(strNomHTML.length() - 3);
         apVisualisation.getChildren().remove(hbbarreBoutons);
-        // Ne supprimer que l'ImageView HTML qui va être recréée
-        apVisualisation.getChildren().remove(ivHotSpotHTML);
+        retireApercusHotspots();
         strTypeHSHTML = strExtension.toLowerCase();
         cpCouleurHotspotsHTML.setDisable(strTypeHSHTML.equals("gif"));
         strNomfichierHSHTML = strNomHTML;
@@ -3341,7 +3452,7 @@ public class GestionnaireInterfaceController {
         ivHotSpotHTML.setPreserveRatio(true);
         ivHotSpotHTML.setLayoutX(940);
         ivHotSpotHTML.setLayoutY(260);
-        apVisualisation.getChildren().add(ivHotSpotHTML);
+        placeApercusHotspots();
         
         // Recréer la vignette du panel de configuration
         paneVignetteHTML.getChildren().clear();
@@ -3360,6 +3471,52 @@ public class GestionnaireInterfaceController {
         
         // Réappliquer l'animation
         previsualiserAnimation(ivVignetteHTMLConfig, strTypeAnimationHTMLDefaut, "html");
+    }
+
+    /** Sélectionne l'icône des hotspots PDF et met à jour les aperçus. */
+    private void choisitIconePDF(String strNomPDF) {
+        String strExtension = strNomPDF.substring(strNomPDF.length() - 3);
+        apVisualisation.getChildren().remove(hbbarreBoutons);
+        retireApercusHotspots();
+        strTypeHSPDF = strExtension.toLowerCase();
+        cpCouleurHotspotsPDF.setDisable(strTypeHSPDF.equals("gif"));
+        strNomfichierHSPDF = strNomPDF;
+        setStrStyleHotSpotPDF(strNomPDF);
+        // Ne pas appeler afficheBarreClassique qui ajoute les ImageViews, juste recharger les images
+        chargeBarre(getStyleBarreClassique(), getStrStyleHotSpots(), getStrImageMasque());
+        
+        changeCouleurHSPDF(couleurHotspotsPDF.getHue(), couleurHotspotsPDF.getSaturation(), couleurHotspotsPDF.getBrightness());
+        // Recréer l'ImageView avec l'image colorée (pour apVisualisation)
+        if (!strTypeHSPDF.equals("gif")) {
+            ivHotSpotPDF = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+            ivHotSpotPDF.setSmooth(true);
+        } else {
+            ivHotSpotPDF = new ImageView(new Image(urlIcone(TypeIcone.PDF, strNomPDF)));
+            ivHotSpotPDF.setSmooth(true);
+        }
+        ivHotSpotPDF.setFitWidth(iTailleHotspotsPDF);
+        ivHotSpotPDF.setPreserveRatio(true);
+        ivHotSpotPDF.setLayoutX(1060);
+        ivHotSpotPDF.setLayoutY(260);
+        placeApercusHotspots();
+        
+        // Recréer la vignette du panel de configuration
+        paneVignettePDF.getChildren().clear();
+        if (!strTypeHSPDF.equals("gif")) {
+            ivVignettePDFConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+        } else {
+            ivVignettePDFConfig = new ImageView(new Image(urlIcone(TypeIcone.PDF, strNomPDF)));
+        }
+        ivVignettePDFConfig.setSmooth(true);
+        ivVignettePDFConfig.setPreserveRatio(true);
+        ivVignettePDFConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+        paneVignettePDF.getChildren().add(ivVignettePDFConfig);
+        
+        // Remettre la barre de boutons
+        apVisualisation.getChildren().add(hbbarreBoutons);
+        
+        // Réappliquer l'animation
+        previsualiserAnimation(ivVignettePDFConfig, strTypeAnimationPDFDefaut, "pdf");
     }
 
     private void choisitBoussole(String strNomImage) {
@@ -3492,6 +3649,18 @@ public class GestionnaireInterfaceController {
             ivHotSpotHTML = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
         ivHotSpotHTML.setSmooth(true);
+        getImgBoutons()[getiNombreImagesBouton() + 1] = new Image(urlIcone(TypeIcone.PDF, getStrStyleHotSpotPDF()));
+        getPrLisBoutons()[getiNombreImagesBouton() + 1] = getImgBoutons()[getiNombreImagesBouton() + 1].getPixelReader();
+        iLargeur = (int) getImgBoutons()[getiNombreImagesBouton() + 1].getWidth();
+        iHauteur = (int) getImgBoutons()[getiNombreImagesBouton() + 1].getHeight();
+        getWiNouveauxBoutons()[getiNombreImagesBouton() + 1] = new WritableImage(iLargeur, iHauteur);
+        getPwNouveauxBoutons()[getiNombreImagesBouton() + 1] = getWiNouveauxBoutons()[getiNombreImagesBouton() + 1].getPixelWriter();
+        if (strTypeHSPDF.equals("gif")) {
+            ivHotSpotPDF = new ImageView(new Image(urlIcone(TypeIcone.PDF, getStrStyleHotSpotPDF())));
+        } else {
+            ivHotSpotPDF = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+        }
+        ivHotSpotPDF.setSmooth(true);
         
         // Initialiser les vignettes pour les panels de configuration (copies indépendantes)
         if (strTypeHS.equals("gif")) {
@@ -3514,6 +3683,12 @@ public class GestionnaireInterfaceController {
             ivVignetteHTMLConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
         }
         ivVignetteHTMLConfig.setSmooth(true);
+        if (strTypeHSPDF.equals("gif")) {
+            ivVignettePDFConfig = new ImageView(new Image(urlIcone(TypeIcone.PDF, getStrStyleHotSpotPDF())));
+        } else {
+            ivVignettePDFConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+        }
+        ivVignettePDFConfig.setSmooth(true);
         
         setImgMasque(new Image("file:" + strRepertMasques + File.separator + strMA));
 
@@ -3528,6 +3703,7 @@ public class GestionnaireInterfaceController {
         changeCouleurHS(couleurHotspots.getHue(), couleurHotspots.getSaturation(), couleurHotspots.getBrightness());
         changeCouleurHSPhoto(couleurHotspotsPhoto.getHue(), couleurHotspotsPhoto.getSaturation(), couleurHotspotsPhoto.getBrightness());
         changeCouleurHSHTML(couleurHotspotsHTML.getHue(), couleurHotspotsHTML.getSaturation(), couleurHotspotsHTML.getBrightness());
+        changeCouleurHSPDF(couleurHotspotsPDF.getHue(), couleurHotspotsPDF.getSaturation(), couleurHotspotsPDF.getBrightness());
         changeCouleurMasque(couleurMasque.getHue(), couleurMasque.getSaturation(), couleurMasque.getBrightness());
         
         // Mettre à jour les vignettes après la coloration
@@ -3539,6 +3715,9 @@ public class GestionnaireInterfaceController {
         }
         if (!strTypeHSHTML.equals("gif")) {
             ivVignetteHTMLConfig.setImage(getWiNouveauxBoutons()[getiNombreImagesBouton()]);
+        }
+        if (!strTypeHSPDF.equals("gif")) {
+            ivVignettePDFConfig.setImage(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
         }
     }
 
@@ -3770,37 +3949,47 @@ public class GestionnaireInterfaceController {
      */
     private void changeCouleurHSHTML(double couleurFinale, double sat, double bright) {
         if (!strTypeHSHTML.equals("gif")) {
-            for (int y = 0; y < getImgBoutons()[getiNombreImagesBouton()].getHeight(); y++) {
-                for (int x = 0; x < getImgBoutons()[getiNombreImagesBouton()].getWidth(); x++) {
-                    Color color = getPrLisBoutons()[getiNombreImagesBouton()].getColor(x, y);
-                    double brightness = color.getBrightness();
-                    double saturation = color.getSaturation();
-                    double opacity = color.getOpacity();
-                    Color couleur;
-                    if ((sat < 0.02) && (saturation > 0.05)) {
-                        double bright1;
-                        if (brightness > 0.1 && brightness < 0.9) {
-                            bright1 = brightness * 0.5 + bright * 0.5;
-                        } else {
-                            bright1 = brightness;
-                        }
-                        couleur = Color.hsb(couleurFinale, sat, bright1, opacity);
-                    } else {
-                        double sat1;
-                        double bright1;
-                        if (saturation < 0.3 || (brightness < 0.2 || brightness > 0.8)) {
-                            sat1 = saturation;
-                            bright1 = brightness;
-                        } else {
-                            sat1 = saturation * (1 - saturation + sat);
-                            double exp = Math.exp(-4 * Math.pow(2 * brightness - 1, 2));
-                            bright1 = bright * exp + brightness * (1 - exp);
-                        }
-                        couleur = Color.hsb(couleurFinale, sat1, bright1, opacity);
+            changeCouleurIcone(getiNombreImagesBouton(), couleurFinale, sat, bright);
+        }
+    }
 
+    private void changeCouleurHSPDF(double couleurFinale, double sat, double bright) {
+        if (!strTypeHSPDF.equals("gif")) {
+            changeCouleurIcone(getiNombreImagesBouton() + 1, couleurFinale, sat, bright);
+        }
+    }
+
+    private void changeCouleurIcone(int numero, double couleurFinale, double sat, double bright) {
+        for (int y = 0; y < getImgBoutons()[numero].getHeight(); y++) {
+            for (int x = 0; x < getImgBoutons()[numero].getWidth(); x++) {
+                Color color = getPrLisBoutons()[numero].getColor(x, y);
+                double brightness = color.getBrightness();
+                double saturation = color.getSaturation();
+                double opacity = color.getOpacity();
+                Color couleur;
+                if ((sat < 0.02) && (saturation > 0.05)) {
+                    double bright1;
+                    if (brightness > 0.1 && brightness < 0.9) {
+                        bright1 = brightness * 0.5 + bright * 0.5;
+                    } else {
+                        bright1 = brightness;
                     }
-                    getPwNouveauxBoutons()[getiNombreImagesBouton()].setColor(x, y, couleur);
+                    couleur = Color.hsb(couleurFinale, sat, bright1, opacity);
+                } else {
+                    double sat1;
+                    double bright1;
+                    if (saturation < 0.3 || (brightness < 0.2 || brightness > 0.8)) {
+                        sat1 = saturation;
+                        bright1 = brightness;
+                    } else {
+                        sat1 = saturation * (1 - saturation + sat);
+                        double exp = Math.exp(-4 * Math.pow(2 * brightness - 1, 2));
+                        bright1 = bright * exp + brightness * (1 - exp);
+                    }
+                    couleur = Color.hsb(couleurFinale, sat1, bright1, opacity);
+
                 }
+                getPwNouveauxBoutons()[numero].setColor(x, y, couleur);
             }
         }
     }
@@ -3831,6 +4020,12 @@ public class GestionnaireInterfaceController {
                 if (animationHTMLEnCours != null) {
                     animationHTMLEnCours.stop();
                     animationHTMLEnCours = null;
+                }
+                break;
+            case "pdf":
+                if (animationPDFEnCours != null) {
+                    animationPDFEnCours.stop();
+                    animationPDFEnCours = null;
                 }
                 break;
         }
@@ -4045,6 +4240,9 @@ public class GestionnaireInterfaceController {
                     break;
                 case "html":
                     animationHTMLEnCours = nouvelleAnimation;
+                    break;
+                case "pdf":
+                    animationPDFEnCours = nouvelleAnimation;
                     break;
             }
             nouvelleAnimation.play();
@@ -5986,9 +6184,17 @@ public class GestionnaireInterfaceController {
         Tooltip tltpHSHTML = new Tooltip("Hotspot HTML");
         tltpHSHTML.setStyle(getStrTooltipStyle());
         Tooltip.install(ivHotSpotHTML, tltpHSHTML);
+        ivHotSpotPDF.setFitWidth(30);
+        ivHotSpotPDF.setPreserveRatio(true);
+        ivHotSpotPDF.setLayoutX(1060);
+        ivHotSpotPDF.setLayoutY(260);
+        Tooltip tltpHSPDF = new Tooltip("Hotspot PDF");
+        tltpHSPDF.setStyle(getStrTooltipStyle());
+        Tooltip.install(ivHotSpotPDF, tltpHSPDF);
         changeCouleurHS(couleurHotspots.getHue(), couleurHotspots.getSaturation(), couleurHotspots.getBrightness());
         changeCouleurHSPhoto(couleurHotspotsPhoto.getHue(), couleurHotspotsPhoto.getSaturation(), couleurHotspotsPhoto.getBrightness());
         changeCouleurHSHTML(couleurHotspotsHTML.getHue(), couleurHotspotsHTML.getSaturation(), couleurHotspotsHTML.getBrightness());
+        changeCouleurHSPDF(couleurHotspotsPDF.getHue(), couleurHotspotsPDF.getSaturation(), couleurHotspotsPDF.getBrightness());
         int iNombreBoutons = 11;
         if (getStrDeplacementsBarreClassique().equals("non")) {
             iNombreBoutons -= 4;
@@ -6029,7 +6235,7 @@ public class GestionnaireInterfaceController {
         if (getStrOutilsBarreClassique().equals("non")) {
             hbbarreBoutons.getChildren().remove(hbOutils);
         }
-        apVisualisation.getChildren().addAll(hbbarreBoutons, ivHotSpotPanoramique, ivHotSpotImage, ivHotSpotHTML, apFenetreAfficheInfo, lblFenetreURL, apAfficheBarrePersonnalisee, apVisuPlan, apVisuCarte, apVisuBoutonVisiteAuto);
+        apVisualisation.getChildren().addAll(hbbarreBoutons, ivHotSpotPanoramique, ivHotSpotImage, ivHotSpotHTML, ivHotSpotPDF, apFenetreAfficheInfo, lblFenetreURL, apAfficheBarrePersonnalisee, apVisuPlan, apVisuCarte, apVisuBoutonVisiteAuto);
         ivHaut.setFitWidth(taille);
         ivHaut.setFitHeight(taille);
         ivBas.setFitWidth(taille);
@@ -6115,6 +6321,7 @@ public class GestionnaireInterfaceController {
         ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
         ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
         ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
+        ivHotSpotPDF.setFitWidth(iTailleHotspotsPDF);
         reOrdonneElementsCalque();
 
     }
@@ -6251,13 +6458,16 @@ public class GestionnaireInterfaceController {
                 .append("couleurHotspots=").append(couleurHotspots.toString().substring(2, 8)).append("\n")
                 .append("couleurHotspotsPhoto=").append(couleurHotspotsPhoto.toString().substring(2, 8)).append("\n")
                 .append("couleurHotspotsHTML=").append(couleurHotspotsHTML.toString().substring(2, 8)).append("\n")
+                .append("couleurHotspotsPDF=").append(couleurHotspotsPDF.toString().substring(2, 8)).append("\n")
                 .append("tailleHotspots=").append(getiTailleHotspotsPanoramique()).append("\n")
                 .append("tailleHotspotsPhoto=").append(getiTailleHotspotsImage()).append("\n")
                 .append("tailleHotspotsHTML=").append(getiTailleHotspotsHTML()).append("\n")
+                .append("tailleHotspotsPDF=").append(getiTailleHotspotsPDF()).append("\n")
                 .append("couleurMasque=").append(couleurMasque.toString().substring(2, 8)).append("\n")
                 .append("styleHotspots=").append(getStrStyleHotSpots()).append("\n")
                 .append("styleHotspotImages=").append(getStrStyleHotSpotImages()).append("\n")
                 .append("styleHotspotHTML=").append(getStrStyleHotSpotHTML()).append("\n")
+                .append("styleHotspotPDF=").append(getStrStyleHotSpotPDF()).append("\n")
                 .append("position=").append(getStrPositionBarreClassique()).append("\n")
                 .append("dX=").append(Math.round(getOffsetXBarreClassique())).append("\n")
                 .append("dY=").append(Math.round(getOffsetYBarreClassique())).append("\n")
@@ -6490,6 +6700,12 @@ public class GestionnaireInterfaceController {
     public void setTemplate(List<String> strTemplate) {
         setModeSourisDemarrage(ModeSourisDemarrage.CLASSIQUE);
         setbAfficheBoussole(false);
+        // Absents des projets et modèles antérieurs aux hotspots PDF
+        couleurHotspotsPDF = COULEUR_PDF_DEFAUT;
+        setiTailleHotspotsPDF(TAILLE_PDF_DEFAUT);
+        strNomfichierHSPDF = TypeIcone.PDF.nomDefaut;
+        strTypeHSPDF = "png";
+        setStrStyleHotSpotPDF(strNomfichierHSPDF);
         setbAfficheMasque(false);
         setbAfficheVignettes(false);
         setbAfficheReseauxSociaux(false);
@@ -6626,6 +6842,9 @@ public class GestionnaireInterfaceController {
                     case "couleurHotspotsHTML":
                         couleurHotspotsHTML = Color.web(strValeur);
                         break;
+                    case "couleurHotspotsPDF":
+                        couleurHotspotsPDF = Color.web(strValeur);
+                        break;
                     case "tailleHotspots":
                         setiTailleHotspotsPanoramique(Integer.parseInt(strValeur));
                         break;
@@ -6634,6 +6853,9 @@ public class GestionnaireInterfaceController {
                         break;
                     case "tailleHotspotsHTML":
                         setiTailleHotspotsHTML(Integer.parseInt(strValeur));
+                        break;
+                    case "tailleHotspotsPDF":
+                        setiTailleHotspotsPDF(Integer.parseInt(strValeur));
                         break;
                     case "couleurMasque":
                         couleurMasque = Color.web(strValeur);
@@ -6658,6 +6880,11 @@ public class GestionnaireInterfaceController {
                         strNomfichierHSHTML = nomIconeDisponible(TypeIcone.HTML, strValeur);
                         strTypeHSHTML = strNomfichierHSHTML.substring(strNomfichierHSHTML.length() - 3).toLowerCase();
                         setStrStyleHotSpotHTML(strNomfichierHSHTML);
+                        break;
+                    case "styleHotspotPDF":
+                        strNomfichierHSPDF = nomIconeDisponible(TypeIcone.PDF, strValeur);
+                        strTypeHSPDF = strNomfichierHSPDF.substring(strNomfichierHSPDF.length() - 3).toLowerCase();
+                        setStrStyleHotSpotPDF(strNomfichierHSPDF);
                         break;
                     case "position":
                         setStrPositionBarreClassique(strValeur);
@@ -7344,9 +7571,11 @@ public class GestionnaireInterfaceController {
         cpCouleurHotspotsPanoramique.setValue(couleurHotspots);
         cpCouleurHotspotsPhoto.setValue(couleurHotspotsPhoto);
         cpCouleurHotspotsHTML.setValue(couleurHotspotsHTML);
+        cpCouleurHotspotsPDF.setValue(couleurHotspotsPDF);
         slTailleHotspotsPanoramique.setValue(getiTailleHotspotsPanoramique());
         slTailleHotspotsImage.setValue(getiTailleHotspotsImage());
         slTailleHotspotsHTML.setValue(getiTailleHotspotsHTML());
+        slTailleHotspotsPDF.setValue(getiTailleHotspotsPDF());
 
         cbListePolicesTitre.setValue(getStrTitrePoliceNom());
         slOpaciteTitre.setValue(getTitreOpacite());
@@ -7497,6 +7726,7 @@ public class GestionnaireInterfaceController {
         apVisualisation.getChildren().remove(ivHotSpotPanoramique);
         apVisualisation.getChildren().remove(ivHotSpotImage);
         apVisualisation.getChildren().remove(ivHotSpotHTML);
+        apVisualisation.getChildren().remove(ivHotSpotPDF);
         slTailleBoussole.setValue(getTailleBoussole());
         slOpaciteBoussole.setValue(getOpaciteBoussole());
         bdfOffsetXBoussole.setNumber(new BigDecimal(getOffsetXBoussole()));
@@ -7658,6 +7888,7 @@ public class GestionnaireInterfaceController {
         changeCouleurHS(couleurHotspots.getHue(), couleurHotspots.getSaturation(), couleurHotspots.getBrightness());
         changeCouleurHSPhoto(couleurHotspotsPhoto.getHue(), couleurHotspotsPhoto.getSaturation(), couleurHotspotsPhoto.getBrightness());
         changeCouleurHSHTML(couleurHotspotsHTML.getHue(), couleurHotspotsHTML.getSaturation(), couleurHotspotsHTML.getBrightness());
+        changeCouleurHSPDF(couleurHotspotsPDF.getHue(), couleurHotspotsPDF.getSaturation(), couleurHotspotsPDF.getBrightness());
         afficheVignettes();
         affichePlan();
         afficheCarte();
@@ -7669,6 +7900,7 @@ public class GestionnaireInterfaceController {
         ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
         ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
         ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
+        ivHotSpotPDF.setFitWidth(iTailleHotspotsPDF);
         cbNiveauSuivPrec.getSelectionModel().select(getiCalqueSuivPrec() - 1);
         cbNiveauTitre.getSelectionModel().select(getiCalqueTitre() - 1);
         cbNiveauBarreClassique.getSelectionModel().select(getiCalqueBarreClassique() - 1);
@@ -8414,6 +8646,7 @@ public class GestionnaireInterfaceController {
         strRepertHotSpots = getStrRepertAppli() + File.separator + "theme/hotspots";
         strRepertHotSpotsPhoto = getStrRepertAppli() + File.separator + "theme/photos";
         strRepertHotSpotsHTML = getStrRepertAppli() + File.separator + "theme/html";
+        strRepertHotSpotsPDF = getStrRepertAppli() + File.separator + "theme/pdf";
         strRepertBoussoles = getStrRepertAppli() + File.separator + "theme/boussoles";
         strRepertMasques = getStrRepertAppli() + File.separator + "theme/MA";
         strRepertReseauxSociaux = getStrRepertAppli() + File.separator + "theme/reseaux";
@@ -8429,6 +8662,7 @@ public class GestionnaireInterfaceController {
         ArrayList<String> strListeHotSpots = strListerHotSpots(strRepertHotSpots);
         ArrayList<String> strListeHotSpotsPhoto = strListerHotSpots(strRepertHotSpotsPhoto);
         ArrayList<String> strListeHotSpotsHTML = strListerHotSpots(strRepertHotSpotsHTML);
+        ArrayList<String> strListeHotSpotsPDF = strListerHotSpots(strRepertHotSpotsPDF);
         ArrayList<String> strListeBoussoles = strListerBoussoles(strRepertBoussoles);
         ArrayList<String> strListeMasques = strListerMasques(strRepertMasques);
         imgClaire = new Image("file:" + getStrRepertAppli() + File.separator + "images/claire.jpg");
@@ -9542,28 +9776,16 @@ public class GestionnaireInterfaceController {
         btnAppliquerTousHTML.setMaxWidth(300);
         btnAppliquerTousHTML.setOnAction((e) -> {
             if (getiNombrePanoramiques() != 0) {
-                for (int iPano = 0; iPano < getiNombrePanoramiques(); iPano++) {
-                    for (int iHS = 0; iHS < getPanoramiquesProjet()[iPano].getNombreHotspotHTML(); iHS++) {
-                        // Appliquer l'icône source et le nom de fichier
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setStrNomIconeSource(strNomfichierHSHTML);
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setImgIconeSource(
-                            getImgBoutons()[getiNombreImagesBouton()]
-                        );
-                        // Appliquer la couleur (format: hue;saturation;brightness)
-                        String strCouleur = couleurHotspotsHTML.getHue() + ";" + 
-                                           couleurHotspotsHTML.getSaturation() + ";" + 
-                                           couleurHotspotsHTML.getBrightness();
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setStrCouleurPerso(strCouleur);
-                        // Appliquer la taille
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setTailleHotspot(
-                            (int) slTailleHotspotsHTML.getValue()
-                        );
-                        // Appliquer l'animation
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setStrTypeAnimation(strTypeAnimationHTMLDefaut);
-                        // Appliquer l'agrandissement au survol
-                        getPanoramiquesProjet()[iPano].getHotspotHTML(iHS).setAgranditSurvol(cbHotspotsHTMLAgrandisDefaut.isSelected());
-                    }
-                }
+                String strCouleur = couleurHotspotsHTML.getHue() + ";" + couleurHotspotsHTML.getSaturation() + ";"
+                        + couleurHotspotsHTML.getBrightness();
+                appliqueATous(false, hs -> {
+                    hs.setStrNomIconeSource(strNomfichierHSHTML);
+                    hs.setImgIconeSource(getImgBoutons()[getiNombreImagesBouton()]);
+                    hs.setStrCouleurPerso(strCouleur);
+                    hs.setTailleHotspot((int) slTailleHotspotsHTML.getValue());
+                    hs.setStrTypeAnimation(strTypeAnimationHTMLDefaut);
+                    hs.setAgranditSurvol(cbHotspotsHTMLAgrandisDefaut.isSelected());
+                });
                 setbDejaSauve(false);
                 getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
                 rafraichitAffichageHotSpots();
@@ -9578,6 +9800,121 @@ public class GestionnaireInterfaceController {
         );
         
         AnchorPane apHS3 = new AnchorPane(new PaneOutil(true, rbLocalisation.getString("interface.HSHTML"), apHotSpots3, largeur).getApPaneOutil());
+
+        /*
+         * *************************************************
+         *     Panel HotSpots PDF
+         * *************************************************
+        
+         */
+        // Déterminer la couleur de fond selon le thème
+        boolean estThemeSombre4 = ThemeManager.getCurrentTheme().isDark();
+        String couleurFond4 = estThemeSombre4 ? "#3a3a3a" : "#e8e8e8";
+        grillePDF = creeGrille(TypeIcone.PDF, iIconesParLigne, 50, 30, strListeHotSpotsPDF, this::choisitIconePDF);
+        grillePDF.setStyle("-fx-background-color: " + couleurFond4 + "; -fx-background-radius: 5px;");
+        Button btnImportePDF = creeBoutonImport(TypeIcone.PDF, grillePDF, this::choisitIconePDF);
+        btnImportePDF.setLayoutX(10);
+        btnImportePDF.setLayoutY(8);
+
+        // ScrollPane pour limiter la hauteur et éviter que le contenu passe derrière les autres contrôles
+        ScrollPane spIconesHS4 = new ScrollPane(grillePDF);
+        spIconesHS4.setLayoutX(10);
+        spIconesHS4.setLayoutY(45);
+        spIconesHS4.setPrefWidth(largeur - 20);
+        spIconesHS4.setPrefHeight(165);
+        spIconesHS4.setMaxHeight(165);  // 45 + 165 = 210 : les contrôles suivants commencent à 220
+        spIconesHS4.setFitToWidth(true);
+        spIconesHS4.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        spIconesHS4.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+        
+        // AnchorPane principal contenant les icônes et les contrôles
+        // Pas de hauteur fixe - s'adapte au contenu
+        apHotSpots4 = new AnchorPane();
+        
+        apHotSpots4.getChildren().addAll(btnImportePDF, spIconesHS4);
+        
+        // Conteneur dédié pour la vignette de prévisualisation
+        paneVignettePDF = new Pane();
+        paneVignettePDF.setLayoutX(250);
+        paneVignettePDF.setLayoutY(305);
+        paneVignettePDF.setPrefWidth(60);
+        paneVignettePDF.setPrefHeight(60);
+        
+        // Vignette de prévisualisation de l'icône sélectionnée (pour ce panel)
+        ivVignettePDFConfig.setPreserveRatio(true);
+        ivVignettePDFConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+        paneVignettePDF.getChildren().add(ivVignettePDFConfig);
+        
+        // Contrôles en dessous du ScrollPane (toujours visibles)
+        cpCouleurHotspotsPDF = new ColorPicker(couleurHotspotsPDF);
+        Label lblCouleurHotspotPDF = new Label(rbLocalisation.getString("interface.couleurHSPDF"));
+        lblCouleurHotspotPDF.setLayoutX(20);
+        lblCouleurHotspotPDF.setLayoutY(220);
+        cpCouleurHotspotsPDF.setLayoutX(200);
+        cpCouleurHotspotsPDF.setLayoutY(220);
+        Label lblTailleHotspotsPDF = new Label(rbLocalisation.getString("interface.tailleMasque"));
+        lblTailleHotspotsPDF.setLayoutX(20);
+        lblTailleHotspotsPDF.setLayoutY(260);
+        slTailleHotspotsPDF = new Slider(15, 100, getiTailleHotspotsPDF());
+        slTailleHotspotsPDF.setLayoutX(200);
+        slTailleHotspotsPDF.setLayoutY(260);
+        
+        // ComboBox pour le type d'animation des nouveaux hotspots PDF
+        Label lblTypeAnimationPDF = new Label(rbLocalisation.getString("main.typeAnimation"));
+        lblTypeAnimationPDF.setLayoutX(20);
+        lblTypeAnimationPDF.setLayoutY(300);
+        
+        cbTypeAnimationPDFDefaut = new ComboBox<>();
+        cbTypeAnimationPDFDefaut.setLayoutX(20);
+        cbTypeAnimationPDFDefaut.setLayoutY(325);
+        cbTypeAnimationPDFDefaut.setPrefWidth(160);
+        cbTypeAnimationPDFDefaut.getItems().addAll(
+            "none", "pulse", "rotation", "desaturation", "bounce", "swing", "glow",
+            "heartbeat", "shake", "flip", "wobble", "tada", "flash", "rubber", "jello", "neon", "float"
+        );
+        cbTypeAnimationPDFDefaut.setValue(strTypeAnimationPDFDefaut);
+        cbTypeAnimationPDFDefaut.valueProperty().addListener((obs, oldVal, newVal) -> {
+            strTypeAnimationPDFDefaut = newVal;
+            previsualiserAnimation(ivVignettePDFConfig, newVal, "pdf");
+        });
+        
+        cbHotspotsPDFAgrandisDefaut = new CheckBox(rbLocalisation.getString("main.agrandissementSurvol"));
+        cbHotspotsPDFAgrandisDefaut.setLayoutX(20);
+        cbHotspotsPDFAgrandisDefaut.setLayoutY(360);
+        cbHotspotsPDFAgrandisDefaut.setSelected(bHotspotsPDFAgrandisDefaut);
+        
+        // Bouton pour appliquer à tous les hotspots PDF existants
+        Button btnAppliquerTousPDF = new Button(rbLocalisation.getString("main.appliquerATous"));
+        btnAppliquerTousPDF.setLayoutX(20);
+        btnAppliquerTousPDF.setLayoutY(390);
+        btnAppliquerTousPDF.setPrefWidth(300);
+        btnAppliquerTousPDF.setMaxWidth(300);
+        btnAppliquerTousPDF.setOnAction((e) -> {
+            if (getiNombrePanoramiques() != 0) {
+                String strCouleur = couleurHotspotsPDF.getHue() + ";" + couleurHotspotsPDF.getSaturation() + ";"
+                        + couleurHotspotsPDF.getBrightness();
+                appliqueATous(true, hs -> {
+                    hs.setStrNomIconeSource(strNomfichierHSPDF);
+                    hs.setImgIconeSource(getImgBoutons()[getiNombreImagesBouton() + 1]);
+                    hs.setStrCouleurPerso(strCouleur);
+                    hs.setTailleHotspot((int) slTailleHotspotsPDF.getValue());
+                    hs.setStrTypeAnimation(strTypeAnimationPDFDefaut);
+                    hs.setAgranditSurvol(cbHotspotsPDFAgrandisDefaut.isSelected());
+                });
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+                rafraichitAffichageHotSpots();
+            }
+        });
+        
+        apHotSpots4.getChildren().addAll(
+                paneVignettePDF,
+                lblCouleurHotspotPDF, cpCouleurHotspotsPDF,
+                lblTailleHotspotsPDF, slTailleHotspotsPDF,
+                lblTypeAnimationPDF, cbTypeAnimationPDFDefaut, cbHotspotsPDFAgrandisDefaut, btnAppliquerTousPDF
+        );
+        
+        AnchorPane apHS4 = new AnchorPane(new PaneOutil(true, rbLocalisation.getString("interface.HSPDF"), apHotSpots4, largeur).getApPaneOutil());
 
 
         /*        
@@ -11258,6 +11595,7 @@ public class GestionnaireInterfaceController {
                 apHS1,
                 apHS2,
                 apHS3,
+                apHS4,
                 apTIT,
                 apDESC,
                 getApBtnVA(),
@@ -11330,6 +11668,7 @@ public class GestionnaireInterfaceController {
             cpCouleurHotspotsPanoramique.setValue(getCouleurFondTheme());
             cpCouleurHotspotsPhoto.setValue(getCouleurFondTheme());
             cpCouleurHotspotsHTML.setValue(getCouleurFondTheme());
+            cpCouleurHotspotsPDF.setValue(getCouleurFondTheme());
             cpCouleurBarreClassique.setValue(getCouleurFondTheme());
             cpCouleurMasques.setValue(getCouleurFondTheme());
             cpCouleurBarrePersonnalisee.setValue(getCouleurFondTheme());
@@ -11507,6 +11846,50 @@ public class GestionnaireInterfaceController {
             ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
             ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
         });
+        cpCouleurHotspotsPDF.valueProperty().addListener((ov, av, nv) -> {
+            if (getiNombrePanoramiques() != 0) {
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+            }
+            couleurHotspotsPDF = cpCouleurHotspotsPDF.getValue();
+            changeCouleurHSPDF(couleurHotspotsPDF.getHue(), couleurHotspotsPDF.getSaturation(), couleurHotspotsPDF.getBrightness());
+            
+            // Retirer l'ancienne ImageView de apVisualisation
+            apVisualisation.getChildren().remove(ivHotSpotPDF);
+            
+            // Recréer l'ImageView pour apVisualisation avec la nouvelle couleur
+            if (!strTypeHSPDF.equals("gif")) {
+                ivHotSpotPDF = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+                ivHotSpotPDF.setSmooth(true);
+            } else {
+                ivHotSpotPDF = new ImageView(new Image(urlIcone(TypeIcone.PDF, strNomfichierHSPDF)));
+                ivHotSpotPDF.setSmooth(true);
+            }
+            ivHotSpotPDF.setFitWidth(iTailleHotspotsPDF);
+            ivHotSpotPDF.setPreserveRatio(true);
+            ivHotSpotPDF.setLayoutX(1060);
+            ivHotSpotPDF.setLayoutY(260);
+            apVisualisation.getChildren().add(ivHotSpotPDF);
+            
+            // Recréer la vignette avec la nouvelle couleur
+            paneVignettePDF.getChildren().clear();
+            if (!strTypeHSPDF.equals("gif")) {
+                ivVignettePDFConfig = new ImageView(getWiNouveauxBoutons()[getiNombreImagesBouton() + 1]);
+            } else {
+                ivVignettePDFConfig = new ImageView(new Image(urlIcone(TypeIcone.PDF, strNomfichierHSPDF)));
+            }
+            ivVignettePDFConfig.setSmooth(true);
+            ivVignettePDFConfig.setPreserveRatio(true);
+            ivVignettePDFConfig.setFitWidth(48); // Taille fixe pour la vignette du panel
+            paneVignettePDF.getChildren().add(ivVignettePDFConfig);
+            
+            // Réappliquer l'animation
+            previsualiserAnimation(ivVignettePDFConfig, strTypeAnimationPDFDefaut, "pdf");
+            
+            // Mettre à jour les tailles des autres ImageViews
+            ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
+            ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
+        });
         slTailleHotspotsHTML.valueProperty().addListener((ov, av, nv) -> {
             if (getiNombrePanoramiques() != 0) {
                 setbDejaSauve(false);
@@ -11516,6 +11899,14 @@ public class GestionnaireInterfaceController {
             ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
             ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
             ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
+        });
+        slTailleHotspotsPDF.valueProperty().addListener((ov, av, nv) -> {
+            if (getiNombrePanoramiques() != 0) {
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+            }
+            setiTailleHotspotsPDF((int) slTailleHotspotsPDF.getValue());
+            ivHotSpotPDF.setFitWidth(iTailleHotspotsPDF);
         });
         slTailleHotspotsImage.valueProperty().addListener((ov, av, nv) -> {
             if (getiNombrePanoramiques() != 0) {
@@ -11563,6 +11954,13 @@ public class GestionnaireInterfaceController {
             }
             setbHotspotsHTMLAgrandisDefaut(new_val);
         });
+        cbHotspotsPDFAgrandisDefaut.selectedProperty().addListener((ov, old_val, new_val) -> {
+            if (getiNombrePanoramiques() != 0) {
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+            }
+            setbHotspotsPDFAgrandisDefaut(new_val);
+        });
         
         slTailleHotspotsPanoramique.valueProperty().addListener((ov, old_val, new_val) -> {
             setbDejaSauve(false);
@@ -11593,6 +11991,7 @@ public class GestionnaireInterfaceController {
             apVisualisation.getChildren().remove(ivHotSpotPanoramique);
             apVisualisation.getChildren().remove(ivHotSpotImage);
             apVisualisation.getChildren().remove(ivHotSpotHTML);
+            apVisualisation.getChildren().remove(ivHotSpotPDF);
             afficheTitre();
         });
 
@@ -16318,12 +16717,30 @@ public class GestionnaireInterfaceController {
     }
 
     /**
+     * Retourne la valeur de strStyleHotSpotPDF.
+     *
+     * @return the strStyleHotSpotPDF
+     */
+    public String getStrStyleHotSpotPDF() {
+        return strStyleHotSpotPDF;
+    }
+
+    /**
      * Définit la valeur de strStyleHotSpotHTML.
      *
      * @param strStyleHotSpotHTML the strStyleHotSpotHTML to set
      */
     public void setStrStyleHotSpotHTML(String strStyleHotSpotHTML) {
         this.strStyleHotSpotHTML = strStyleHotSpotHTML;
+    }
+
+    /**
+     * Définit la valeur de strStyleHotSpotPDF.
+     *
+     * @param strStyleHotSpotPDF the strStyleHotSpotPDF to set
+     */
+    public void setStrStyleHotSpotPDF(String strStyleHotSpotPDF) {
+        this.strStyleHotSpotPDF = strStyleHotSpotPDF;
     }
 
     /**
@@ -17030,12 +17447,30 @@ public class GestionnaireInterfaceController {
     }
 
     /**
+     * Retourne la valeur de iTailleHotspotsPDF.
+     *
+     * @return the iTailleHotspotsPDF
+     */
+    public int getiTailleHotspotsPDF() {
+        return iTailleHotspotsPDF;
+    }
+
+    /**
      * Définit la valeur de iTailleHotspotsHTML.
      *
      * @param iTailleHotspotsHTML the iTailleHotspotsHTML to set
      */
     public void setiTailleHotspotsHTML(int iTailleHotspotsHTML) {
         this.iTailleHotspotsHTML = iTailleHotspotsHTML;
+    }
+
+    /**
+     * Définit la valeur de iTailleHotspotsPDF.
+     *
+     * @param iTailleHotspotsPDF the iTailleHotspotsPDF to set
+     */
+    public void setiTailleHotspotsPDF(int iTailleHotspotsPDF) {
+        this.iTailleHotspotsPDF = iTailleHotspotsPDF;
     }
 
     /**
@@ -17128,10 +17563,24 @@ public class GestionnaireInterfaceController {
     }
 
     /**
+     * @return le type d'animation par défaut pour les hotspots PDF
+     */
+    public String getStrTypeAnimationPDFDefaut() {
+        return strTypeAnimationPDFDefaut;
+    }
+
+    /**
      * @param strTypeAnimationHTMLDefaut le type d'animation par défaut à définir
      */
     public void setStrTypeAnimationHTMLDefaut(String strTypeAnimationHTMLDefaut) {
         this.strTypeAnimationHTMLDefaut = strTypeAnimationHTMLDefaut;
+    }
+
+    /**
+     * @param strTypeAnimationPDFDefaut le type d'animation par défaut à définir
+     */
+    public void setStrTypeAnimationPDFDefaut(String strTypeAnimationPDFDefaut) {
+        this.strTypeAnimationPDFDefaut = strTypeAnimationPDFDefaut;
     }
 
     /**
@@ -17180,12 +17629,30 @@ public class GestionnaireInterfaceController {
     }
 
     /**
+     * Retourne la valeur de bHotspotsPDFAgrandisDefaut.
+     *
+     * @return the bHotspotsPDFAgrandisDefaut
+     */
+    public boolean isbHotspotsPDFAgrandisDefaut() {
+        return bHotspotsPDFAgrandisDefaut;
+    }
+
+    /**
      * Définit la valeur de bHotspotsHTMLAgrandisDefaut.
      *
      * @param bHotspotsHTMLAgrandisDefaut the bHotspotsHTMLAgrandisDefaut to set
      */
     public void setbHotspotsHTMLAgrandisDefaut(boolean bHotspotsHTMLAgrandisDefaut) {
         this.bHotspotsHTMLAgrandisDefaut = bHotspotsHTMLAgrandisDefaut;
+    }
+
+    /**
+     * Définit la valeur de bHotspotsPDFAgrandisDefaut.
+     *
+     * @param bHotspotsPDFAgrandisDefaut the bHotspotsPDFAgrandisDefaut to set
+     */
+    public void setbHotspotsPDFAgrandisDefaut(boolean bHotspotsPDFAgrandisDefaut) {
+        this.bHotspotsPDFAgrandisDefaut = bHotspotsPDFAgrandisDefaut;
     }
 
     /**
@@ -17225,6 +17692,13 @@ public class GestionnaireInterfaceController {
      */
     public Color getCouleurHotspotsHTML() {
         return couleurHotspotsHTML;
+    }
+
+    /**
+     * @return la couleur des hotspots PDF
+     */
+    public Color getCouleurHotspotsPDF() {
+        return couleurHotspotsPDF;
     }
 
     /**

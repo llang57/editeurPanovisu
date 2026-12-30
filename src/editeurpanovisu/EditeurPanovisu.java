@@ -11,9 +11,11 @@ import com.drew.metadata.Directory;
 import com.drew.metadata.Metadata;
 import static editeurpanovisu.GestionnaireInterfaceController.strNomfichierHS;
 import static editeurpanovisu.GestionnaireInterfaceController.strNomfichierHSHTML;
+import static editeurpanovisu.GestionnaireInterfaceController.strNomfichierHSPDF;
 import static editeurpanovisu.GestionnaireInterfaceController.strNomfichierHSImage;
 import static editeurpanovisu.GestionnaireInterfaceController.strTypeHS;
 import static editeurpanovisu.GestionnaireInterfaceController.strTypeHSHTML;
+import static editeurpanovisu.GestionnaireInterfaceController.strTypeHSPDF;
 import static editeurpanovisu.GestionnaireInterfaceController.strTypeHSImage;
 import editeurpanovisu.util.SvgIconLoader;
 import java.awt.MouseInfo;
@@ -2237,7 +2239,7 @@ public class EditeurPanovisu extends Application {
                                     // Fallback sur l'image globale si pas d'image personnalisée
                                     imgSource = getGestionnaireInterface()
                                             .getWiNouveauxBoutons()[getGestionnaireInterface()
-                                                    .getiNombreImagesBouton()];
+                                                    .getiNombreImagesBouton() + (hs.isPDF() ? 1 : 0)];
                                     System.out.println("⚠️ Hotspot HTML " + iPano + "." + iHS
                                             + " : utilisation image globale (pas d'image personnalisée)");
                                 } else {
@@ -2419,6 +2421,16 @@ public class EditeurPanovisu extends Application {
                         false, 0.f);
             } else {
                 copieFichierRepertoire(fichierIcone(TypeIcone.HTML, strNomfichierHSHTML).getAbsolutePath(),
+                        fileHotspotsRepert.getAbsolutePath() + File.separator);
+            }
+            if (!strTypeHSPDF.equals("gif")) {
+                ReadWriteImage.writePng(
+                        getGestionnaireInterface().getWiNouveauxBoutons()[getGestionnaireInterface()
+                                .getiNombreImagesBouton() + 1],
+                        fileHotspotsRepert.getAbsolutePath() + File.separator + "hotspotPDF.png",
+                        false, 0.f);
+            } else {
+                copieFichierRepertoire(fichierIcone(TypeIcone.PDF, strNomfichierHSPDF).getAbsolutePath(),
                         fileHotspotsRepert.getAbsolutePath() + File.separator);
             }
 
@@ -3057,17 +3069,19 @@ public class EditeurPanovisu extends Application {
                             + "           type=\"" + (HS.isPDF() ? "pdf" : "html") + "\"\n"
                             + "           long=\"" + longit + "\"\n"
                             + "           lat=\"" + HS.getLatitude() + "\"\n"
-                            + "           tailleHS=\"" + getGestionnaireInterface().getiTailleHotspotsHTML() + "px\"\n";
+                            + "           tailleHS=\"" + (HS.isPDF() ? getGestionnaireInterface().getiTailleHotspotsPDF()
+                                    : getGestionnaireInterface().getiTailleHotspotsHTML()) + "px\"\n";
 
                     // Utiliser l'icône colorée personnalisée si disponible
                     if (HS.getStrFichierImage() != null && !HS.getStrFichierImage().isEmpty()) {
                         strContenuFichier += "           image=\"panovisu/images/hotspots/" + HS.getStrFichierImage()
                                 + "\"\n";
-                    } else if (!strTypeHSHTML.equals("gif")) {
-                        strContenuFichier += "           image=\"panovisu/images/hotspots/hotspotHTML.png\"\n";
+                    } else if (!(HS.isPDF() ? strTypeHSPDF : strTypeHSHTML).equals("gif")) {
+                        strContenuFichier += "           image=\"panovisu/images/hotspots/"
+                                + (HS.isPDF() ? "hotspotPDF.png" : "hotspotHTML.png") + "\"\n";
                     } else {
-                        String strNomHSGif = strNomfichierHSHTML
-                                .substring(strNomfichierHSHTML.lastIndexOf(File.separator) + 1);
+                        String strNomGif = HS.isPDF() ? strNomfichierHSPDF : strNomfichierHSHTML;
+                        String strNomHSGif = strNomGif.substring(strNomGif.lastIndexOf(File.separator) + 1);
                         strContenuFichier += "           image=\"panovisu/images/hotspots/" + strNomHSGif + "\"\n";
                     }
                     strContenuFichier += "           url=\"" + strUrlHTML + "\"\n"
@@ -4752,6 +4766,7 @@ public class EditeurPanovisu extends Application {
         noms.get(TypeIcone.PANORAMIQUE).add(getGestionnaireInterface().getStrStyleHotSpots());
         noms.get(TypeIcone.PHOTO).add(getGestionnaireInterface().getStrStyleHotSpotImages());
         noms.get(TypeIcone.HTML).add(getGestionnaireInterface().getStrStyleHotSpotHTML());
+        noms.get(TypeIcone.PDF).add(getGestionnaireInterface().getStrStyleHotSpotPDF());
         noms.get(TypeIcone.BOUSSOLE).add(getGestionnaireInterface().getStrImageBoussole());
         for (int i = 0; i < getiNombrePanoramiques(); i++) {
             Panoramique pano = getPanoramiquesProjet()[i];
@@ -4762,7 +4777,7 @@ public class EditeurPanovisu extends Application {
                 ajouteNom(noms.get(TypeIcone.PHOTO), pano.getHotspotImage(j).getStrNomIconeSource());
             }
             for (int j = 0; j < pano.getNombreHotspotHTML(); j++) {
-                ajouteNom(noms.get(TypeIcone.HTML), pano.getHotspotHTML(j).getStrNomIconeSource());
+                ajouteNom(noms.get(typeDe(pano.getHotspotHTML(j))), pano.getHotspotHTML(j).getStrNomIconeSource());
             }
         }
         return noms;
@@ -4837,7 +4852,8 @@ public class EditeurPanovisu extends Application {
 
     private static TypeIcone typeDe(Object hotspot) {
         return hotspot instanceof HotspotImage ? TypeIcone.PHOTO
-                : hotspot instanceof HotspotHTML ? TypeIcone.HTML : TypeIcone.PANORAMIQUE;
+                : hotspot instanceof HotspotHTML hs ? hs.isPDF() ? TypeIcone.PDF : TypeIcone.HTML
+                : TypeIcone.PANORAMIQUE;
     }
 
     /**
@@ -7627,7 +7643,7 @@ public class EditeurPanovisu extends Application {
             for (int j = 0; j < pano.getNombreHotspotHTML(); j++) {
                 HotspotHTML hs = pano.getHotspotHTML(j);
                 if (estPersonnalise(hs.getStrCouleurPerso(), hs.getStrNomIconeSource())) {
-                    reconstruireIconeHotspot(hs, i, j, "hsHTML", strNomfichierHSHTML);
+                    reconstruireIconeHotspot(hs, i, j, "hsHTML", hs.isPDF() ? strNomfichierHSPDF : strNomfichierHSHTML);
                 }
             }
         }
@@ -7722,8 +7738,9 @@ public class EditeurPanovisu extends Application {
                     couleurGenerique = getGestionnaireInterface().getCouleurHotspots();
                 } else if (hotspot instanceof HotspotImage) {
                     couleurGenerique = getGestionnaireInterface().getCouleurHotspotsPhoto();
-                } else if (hotspot instanceof HotspotHTML) {
-                    couleurGenerique = getGestionnaireInterface().getCouleurHotspotsHTML();
+                } else if (hotspot instanceof HotspotHTML hs) {
+                    couleurGenerique = hs.isPDF() ? getGestionnaireInterface().getCouleurHotspotsPDF()
+                            : getGestionnaireInterface().getCouleurHotspotsHTML();
                 } else {
                     return;
                 }

@@ -3,8 +3,10 @@ package editeurpanovisu;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.FutureTask;
 import java.util.concurrent.TimeUnit;
 import javafx.application.Platform;
+import javafx.scene.paint.Color;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -45,5 +47,54 @@ class IconesModeleInterfaceTest {
         assertEquals("png", GestionnaireInterfaceController.strTypeHS);
         assertEquals(Set.of("absente-00000000.png", "../x.png"), GestionnaireInterfaceController.videIconesManquantes());
         assertEquals(Set.of(), GestionnaireInterfaceController.videIconesManquantes());
+    }
+
+    @Test
+    @DisplayName("rubrique PDF : réglages relus, puis valeurs par défaut pour un projet qui n'en a pas")
+    void reglagesPDF() {
+        GestionnaireInterfaceController gi = new GestionnaireInterfaceController();
+        gi.setTemplate(List.of("styleHotspotPDF=pdf5.png", "tailleHotspotsPDF=40", "couleurHotspotsPDF=1565c0"));
+        assertEquals("pdf5.png", gi.getStrStyleHotSpotPDF());
+        assertEquals(40, gi.getiTailleHotspotsPDF());
+        assertEquals(Color.web("#1565c0"), gi.getCouleurHotspotsPDF());
+
+        gi.setTemplate(List.of("styleHotspotHTML=html1.png"));
+        assertEquals("pdf1.png", gi.getStrStyleHotSpotPDF());
+        assertEquals("pdf1.png", GestionnaireInterfaceController.strNomfichierHSPDF);
+        assertEquals(25, gi.getiTailleHotspotsPDF());
+        assertEquals(Color.web("#c62828"), gi.getCouleurHotspotsPDF());
+
+        gi.setTemplate(List.of("styleHotspotPDF=../x.png"));
+        assertEquals("pdf1.png", gi.getStrStyleHotSpotPDF());
+        GestionnaireInterfaceController.videIconesManquantes();
+    }
+
+    @Test
+    @DisplayName("« Appliquer à tous » : les hotspots HTML et PDF ne se mélangent pas")
+    void appliqueATousSepare() throws Exception {
+        Panoramique pano = new Panoramique();
+        HotspotHTML html = new HotspotHTML();
+        HotspotHTML pdf = new HotspotHTML();
+        pdf.setStrFichierPDF("plan.pdf");
+        pano.addHotspotHTML(html);
+        pano.addHotspotHTML(pdf);
+        FutureTask<Void> surLeFilJavaFX = new FutureTask<>(() -> {
+            Panoramique avant = EditeurPanovisu.getPanoramiquesProjet()[0];
+            int nombreAvant = EditeurPanovisu.getiNombrePanoramiques();
+            try {
+                EditeurPanovisu.getPanoramiquesProjet()[0] = pano;
+                EditeurPanovisu.setiNombrePanoramiques(1);
+                GestionnaireInterfaceController.appliqueATous(true, hs -> hs.setStrNomIconeSource("pdf2.png"));
+                GestionnaireInterfaceController.appliqueATous(false, hs -> hs.setStrNomIconeSource("html2.png"));
+            } finally {
+                EditeurPanovisu.getPanoramiquesProjet()[0] = avant;
+                EditeurPanovisu.setiNombrePanoramiques(nombreAvant);
+            }
+            return null;
+        });
+        Platform.runLater(surLeFilJavaFX);
+        surLeFilJavaFX.get(30, TimeUnit.SECONDS);
+        assertEquals("html2.png", html.getStrNomIconeSource());
+        assertEquals("pdf2.png", pdf.getStrNomIconeSource());
     }
 }
