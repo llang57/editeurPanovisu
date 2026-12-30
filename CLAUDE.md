@@ -2,12 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Current State (2026-12-28)
+## Current State (2026-12-30)
 
-**v3.4.21 is released** (tag on `c46adaf2`, build 3752; Windows, macOS and Linux files published). It contains
-#13 (icon import), #19 (movable projects, ZIP export/import), the redesigned toolbar and legend, and the fix for
-hotspot colours lost in the generated tour. The older `feat/*` branches are merged; #15 is
-in master, to be released.
+**v3.4.22 is released** (tag on `fafd9915`, build 3755; Windows, macOS and Linux files published). It contains #15
+(PDF hotspot) and saves the default hotspot animation and hover zoom with the project. Nothing is in progress.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -15,7 +13,7 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 |---|---------|--------|
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
-| 15 | PDF hotspot | Merged into master (2026-12-30), not released yet. Reply to the discussion after the release |
+| 15 | PDF hotspot | Released in 3.4.22. Reply to the discussion still to be posted |
 | **14** | **Custom page header and footer** | Next |
 
 **#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
@@ -70,6 +68,13 @@ Do **not** use `mvn jpackage:jpackage`: the `jpackage-maven-plugin` block in `po
 `<mainJar>editeurPanovisu-3.3.2-SNAPSHOT.jar</mainJar>` and `<appVersion>2.0.0</appVersion>`, so it
 fails on any current build.
 
+### Two build traps
+
+- **`target/` is shared with VS Code**: its Java extension rebuilds there while Maven runs, so classes can vanish after a
+  `clean` ("cannot find symbol", or 0 tests run). Build a `git archive` copy in another folder to be sure of a result.
+- **No very long `.append()` chain**: javac overflows its stack on GitHub's Linux runner (it happened in
+  `strGetTemplate()`). To check, compile with `MAVEN_OPTS=-Xss600k`.
+
 ### Maven Profiles
 
 | Profile | Use |
@@ -83,7 +88,7 @@ fails on any current build.
 
 Maven's `initialize` phase runs `increment-build.ps1` (profile `windows`) or `increment-build.sh`
 (profile `unix`) — selected automatically by OS family. The script:
-- Reads / increments `build.num` (3752 at v3.4.21)
+- Reads / increments `build.num` (3755 at v3.4.22)
 - Rewrites `build.numero=` in `src/editeurpanovisu/i18n/PanoVisu.properties`
 - Rewrites `Application.buildnumber=` in `src/project.properties`
 
@@ -304,7 +309,7 @@ mvn test -Dtest=OrdrePanoramiqueDimensionTest   # one class
 classes into the shipped JAR. The `default-compile` execution therefore excludes `test/**`. Change
 one without the other and tests either fail to compile or get shipped.
 
-76 tests at v3.4.21. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
+87 tests at v3.4.22. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
 `ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
 These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
