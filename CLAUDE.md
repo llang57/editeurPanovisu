@@ -12,17 +12,10 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 
 | # | Request | Status |
 |---|---------|--------|
-| 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies to PhotoDidacte (Jorge) drafted on 2026-12-28 for the maintainer to post: check the discussions |
+| 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
-| **15** | **PDF hotspot** | **Next, design not started** |
+| **15** | **PDF hotspot** | **Design approved, plan written (2026-12-30), code not started**: `docs/superpowers/{specs,plans}/2026-12-30-hotspot-pdf*` |
 | 14 | Custom page header and footer | After #15 |
-
-**#15, first analysis.** Show a PDF the way an HTML page is shown: pick the file, copy it into the tour, choose
-left / centre / right. The HTML hotspot already opens an `<iframe>` with a width and a position (`afficheHTML` in
-`panovisu.js`, model `HotspotHTML`), so a PDF could be a third kind of content next to the internal page and the
-external URL. The PDF must also follow the project (`ReferencesProjet`, `ArchiveProjet`). Open decision: phones,
-Android above all, often display a PDF badly in a frame. Suggested: add an "open the PDF" button first, rather
-than embed a full viewer.
 
 **#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
 Larger and riskier: the panorama fills the page today, so full screen, phones and the placement of the bars,
