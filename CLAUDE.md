@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **v3.4.21 is released** (tag on `c46adaf2`, build 3752; Windows, macOS and Linux files published). It contains
 #13 (icon import), #19 (movable projects, ZIP export/import), the redesigned toolbar and legend, and the fix for
-hotspot colours lost in the generated tour. The older `feat/*` branches are merged; only `feat/hotspot-pdf` (#15) is
-in progress.
+hotspot colours lost in the generated tour. The older `feat/*` branches are merged; #15 is
+in master, to be released.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -15,8 +15,8 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 |---|---------|--------|
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
-| **15** | **PDF hotspot** | Done on the branch `feat/hotspot-pdf` (2026-12-30); the maintainer must test it, with a real phone, before the merge |
-| 14 | Custom page header and footer | After #15 |
+| 15 | PDF hotspot | Merged into master (2026-12-30), not released yet. Reply to the discussion after the release |
+| **14** | **Custom page header and footer** | Next |
 
 **#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
 Larger and riskier: the panorama fills the page today, so full screen, phones and the placement of the bars,
