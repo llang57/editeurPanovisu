@@ -8727,20 +8727,15 @@ public class EditeurPanovisu extends Application {
         for (io = 0; io < getPanoramiquesProjet()[iNumPano].getNombreHotspotHTML(); io++) {
             Label lblSep = new Label(" ");
             int iNum = io;
+            HotspotHTML hsPanneau = getPanoramiquesProjet()[iNumPano].getHotspotHTML(io);
             VBox vbPanneauHS = new VBox();
             Pane paneHsHtml = new Pane(vbPanneauHS);
             Timeline timBouge = new Timeline(
                     new KeyFrame(Duration.millis(500), (@SuppressWarnings("unused") ActionEvent event) -> {
                         Circle c1 = (Circle) panePanoramique.lookup("#html" + iNum);
                         if (c1 != null) {
-
-                            if (c1.getFill() == Color.DARKGREEN) {
-                                c1.setFill(Color.YELLOWGREEN);
-                                c1.setStroke(Color.DARKGREEN);
-                            } else {
-                                c1.setFill(Color.DARKGREEN);
-                                c1.setStroke(Color.YELLOWGREEN);
-                            }
+                            colorePointHTML(c1, hsPanneau,
+                                    c1.getFill() == Color.DARKGREEN || c1.getFill() == Color.CRIMSON);
                         }
                     }));
             timBouge.setCycleCount(Timeline.INDEFINITE);
@@ -8752,13 +8747,12 @@ public class EditeurPanovisu extends Application {
                 timBouge.pause();
                 Circle c1 = (Circle) panePanoramique.lookup("#html" + iNum);
                 if (c1 != null) {
-                    c1.setFill(Color.DARKGREEN);
-                    c1.setStroke(Color.YELLOWGREEN);
+                    colorePointHTML(c1, hsPanneau, false);
                 }
             });
             paneHsHtml.setStyle("-fx-border-color : #777777;-fx-border-width : 1px;-fx-border-radius : 3px;");
             paneHsHtml.setId("HSHTML" + io);
-            lblPoint = new Label("Hotspot HTML #" + (io + 1));
+            lblPoint = new Label("Hotspot " + nomHotspotHTML(getPanoramiquesProjet()[iNumPano], io));
             lblPoint.setPadding(new Insets(5, 10, 5, 5));
             lblPoint.getStyleClass().add("titreOutil");
             Separator sepHS = new Separator(Orientation.HORIZONTAL);
@@ -8840,13 +8834,12 @@ public class EditeurPanovisu extends Application {
             ivApercuCouleurHTML.setFitWidth(32);
             ivApercuCouleurHTML.setFitHeight(32);
             ivApercuCouleurHTML.setPreserveRatio(true);
-            ivApercuCouleurHTML.setTranslateX(180);
 
             // Charger l'image du hotspot HTML - utiliser l'icône source si disponible
             String nomIconeSourceHTML = getPanoramiquesProjet()[iNumPano].getHotspotHTML(io).getStrNomIconeSource();
             String strNomHotspotHTML = (nomIconeSourceHTML != null && !nomIconeSourceHTML.isEmpty())
                     ? nomIconeSourceHTML
-                    : strNomfichierHSHTML;
+                    : hsPanneau.isPDF() ? strNomfichierHSPDF : strNomfichierHSHTML;
 
             // DEBUG
             System.out.println("🎨 DEBUG aperçu HotspotHTML #" + io + ":");
@@ -8854,11 +8847,11 @@ public class EditeurPanovisu extends Application {
             System.out.println("  - strNomfichierHSHTML: " + strNomfichierHSHTML);
             System.out.println("  - strNomHotspotHTML utilisé: " + strNomHotspotHTML);
 
-            String strTypeHotspotHTML = strTypeHSHTML;
+            String strTypeHotspotHTML = hsPanneau.isPDF() ? strTypeHSPDF : strTypeHSHTML;
             Image imgHotspotHTMLOriginal = null;
             if (strTypeHotspotHTML != null && !strTypeHotspotHTML.equals("gif")) {
                 try {
-                    File fileHotspotHTML = fichierIcone(TypeIcone.HTML, strNomHotspotHTML);
+                    File fileHotspotHTML = fichierIcone(typeDe(hsPanneau), strNomHotspotHTML);
                     if (fileHotspotHTML.exists()) {
                         imgHotspotHTMLOriginal = new Image("file:" + fileHotspotHTML.getAbsolutePath());
                     }
@@ -8873,6 +8866,8 @@ public class EditeurPanovisu extends Application {
 
             // Initialiser la couleur depuis le hotspot
             String couleurPersoHTML = getPanoramiquesProjet()[iNumPano].getHotspotHTML(io).getStrCouleurPerso();
+            Color couleurDefautHTML = hsPanneau.isPDF() ? getGestionnaireInterface().getCouleurHotspotsPDF()
+                    : Color.GREEN;
             Color couleurInitialeHTML;
             if (couleurPersoHTML != null && !couleurPersoHTML.isEmpty()) {
                 String[] couleurParts = couleurPersoHTML.split(";");
@@ -8883,13 +8878,13 @@ public class EditeurPanovisu extends Application {
                         double brightness = Double.parseDouble(couleurParts[2]);
                         couleurInitialeHTML = Color.hsb(hue, saturation, brightness);
                     } catch (NumberFormatException e) {
-                        couleurInitialeHTML = Color.GREEN; // Couleur par défaut pour HTML
+                        couleurInitialeHTML = couleurDefautHTML;
                     }
                 } else {
-                    couleurInitialeHTML = Color.GREEN;
+                    couleurInitialeHTML = couleurDefautHTML;
                 }
             } else {
-                couleurInitialeHTML = Color.GREEN; // Couleur par défaut pour HTML
+                couleurInitialeHTML = couleurDefautHTML;
             }
             cpCouleurPersoHTML.setValue(couleurInitialeHTML);
 
@@ -8931,31 +8926,15 @@ public class EditeurPanovisu extends Application {
 
             vbPanneauHS.getChildren().addAll(lblPoint, sepHS, lblTexteHS, tfTexteHS, lblTypeAnimationHTML,
                     cbTypeAnimationHTML, cbAgranditHTML, lblCouleurPersoHTML, hboxCouleurHTML);
-            Button btnEditeHSHTML = new Button(rbLocalisation.getString("main.editeHTML"));
-            btnEditeHSHTML.setPrefWidth(80);
+            Button btnEditeHSHTML = new Button(rbLocalisation.getString(
+                    hsPanneau.isPDF() ? "main.editePDF" : "main.editeHTML"));
+            btnEditeHSHTML.setPrefWidth(100);
             btnEditeHSHTML.setTranslateX(paneHsHtml.getPrefWidth() - btnEditeHSHTML.getPrefWidth() - 10);
             vbPanneauHS.getChildren().addAll(btnEditeHSHTML);
-            btnEditeHSHTML
-                    .setOnAction((e) -> {
-                        EditeurHTML editHTML = new EditeurHTML();
-                        HotspotHTML HS = getPanoramiquesProjet()[iNumPano].getHotspotHTML(iNum);
-                        editHTML.setHsHTML(HS);
-                        Rectangle2D tailleEcran = Screen.getPrimary().getBounds();
-                        int iHauteur = (int) tailleEcran.getHeight() - 100;
-                        int iLargeur = (int) tailleEcran.getWidth() - 100;
-                        editHTML.affiche(iLargeur, iHauteur);
-                        editHTML.addPropertyChangeListener("bValide", (ev) -> {
-                            if (ev.getNewValue().toString().equals("true")) {
-                                getPanoramiquesProjet()[iNumPano].setHotspotHTML(editHTML.getHsHTML(), iNum);
-                                dejaCharge = false;
-                                retireAffichageHotSpots();
-                                Pane affHS1 = paneAffichageHS(strListePano(), iNumPano);
-                                affHS1.setId("labels");
-                                vbVisuHotspots.getChildren().add(affHS1);
-                            }
-                        });
-
-                    });
+            btnEditeHSHTML.setOnAction((e) -> editeHotspotHTML(iNumPano, iNum));
+            if (hsPanneau.isPDF()) {
+                btnEditeHSHTML.setTooltip(new Tooltip(hsPanneau.getStrFichierPDF()));
+            }
 
             vbHotspots.getChildren().addAll(paneHsHtml, lblSep);
             paneHsHtml.setPrefHeight(260);
@@ -9084,6 +9063,7 @@ public class EditeurPanovisu extends Application {
                 elementLegende(pointLegende(Color.YELLOW, Color.RED), "main.legendeHS"),
                 elementLegende(pointLegende(Color.BLUE, Color.YELLOW), "main.legendeHSImage"),
                 elementLegende(pointLegende(Color.GREEN, Color.YELLOW), "main.legendeHSHTML"),
+                elementLegende(pointLegende(Color.CRIMSON, Color.WHITE), "main.legendeHSPDF"),
                 elementLegende(croix, "main.legendePoV"),
                 elementLegende(nord, "main.legendeNord"));
 
@@ -9608,18 +9588,17 @@ public class EditeurPanovisu extends Application {
         double hauteur = ivImagePanoramique.getFitHeight();
         double X = (longitude + 180.0d) * largeur / 360.0d + ivImagePanoramique.getLayoutX();
         double Y = (90.0d - latitude) * hauteur / 180.0d;
+        HotspotHTML hs = getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(i);
         Circle circPoint = new Circle(X, Y, 5);
-        circPoint.setFill(Color.DARKGREEN);
-        circPoint.setStroke(Color.YELLOWGREEN);
+        colorePointHTML(circPoint, hs, false);
         circPoint.setId("html" + i);
         circPoint.setCursor(Cursor.DEFAULT);
         panePanoramique.getChildren().add(circPoint);
-        Tooltip tltpHSImage = new Tooltip("HTML #" + (i + 1));
+        Tooltip tltpHSImage = new Tooltip(nomHotspotHTML(getPanoramiquesProjet()[getiPanoActuel()], i));
         tltpHSImage.setStyle(getStrTooltipStyle());
         Tooltip.install(circPoint, tltpHSImage);
         circPoint.setOnDragDetected((mouseEvent1) -> {
-            circPoint.setFill(Color.YELLOWGREEN);
-            circPoint.setStroke(Color.DARKGREEN);
+            colorePointHTML(circPoint, hs, true);
             bDragDrop = true;
             mouseEvent1.consume();
 
@@ -9646,9 +9625,6 @@ public class EditeurPanovisu extends Application {
 
         });
         circPoint.setOnMouseReleased((mouseEvent1) -> {
-            String strPoint = circPoint.getId();
-            strPoint = strPoint.substring(4, strPoint.length());
-            int iNumeroPoint = Integer.parseInt(strPoint);
             double X1 = mouseEvent1.getSceneX();
             double Y1 = mouseEvent1.getY(); // Coordonnées locales du panePanoramique
             double mouseX = X1 - ivImagePanoramique.getLayoutX();
@@ -9671,67 +9647,25 @@ public class EditeurPanovisu extends Application {
             String strLong, strLat;
             longit = 360.0f * mouseX / larg - 180;
             lat = 90.0d - (mouseY / ivImagePanoramique.getFitHeight()) * 180.0f;
-            getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNumeroPoint).setLatitude(lat);
-            getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNumeroPoint).setLongitude(longit);
-            circPoint.setFill(Color.DARKGREEN);
-            circPoint.setStroke(Color.YELLOWGREEN);
+            hs.setLatitude(lat);
+            hs.setLongitude(longit);
+            colorePointHTML(circPoint, hs, false);
+            marqueModifie();
             mouseEvent1.consume();
 
         });
 
         circPoint.setOnMouseClicked((mouseEvent1) -> {
-            String strPoint = circPoint.getId();
-            strPoint = strPoint.substring(4, strPoint.length());
-            int iNum = Integer.parseInt(strPoint);
-            Node nodePointImage;
-            nodePointImage = (Node) panePanoramique.lookup("#html" + strPoint);
-
             if (mouseEvent1.isControlDown()) {
                 valideHS();
-                setbDejaSauve(false);
-                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
-                panePanoramique.getChildren().remove(nodePointImage);
-
-                for (int io = iNum + 1; io < getiNumImages(); io++) {
-                    nodePointImage = (Node) panePanoramique.lookup("#html" + Integer.toString(io));
-                    nodePointImage.setId("img" + Integer.toString(io - 1));
-                }
-                /**
-                 * on retire les anciennes indication de HS
-                 */
-                retireAffichageHotSpots();
-                setiNumHTML(getiNumHTML() - 1);
-                getPanoramiquesProjet()[getiPanoActuel()].removeHotspotHTML(iNum);
-                /**
-                 * On les crée les nouvelles
-                 */
-                ajouteAffichageHotspots();
-                mouseEvent1.consume();
+                getPanoramiquesProjet()[getiPanoActuel()].removeHotspotHTML(i);
+                hotspotsHTMLModifies();
+            } else if (bDragDrop) {
+                bDragDrop = false;
             } else {
-                if (!bDragDrop) {
-                    EditeurHTML editHTML = new EditeurHTML();
-                    HotspotHTML HS = getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNum);
-                    editHTML.setHsHTML(HS);
-                    Rectangle2D tailleEcran = Screen.getPrimary().getBounds();
-                    int iHauteur = (int) tailleEcran.getHeight() - 100;
-                    int iLargeur = (int) tailleEcran.getWidth() - 100;
-                    editHTML.affiche(iLargeur, iHauteur);
-                    editHTML.addPropertyChangeListener("bValide", (ev) -> {
-                        if (ev.getNewValue().toString().equals("true")) {
-                            getPanoramiquesProjet()[getiPanoActuel()].setHotspotHTML(editHTML.getHsHTML(), iNum);
-                            dejaCharge = false;
-                            retireAffichageHotSpots();
-                            Pane affHS1 = paneAffichageHS(strListePano(), getiPanoActuel());
-                            affHS1.setId("labels");
-                            vbVisuHotspots.getChildren().add(affHS1);
-                        }
-                    });
-                } else {
-                    bDragDrop = false;
-                }
-                mouseEvent1.consume();
+                editeHotspotHTML(getiPanoActuel(), i);
             }
-
+            mouseEvent1.consume();
         });
     }
 
@@ -10406,7 +10340,7 @@ public class EditeurPanovisu extends Application {
             circPoint.setId("html" + getiNumHTML());
             circPoint.setCursor(Cursor.DEFAULT);
             panePanoramique.getChildren().add(circPoint);
-            Tooltip tltpImage = new Tooltip("HTML n° " + (getiNumHTML() + 1));
+            Tooltip tltpImage = new Tooltip("HTML");
             tltpImage.setStyle(getStrTooltipStyle());
             Tooltip.install(circPoint, tltpImage);
             EditeurHTML editHTML = new EditeurHTML();
@@ -10424,8 +10358,9 @@ public class EditeurPanovisu extends Application {
 
             editHTML.addPropertyChangeListener("bValide", (e) -> {
                 if (e.getNewValue().toString().equals("true")) {
-                    setiNumHTML(getiNumHTML() + 1);
+                    panePanoramique.getChildren().remove(circPoint);
                     getPanoramiquesProjet()[getiPanoActuel()].addHotspotHTML(editHTML.getHsHTML());
+                    redessinePointsHTML();
                     retireAffichageHotSpots();
                     dejaCharge = false;
                     Pane affHS1 = paneAffichageHS(strListePano(), getiPanoActuel());
@@ -10436,136 +10371,95 @@ public class EditeurPanovisu extends Application {
             });
             editHTML.addPropertyChangeListener("bAnnule", (e) -> {
                 if (e.getNewValue().toString().equals("true")) {
-                    String strPoint = circPoint.getId();
-                    strPoint = strPoint.substring(4, strPoint.length());
-                    Node nodeImage = (Node) panePanoramique.lookup("#html" + strPoint);
-                    panePanoramique.getChildren().remove(nodeImage);
+                    panePanoramique.getChildren().remove(circPoint);
                 }
             });
-
-            valideHS();
-            circPoint.setOnDragDetected((mouseEvent1) -> {
-                circPoint.setFill(Color.YELLOWGREEN);
-                circPoint.setStroke(Color.DARKGREEN);
-                bDragDrop = true;
-                mouseEvent1.consume();
-
-            });
-            circPoint.setOnMouseDragged((mouseEvent1) -> {
-                double XX = mouseEvent1.getX() - ivImagePanoramique.getLayoutX();
-                if (XX < 0) {
-                    XX = 0;
-                }
-                if (XX > ivImagePanoramique.getFitWidth()) {
-                    XX = ivImagePanoramique.getFitWidth();
-                }
-                circPoint.setCenterX(XX + ivImagePanoramique.getLayoutX());
-                double YY = mouseEvent1.getY();
-                if (YY < 0) {
-                    YY = 0;
-                }
-                if (YY > ivImagePanoramique.getFitHeight()) {
-                    YY = ivImagePanoramique.getFitHeight();
-                }
-                circPoint.setCenterY(YY);
-                afficheLoupe(XX, YY);
-                mouseEvent1.consume();
-
-            });
-            circPoint.setOnMouseReleased((mouseEvent1) -> {
-                setbDejaSauve(false);
-                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
-                String strPoint = circPoint.getId();
-                strPoint = strPoint.substring(4, strPoint.length());
-                int iNumeroPoint = Integer.parseInt(strPoint);
-                double X1 = mouseEvent1.getSceneX();
-                double Y1 = mouseEvent1.getY(); // Coordonnées locales du panePanoramique
-                double mouseX1 = X1 - ivImagePanoramique.getLayoutX();
-                if (mouseX1 < 0) {
-                    mouseX1 = 0;
-                }
-                if (mouseX1 > ivImagePanoramique.getFitWidth()) {
-                    mouseX1 = ivImagePanoramique.getFitWidth();
-                }
-
-                double mouseY1 = Y1; // Y déjà en coordonnées locales
-                if (mouseY1 < 0) {
-                    mouseY1 = 0;
-                }
-                if (mouseY1 > ivImagePanoramique.getFitHeight()) {
-                    mouseY1 = ivImagePanoramique.getFitHeight();
-                }
-
-                double longit, lat;
-                double larg = ivImagePanoramique.getFitWidth();
-                longit = 360.0f * mouseX1 / larg - 180;
-                lat = 90.0d - (mouseY1 / ivImagePanoramique.getFitHeight()) * 180.0f;
-                getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNumeroPoint).setLatitude(lat);
-                getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNumeroPoint).setLongitude(longit);
-                circPoint.setFill(Color.DARKGREEN);
-                circPoint.setStroke(Color.YELLOWGREEN);
-                mouseEvent1.consume();
-
-            });
-
-            circPoint.setOnMouseClicked((mouseEvent1) -> {
-                String strPoint = circPoint.getId();
-                strPoint = strPoint.substring(4, strPoint.length());
-                int iNum = Integer.parseInt(strPoint);
-                if (mouseEvent1.isControlDown()) {
-                    setbDejaSauve(false);
-                    getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
-                    Node nodeImage;
-                    nodeImage = (Node) panePanoramique.lookup("#html" + strPoint);
-                    panePanoramique.getChildren().remove(nodeImage);
-
-                    for (int io = iNum + 1; io < getiNumHTML(); io++) {
-                        nodeImage = (Node) panePanoramique.lookup("#html" + Integer.toString(io));
-                        nodeImage.setId("html" + Integer.toString(io - 1));
-                    }
-                    /**
-                     * on retire les anciennes indication de HS
-                     */
-                    retireAffichageHotSpots();
-                    setiNumHTML(getiNumHTML() - 1);
-                    getPanoramiquesProjet()[getiPanoActuel()].removeHotspotHTML(iNum);
-                    /**
-                     * On les crée les nouvelles
-                     */
-                    ajouteAffichageHotspots();
-                } else {
-                    if (!bDragDrop) {
-                        setbDejaSauve(false);
-                        getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
-
-                        EditeurHTML editHTML1 = new EditeurHTML();
-                        HotspotHTML HS1 = getPanoramiquesProjet()[getiPanoActuel()].getHotspotHTML(iNum);
-                        editHTML1.setHsHTML(HS1);
-                        Rectangle2D tailleEcran1 = Screen.getPrimary().getBounds();
-                        int iHauteur1 = (int) tailleEcran1.getHeight() - 100;
-                        int iLargeur1 = (int) tailleEcran1.getWidth() - 100;
-                        editHTML1.affiche(iLargeur1, iHauteur1);
-                        editHTML1.addPropertyChangeListener("bValide", (ev) -> {
-                            if (ev.getNewValue().toString().equals("true")) {
-                                getPanoramiquesProjet()[getiPanoActuel()].setHotspotHTML(editHTML1.getHsHTML(), iNum);
-                                retireAffichageHotSpots();
-                                dejaCharge = false;
-                                Pane affHS1 = paneAffichageHS(strListePano(), getiPanoActuel());
-                                affHS1.setId("labels");
-                                vbVisuHotspots.getChildren().add(affHS1);
-                                apVisuHS.setPrefHeight(affHS1.getPrefHeight());
-                            }
-                        });
-                    } else {
-                        bDragDrop = false;
-                    }
-                    mouseEvent1.consume();
-                }
-                valideHS();
-                mouseEvent1.consume();
-            });
-
         }
+    }
+
+    /** Ajoute un hotspot PDF au point cliqué, si la boîte de dialogue est validée. */
+    private static void panoAjoutePDF(double X, double Y) {
+        if (X <= 0 || X >= ivImagePanoramique.getFitWidth()) {
+            return;
+        }
+        valideHS();
+        HotspotHTML hs = new HotspotHTML();
+        hs.setLongitude(360.0 * X / ivImagePanoramique.getFitWidth() - 180);
+        hs.setLatitude(90.0 - Y / ivImagePanoramique.getFitHeight() * 180.0);
+        hs.setStrTypeAnimation(getGestionnaireInterface().getStrTypeAnimationPDFDefaut());
+        hs.setAgranditSurvol(getGestionnaireInterface().isbHotspotsPDFAgrandisDefaut());
+        // Voile sombre : le panoramique reste visible derrière le document
+        hs.setStrCouleurHTML("#000000");
+        hs.setOpaciteHTML(0.6);
+        if (DialoguePDF.affiche(getStPrincipal(), hs, dossierPDF())) {
+            getPanoramiquesProjet()[getiPanoActuel()].addHotspotHTML(hs);
+            hotspotsHTMLModifies();
+            spPanneauOutils.setVvalue(spPanneauOutils.getVvalue() + 145);
+        }
+    }
+
+    private static File dossierPDF() {
+        return getStrRepertoireProjet() == null ? null : new File(getStrRepertoireProjet());
+    }
+
+    /** Ouvre la boîte qui correspond au type du hotspot, page HTML ou PDF. */
+    private static void editeHotspotHTML(int iNumPano, int iNum) {
+        valideHS();
+        HotspotHTML hs = getPanoramiquesProjet()[iNumPano].getHotspotHTML(iNum);
+        if (hs.isPDF()) {
+            if (DialoguePDF.affiche(getStPrincipal(), hs, dossierPDF())) {
+                hotspotsHTMLModifies();
+            }
+            return;
+        }
+        EditeurHTML editHTML = new EditeurHTML();
+        editHTML.setHsHTML(hs);
+        Rectangle2D tailleEcran = Screen.getPrimary().getBounds();
+        editHTML.affiche((int) tailleEcran.getWidth() - 100, (int) tailleEcran.getHeight() - 100);
+        editHTML.addPropertyChangeListener("bValide", (ev) -> {
+            if (ev.getNewValue().toString().equals("true")) {
+                getPanoramiquesProjet()[iNumPano].setHotspotHTML(editHTML.getHsHTML(), iNum);
+                hotspotsHTMLModifies();
+            }
+        });
+    }
+
+    /** Après un ajout, un changement ou une suppression : projet à enregistrer, points et panneau à refaire. */
+    private static void hotspotsHTMLModifies() {
+        marqueModifie();
+        redessinePointsHTML();
+        rafraichitAffichageHotSpots();
+    }
+
+    private static void marqueModifie() {
+        setbDejaSauve(false);
+        getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+    }
+
+    /** Les points portent leur numéro : on les refait tous, sinon ils désigneraient un autre hotspot. */
+    private static void redessinePointsHTML() {
+        panePanoramique.getChildren().removeIf(n -> n.getId() != null && n.getId().matches("html\\d+"));
+        ajouteAffichagePointsHotspotsHTML();
+    }
+
+    /** Couleurs du point sur le panoramique, échangées pendant le déplacement et le clignotement. */
+    private static void colorePointHTML(Circle point, HotspotHTML hs, boolean inverse) {
+        Color fond = hs.isPDF() ? Color.CRIMSON : Color.DARKGREEN;
+        Color contour = hs.isPDF() ? Color.WHITE : Color.YELLOWGREEN;
+        point.setFill(inverse ? contour : fond);
+        point.setStroke(inverse ? fond : contour);
+    }
+
+    /** « PDF #2 » : les PDF et les pages HTML, rangés ensemble, sont numérotés séparément. */
+    private static String nomHotspotHTML(Panoramique pano, int iNum) {
+        boolean pdf = pano.getHotspotHTML(iNum).isPDF();
+        int numero = 0;
+        for (int i = 0; i <= iNum; i++) {
+            if (pano.getHotspotHTML(i).isPDF() == pdf) {
+                numero++;
+            }
+        }
+        return (pdf ? "PDF #" : "HTML #") + numero;
     }
 
     /**
@@ -10805,6 +10699,7 @@ public class EditeurPanovisu extends Application {
                         lvMenuChoixTypeHotspot.getItems().add("Diaporama");
                     }
                     lvMenuChoixTypeHotspot.getItems().add("HTML");
+                    lvMenuChoixTypeHotspot.getItems().add("PDF");
                     lvMenuChoixTypeHotspot.getItems().add("Annuler");
 
                     // Taille adaptative basée sur le nombre d'items et la hauteur des cellules
@@ -10838,6 +10733,10 @@ public class EditeurPanovisu extends Application {
                                         break;
                                     case "HTML":
                                         panoAjouteHTML(mouseEvent.getSceneX() - ivImagePanoramique.getLayoutX(),
+                                                mouseEvent.getY());
+                                        break;
+                                    case "PDF":
+                                        panoAjoutePDF(mouseEvent.getSceneX() - ivImagePanoramique.getLayoutX(),
                                                 mouseEvent.getY());
                                         break;
                                     case "Diaporama":

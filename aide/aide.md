@@ -59,9 +59,9 @@ La légende sous l'image rappelle ces gestes et les repères :
 
 - la ligne rouge marque le nord ;
 - la croix violette marque le point de vue d'entrée ;
-- les points jaunes mènent à un autre panoramique, les points bleus à une image, les points verts à un contenu HTML.
+- les points jaunes mènent à un autre panoramique, les points bleus à une image, les points verts à un contenu HTML, les points rouges à un document PDF.
 
-![Panoramique avec trois hotspots, la ligne du nord et la légende](images/editeurVisitechoix.jpg)
+![Panoramique avec quatre hotspots, la ligne du nord et la légende](images/editeurVisitechoix.jpg)
 
 ### Dans l'onglet Modèle d'interface
 
@@ -335,6 +335,19 @@ Il ouvre une page. Deux choix sont possibles :
 
 Réglez aussi la position du panneau, sa largeur, son opacité, ses couleurs et le thème de la page.
 
+#### Hotspot PDF
+
+![Boîte du hotspot PDF : fichier, texte, position, largeur, fond](images/hotspotPdf.jpg)
+
+Il ouvre un document : dépliant, plan, menu, fiche. Choisissez le fichier avec **Parcourir...** ; le texte affiché au survol reprend son nom, et vous pouvez le modifier.
+
+- **Sur ordinateur**, le PDF s'ouvre dans une fenêtre par-dessus le panoramique. Réglez sa position, sa largeur, la couleur du fond et son opacité.
+- **Sur téléphone et tablette**, il s'ouvre dans un nouvel onglet. Il en va de même sur un ordinateur dont le navigateur n'affiche pas les PDF.
+
+Le document est copié dans la visite, dans le dossier `pdf`. Si le fichier a été déplacé ou supprimé, PanoVisu vous prévient à la génération et laisse ce hotspot de côté.
+
+Dans la rubrique *Hotspots*, le bouton **Modifier...** rouvre cette boîte.
+
 #### Personnaliser un hotspot
 
 ![Personnalisation d'un hotspot : icône, animation et couleur](images/hotspotPersonnalisation.jpg)
@@ -380,15 +393,17 @@ La couleur de fond, la couleur du texte, l'opacité et la police choisies ici s'
 
 L'infobulle est le texte qui apparaît au survol d'un hotspot. Réglez sa police, ses couleurs, son ombre et son opacité, puis l'épaisseur de chaque bordure et l'arrondi de chaque coin. Un exemple, en haut de la rubrique, montre le résultat.
 
-### Hotspots Panoramique, Photo et HTML
+### Hotspots Panoramique, Photo, HTML et PDF
 
-Trois rubriques séparées donnent à chaque type de hotspot sa propre apparence.
+Quatre rubriques séparées donnent à chaque type de hotspot sa propre apparence.
 
 ![Rubrique Hotspot Panoramique](images/hotspots.jpg)
 
 ![Rubrique Hotspot Photo](images/hotspotsPhoto.jpg)
 
 ![Rubrique Hotspot HTML](images/hotspotsHtml.jpg)
+
+![Rubrique Hotspot PDF](images/hotspotsPdf.jpg)
 
 - Choisissez une **icône** dans la liste, puis sa **couleur** et sa **taille**.
 - **Importer...** ajoute votre propre icône, au format PNG ou GIF. Elle reste disponible dans tous vos projets. À l'enregistrement, une copie est placée dans le dossier `icones`, à côté du fichier du projet : gardez les deux ensemble si vous déplacez le projet.

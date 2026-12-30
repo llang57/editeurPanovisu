@@ -6,7 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **v3.4.21 is released** (tag on `c46adaf2`, build 3752; Windows, macOS and Linux files published). It contains
 #13 (icon import), #19 (movable projects, ZIP export/import), the redesigned toolbar and legend, and the fix for
-hotspot colours lost in the generated tour. The older `feat/*` branches are merged; nothing is in progress.
+hotspot colours lost in the generated tour. The older `feat/*` branches are merged; only `feat/hotspot-pdf` (#15) is
+in progress.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -14,7 +15,7 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 |---|---------|--------|
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
-| **15** | **PDF hotspot** | **Design approved, plan written (2026-12-30), code not started**: `docs/superpowers/{specs,plans}/2026-12-30-hotspot-pdf*` |
+| **15** | **PDF hotspot** | Done on the branch `feat/hotspot-pdf` (2026-12-30); the maintainer must test it, with a real phone, before the merge |
 | 14 | Custom page header and footer | After #15 |
 
 **#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
@@ -150,6 +151,7 @@ Despite the `*Controller` naming, the UI is built **programmatically**, not from
 | `Panoramique.java` | A panoramic scene (sphere or cube); fixed 100-slot arrays for each hotspot kind |
 | `HotSpot.java` | Navigation marker: spherical coords (lon/lat), animation type, custom icon / colour |
 | `HotspotImage` / `HotspotDiaporama` / `HotspotHTML` | Other hotspot flavours, each with its own export writer |
+| `HotspotHTML` with `isPDF()` | A PDF hotspot: same list as the HTML ones, but its own dialog (`DialoguePDF`), icons (`TypeIcone.PDF`, `theme/pdf/`), interface section and numbering |
 | `Diaporama.java` | Slideshow model (image sequence, background, opacity) |
 | `Plan.java` | Floor plan / interactive map overlay |
 
@@ -192,6 +194,10 @@ The editor is essentially a generator for the **`panovisu/` HTML5 viewer** (Thre
   all disabled), because CDN image "optimisation" visibly destroys panorama seams
 
 The result is then either copied to a chosen directory or zipped.
+
+**PDF hotspots.** `FichiersPDF` copies the documents into `pdf/` under web-safe names; a missing file is reported and its
+hotspot is left out. In `panovisu.js`, `pdfEnFenetre()` chooses: a window on a computer, a new tab on a phone, a tablet
+or a browser that has no PDF viewer. The tab must be opened from `click`, not `touchstart`, or browsers block it.
 
 ### Image Processing
 
@@ -301,7 +307,7 @@ one without the other and tests either fail to compile or get shipped.
 76 tests at v3.4.21. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
 `ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
-These start the JavaFX toolkit and need a display: `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
+These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
 `IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
 `xvfb-run -a`, so they **execute** in CI; without a display they degrade to skipped (via `assumeTrue`) rather than fail.
 
