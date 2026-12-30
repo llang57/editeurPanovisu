@@ -20,6 +20,19 @@ function estTactile() {
     return !!('ontouchstart' in window);
 }
 
+/**
+ * Un PDF s'affiche-t-il dans une fenêtre de la visite ?
+ * Non sur téléphone et tablette, ni si le navigateur n'a pas de lecteur PDF : il s'ouvre dans un onglet.
+ *
+ * @returns {Boolean}
+ */
+function pdfEnFenetre() {
+    if (navigator.pdfViewerEnabled === false) {
+        return false;
+    }
+    return !window.matchMedia || window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+}
+
 
 /**
  * 
@@ -609,9 +622,23 @@ function panovisu(iNumPano) {
     });
 
     $(document).on("touchstart click", ".hotSpots", function (evenement) {
-        evenement.preventDefault();
         idHS = $(this).attr("id");
         numHS = parseInt(idHS.split("-")[1]);
+        if (arrPointsInteret[numHS].type === "pdf" && !pdfEnFenetre()) {
+            // Un onglet ne peut s'ouvrir que depuis « click » : « touchstart » doit le laisser venir.
+            if (evenement.type === "click") {
+                evenement.preventDefault();
+                var onglet = window.open(arrPointsInteret[numHS].contenu, "_blank");
+                if (onglet) {
+                    onglet.opener = null;
+                }
+                else {
+                    window.location.href = arrPointsInteret[numHS].contenu;
+                }
+            }
+            return;
+        }
+        evenement.preventDefault();
         switch (arrPointsInteret[numHS].type) {
             case "panoramique":
                 //$("#container-" + iNumPano).fadeOut(200, function () {
@@ -622,6 +649,7 @@ function panovisu(iNumPano) {
                 afficheImage(numHS);
                 break;
             case "html":
+            case "pdf":
                 afficheHTML(numHS);
                 break;
         }
@@ -6147,6 +6175,7 @@ function panovisu(iNumPano) {
                             arrPointsInteret[i].contenu = $(this).attr('img');
                             break;
                         case "html":
+                        case "pdf":
                             arrPointsInteret[i].contenu = $(this).attr('url');
                             break;
                     }

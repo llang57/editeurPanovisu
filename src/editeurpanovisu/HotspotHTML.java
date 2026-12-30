@@ -35,6 +35,7 @@ public class HotspotHTML {
     private Image imgIconeSource;  // Image source pour ce hotspot spécifique
     private String strURLExterieure = "";
     private boolean bLienExterieur = true;
+    private String strFichierPDF = ""; // PDF ouvert par le hotspot ; vide pour une page HTML
     private double opaciteHTML = 1;
     private String strTexteHTML = "";
     private double largeurHTML = 1000;
@@ -206,6 +207,24 @@ public class HotspotHTML {
      */
     public void setbLienExterieur(boolean bLienExterieur) {
         this.bLienExterieur = bLienExterieur;
+    }
+
+    /** @return true si le hotspot ouvre un PDF plutôt qu'une page HTML */
+    public boolean isPDF() {
+        return !strFichierPDF.isEmpty();
+    }
+
+    /** @return chemin du PDF ouvert par le hotspot, vide pour une page HTML */
+    public String getStrFichierPDF() {
+        return strFichierPDF;
+    }
+
+    /** @param strFichierPDF chemin du PDF ; le hotspot n'a alors pas de page HTML interne */
+    public void setStrFichierPDF(String strFichierPDF) {
+        this.strFichierPDF = strFichierPDF == null ? "" : strFichierPDF;
+        if (isPDF()) {
+            bLienExterieur = true;
+        }
     }
 
     /**

@@ -61,6 +61,7 @@ public class LocalHTTPServer {
         MIME_TYPES.put("woff2", "font/woff2");
         MIME_TYPES.put("eot", "application/vnd.ms-fontobject");
         MIME_TYPES.put("otf", "font/otf");
+        MIME_TYPES.put("pdf", "application/pdf");
     }
     
     /**

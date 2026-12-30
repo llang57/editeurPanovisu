@@ -85,6 +85,18 @@ class ArchiveProjetTest {
     }
 
     @Test
+    void lePDFDUnHotspotEstDansLeZip() throws IOException {
+        Path pdf = cree("ailleurs/Mon plan.pdf");
+        ArchiveProjet.Contenu contenu = ArchiveProjet.prepare(ReferencesProjetTest.hotspotPDF(pdf));
+        assertEquals(Set.of("pdf/Mon plan.pdf"), contenu.fichiers().keySet());
+        Path zip = racine.resolve("visite.zip");
+        ArchiveProjet.exporte(contenu, "visite.pvu", racine, zip);
+        Path pvu = ArchiveProjet.importe(zip, Files.createDirectory(racine.resolve("import")));
+        assertEquals(ReferencesProjetTest.hotspotPDF("pdf/Mon plan.pdf"), Files.readString(pvu));
+        assertEquals("ailleurs/Mon plan.pdf", Files.readString(pvu.resolveSibling("pdf").resolve("Mon plan.pdf")));
+    }
+
+    @Test
     void fichierAbsentSignale() {
         String absent = racine.resolve("absent.jpg").toString();
         ArchiveProjet.Contenu contenu = ArchiveProjet.prepare(

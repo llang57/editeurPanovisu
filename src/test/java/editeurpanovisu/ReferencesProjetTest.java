@@ -71,6 +71,22 @@ class ReferencesProjetTest {
         assertTrue(lecture.introuvables().isEmpty());
     }
 
+    static String hotspotPDF(Object pdf) {
+        return "   [hotspotHTML==>longitude:1.0;latitude:2.0;lienExterieur:true;url:;info:a;nomIconeSource:;fichierPDF:"
+                + ReferencesProjet.encode(pdf.toString()) + "]\n";
+    }
+
+    @Test
+    void lePDFDUnHotspotSuitLeProjet() throws IOException {
+        Path pdf = cree("projet/pdf/Mon plan;1 [a].pdf");
+        String absolu = hotspotPDF("") + hotspotPDF(pdf);
+        String ecrit = ReferencesProjet.ecrit(absolu, racine.resolve("projet"));
+        assertEquals(hotspotPDF("") + hotspotPDF("pdf/Mon plan;1 [a].pdf"), ecrit);
+        assertEquals(absolu, ReferencesProjet.lit(ecrit, racine.resolve("projet")).texte());
+        assertEquals(Set.of(racine.resolve("ailleurs").resolve("pdf").resolve("Mon plan;1 [a].pdf").toString()),
+                ReferencesProjet.lit(ecrit, racine.resolve("ailleurs")).introuvables());
+    }
+
     @Test
     void fichierHorsDuDossierResteAbsolu() throws IOException {
         String absolu = partout(cree("projet-photos/a.jpg"));

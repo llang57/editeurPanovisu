@@ -26,11 +26,14 @@ final class ReferencesProjet {
     static final String PANOS = "panos";
     static final String IMAGES = "images";
     static final String BARRE = "barre";
+    static final String PDF = "pdf";
 
     private static final String[] CODES = {"&lbrack", "&rbrack", "&pv", "&sp"};
     private static final String[] CARACTERES = {"[", "]", ";", " "};
 
     private static final Pattern PANORAMIQUE = Pattern.compile("(\\[Panoramique=>fichier:)([^;\\]\\n]*)");
+    private static final Pattern HOTSPOT_PDF = Pattern.compile(
+            "(\\[hotspotHTML==>[^\\n]*?;fichierPDF:)([^;\\]\\n]*)");
     /** Champs « clé:valeur; ». Un « ] » dans le nom du fichier n'est pas pris pour la fin du bloc. */
     private static final Pattern CHAMP = Pattern.compile(
             "(\\[hotspotImage==>[^\\n]*?;urlImg:|\\[imageDiapo==>fichierImage:|\\[Plan=>lienImage:)"
@@ -68,12 +71,13 @@ final class ReferencesProjet {
     /**
      * Remplace chaque chemin du projet.
      *
-     * @param conversion reçoit la catégorie ({@link #PANOS}, {@link #IMAGES}, {@link #BARRE}) et le chemin
+     * @param conversion reçoit la catégorie ({@link #PANOS}, {@link #IMAGES}, {@link #BARRE}, {@link #PDF}) et le chemin
      */
     static String transforme(String texte, BinaryOperator<String> conversion) {
         BinaryOperator<String> sure = (categorie, chemin)
                 -> chemin.isBlank() || chemin.equals("null") ? chemin : conversion.apply(categorie, chemin);
         texte = remplace(PANORAMIQUE, texte, chemin -> encode(sure.apply(PANOS, decode(chemin))));
+        texte = remplace(HOTSPOT_PDF, texte, chemin -> encode(sure.apply(PDF, decode(chemin))));
         texte = remplace(CHAMP, texte, chemin -> sure.apply(IMAGES, chemin));
         texte = remplace(INTERFACE, texte, chemin -> sure.apply(IMAGES, chemin));
         texte = remplace(BARRE_PERSO, texte, chemin -> sure.apply(BARRE, chemin));

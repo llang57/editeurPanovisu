@@ -2125,6 +2125,8 @@ public class EditeurPanovisu extends Application {
             if (!fileHTMLRepert.exists()) {
                 fileHTMLRepert.mkdirs();
             }
+            deleteDirectory(getStrRepertTemp() + "/pdf");
+            FichiersPDF fichiersPDF = new FichiersPDF(Path.of(getStrRepertTemp(), "pdf"));
 
             // Sauvegarder les icônes colorées personnalisées avant de supprimer le
             // répertoire images
@@ -3022,7 +3024,13 @@ public class EditeurPanovisu extends Application {
                 for (int j = 0; j < getPanoramiquesProjet()[i].getNombreHotspotHTML(); j++) {
                     HotspotHTML HS = getPanoramiquesProjet()[i].getHotspotHTML(j);
                     String strUrlHTML;
-                    if (!HS.isbLienExterieur()) {
+                    if (HS.isPDF()) {
+                        Optional<String> nomPDF = fichiersPDF.publie(HS.getStrFichierPDF());
+                        if (nomPDF.isEmpty()) {
+                            continue;
+                        }
+                        strUrlHTML = "pdf/" + nomPDF.get();
+                    } else if (!HS.isbLienExterieur()) {
                         HS.creeHTML(strHTMLPanoRepert + "/page" + j);
                         strUrlHTML = "pagesHTML/" + i + "/page" + j + "/index.html";
                     } else {
@@ -3046,7 +3054,7 @@ public class EditeurPanovisu extends Application {
                     String strAgranditSurvol = (HS.isAgranditSurvol()) ? "true" : "false";
 
                     strContenuFichier += "      <point \n"
-                            + "           type=\"html\"\n"
+                            + "           type=\"" + (HS.isPDF() ? "pdf" : "html") + "\"\n"
                             + "           long=\"" + longit + "\"\n"
                             + "           lat=\"" + HS.getLatitude() + "\"\n"
                             + "           tailleHS=\"" + getGestionnaireInterface().getiTailleHotspotsHTML() + "px\"\n";
@@ -3558,6 +3566,11 @@ public class EditeurPanovisu extends Application {
                 bwHtaccess.write(strHtaccess);
             }
             System.out.println("✅ Fichier .htaccess créé à la racine de la visite");
+
+            if (!fichiersPDF.absents().isEmpty()) {
+                affiche(AlertType.WARNING, rbLocalisation.getString("main.pdfAbsents") + "\n\n"
+                        + listeCourte(fichiersPDF.absents()));
+            }
 
             if (isZip) {
                 // Mode ZIP : sauvegarder automatiquement puis créer le ZIP
@@ -5001,6 +5014,7 @@ public class EditeurPanovisu extends Application {
                         + ";couleurPerso:"
                         + (HS.getStrCouleurPerso() != null ? HS.getStrCouleurPerso().replace(";", "&pv") : "")
                         + ";nomIconeSource:" + (HS.getStrNomIconeSource() != null ? HS.getStrNomIconeSource() : "")
+                        + ";fichierPDF:" + ReferencesProjet.encode(HS.getStrFichierPDF())
                         + "]\n";
             }
         }
@@ -6119,6 +6133,9 @@ public class EditeurPanovisu extends Application {
                                         break;
                                     case "nomIconeSource":
                                         HS.setStrNomIconeSource(strValeur[1].trim());
+                                        break;
+                                    case "fichierPDF":
+                                        HS.setStrFichierPDF(ReferencesProjet.decode(strValeur[1].trim()));
                                         break;
 
                                 }
