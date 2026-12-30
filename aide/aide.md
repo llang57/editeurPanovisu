@@ -409,7 +409,7 @@ Quatre rubriques séparées donnent à chaque type de hotspot sa propre apparenc
 - **Importer...** ajoute votre propre icône, au format PNG ou GIF. Elle reste disponible dans tous vos projets. À l'enregistrement, une copie est placée dans le dossier `icones`, à côté du fichier du projet : gardez les deux ensemble si vous déplacez le projet.
 - **Type d'animation** : aucune (*none*), pulsation, rotation, rebond, balancement, lueur, etc. L'aperçu de l'icône montre l'effet.
 - **Agrandissement au survol** : l'icône grossit sous le pointeur.
-- **Appliquer à tous** : applique ces réglages aux hotspots déjà créés.
+- **Appliquer à tous** : applique ces réglages aux hotspots déjà créés. Sans ce bouton, l'animation et l'agrandissement ne concernent que les hotspots créés ensuite.
 
 Gardez une icône par type de contenu : le visiteur saura à quoi s'attendre avant de cliquer.
 

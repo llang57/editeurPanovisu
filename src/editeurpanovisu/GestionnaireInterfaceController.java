@@ -6468,6 +6468,14 @@ public class GestionnaireInterfaceController {
                 .append("styleHotspotImages=").append(getStrStyleHotSpotImages()).append("\n")
                 .append("styleHotspotHTML=").append(getStrStyleHotSpotHTML()).append("\n")
                 .append("styleHotspotPDF=").append(getStrStyleHotSpotPDF()).append("\n")
+                .append("animationHotspotsPano=").append(strTypeAnimationPanoDefaut).append("\n")
+                .append("agrandissementHotspotsPano=").append(bHotspotsPanoAgrandisDefaut).append("\n")
+                .append("animationHotspotsPhoto=").append(strTypeAnimationPhotoDefaut).append("\n")
+                .append("agrandissementHotspotsPhoto=").append(bHotspotsPhotoAgrandisDefaut).append("\n")
+                .append("animationHotspotsHTML=").append(strTypeAnimationHTMLDefaut).append("\n")
+                .append("agrandissementHotspotsHTML=").append(bHotspotsHTMLAgrandisDefaut).append("\n")
+                .append("animationHotspotsPDF=").append(strTypeAnimationPDFDefaut).append("\n")
+                .append("agrandissementHotspotsPDF=").append(bHotspotsPDFAgrandisDefaut).append("\n")
                 .append("position=").append(getStrPositionBarreClassique()).append("\n")
                 .append("dX=").append(Math.round(getOffsetXBarreClassique())).append("\n")
                 .append("dY=").append(Math.round(getOffsetYBarreClassique())).append("\n")
@@ -6707,6 +6715,15 @@ public class GestionnaireInterfaceController {
         strTypeHSPDF = "png";
         setStrStyleHotSpotPDF(strNomfichierHSPDF);
         setbAfficheMasque(false);
+        // Absents avant la 3.4.22 : sans remise à zéro, ils viendraient du projet ouvert juste avant
+        strTypeAnimationPanoDefaut = "none";
+        bHotspotsPanoAgrandisDefaut = false;
+        strTypeAnimationPhotoDefaut = "none";
+        bHotspotsPhotoAgrandisDefaut = false;
+        strTypeAnimationHTMLDefaut = "none";
+        bHotspotsHTMLAgrandisDefaut = false;
+        strTypeAnimationPDFDefaut = "none";
+        bHotspotsPDFAgrandisDefaut = false;
         setbAfficheVignettes(false);
         setbAfficheReseauxSociaux(false);
         setiCalqueTitre(1);
@@ -6885,6 +6902,30 @@ public class GestionnaireInterfaceController {
                         strNomfichierHSPDF = nomIconeDisponible(TypeIcone.PDF, strValeur);
                         strTypeHSPDF = strNomfichierHSPDF.substring(strNomfichierHSPDF.length() - 3).toLowerCase();
                         setStrStyleHotSpotPDF(strNomfichierHSPDF);
+                        break;
+                    case "animationHotspotsPano":
+                        strTypeAnimationPanoDefaut = strValeur;
+                        break;
+                    case "agrandissementHotspotsPano":
+                        bHotspotsPanoAgrandisDefaut = strValeur.equals("true");
+                        break;
+                    case "animationHotspotsPhoto":
+                        strTypeAnimationPhotoDefaut = strValeur;
+                        break;
+                    case "agrandissementHotspotsPhoto":
+                        bHotspotsPhotoAgrandisDefaut = strValeur.equals("true");
+                        break;
+                    case "animationHotspotsHTML":
+                        strTypeAnimationHTMLDefaut = strValeur;
+                        break;
+                    case "agrandissementHotspotsHTML":
+                        bHotspotsHTMLAgrandisDefaut = strValeur.equals("true");
+                        break;
+                    case "animationHotspotsPDF":
+                        strTypeAnimationPDFDefaut = strValeur;
+                        break;
+                    case "agrandissementHotspotsPDF":
+                        bHotspotsPDFAgrandisDefaut = strValeur.equals("true");
                         break;
                     case "position":
                         setStrPositionBarreClassique(strValeur);
@@ -7576,6 +7617,14 @@ public class GestionnaireInterfaceController {
         slTailleHotspotsImage.setValue(getiTailleHotspotsImage());
         slTailleHotspotsHTML.setValue(getiTailleHotspotsHTML());
         slTailleHotspotsPDF.setValue(getiTailleHotspotsPDF());
+        cbTypeAnimationPanoDefaut.setValue(strTypeAnimationPanoDefaut);
+        cbHotspotsPanoAgrandisDefaut.setSelected(bHotspotsPanoAgrandisDefaut);
+        cbTypeAnimationPhotoDefaut.setValue(strTypeAnimationPhotoDefaut);
+        cbHotspotsPhotoAgrandisDefaut.setSelected(bHotspotsPhotoAgrandisDefaut);
+        cbTypeAnimationHTMLDefaut.setValue(strTypeAnimationHTMLDefaut);
+        cbHotspotsHTMLAgrandisDefaut.setSelected(bHotspotsHTMLAgrandisDefaut);
+        cbTypeAnimationPDFDefaut.setValue(strTypeAnimationPDFDefaut);
+        cbHotspotsPDFAgrandisDefaut.setSelected(bHotspotsPDFAgrandisDefaut);
 
         cbListePolicesTitre.setValue(getStrTitrePoliceNom());
         slOpaciteTitre.setValue(getTitreOpacite());

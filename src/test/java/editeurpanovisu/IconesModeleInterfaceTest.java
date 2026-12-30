@@ -70,6 +70,27 @@ class IconesModeleInterfaceTest {
     }
 
     @Test
+    @DisplayName("animation et agrandissement par défaut : relus, puis remis à zéro pour un projet qui n'en a pas")
+    void survolEtAnimationParDefaut() {
+        GestionnaireInterfaceController gi = new GestionnaireInterfaceController();
+        gi.setTemplate(List.of("animationHotspotsPDF=pulse", "agrandissementHotspotsPDF=true",
+                "agrandissementHotspotsPano=true", "animationHotspotsPhoto=glow", "agrandissementHotspotsHTML=true"));
+        assertEquals("pulse", gi.getStrTypeAnimationPDFDefaut());
+        assertEquals(true, gi.isbHotspotsPDFAgrandisDefaut());
+        assertEquals(true, gi.isbHotspotsPanoAgrandisDefaut());
+        assertEquals("glow", gi.getStrTypeAnimationPhotoDefaut());
+        assertEquals(false, gi.isbHotspotsPhotoAgrandisDefaut());
+        assertEquals(true, gi.isbHotspotsHTMLAgrandisDefaut());
+
+        gi.setTemplate(List.of("styleHotspotPDF=pdf1.png"));
+        assertEquals("none", gi.getStrTypeAnimationPDFDefaut());
+        assertEquals(false, gi.isbHotspotsPDFAgrandisDefaut());
+        assertEquals(false, gi.isbHotspotsPanoAgrandisDefaut());
+        assertEquals("none", gi.getStrTypeAnimationPhotoDefaut());
+        assertEquals(false, gi.isbHotspotsHTMLAgrandisDefaut());
+    }
+
+    @Test
     @DisplayName("« Appliquer à tous » : les hotspots HTML et PDF ne se mélangent pas")
     void appliqueATousSepare() throws Exception {
         Panoramique pano = new Panoramique();
