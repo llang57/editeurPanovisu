@@ -13,7 +13,7 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 |---|---------|--------|
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
-| 15 | PDF hotspot | Released in 3.4.22. Reply to the discussion still to be posted |
+| 15 | PDF hotspot | Released in 3.4.22. Reply posted on 2026-12-30 |
 | **14** | **Custom page header and footer** | Next |
 
 **#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
