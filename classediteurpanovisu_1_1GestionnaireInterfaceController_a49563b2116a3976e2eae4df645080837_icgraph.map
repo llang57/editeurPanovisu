@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.setiTailleHotspotsPDF" name="editeurpanovisu.GestionnaireInterfaceController.setiTailleHotspotsPDF">
+<area shape="rect" id="Node000001" title="Définit la valeur de iTailleHotspotsPDF." alt="" coords="286,40,574,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ac7fa988dc99d8684686127a2269cd66e" title="Crée et initialise l&#39;interface graphique principale de l&#39;éditeur." alt="" coords="5,5,238,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,45,238,43,238,38,273,44"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad89227c352c38045e5b992d1a208e241" title="Applique un template d&#39;interface à partir d&#39;une liste de paramètres." alt="" coords="8,75,235,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="267,81,236,87,235,82,273,80"/>
+</map>

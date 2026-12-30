@@ -1,0 +1,14 @@
+<map id="editeurpanovisu.DialoguePDF.DialoguePDF" name="editeurpanovisu.DialoguePDF.DialoguePDF">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,194,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1DialoguePDF.html#a1d6a6c3b1e9a6ac8b723b0ddb25bbf06" title="Retient le fichier ; un texte vide, ou repris du fichier précédent, suit le nouveau nom." alt="" coords="714,40,903,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,16,292,9,410,6,539,8,667,20,729,35,723,35,666,25,539,13,410,11,292,15,194,21"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1DialoguePDF.html#a9c2f39529f0d76ca14ddb6ad2778a704" title=" " alt="" coords="242,35,430,79"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,37,229,43,224,44,195,42"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1DialoguePDF.html#a48dc1a98057215c8a32e2157cb8058ed" title="Le texte saisi, sinon le nom du fichier sans son extension." alt="" coords="951,40,1139,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="903,60,938,62,933,62,903,65"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1DialoguePDF.html#a2c92d765c1a49356f9174214ee879472" title=" " alt="" coords="478,35,666,79"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="430,54,465,57,460,57,431,60"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1DialoguePDF.html#ab91a5f4ad849af7874957d27e7196fb6" title=" " alt="" coords="478,104,666,149"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="415,77,481,99,476,99,414,83"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="657,101,706,90,712,89,658,106"/>
+</map>

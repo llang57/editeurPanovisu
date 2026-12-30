@@ -52,7 +52,7 @@ var searchData=
   ['document_49',['document',['../OpenLayers_8js.html#ac653c8deb5ab5d1d57fea1390a7673f2',1,'OpenLayers.js']]],
   ['documentselector_50',['documentSelector',['../classediteurpanovisu_1_1DocumentationDialog.html#abfa02fd578e35a253fa3015754a8edab',1,'editeurpanovisu::DocumentationDialog']]],
   ['dom_5fonly_51',['dom_only',['../types_8js.html#a5d4ac824a7cb666c33da80e0d5a67ca9',1,'types.js']]],
-  ['dossier_52',['dossier',['../enumediteurpanovisu_1_1TypeIcone.html#acb67fc44e74eef579c60b8a933f86058',1,'editeurpanovisu::TypeIcone']]],
+  ['dossier_52',['dossier',['../classediteurpanovisu_1_1DialoguePDF.html#af6fd10346f3d96d7b09147515d906000',1,'editeurpanovisu.DialoguePDF.dossier'],['../classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640',1,'editeurpanovisu.FichiersPDF.dossier'],['../enumediteurpanovisu_1_1TypeIcone.html#acb67fc44e74eef579c60b8a933f86058',1,'editeurpanovisu.TypeIcone.dossier']]],
   ['dossier_5fprojet_53',['DOSSIER_PROJET',['../classediteurpanovisu_1_1BibliothequeIcones.html#ac32eb61558d2b60ea6979289d58397a5',1,'editeurpanovisu::BibliothequeIcones']]],
   ['dotless_54',['dotless',['../OpenLayers_8js.html#aa705914ffde1a9ffd0bc73fd8e76f3d0',1,'OpenLayers.js']]],
   ['dots_5fper_5finch_55',['DOTS_PER_INCH',['../OpenLayers_8js.html#ab80f50cab1787f09fe55d0b19f36817d',1,'OpenLayers.js']]],

@@ -1,0 +1,19 @@
+<map id="editeurpanovisu.DialoguePDF.affiche" name="editeurpanovisu.DialoguePDF.affiche">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,106,194,151"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1DialoguePDF.html#ad985022d23cbee03fbfdd8bd5bbbf161" title=" " alt="" coords="242,71,430,116"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,112,229,109,224,110,195,117"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1DialoguePDF.html#ae958b4e6bd0857bfcf035afc88f49180" title=" " alt="" coords="478,155,666,200"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="194,135,464,164,462,169,194,141"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1DialoguePDF.html#a1d6a6c3b1e9a6ac8b723b0ddb25bbf06" title="Retient le fichier ; un texte vide, ou repris du fichier précédent, suit le nouveau nom." alt="" coords="951,111,1139,156"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="396,68,494,38,556,24,622,12,692,5,764,4,835,10,904,27,935,41,964,59,1014,101,1009,100,961,63,933,45,902,32,834,16,763,9,692,10,623,17,557,29,496,43,397,73"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1DialoguePDF.html#a9c2f39529f0d76ca14ddb6ad2778a704" title=" " alt="" coords="478,71,666,116"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="430,91,465,93,460,94,431,96"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1DialoguePDF.html#a48dc1a98057215c8a32e2157cb8058ed" title="Le texte saisi, sinon le nom du fichier sans son extension." alt="" coords="1187,142,1375,187"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1140,143,1174,150,1169,150,1139,149"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1DialoguePDF.html#a2c92d765c1a49356f9174214ee879472" title=" " alt="" coords="714,42,903,87"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="666,79,702,77,696,78,667,85"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1DialoguePDF.html#ab91a5f4ad849af7874957d27e7196fb6" title=" " alt="" coords="714,111,903,156"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="667,107,702,115,696,115,667,112"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="903,131,938,133,933,134,903,136"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="667,174,1139,166,1174,167,1169,168,1139,171,667,179"/>
+</map>

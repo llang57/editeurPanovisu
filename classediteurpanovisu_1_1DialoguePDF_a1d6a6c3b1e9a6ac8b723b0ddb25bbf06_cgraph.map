@@ -1,0 +1,5 @@
+<map id="editeurpanovisu.DialoguePDF.choisit" name="editeurpanovisu.DialoguePDF.choisit">
+<area shape="rect" id="Node000001" title="Retient le fichier ; un texte vide, ou repris du fichier précédent, suit le nouveau nom." alt="" coords="5,5,194,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1DialoguePDF.html#a48dc1a98057215c8a32e2157cb8058ed" title="Le texte saisi, sinon le nom du fichier sans son extension." alt="" coords="242,5,430,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,25,229,27,224,28,194,30"/>
+</map>

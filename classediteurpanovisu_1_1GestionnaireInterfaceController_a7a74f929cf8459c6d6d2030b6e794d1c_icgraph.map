@@ -1,0 +1,11 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.retireApercusHotspots" name="editeurpanovisu.GestionnaireInterfaceController.retireApercusHotspots">
+<area shape="rect" id="Node000001" title="Avant chargeBarre, qui recrée les quatre aperçus : les anciens resteraient sinon sous les nouveaux." alt="" coords="315,101,548,162"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#afb540446b4517e76df5e3c539d506063" title="Sélectionne l&#39;icône des hotspots HTML et met à jour les aperçus." alt="" coords="5,5,267,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="346,95,266,65,230,53,229,48,268,60,351,94"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a3520a273b753e3ca965b5aa7159c3826" title="Sélectionne l&#39;icône des hotspots panoramiques et met à jour les aperçus." alt="" coords="8,75,264,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="297,117,265,115,264,109,302,116"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#abe0fe320a56f26dcb748c8833d70b3ee" title="Sélectionne l&#39;icône des hotspots PDF et met à jour les aperçus." alt="" coords="11,144,261,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="297,148,262,154,261,149,302,146"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a8c51219a7a74a6fec9a76cdde84802ba" title="Sélectionne l&#39;icône des hotspots photo et met à jour les aperçus." alt="" coords="5,213,267,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="351,168,268,204,230,215,229,210,266,198,346,170"/>
+</map>

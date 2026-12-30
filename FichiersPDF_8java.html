@@ -1,0 +1,172 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu: Référence du fichier src/editeurpanovisu/FichiersPDF.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('FichiersPDF_8java.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Référence du fichier FichiersPDF.java</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>import java.io.IOException;</code><br />
+<code>import java.nio.file.Files;</code><br />
+<code>import java.nio.file.InvalidPathException;</code><br />
+<code>import java.nio.file.Path;</code><br />
+<code>import java.nio.file.StandardCopyOption;</code><br />
+<code>import java.text.Normalizer;</code><br />
+<code>import java.util.HashMap;</code><br />
+<code>import java.util.HashSet;</code><br />
+<code>import java.util.Locale;</code><br />
+<code>import java.util.Map;</code><br />
+<code>import java.util.Optional;</code><br />
+<code>import java.util.Set;</code><br />
+<code>import java.util.TreeSet;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de FichiersPDF.java:</div>
+<div class="dyncontent">
+<div class="center"><img src="FichiersPDF_8java__incl.png" border="0" usemap="#asrc_2editeurpanovisu_2FichiersPDF_8java" loading="lazy" alt=""/></div>
+<map name="asrc_2editeurpanovisu_2FichiersPDF_8java" id="asrc_2editeurpanovisu_2FichiersPDF_8java">
+<area shape="rect" title=" " alt="" coords="1075,5,1224,50"/>
+<area shape="rect" title=" " alt="" coords="5,106,153,134"/>
+<area shape="poly" title=" " alt="" coords="1072,30,910,37,684,48,427,68,166,101,142,105,141,100,165,95,426,63,684,43,910,32,1077,30"/>
+<area shape="rect" title=" " alt="" coords="177,106,309,134"/>
+<area shape="poly" title=" " alt="" coords="1072,31,934,39,746,50,534,70,321,101,301,105,300,100,320,95,534,65,746,45,934,34,1077,30"/>
+<area shape="rect" title=" " alt="" coords="332,98,506,143"/>
+<area shape="poly" title=" " alt="" coords="1072,35,832,60,679,78,521,100,521,95,678,73,832,55,1077,34"/>
+<area shape="rect" title=" " alt="" coords="530,106,660,134"/>
+<area shape="poly" title=" " alt="" coords="1077,37,891,63,673,101,655,105,654,99,672,95,890,58,1072,37"/>
+<area shape="rect" title=" " alt="" coords="684,98,876,143"/>
+<area shape="poly" title=" " alt="" coords="1077,47,884,96,883,91,1072,48"/>
+<area shape="rect" title=" " alt="" coords="900,106,1055,134"/>
+<area shape="poly" title=" " alt="" coords="1111,50,1017,102,1015,96,1106,51"/>
+<area shape="rect" title=" " alt="" coords="1080,106,1219,134"/>
+<area shape="poly" title=" " alt="" coords="1152,48,1152,93,1148,89,1148,52"/>
+<area shape="rect" title=" " alt="" coords="1244,106,1376,134"/>
+<area shape="poly" title=" " alt="" coords="1189,48,1276,99,1271,98,1187,53"/>
+<area shape="rect" title=" " alt="" coords="1400,106,1520,134"/>
+<area shape="poly" title=" " alt="" coords="1225,48,1389,95,1404,102,1398,101,1388,101,1224,53"/>
+<area shape="rect" title=" " alt="" coords="1544,106,1651,134"/>
+<area shape="poly" title=" " alt="" coords="1225,37,1369,61,1533,95,1548,102,1543,101,1532,101,1368,66,1225,42"/>
+<area shape="rect" title=" " alt="" coords="1675,106,1808,134"/>
+<area shape="poly" title=" " alt="" coords="1225,33,1424,57,1544,74,1664,95,1685,102,1679,102,1662,101,1543,79,1423,62,1225,39"/>
+<area shape="rect" title=" " alt="" coords="1832,106,1931,134"/>
+<area shape="poly" title=" " alt="" coords="1225,29,1341,34,1490,46,1656,66,1821,95,1837,102,1831,101,1820,101,1655,71,1490,52,1341,40,1225,34"/>
+<area shape="rect" title=" " alt="" coords="1956,106,2082,134"/>
+<area shape="poly" title=" " alt="" coords="1225,28,1360,34,1539,46,1741,66,1943,95,1965,102,1959,102,1943,101,1740,71,1539,51,1360,39,1225,34"/>
+</map>
+</div>
+</div>
+<p><a href="FichiersPDF_8java_source.html">Aller au code source de ce fichier.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:editeurpanovisu_2EFichiersPDF" id="r_editeurpanovisu_2EFichiersPDF"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classediteurpanovisu_1_1FichiersPDF.html">editeurpanovisu.FichiersPDF</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copie dans la visite les PDF des hotspots, sous des noms sûrs pour tous les serveurs.  <a href="classediteurpanovisu_1_1FichiersPDF.html#details">Plus de détails...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Paquetages</h2></td></tr>
+<tr class="memitem:editeurpanovisu" id="r_editeurpanovisu"><td class="memItemLeft" align="right" valign="top">package &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceediteurpanovisu.html">editeurpanovisu</a></td></tr>
+</table>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="FichiersPDF_8java.html">FichiersPDF.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

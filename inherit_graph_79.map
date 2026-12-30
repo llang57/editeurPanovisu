@@ -1,5 +1,7 @@
 <map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,58,33"/>
-<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1GrilleIcones.html" title="Grille d&#39;icônes cliquables, à laquelle on peut ajouter une icône après sa création." alt="" coords="106,5,313,33"/>
-<area shape="poly" id="edge13_Node000000_Node000001" title=" " alt="" coords="73,17,108,19,103,20,74,22"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,61,75,89"/>
+<area shape="rect" id="Node000001" href="$classediteurpanovisu_1_1EquiCubeDialogController_1_1ListeTransformationCouleur.html" title="Colorisation de la ListView des images à transformer." alt="" coords="123,5,382,67"/>
+<area shape="poly" id="edge10_Node000000_Node000001" title=" " alt="" coords="89,63,124,59,120,61,91,68"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1ListePanoramiqueCellule.html" title=" " alt="" coords="129,91,376,136"/>
+<area shape="poly" id="edge11_Node000000_Node000002" title=" " alt="" coords="90,81,131,90,126,92,90,86"/>
 </map>

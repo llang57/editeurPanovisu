@@ -26,11 +26,13 @@ var hierarchy =
     [ "editeurpanovisu.ConversionRatio2to1DialogController", "classediteurpanovisu_1_1ConversionRatio2to1DialogController.html", null ],
     [ "editeurpanovisu.CoordonneesGeographiques", "classediteurpanovisu_1_1CoordonneesGeographiques.html", null ],
     [ "editeurpanovisu.EditeurPanovisu.AncreForme.Delta", "classediteurpanovisu_1_1EditeurPanovisu_1_1AncreForme_1_1Delta.html", null ],
+    [ "editeurpanovisu.DialoguePDF", "classediteurpanovisu_1_1DialoguePDF.html", null ],
     [ "editeurpanovisu.DocumentationDialog.DocumentItem", "classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html", null ],
     [ "editeurpanovisu.DocumentationDialog.DocumentType", "enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html", null ],
     [ "editeurpanovisu.EditeurHTML", "classediteurpanovisu_1_1EditeurHTML.html", null ],
     [ "editeurpanovisu.EquiCubeDialogController", "classediteurpanovisu_1_1EquiCubeDialogController.html", null ],
     [ "editeurpanovisu.EsriTileRetriever", "classediteurpanovisu_1_1EsriTileRetriever.html", null ],
+    [ "editeurpanovisu.FichiersPDF", "classediteurpanovisu_1_1FichiersPDF.html", null ],
     [ "FileFilter", null, [
       [ "editeurpanovisu.ExtensionsFilter", "classediteurpanovisu_1_1ExtensionsFilter.html", null ]
     ] ],

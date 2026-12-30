@@ -11,11 +11,13 @@ var searchData=
   ['desactivercontroles_8',['desactiverControles',['../classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a5ccd468448f3de50d7231830f3066c08',1,'editeurpanovisu::ConversionRatio2to1DialogController']]],
   ['detectermodeleollama_9',['detecterModeleOllama',['../classediteurpanovisu_1_1OllamaService.html#a3c02edbb2bc9e72804627518163b544a',1,'editeurpanovisu::OllamaService']]],
   ['determinerfichiersortie_10',['determinerFichierSortie',['../classediteurpanovisu_1_1ConversionRatio2to1DialogController.html#a8f57c30e17f8667f430327a0691d1f37',1,'editeurpanovisu.ConversionRatio2to1DialogController.determinerFichierSortie()'],['../classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a00a3fa2440f3e8be278c85fa64837687',1,'editeurpanovisu.RedimensionnementImagesDialogController.determinerFichierSortie()']]],
-  ['dimensionneliste_11',['dimensionneListe',['../classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c',1,'editeurpanovisu::OrdrePanoramique']]],
-  ['documentationdialog_12',['DocumentationDialog',['../classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1',1,'editeurpanovisu::DocumentationDialog']]],
-  ['documentitem_13',['DocumentItem',['../classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html#a39312a1d322cb2e37fbb0f3653ef8049',1,'editeurpanovisu::DocumentationDialog::DocumentItem']]],
-  ['documenttype_14',['DocumentType',['../enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html#a4a3b9e368e6db05051b82ad2bdaa8ccc',1,'editeurpanovisu::DocumentationDialog::DocumentType']]],
-  ['dossierdedepart_15',['dossierDeDepart',['../classediteurpanovisu_1_1EditeurPanovisu.html#af89b70a5015273a8a4d5ec21cf859e9b',1,'editeurpanovisu::EditeurPanovisu']]],
-  ['dossierlibre_16',['dossierLibre',['../classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051',1,'editeurpanovisu::ArchiveProjet']]],
-  ['dt_17',['dt',['../leaflet_8js.html#a6533a1e578dfb59fe9b27b82982de85a',1,'leaflet.js']]]
+  ['dialoguepdf_11',['DialoguePDF',['../classediteurpanovisu_1_1DialoguePDF.html#ad985022d23cbee03fbfdd8bd5bbbf161',1,'editeurpanovisu::DialoguePDF']]],
+  ['dimensionneliste_12',['dimensionneListe',['../classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c',1,'editeurpanovisu::OrdrePanoramique']]],
+  ['documentationdialog_13',['DocumentationDialog',['../classediteurpanovisu_1_1DocumentationDialog.html#aa0f8323beb35114ad3307da310a5c2c1',1,'editeurpanovisu::DocumentationDialog']]],
+  ['documentitem_14',['DocumentItem',['../classediteurpanovisu_1_1DocumentationDialog_1_1DocumentItem.html#a39312a1d322cb2e37fbb0f3653ef8049',1,'editeurpanovisu::DocumentationDialog::DocumentItem']]],
+  ['documenttype_15',['DocumentType',['../enumediteurpanovisu_1_1DocumentationDialog_1_1DocumentType.html#a4a3b9e368e6db05051b82ad2bdaa8ccc',1,'editeurpanovisu::DocumentationDialog::DocumentType']]],
+  ['dossierdedepart_16',['dossierDeDepart',['../classediteurpanovisu_1_1EditeurPanovisu.html#af89b70a5015273a8a4d5ec21cf859e9b',1,'editeurpanovisu::EditeurPanovisu']]],
+  ['dossierlibre_17',['dossierLibre',['../classediteurpanovisu_1_1ArchiveProjet.html#ae2961114ba13894906be2827e7a7c051',1,'editeurpanovisu::ArchiveProjet']]],
+  ['dossierpdf_18',['dossierPDF',['../classediteurpanovisu_1_1EditeurPanovisu.html#a82f3625efc795b66886776fe50be2338',1,'editeurpanovisu::EditeurPanovisu']]],
+  ['dt_19',['dt',['../leaflet_8js.html#a6533a1e578dfb59fe9b27b82982de85a',1,'leaflet.js']]]
 ];

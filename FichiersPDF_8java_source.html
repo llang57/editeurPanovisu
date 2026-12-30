@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EditeurPanovisu:  Fichier source de src/editeurpanovisu/FichiersPDF.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EditeurPanovisu<span id="projectnumber">&#160;3.1.0</span>
+   </div>
+   <div id="projectbrief">Éditeur de visites virtuelles 360° Panovisu</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Recherche',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('FichiersPDF_8java_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">FichiersPDF.java</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="FichiersPDF_8java.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="keyword">package </span>editeurpanovisu;</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="keyword">import</span> java.io.IOException;</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">import</span> java.nio.file.Files;</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">import</span> java.nio.file.InvalidPathException;</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">import</span> java.nio.file.Path;</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">import</span> java.nio.file.StandardCopyOption;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">import</span> java.text.Normalizer;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">import</span> java.util.HashMap;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">import</span> java.util.HashSet;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">import</span> java.util.Locale;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">import</span> java.util.Map;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">import</span> java.util.Optional;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">import</span> java.util.Set;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">import</span> java.util.TreeSet;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html">   22</a></span><span class="keyword">final</span> <span class="keyword">class </span><a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#a1612e3e8b717404c6f880d7b4b63cfba">FichiersPDF</a> {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">   24</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">dossier</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a736a0514892f4effe999b86d48676d48">   25</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> <a class="code hl_variable" href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map&lt;Path, String&gt;</a> <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a736a0514892f4effe999b86d48676d48">publies</a> = <span class="keyword">new</span> HashMap&lt;&gt;();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a973d131ea732908f4ba87a49dbc67f4a">   26</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> Set&lt;String&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a973d131ea732908f4ba87a49dbc67f4a">pris</a> = <span class="keyword">new</span> HashSet&lt;&gt;();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">   27</a></span>    <span class="keyword">private</span> <span class="keyword">final</span> Set&lt;String&gt; <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">absents</a> = <span class="keyword">new</span> TreeSet&lt;&gt;();</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a1612e3e8b717404c6f880d7b4b63cfba">   29</a></span>    <a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#a1612e3e8b717404c6f880d7b4b63cfba">FichiersPDF</a>(<a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">dossier</a>) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        this.dossier = <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">dossier</a>;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    }</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a36fbe40ace14e2314ccd38ae155ac7fe">   34</a></span>    Optional&lt;String&gt; <a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#a36fbe40ace14e2314ccd38ae155ac7fe">publie</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> chemin) <span class="keywordflow">throws</span> IOException {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a> source;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">try</span> {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            source = <a class="code hl_variable" href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a>.of(chemin).toAbsolutePath().normalize();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        } <span class="keywordflow">catch</span> (InvalidPathException ex) {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>            <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">absents</a>.add(chemin);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            <span class="keywordflow">return</span> Optional.empty();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        }</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordflow">if</span> (!Files.isRegularFile(source)) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">absents</a>.add(chemin);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            <span class="keywordflow">return</span> Optional.empty();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a736a0514892f4effe999b86d48676d48">publies</a>.get(source);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordflow">if</span> (nom == <span class="keyword">null</span>) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            nom = <a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#ab4b79f4dd378106645795516f129fe05">nomLibre</a>(source.getFileName().toString());</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>            Files.createDirectories(<a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">dossier</a>);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            Files.copy(source, <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">dossier</a>.resolve(nom), StandardCopyOption.REPLACE_EXISTING);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a736a0514892f4effe999b86d48676d48">publies</a>.put(source, nom);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordflow">return</span> Optional.of(nom);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    }</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#a7fa0080fa5d85a8b2861eb8a08fcc324">   57</a></span>    Set&lt;String&gt; <a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#a7fa0080fa5d85a8b2861eb8a08fcc324">absents</a>() {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">absents</a>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    }</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="foldopen" id="foldopen00061" data-start="{" data-end="}">
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classediteurpanovisu_1_1FichiersPDF.html#ab4b79f4dd378106645795516f129fe05">   61</a></span>    <span class="keyword">private</span> <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> <a class="code hl_function" href="classediteurpanovisu_1_1FichiersPDF.html#ab4b79f4dd378106645795516f129fe05">nomLibre</a>(<a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> fichier) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> base = Normalizer.normalize(fichier.replaceFirst(<span class="stringliteral">&quot;(?i)\\.pdf$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>), Normalizer.Form.NFD)</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                .replaceAll(<span class="stringliteral">&quot;\\p{M}&quot;</span>, <span class="stringliteral">&quot;&quot;</span>)</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                .replaceAll(<span class="stringliteral">&quot;[^A-Za-z0-9._-]+&quot;</span>, <span class="stringliteral">&quot;-&quot;</span>)</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                .replaceAll(<span class="stringliteral">&quot;^[-.]+|[-.]+$&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">if</span> (base.isEmpty()) {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>            base = <span class="stringliteral">&quot;document&quot;</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        }</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <a class="code hl_variable" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> nom = base + <span class="stringliteral">&quot;.pdf&quot;</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> = 2; !<a class="code hl_variable" href="classediteurpanovisu_1_1FichiersPDF.html#a973d131ea732908f4ba87a49dbc67f4a">pris</a>.add(nom.toLowerCase(Locale.ROOT)); <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a>++) {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            nom = base + <span class="stringliteral">&quot;-&quot;</span> + <a class="code hl_function" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a> + <span class="stringliteral">&quot;.pdf&quot;</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">return</span> nom;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    }</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="ttc" id="aOpenLayers_8js_html_a4ca754488880c6622cdd0e257fe5f5ea"><div class="ttname"><a href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a></div><div class="ttdeci">OpenLayers String</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00059">OpenLayers.js:59</a></div></div>
+<div class="ttc" id="aOpenLayers_8js_html_aa8a59085f9fc9a3b74d2e1e2281b3b06"><div class="ttname"><a href="OpenLayers_8js.html#aa8a59085f9fc9a3b74d2e1e2281b3b06">Map</a></div><div class="ttdeci">OpenLayers Map</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00159">OpenLayers.js:159</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a1612e3e8b717404c6f880d7b4b63cfba"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a1612e3e8b717404c6f880d7b4b63cfba">editeurpanovisu.FichiersPDF.FichiersPDF</a></div><div class="ttdeci">FichiersPDF(Path dossier)</div><div class="ttdef"><b>Definition</b> <a href="#l00029">FichiersPDF.java:29</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a36fbe40ace14e2314ccd38ae155ac7fe"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a36fbe40ace14e2314ccd38ae155ac7fe">editeurpanovisu.FichiersPDF.publie</a></div><div class="ttdeci">Optional&lt; String &gt; publie(String chemin)</div><div class="ttdef"><b>Definition</b> <a href="#l00034">FichiersPDF.java:34</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a736a0514892f4effe999b86d48676d48"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a736a0514892f4effe999b86d48676d48">editeurpanovisu.FichiersPDF.publies</a></div><div class="ttdeci">final Map&lt; Path, String &gt; publies</div><div class="ttdef"><b>Definition</b> <a href="#l00025">FichiersPDF.java:25</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a7fa0080fa5d85a8b2861eb8a08fcc324"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a7fa0080fa5d85a8b2861eb8a08fcc324">editeurpanovisu.FichiersPDF.absents</a></div><div class="ttdeci">Set&lt; String &gt; absents()</div><div class="ttdoc">Chemins demandés mais introuvables.</div><div class="ttdef"><b>Definition</b> <a href="#l00057">FichiersPDF.java:57</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a96768d668d19425c0516388eb29023f5"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a96768d668d19425c0516388eb29023f5">editeurpanovisu.FichiersPDF.absents</a></div><div class="ttdeci">final Set&lt; String &gt; absents</div><div class="ttdef"><b>Definition</b> <a href="#l00027">FichiersPDF.java:27</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_a973d131ea732908f4ba87a49dbc67f4a"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#a973d131ea732908f4ba87a49dbc67f4a">editeurpanovisu.FichiersPDF.pris</a></div><div class="ttdeci">final Set&lt; String &gt; pris</div><div class="ttdef"><b>Definition</b> <a href="#l00026">FichiersPDF.java:26</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_ab4b79f4dd378106645795516f129fe05"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#ab4b79f4dd378106645795516f129fe05">editeurpanovisu.FichiersPDF.nomLibre</a></div><div class="ttdeci">String nomLibre(String fichier)</div><div class="ttdef"><b>Definition</b> <a href="#l00061">FichiersPDF.java:61</a></div></div>
+<div class="ttc" id="aclassediteurpanovisu_1_1FichiersPDF_html_ac93091a4ec36da0bdd43dbaeb580c640"><div class="ttname"><a href="classediteurpanovisu_1_1FichiersPDF.html#ac93091a4ec36da0bdd43dbaeb580c640">editeurpanovisu.FichiersPDF.dossier</a></div><div class="ttdeci">final Path dossier</div><div class="ttdef"><b>Definition</b> <a href="#l00024">FichiersPDF.java:24</a></div></div>
+<div class="ttc" id="aleaflet_8js_html_a73aff07b65d7c0b09ccf6b4c4f1b7a9d"><div class="ttname"><a href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d">i</a></div><div class="ttdeci">function i(t, e)</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
+<div class="ttc" id="athree_8min1_8js_html_a930e3162b7618d0d27ee5b4e543a58b8"><div class="ttname"><a href="three_8min1_8js.html#a930e3162b7618d0d27ee5b4e543a58b8">Path</a></div><div class="ttdeci">THREE Path</div><div class="ttdef"><b>Definition</b> <a href="three_8min1_8js_source.html#l00625">three.min1.js:625</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_184160a943439c2c782fe244782aeddc.html">editeurpanovisu</a></li><li class="navelem"><a href="FichiersPDF_8java.html">FichiersPDF.java</a></li>
+    <li class="footer">Généré par <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

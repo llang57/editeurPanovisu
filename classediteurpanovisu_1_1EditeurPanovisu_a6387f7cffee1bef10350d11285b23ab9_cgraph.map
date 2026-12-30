@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.EditeurPanovisu.marqueModifie" name="editeurpanovisu.EditeurPanovisu.marqueModifie">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,294,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#acf3c0ed89979b5a30e1b6e215cc87c07" title="Retourne la valeur de stPrincipal." alt="" coords="345,5,604,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="294,44,332,43,327,44,295,50"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a614d21e43616547c2cc7b804c4265dc8" title="Définit la valeur de bDejaSauve." alt="" coords="342,75,608,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="294,75,329,81,324,81,294,80"/>
+</map>

@@ -1,0 +1,17 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.changeCouleurHSPDF" name="editeurpanovisu.GestionnaireInterfaceController.changeCouleurHSPDF">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,191,293,235"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ab8f74360713a10aeaa61ad178f7110e1" title=" " alt="" coords="341,152,619,197"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="293,194,328,192,323,193,294,199"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a79db307bf3dc80979bb8d62ef7843ea4" title="Retourne la valeur de iNombreImagesBouton." alt="" coords="344,221,616,282"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="293,227,332,234,326,234,293,233"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a983d74a7f753792b5fdc241d07e7153e" title="Retourne la valeur de imgBoutons." alt="" coords="670,5,916,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="511,149,580,105,666,60,682,56,687,54,668,65,583,109,514,154"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a51203c9ecf97b1e3f057e0d3471a57b7" title="Retourne la valeur de prLisBoutons." alt="" coords="668,75,919,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="573,149,688,123,682,124,574,154"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#a26a8714c1be2bd8f02fcb958b4e9fbf7" title="Retourne la valeur de pwNouveauxBoutons." alt="" coords="667,144,919,205"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="619,172,654,174,649,175,620,177"/>
+<area shape="rect" id="Node000006" href="$leaflet_8js.html#a008d931e56b6fc013061112f26afbffb" title=" " alt="" coords="774,230,812,258"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="580,195,668,214,761,237,756,237,666,220,580,200"/>
+<area shape="rect" id="Node000007" href="$leaflet_8js.html#a9f9b62a373d2bb4624b7ac2df8151435" title=" " alt="" coords="774,282,812,310"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="597,195,621,207,637,222,645,238,653,253,669,267,690,277,714,285,761,295,756,294,713,290,688,282,665,271,649,256,641,240,632,225,617,211,596,200"/>
+</map>

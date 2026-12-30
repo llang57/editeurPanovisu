@@ -14,6 +14,7 @@ var searchData=
   ['hi_11',['hi',['../leaflet_8js.html#aa4f70d527907e1b7c88417749e05f145',1,'leaflet.js']]],
   ['hideimagenodesmatching_12',['hideImageNodesMatching',['../classediteurpanovisu_1_1EditeurHTML.html#a4006e821c563a15c68ca979e82466e80',1,'editeurpanovisu::EditeurHTML']]],
   ['hotspot_13',['HotSpot',['../classediteurpanovisu_1_1HotSpot.html#a9ac76f0c9a1b0f2e02919c3929f953e7',1,'editeurpanovisu.HotSpot.HotSpot()'],['../classediteurpanovisu_1_1HotspotDiaporama.html#ac45b335394e61082b7bb7ff26b64a6d4',1,'editeurpanovisu.HotspotDiaporama.HotSpot()'],['../classediteurpanovisu_1_1HotspotHTML.html#a2a23b047b1db21234b9e26be25aea465',1,'editeurpanovisu.HotspotHTML.HotSpot()'],['../classediteurpanovisu_1_1HotspotImage.html#a2700e5399689141fe5847d1ec3cb083e',1,'editeurpanovisu.HotspotImage.HotSpot()']]],
-  ['ht_14',['ht',['../leaflet_8js.html#a3f497f9a4b1d9942eed740fbaa490e08',1,'leaflet.js']]],
-  ['huggingfaceclient_15',['HuggingFaceClient',['../classediteurpanovisu_1_1HuggingFaceClient.html#a12e6bcc947b3a15c9b32ff54c3b2a7f1',1,'editeurpanovisu.HuggingFaceClient.HuggingFaceClient()'],['../classediteurpanovisu_1_1HuggingFaceClient.html#a1238625cdf45fbf1b2363a6ee24e5f56',1,'editeurpanovisu.HuggingFaceClient.HuggingFaceClient(String apiKey, String modelName)']]]
+  ['hotspotshtmlmodifies_14',['hotspotsHTMLModifies',['../classediteurpanovisu_1_1EditeurPanovisu.html#a7b789f04445baa566782ecf8b66ff49e',1,'editeurpanovisu::EditeurPanovisu']]],
+  ['ht_15',['ht',['../leaflet_8js.html#a3f497f9a4b1d9942eed740fbaa490e08',1,'leaflet.js']]],
+  ['huggingfaceclient_16',['HuggingFaceClient',['../classediteurpanovisu_1_1HuggingFaceClient.html#a12e6bcc947b3a15c9b32ff54c3b2a7f1',1,'editeurpanovisu.HuggingFaceClient.HuggingFaceClient()'],['../classediteurpanovisu_1_1HuggingFaceClient.html#a1238625cdf45fbf1b2363a6ee24e5f56',1,'editeurpanovisu.HuggingFaceClient.HuggingFaceClient(String apiKey, String modelName)']]]
 ];

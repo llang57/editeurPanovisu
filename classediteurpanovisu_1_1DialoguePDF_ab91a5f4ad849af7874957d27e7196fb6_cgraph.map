@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.DialoguePDF.parcourt" name="editeurpanovisu.DialoguePDF.parcourt">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,194,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1DialoguePDF.html#a1d6a6c3b1e9a6ac8b723b0ddb25bbf06" title="Retient le fichier ; un texte vide, ou repris du fichier précédent, suit le nouveau nom." alt="" coords="242,5,430,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,25,229,27,224,28,194,30"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1DialoguePDF.html#a48dc1a98057215c8a32e2157cb8058ed" title="Le texte saisi, sinon le nom du fichier sans son extension." alt="" coords="478,5,666,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,25,465,28,460,28,431,30"/>
+</map>

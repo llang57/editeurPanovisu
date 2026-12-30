@@ -19,10 +19,12 @@ var classediteurpanovisu_1_1ReferencesProjet =
     [ "CARACTERES", "classediteurpanovisu_1_1ReferencesProjet.html#a31b23fea6264a560506e688a71a069cb", null ],
     [ "CHAMP", "classediteurpanovisu_1_1ReferencesProjet.html#a3407b303592ee92c93e0e0fd31048641", null ],
     [ "CODES", "classediteurpanovisu_1_1ReferencesProjet.html#a497c317dd5334accd1b67c63e0e925e0", null ],
+    [ "HOTSPOT_PDF", "classediteurpanovisu_1_1ReferencesProjet.html#a139db0aa4a422c032f9f7b59350b2c39", null ],
     [ "IMAGE_HTML", "classediteurpanovisu_1_1ReferencesProjet.html#a64b62e20f78d4fe53f25267450beeecd", null ],
     [ "IMAGES", "classediteurpanovisu_1_1ReferencesProjet.html#a08fa11ccfc31fa598378d5734b2e087c", null ],
     [ "INTERFACE", "classediteurpanovisu_1_1ReferencesProjet.html#a34223ed0d543db773eaed51562d9d6d1", null ],
     [ "PAGE_HTML", "classediteurpanovisu_1_1ReferencesProjet.html#a7bfa36b507833bb3996f641fa8b831ce", null ],
     [ "PANORAMIQUE", "classediteurpanovisu_1_1ReferencesProjet.html#aa8bebdaacd1074aecd0cd295cd197cdc", null ],
-    [ "PANOS", "classediteurpanovisu_1_1ReferencesProjet.html#a9e948a4b5c2a42b6c660bbdfd7695ec9", null ]
+    [ "PANOS", "classediteurpanovisu_1_1ReferencesProjet.html#a9e948a4b5c2a42b6c660bbdfd7695ec9", null ],
+    [ "PDF", "classediteurpanovisu_1_1ReferencesProjet.html#ae23fc4fade1315e0cd1b39015ebc81d3", null ]
 ];

@@ -1,0 +1,7 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.setStrStyleHotSpotPDF" name="editeurpanovisu.GestionnaireInterfaceController.setStrStyleHotSpotPDF">
+<area shape="rect" id="Node000001" title="Définit la valeur de strStyleHotSpotPDF." alt="" coords="304,32,521,93"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#abe0fe320a56f26dcb748c8833d70b3ee" title="Sélectionne l&#39;icône des hotspots PDF et met à jour les aperçus." alt="" coords="5,5,256,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="286,47,256,46,256,40,291,47"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad89227c352c38045e5b992d1a208e241" title="Applique un template d&#39;interface à partir d&#39;une liste de paramètres." alt="" coords="17,75,244,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="285,78,244,86,244,80,291,77"/>
+</map>
