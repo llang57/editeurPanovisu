@@ -7307,10 +7307,6 @@ public class GestionnaireInterfaceController {
                     case "masqueMeta":
                         setbReseauxSociauxMeta(strValeur.equals("true"));
                         break;
-                    case "masqueGoogle":
-                        // Ancien paramètre, redirigé vers Meta
-                        setbReseauxSociauxMeta(strValeur.equals("true"));
-                        break;
                     case "masqueFacebook":
                         // Ancien paramètre, redirigé vers Meta
                         setbReseauxSociauxMeta(strValeur.equals("true"));
@@ -10873,7 +10869,7 @@ public class GestionnaireInterfaceController {
         slOpaciteReseauxSociaux = new Slider(0, 1.0, 0.8);
         slOpaciteReseauxSociaux.setLayoutX(200);
         slOpaciteReseauxSociaux.setLayoutY(190 + iBasImages);
-        cbReseauxSociauxTwitter = new CheckBox("Twitter");
+        cbReseauxSociauxTwitter = new CheckBox("X (Twitter)");
         cbReseauxSociauxTwitter.setLayoutX(60);
         cbReseauxSociauxTwitter.setLayoutY(220 + iBasImages);
         cbReseauxSociauxTwitter.setSelected(true);

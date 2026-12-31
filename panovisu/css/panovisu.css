@@ -162,6 +162,11 @@ and open the template in the editor.
     background-color: #000;
     z-index: 350;
     display: none;
+    /* la barre de titre recouvre souvent les boutons de partage : elle laisse passer les clics */
+    pointer-events: none;
+}
+.info a {
+    pointer-events: auto;
 }
 
 
