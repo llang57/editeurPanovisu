@@ -14272,7 +14272,7 @@ public class EditeurPanovisu extends Application {
         cbAutoRotationVitesse.setLayoutX(30);
         cbAutoRotationVitesse.setLayoutY(70);
         cbAutoRotationVitesse.setMaxWidth(170);
-        bdfAutoRotationVitesse = new BigDecimalField(new BigDecimal(40));
+        bdfAutoRotationVitesse = new BigDecimalField(new BigDecimal(getiAutoRotationVitesse()));
         bdfAutoRotationVitesse.setDisable(true);
         bdfAutoRotationVitesse.setLayoutX(210);
         bdfAutoRotationVitesse.setLayoutY(70);
@@ -14294,7 +14294,7 @@ public class EditeurPanovisu extends Application {
         Label lblDemarrageAutoTour = new Label(rbLocalisation.getString("main.autoTourDemarrage"));
         lblDemarrageAutoTour.setLayoutX(10);
         lblDemarrageAutoTour.setLayoutY(150);
-        bdfAutoTourDemarrage = new BigDecimalField(new BigDecimal(1));
+        bdfAutoTourDemarrage = new BigDecimalField(new BigDecimal(getiAutoTourDemarrage()));
         bdfAutoTourDemarrage.setLayoutX(240);
         bdfAutoTourDemarrage.setLayoutY(180);
         bdfAutoTourDemarrage.setMaxWidth(70);
@@ -14310,7 +14310,7 @@ public class EditeurPanovisu extends Application {
         cbAutoTourType.setLayoutX(30);
         cbAutoTourType.setLayoutY(240);
         cbAutoTourType.setMaxWidth(140);
-        bdfAutoTourLimite = new BigDecimalField(new BigDecimal(1));
+        bdfAutoTourLimite = new BigDecimalField(new BigDecimal(getiAutoTourLimite()));
         bdfAutoTourLimite.setLayoutX(240);
         bdfAutoTourLimite.setLayoutY(240);
         bdfAutoTourLimite.setMaxWidth(70);

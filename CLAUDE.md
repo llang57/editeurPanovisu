@@ -8,7 +8,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 repaired full screen button of the published tours and the fixes for lost work when opening, closing or creating a
 project. Discussion 24 tells users to generate their older tours again.
 Not released yet: the share buttons of the tours (clickable again, X instead of Twitter, Google+ removed), and new default
-positions, so that they no longer cover the hide button or the title bar (new projects only).
+positions, so that they no longer cover the hide button or the title bar (new projects only). Also the numeric fields
+(`BigDecimalField`): in French they stayed empty, and leaving one reset its value to 0.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -313,10 +314,10 @@ mvn test -Dtest=OrdrePanoramiqueDimensionTest   # one class
 classes into the shipped JAR. The `default-compile` execution therefore excludes `test/**`. Change
 one without the other and tests either fail to compile or get shipped.
 
-102 tests. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
+107 tests. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
 `ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
-These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `RubriqueBandePageTest`, `BandesModeleInterfaceTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
+These start the JavaFX toolkit and need a display: `BigDecimalFieldTest`, `DialoguePDFTest`, `RubriqueBandePageTest`, `BandesModeleInterfaceTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
 `IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `PositionsIconesTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
 `xvfb-run -a`, so they **execute** in CI; without a display they degrade to skipped (via `assumeTrue`) rather than fail.
 

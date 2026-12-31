@@ -28,7 +28,7 @@ public class BigDecimalField extends TextField {
      * Constructeur par défaut
      */
     public BigDecimalField() {
-        this(new DecimalFormat("0.00"));
+        this(new DecimalFormat("0.##"));
     }
     
     /**
@@ -64,42 +64,39 @@ public class BigDecimalField extends TextField {
             }
         });
         
-        // Permettre uniquement les caractères numériques lors de la saisie
+        // Permettre uniquement les caractères numériques lors de la saisie. La virgule doit être
+        // acceptée : c'est elle qu'écrit le format en français, et un texte refusé laisse le champ vide.
         this.textProperty().addListener((obs, oldValue, newValue) -> {
-            if (newValue != null && !newValue.matches("-?[0-9]*\\.?[0-9]*")) {
+            if (newValue != null && !newValue.matches("-?[0-9]*[.,]?[0-9]*")) {
                 setText(oldValue);
             }
         });
     }
     
     /**
-     * Valide et formate la valeur
+     * Valide et formate la saisie. Un champ que l'utilisateur n'a pas modifié garde sa valeur exacte ;
+     * une saisie vide ou illisible est abandonnée et la valeur précédente est affichée de nouveau.
      */
-    private void validateAndFormat() {
-        try {
-            String text = getText().replace(',', '.');
-            if (text != null && !text.isEmpty()) {
-                BigDecimal value = new BigDecimal(text);
-                
-                // Vérifier les limites
-                if (minValue != null && value.compareTo(minValue) < 0) {
-                    value = minValue;
-                }
-                if (maxValue != null && value.compareTo(maxValue) > 0) {
-                    value = maxValue;
-                }
-                
-                number.set(value);
-                setText(format.format(value));
-            } else {
-                number.set(BigDecimal.ZERO);
-                setText(format.format(BigDecimal.ZERO));
-            }
-        } catch (Exception e) {
-            // En cas d'erreur, réinitialiser à 0
-            number.set(BigDecimal.ZERO);
-            setText(format.format(BigDecimal.ZERO));
+    void validateAndFormat() {
+        String text = getText();
+        if (format.format(number.get()).equals(text)) {
+            return;
         }
+        try {
+            BigDecimal value = new BigDecimal(text.replace(',', '.'));
+            
+            // Vérifier les limites
+            if (minValue != null && value.compareTo(minValue) < 0) {
+                value = minValue;
+            }
+            if (maxValue != null && value.compareTo(maxValue) > 0) {
+                value = maxValue;
+            }
+            number.set(value);
+        } catch (NumberFormatException | NullPointerException saisieIllisible) {
+            // la valeur précédente est conservée
+        }
+        setText(format.format(number.get()));
     }
     
     /**
@@ -133,7 +130,7 @@ public class BigDecimalField extends TextField {
             });
         } else {
             number.set(BigDecimal.ZERO);
-            javafx.application.Platform.runLater(() -> this.setText("0.00"));
+            javafx.application.Platform.runLater(() -> this.setText(format.format(BigDecimal.ZERO)));
         }
     }
     
