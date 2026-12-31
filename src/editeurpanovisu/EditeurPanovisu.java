@@ -3524,6 +3524,11 @@ public class EditeurPanovisu extends Application {
                     + "</html>\n";
             int i = Integer.parseInt(ordPano.getStrPanos().get(0));
             strFichierHTML = strFichierHTML.replace("PANO", "panovisu" + i);
+            // Après ce remplacement, qui modifierait une adresse contenant « PANO »
+            BandePage bandeEntete = getGestionnaireInterface().getBandeEntete();
+            BandePage bandePied = getGestionnaireInterface().getBandePied();
+            BandePage.publie(Path.of(getStrRepertTemp()), bandeEntete, bandePied);
+            strFichierHTML = BandePage.insere(strFichierHTML, bandeEntete, bandePied);
             File fileIndexHTML = new File(getStrRepertTemp() + File.separator + "index.html");
             fileIndexHTML.setWritable(true);
             OutputStreamWriter oswFichierHTML = new OutputStreamWriter(new FileOutputStream(fileIndexHTML), "UTF-8");
@@ -5440,6 +5445,9 @@ public class EditeurPanovisu extends Application {
             retireAffichageHotSpots();
             retireAffichagePointsHotSpots();
             getGestionnaireInterface().setiNombreImagesFond(0);
+            getGestionnaireInterface().setBandeEntete(BandePage.ENTETE);
+            getGestionnaireInterface().setBandePied(BandePage.PIED);
+            getGestionnaireInterface().afficheBandes();
             getGestionnairePlan().setiPlanActuel(-1);
             // ivImagePanoramique.setImage(null) et
             // cbListeChoixPanoramique.getItems().clear() déjà faits dans
@@ -6568,6 +6576,11 @@ public class EditeurPanovisu extends Application {
                 }
                 rafraichitListePano();
                 creeVignettesHS();
+
+                // Remplir l'interface déclenche les écouteurs qui signalent une modification :
+                // le projet vient d'être lu, il est identique au fichier
+                setbDejaSauve(true);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", ""));
             }
 
         };

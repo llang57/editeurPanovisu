@@ -85,7 +85,13 @@
 			if (/5\.1[\.\d]* Safari/.test(navigator.userAgent)) {
 				elem[request]();
 			} else {
-				elem[request](keyboardAllowed && Element.ALLOW_KEYBOARD_INPUT);
+				// Les navigateurs actuels attendent un objet d'options : tout autre
+				// argument est refusé et le plein écran ne s'ouvre pas.
+				if (keyboardAllowed) {
+					elem[request](Element.ALLOW_KEYBOARD_INPUT);
+				} else {
+					elem[request]();
+				}
 			}
 		},
 		exit: function () {

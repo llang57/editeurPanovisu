@@ -425,6 +425,19 @@ Affichez le titre de la visite, celui du panoramique ou les deux. Réglez la pos
 
 Cochez la case pour afficher la description du panoramique à son chargement.
 
+### En-tête et Pied de page
+
+![Rubrique En-tête](images/entetePied.jpg)
+
+Ces deux rubriques ajoutent une bande au-dessus et au-dessous du panorama : logo, menu, coordonnées, mentions légales. Cochez **Afficher**, réglez la hauteur, puis choisissez le contenu :
+
+- **Code HTML** : saisissez votre code. Les images ne sont pas copiées dans la visite, indiquez leur adresse complète (`https://...`). Les liens s'ouvrent dans un nouvel onglet.
+- **Page web** : indiquez l'adresse d'une page. Si votre visite est publiée en `https://`, cette page doit l'être aussi. Certains sites refusent d'être affichés dans une autre page : leur bande reste vide.
+
+**Tester** ouvre la bande dans votre navigateur, dans les mêmes conditions que la visite. L'aperçu de l'éditeur ne montre pas les bandes.
+
+En plein écran, les bandes disparaissent. Sur téléphone, elles sont masquées pour laisser la place au panorama, sauf si vous cochez **Afficher sur téléphone**. Un contenu plus haut que la bande défile à l'intérieur.
+
 ### Bouton visite automatique
 
 Ce bouton laisse le visiteur lancer la visite automatique. La rubrique reste grisée tant que la visite automatique n'est pas activée dans l'onglet *Visite*.
