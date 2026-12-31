@@ -73,6 +73,7 @@ var annotated_dup =
       [ "ReadWriteImage", "classediteurpanovisu_1_1ReadWriteImage.html", "classediteurpanovisu_1_1ReadWriteImage" ],
       [ "RedimensionnementImagesDialogController", "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html", "classediteurpanovisu_1_1RedimensionnementImagesDialogController" ],
       [ "ReferencesProjet", "classediteurpanovisu_1_1ReferencesProjet.html", "classediteurpanovisu_1_1ReferencesProjet" ],
+      [ "RubriqueBandePage", "classediteurpanovisu_1_1RubriqueBandePage.html", "classediteurpanovisu_1_1RubriqueBandePage" ],
       [ "TextUtils", "classediteurpanovisu_1_1TextUtils.html", "classediteurpanovisu_1_1TextUtils" ],
       [ "ThemeManager", "classediteurpanovisu_1_1ThemeManager.html", "classediteurpanovisu_1_1ThemeManager" ],
       [ "TransformationsPanoramique", "classediteurpanovisu_1_1TransformationsPanoramique.html", "classediteurpanovisu_1_1TransformationsPanoramique" ],

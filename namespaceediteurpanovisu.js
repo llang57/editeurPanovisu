@@ -61,6 +61,7 @@ var namespaceediteurpanovisu =
     [ "ReadWriteImage", "classediteurpanovisu_1_1ReadWriteImage.html", "classediteurpanovisu_1_1ReadWriteImage" ],
     [ "RedimensionnementImagesDialogController", "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html", "classediteurpanovisu_1_1RedimensionnementImagesDialogController" ],
     [ "ReferencesProjet", "classediteurpanovisu_1_1ReferencesProjet.html", "classediteurpanovisu_1_1ReferencesProjet" ],
+    [ "RubriqueBandePage", "classediteurpanovisu_1_1RubriqueBandePage.html", "classediteurpanovisu_1_1RubriqueBandePage" ],
     [ "TextUtils", "classediteurpanovisu_1_1TextUtils.html", "classediteurpanovisu_1_1TextUtils" ],
     [ "ThemeManager", "classediteurpanovisu_1_1ThemeManager.html", "classediteurpanovisu_1_1ThemeManager" ],
     [ "TransformationsPanoramique", "classediteurpanovisu_1_1TransformationsPanoramique.html", "classediteurpanovisu_1_1TransformationsPanoramique" ],
@@ -69,5 +70,6 @@ var namespaceediteurpanovisu =
     [ "VerificationDescription", "classediteurpanovisu_1_1VerificationDescription.html", "classediteurpanovisu_1_1VerificationDescription" ],
     [ "VisualiseurImagesPanoramiques", "classediteurpanovisu_1_1VisualiseurImagesPanoramiques.html", "classediteurpanovisu_1_1VisualiseurImagesPanoramiques" ],
     [ "ZoneTelecommande", "classediteurpanovisu_1_1ZoneTelecommande.html", "classediteurpanovisu_1_1ZoneTelecommande" ],
+    [ "BandePage", "namespaceediteurpanovisu.html#a60d6f8f09802e04641031e4ae137fe26", null ],
     [ "PlacementPanneau", "namespaceediteurpanovisu.html#a098267c0c157d272e34043e3c12b4742", null ]
 ];

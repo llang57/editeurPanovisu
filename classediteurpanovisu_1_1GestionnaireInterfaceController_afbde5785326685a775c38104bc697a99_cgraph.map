@@ -1,0 +1,8 @@
+<map id="editeurpanovisu.GestionnaireInterfaceController.setBandePied" name="editeurpanovisu.GestionnaireInterfaceController.setBandePied">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,21,241,66"/>
+<area shape="rect" id="Node000002" href="$namespaceediteurpanovisu.html#a60d6f8f09802e04641031e4ae137fe26" title="Bande affichée au&#45;dessus ou au&#45;dessous du panorama : code HTML ou page web, dans un cadre isolé." alt="" coords="289,29,491,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,41,276,43,271,43,241,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="360,28,356,20,359,11,371,5,390,3,410,5,422,15,417,14,408,10,390,8,373,10,363,15,361,20,365,30"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a68bde8ea3a92a44f147823a6b968a199" title=" " alt="" coords="539,29,577,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="491,41,526,43,521,43,491,46"/>
+</map>

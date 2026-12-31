@@ -1,0 +1,8 @@
+<map id="editeurpanovisu.RubriqueBandePage.pageTest" name="editeurpanovisu.RubriqueBandePage.pageTest">
+<area shape="rect" id="Node000001" title="Page qui montre la bande dans un cadre, comme la visite." alt="" coords="5,21,194,66"/>
+<area shape="rect" id="Node000002" href="$namespaceediteurpanovisu.html#a60d6f8f09802e04641031e4ae137fe26" title="Bande affichée au&#45;dessus ou au&#45;dessous du panorama : code HTML ou page web, dans un cadre isolé." alt="" coords="242,29,444,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,41,229,43,224,43,194,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="313,28,309,20,312,11,324,5,343,3,363,5,375,14,370,14,361,10,343,8,326,10,316,15,314,20,318,30"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a68bde8ea3a92a44f147823a6b968a199" title=" " alt="" coords="492,29,530,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="444,41,479,43,474,43,444,46"/>
+</map>

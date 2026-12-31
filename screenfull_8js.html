@@ -124,7 +124,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00106">106</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00112">112</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
 <p class="reference">Références <a class="el" href="screenfull_8js_source.html#l00007">fn</a>, et <a class="el" href="screenfull_8js_source.html#l00004">isCommonjs</a>.</p>
 
@@ -145,7 +145,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00145">145</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00151">151</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
 <p class="reference">Références <a class="el" href="screenfull_8js_source.html#l00004">isCommonjs</a>, et <a class="el" href="screenfull_8js_source.html#l00075">screenfull</a>.</p>
 
@@ -167,7 +167,7 @@ Variables</h2></td></tr>
 <div class="line">        window.screenfull = <a class="code hl_variable" href="#a527b5b964b3d47f08caef02bc20e3bbd">screenfull</a></div>
 <div class="ttc" id="ascreenfull_8js_html_a527b5b964b3d47f08caef02bc20e3bbd"><div class="ttname"><a href="#a527b5b964b3d47f08caef02bc20e3bbd">screenfull</a></div><div class="ttdeci">var screenfull</div><div class="ttdef"><b>Definition</b> <a href="screenfull_8js_source.html#l00075">screenfull.js:75</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00147">147</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00153">153</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
 </div>
 </div>
@@ -185,7 +185,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00007">7</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="jquery_8dd_8js_source.html#l00053">dd()</a>, et <a class="el" href="screenfull_8js_source.html#l00106">if()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="jquery_8dd_8js_source.html#l00053">dd()</a>, et <a class="el" href="screenfull_8js_source.html#l00112">if()</a>.</p>
 
 </div>
 </div>
@@ -203,7 +203,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00004">4</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="screenfull_8js_source.html#l00106">if()</a>, et <a class="el" href="screenfull_8js_source.html#l00145">if()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="screenfull_8js_source.html#l00112">if()</a>, et <a class="el" href="screenfull_8js_source.html#l00151">if()</a>.</p>
 
 </div>
 </div>
@@ -234,45 +234,10 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Valeur initiale :</b><div class="fragment"><div class="line">= {</div>
-<div class="line">        request: <span class="keyword">function</span> (elem) {</div>
-<div class="line">            var request = <a class="code hl_variable" href="#a37b9e1ceee4c6d2616fa6081784b5468">fn</a>.requestFullscreen;</div>
-<div class="line"> </div>
-<div class="line">            elem = elem || <a class="code hl_variable" href="OpenLayers_8js.html#ac653c8deb5ab5d1d57fea1390a7673f2">document</a>.documentElement;</div>
-<div class="line"> </div>
-<div class="line">            </div>
-<div class="line">            </div>
-<div class="line">            </div>
-<div class="line">            </div>
-<div class="line">            <span class="keywordflow">if</span> (/5\.1[\.\<a class="code hl_variable" href="leaflet_8js.html#aeb337d295abaddb5ec3cb34cc2e2bbc9">d</a>]* Safari/.test(navigator.userAgent)) {</div>
-<div class="line">                elem[request]();</div>
-<div class="line">            } <span class="keywordflow">else</span> {</div>
-<div class="line">                elem[request](<a class="code hl_variable" href="#a20f2c5b5843a152174e8dcac706ae66c">keyboardAllowed</a> &amp;&amp; <a class="code hl_variable" href="OpenLayers_8js.html#a836036d4993477395f6953953e5587ad">Element</a>.ALLOW_KEYBOARD_INPUT);</div>
-<div class="line">            }</div>
-<div class="line">        },</div>
-<div class="line">        exit: <span class="keyword">function</span> () {</div>
-<div class="line">            <a class="code hl_variable" href="OpenLayers_8js.html#ac653c8deb5ab5d1d57fea1390a7673f2">document</a>[<a class="code hl_variable" href="#a37b9e1ceee4c6d2616fa6081784b5468">fn</a>.exitFullscreen]();</div>
-<div class="line">        },</div>
-<div class="line">        toggle: <span class="keyword">function</span> (elem) {</div>
-<div class="line">            <span class="keywordflow">if</span> (this.isFullscreen) {</div>
-<div class="line">                this.exit();</div>
-<div class="line">            } <span class="keywordflow">else</span> {</div>
-<div class="line">                this.request(elem);</div>
-<div class="line">            }</div>
-<div class="line">        },</div>
-<div class="line">        onchange: <span class="keyword">function</span> () {},</div>
-<div class="line">        onerror: <span class="keyword">function</span> () {},</div>
-<div class="line">        raw: <a class="code hl_variable" href="#a37b9e1ceee4c6d2616fa6081784b5468">fn</a></div>
-<div class="line">    }</div>
-<div class="ttc" id="aOpenLayers_8js_html_a836036d4993477395f6953953e5587ad"><div class="ttname"><a href="OpenLayers_8js.html#a836036d4993477395f6953953e5587ad">Element</a></div><div class="ttdeci">OpenLayers Element</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00075">OpenLayers.js:75</a></div></div>
-<div class="ttc" id="aOpenLayers_8js_html_ac653c8deb5ab5d1d57fea1390a7673f2"><div class="ttname"><a href="OpenLayers_8js.html#ac653c8deb5ab5d1d57fea1390a7673f2">document</a></div><div class="ttdeci">OpenLayers Format XML document</div><div class="ttdef"><b>Definition</b> <a href="OpenLayers_8js_source.html#l00293">OpenLayers.js:293</a></div></div>
-<div class="ttc" id="aleaflet_8js_html_aeb337d295abaddb5ec3cb34cc2e2bbc9"><div class="ttname"><a href="leaflet_8js.html#aeb337d295abaddb5ec3cb34cc2e2bbc9">d</a></div><div class="ttdeci">var d</div><div class="ttdef"><b>Definition</b> <a href="leaflet_8js_source.html#l00005">leaflet.js:5</a></div></div>
-<div class="ttc" id="ascreenfull_8js_html_a20f2c5b5843a152174e8dcac706ae66c"><div class="ttname"><a href="#a20f2c5b5843a152174e8dcac706ae66c">keyboardAllowed</a></div><div class="ttdeci">var keyboardAllowed</div><div class="ttdef"><b>Definition</b> <a href="screenfull_8js_source.html#l00005">screenfull.js:5</a></div></div>
-<div class="ttc" id="ascreenfull_8js_html_a37b9e1ceee4c6d2616fa6081784b5468"><div class="ttname"><a href="#a37b9e1ceee4c6d2616fa6081784b5468">fn</a></div><div class="ttdeci">var fn</div><div class="ttdef"><b>Definition</b> <a href="screenfull_8js_source.html#l00007">screenfull.js:7</a></div></div>
-</div><!-- fragment -->
+
 <p class="definition">Définition à la ligne <a class="el" href="screenfull_8js_source.html#l00075">75</a> du fichier <a class="el" href="screenfull_8js_source.html">screenfull.js</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="screenfull_8js_source.html#l00145">if()</a>, et <a class="el" href="panovisu_8js_source.html#l00042">panovisu()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="screenfull_8js_source.html#l00151">if()</a>, et <a class="el" href="panovisu_8js_source.html#l00042">panovisu()</a>.</p>
 
 </div>
 </div>

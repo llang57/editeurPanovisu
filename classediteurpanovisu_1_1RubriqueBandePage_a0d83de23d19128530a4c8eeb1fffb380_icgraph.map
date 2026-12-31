@@ -1,0 +1,13 @@
+<map id="editeurpanovisu.RubriqueBandePage.actualise" name="editeurpanovisu.RubriqueBandePage.actualise">
+<area shape="rect" id="Node000001" title=" " alt="" coords="753,40,942,85"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1RubriqueBandePage.html#acba30c0b95fbeeae0393382b4308f18d" title=" " alt="" coords="517,5,705,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="735,46,706,44,706,39,740,46"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1RubriqueBandePage.html#a44958167da0dc496ed95da6f0f78ca39" title=" " alt="" coords="517,75,705,119"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="740,78,706,86,705,81,735,79"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1RubriqueBandePage.html#a51f6cc016a0f555922cf19b71dad6526" title=" " alt="" coords="242,40,469,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="499,43,470,50,469,44,504,42"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1RubriqueBandePage.html#aadefe681a8eebe1fe6aee7bde6804bd9" title=" " alt="" coords="5,40,194,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="223,72,194,74,194,68,229,71"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="209,51,244,53,238,54,210,56"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="499,82,469,80,470,75,504,82"/>
+</map>

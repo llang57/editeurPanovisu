@@ -100,6 +100,7 @@ var hierarchy =
       [ "editeurpanovisu.NavigateurCarteGluon", "classediteurpanovisu_1_1NavigateurCarteGluon.html", null ],
       [ "editeurpanovisu.NavigateurCarteSeul", "classediteurpanovisu_1_1NavigateurCarteSeul.html", null ]
     ] ],
+    [ "editeurpanovisu.RubriqueBandePage", "classediteurpanovisu_1_1RubriqueBandePage.html", null ],
     [ "Stage", null, [
       [ "editeurpanovisu.DocumentationDialog", "classediteurpanovisu_1_1DocumentationDialog.html", null ]
     ] ],

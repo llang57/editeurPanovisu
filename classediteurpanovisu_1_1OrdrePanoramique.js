@@ -9,6 +9,7 @@ var classediteurpanovisu_1_1OrdrePanoramique =
     [ "getStrPanos", "classediteurpanovisu_1_1OrdrePanoramique.html#ae2a69d561108e7c2ebbead74c85ccffc", null ],
     [ "hauteurListe", "classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1", null ],
     [ "rafraichitListe", "classediteurpanovisu_1_1OrdrePanoramique.html#ae8fafd1296c813f171f919ad0186c3aa", null ],
+    [ "retireListePrecedente", "classediteurpanovisu_1_1OrdrePanoramique.html#a3f2b7e18f3dfee44ee27f99ef11bb8d7", null ],
     [ "supprimerElement", "classediteurpanovisu_1_1OrdrePanoramique.html#ae12a73729ee80be64c37a3ebf0e573ba", null ],
     [ "apListePanoramiques", "classediteurpanovisu_1_1OrdrePanoramique.html#a6c56c80209c0e39f9c1f5be1a755dccb", null ],
     [ "cellulesPanoramiques", "classediteurpanovisu_1_1OrdrePanoramique.html#a215cd4f2c6cf18951670d1c4f6bd33e0", null ],

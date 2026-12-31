@@ -1,0 +1,10 @@
+<map id="editeurpanovisu.RubriqueBandePage.valeur" name="editeurpanovisu.RubriqueBandePage.valeur">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,48,194,92"/>
+<area shape="rect" id="Node000002" href="$namespaceediteurpanovisu.html#a60d6f8f09802e04641031e4ae137fe26" title="Bande affichée au&#45;dessus ou au&#45;dessous du panorama : code HTML ou page web, dans un cadre isolé." alt="" coords="242,29,444,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,57,229,55,224,56,195,62"/>
+<area shape="rect" id="Node000004" href="$leaflet_8js.html#a6f6774429f55988f6d076475db8e0a3c" title=" " alt="" coords="324,81,362,109"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="194,77,311,91,306,92,194,82"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="313,28,309,20,312,11,324,5,343,3,363,5,375,14,370,14,361,10,343,8,326,10,316,15,314,20,318,30"/>
+<area shape="rect" id="Node000003" href="$leaflet_8js.html#a68bde8ea3a92a44f147823a6b968a199" title=" " alt="" coords="492,29,530,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="444,41,479,43,474,43,445,46"/>
+</map>

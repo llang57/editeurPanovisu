@@ -1,11 +1,25 @@
 <map id="h" name="h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="1006,14,1044,42"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1PanoramicCube.html#ae030a871c78c8d44cbaa9f08cb6c572b" title="Crée les 6 faces du cube panoramique." alt="" coords="759,5,958,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="988,28,958,30,958,25,993,28"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1PanoramicCube.html#a011d3c5a56b7428f54133c89693d66ff" title=" " alt="" coords="513,5,711,50"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="741,28,712,30,712,25,746,28"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1PanoramicCube.html#ae3447e86fef1c622cc0a4ed3796b7982" title=" " alt="" coords="252,5,465,50"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="495,28,465,30,465,25,500,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1020,108,1058,136"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1PanoramicCube.html#ae030a871c78c8d44cbaa9f08cb6c572b" title="Crée les 6 faces du cube panoramique." alt="" coords="773,36,972,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1003,110,932,84,933,79,1008,110"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1RubriqueBandePage.html#a832cd3700be4b4ec68f6e09ed4a66abc" title=" " alt="" coords="778,135,967,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1007,129,968,140,967,135,1002,130"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1PanoramicCube.html#a011d3c5a56b7428f54133c89693d66ff" title=" " alt="" coords="527,5,725,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="755,44,726,43,726,37,760,44"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1PanoramicCube.html#ae3447e86fef1c622cc0a4ed3796b7982" title=" " alt="" coords="259,5,472,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="509,28,473,30,472,25,514,27"/>
 <area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1PanoramicCube.html#a8f0eb5b8ae64eebd22d776dc7ad2463e" title="Applique une image panoramique équirectangulaire sur le cube." alt="" coords="5,5,204,50"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="234,28,204,30,204,25,239,27"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="241,29,205,30,203,25,245,26"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1RubriqueBandePage.html#acba30c0b95fbeeae0393382b4308f18d" title=" " alt="" coords="532,75,720,119"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="761,130,721,123,721,117,766,130"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1RubriqueBandePage.html#a51f6cc016a0f555922cf19b71dad6526" title=" " alt="" coords="252,164,479,209"/>
+<area shape="poly" id="edge10_Node000006_Node000008" title=" " alt="" coords="760,164,480,182,479,177,765,163"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1RubriqueBandePage.html#aadefe681a8eebe1fe6aee7bde6804bd9" title=" " alt="" coords="10,164,199,209"/>
+<area shape="poly" id="edge13_Node000006_Node000009" title=" " alt="" coords="837,189,786,227,757,242,726,254,650,271,572,277,493,276,417,269,344,257,277,242,170,212,171,207,278,237,345,252,417,263,494,271,572,272,649,265,725,249,755,238,784,222,832,190"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1RubriqueBandePage.html#a44958167da0dc496ed95da6f0f78ca39" title=" " alt="" coords="532,195,720,239"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="766,183,721,197,720,191,761,184"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="547,124,434,166,432,161,542,126"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="233,196,200,198,199,192,239,195"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="214,175,254,177,249,178,215,180"/>
+<area shape="poly" id="edge12_Node000010_Node000008" title=" " alt="" coords="514,204,480,202,480,197,519,204"/>
 </map>

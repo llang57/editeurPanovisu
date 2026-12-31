@@ -134,6 +134,8 @@ Attributs statiques de paquetage</h2></td></tr>
 Fonctions membres privées</h2></td></tr>
 <tr class="memitem:a3ed01433bae7e607750ac14597b37f7c" id="r_a3ed01433bae7e607750ac14597b37f7c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ed01433bae7e607750ac14597b37f7c">dimensionneListe</a> (ListView&lt; <a class="el" href="OpenLayers_8js.html#a4ca754488880c6622cdd0e257fe5f5ea">String</a> &gt; liste, int nbElements)</td></tr>
 <tr class="memdesc:a3ed01433bae7e607750ac14597b37f7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dimensionne la liste et son conteneur en fonction du nombre réel d'éléments affichés.  <br /></td></tr>
+<tr class="memitem:a3f2b7e18f3dfee44ee27f99ef11bb8d7" id="r_a3f2b7e18f3dfee44ee27f99ef11bb8d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f2b7e18f3dfee44ee27f99ef11bb8d7">retireListePrecedente</a> ()</td></tr>
+<tr class="memdesc:a3f2b7e18f3dfee44ee27f99ef11bb8d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retire la liste du projet précédent avant d'en construire une autre.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Attributs privés</h2></td></tr>
@@ -169,7 +171,7 @@ Attributs privés statiques</h2></td></tr>
 <p>Ajoute les nouveaux panoramiques à la liste. </p>
 <p>Synchronise la liste avec les panoramiques du projet.</p>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00229">229</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00239">239</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 <div class="dynheader">
@@ -215,29 +217,31 @@ Voici le graphe d'appel pour cette fonction :</div>
 <p>Crée et initialise la liste ordonnée des panoramiques. </p>
 <p>Génère l'interface permettant de réorganiser les panoramiques par glisser-déposer.</p>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00093">93</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00105">105</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
+<p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00094">retireListePrecedente()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
 <div class="center"><img src="classediteurpanovisu_1_1OrdrePanoramique_a66eaf606657e7014da6dbc0f6b018b11_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1OrdrePanoramique_a66eaf606657e7014da6dbc0f6b018b11_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1OrdrePanoramique_a66eaf606657e7014da6dbc0f6b018b11_cgraph" id="aclassediteurpanovisu_1_1OrdrePanoramique_a66eaf606657e7014da6dbc0f6b018b11_cgraph">
-<area shape="rect" title="Crée et initialise la liste ordonnée des panoramiques." alt="" coords="5,160,289,205"/>
+<area shape="rect" title="Crée et initialise la liste ordonnée des panoramiques." alt="" coords="5,195,289,239"/>
 <area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c" title="Dimensionne la liste et son conteneur en fonction du nombre réel d&#39;éléments affichés." alt="" coords="337,5,676,50"/>
-<area shape="poly" title=" " alt="" coords="175,158,245,108,289,82,336,60,359,54,354,56,338,65,292,87,248,112,178,162"/>
+<area shape="poly" title=" " alt="" coords="167,192,237,126,284,90,335,60,354,54,350,57,338,65,287,94,241,130,171,196"/>
 <area shape="rect" href="leaflet_8js.html#a73aff07b65d7c0b09ccf6b4c4f1b7a9d" title=" " alt="" coords="487,74,526,102"/>
-<area shape="poly" title=" " alt="" coords="200,157,265,132,336,110,408,96,474,90,469,92,409,101,337,116,267,137,203,162"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a5197a61ac2c8a575a88a7205a3827788" title=" " alt="" coords="399,125,614,170"/>
-<area shape="poly" title=" " alt="" coords="289,166,385,158,381,161,290,171"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a66dca565b3713687c8d34f97013ef83a" title="Définit la valeur de iNumPano." alt="" coords="399,195,614,239"/>
-<area shape="poly" title=" " alt="" coords="289,193,386,204,380,206,290,199"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#ad9195089981021670fbc734ad202a8dc" title=" " alt="" coords="395,264,618,309"/>
-<area shape="poly" title=" " alt="" coords="204,203,268,227,337,249,382,262,377,263,336,254,266,232,204,208"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a9399b6003010f4a490aba9b6dbbde7e2" title=" " alt="" coords="373,333,640,378"/>
-<area shape="poly" title=" " alt="" coords="172,202,244,261,289,293,338,319,361,330,356,329,336,323,286,297,240,266,171,207"/>
+<area shape="poly" title=" " alt="" coords="179,192,249,150,292,128,336,110,408,94,474,88,469,90,409,99,337,116,294,133,252,154,182,196"/>
+<area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a3f2b7e18f3dfee44ee27f99ef11bb8d7" title="Retire la liste du projet précédent avant d&#39;en construire une autre." alt="" coords="361,125,652,170"/>
+<area shape="poly" title=" " alt="" coords="266,192,375,172,370,175,268,196"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a5197a61ac2c8a575a88a7205a3827788" title=" " alt="" coords="399,195,614,239"/>
+<area shape="poly" title=" " alt="" coords="289,214,385,216,381,218,290,220"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a66dca565b3713687c8d34f97013ef83a" title="Définit la valeur de iNumPano." alt="" coords="399,264,614,309"/>
+<area shape="poly" title=" " alt="" coords="266,237,386,262,381,264,267,243"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#ad9195089981021670fbc734ad202a8dc" title=" " alt="" coords="395,333,618,378"/>
+<area shape="poly" title=" " alt="" coords="182,237,253,279,338,319,382,334,377,334,336,323,251,284,182,243"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a9399b6003010f4a490aba9b6dbbde7e2" title=" " alt="" coords="373,403,640,447"/>
+<area shape="poly" title=" " alt="" coords="166,237,197,272,237,313,285,354,338,388,361,400,356,400,335,393,281,358,233,317,193,276,165,242"/>
 <area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1" title="Calcule la hauteur du cadre de la liste pour un nombre d&#39;éléments donné." alt="" coords="724,5,1029,50"/>
-<area shape="poly" title=" " alt="" coords="676,25,711,27,705,28,677,30"/>
+<area shape="poly" title=" " alt="" coords="676,25,711,27,706,28,677,30"/>
 </map>
 </div>
 
@@ -266,27 +270,29 @@ Voici le graphe d'appel pour cette fonction :</div>
   </dd>
 </dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00118">118</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00129">129</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
+<p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00094">retireListePrecedente()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, <a class="el" href="OpenLayers_8js_source.html#l00059">String</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
 <div class="center"><img src="classediteurpanovisu_1_1OrdrePanoramique_ab88daca005dd5867f68bffc3f7ceefdb_cgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1OrdrePanoramique_ab88daca005dd5867f68bffc3f7ceefdb_cgraph" loading="lazy" alt=""/></div>
 <map name="aclassediteurpanovisu_1_1OrdrePanoramique_ab88daca005dd5867f68bffc3f7ceefdb_cgraph" id="aclassediteurpanovisu_1_1OrdrePanoramique_ab88daca005dd5867f68bffc3f7ceefdb_cgraph">
-<area shape="rect" title="Crée et initialise la liste ordonnée des panoramiques avec ordre spécifique." alt="" coords="5,144,289,189"/>
+<area shape="rect" title="Crée et initialise la liste ordonnée des panoramiques avec ordre spécifique." alt="" coords="5,179,289,223"/>
 <area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a3ed01433bae7e607750ac14597b37f7c" title="Dimensionne la liste et son conteneur en fonction du nombre réel d&#39;éléments affichés." alt="" coords="337,5,676,50"/>
-<area shape="poly" title=" " alt="" coords="181,141,251,100,336,60,362,53,357,56,338,65,253,104,184,146"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a5197a61ac2c8a575a88a7205a3827788" title=" " alt="" coords="399,75,614,119"/>
-<area shape="poly" title=" " alt="" coords="266,141,386,119,381,122,267,146"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a66dca565b3713687c8d34f97013ef83a" title="Définit la valeur de iNumPano." alt="" coords="399,144,614,189"/>
-<area shape="poly" title=" " alt="" coords="289,164,386,165,380,167,290,169"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#ad9195089981021670fbc734ad202a8dc" title=" " alt="" coords="395,213,618,258"/>
-<area shape="poly" title=" " alt="" coords="267,187,382,210,377,212,267,192"/>
-<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a9399b6003010f4a490aba9b6dbbde7e2" title=" " alt="" coords="373,283,640,327"/>
-<area shape="poly" title=" " alt="" coords="183,187,253,228,338,268,362,278,357,278,336,273,251,233,182,192"/>
+<area shape="poly" title=" " alt="" coords="170,176,240,118,286,86,336,60,356,54,351,57,338,65,289,91,244,122,174,180"/>
+<area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a3f2b7e18f3dfee44ee27f99ef11bb8d7" title="Retire la liste du projet précédent avant d&#39;en construire une autre." alt="" coords="361,75,652,119"/>
+<area shape="poly" title=" " alt="" coords="202,176,266,152,336,129,370,122,366,125,337,134,268,157,205,180"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a5197a61ac2c8a575a88a7205a3827788" title=" " alt="" coords="399,144,614,189"/>
+<area shape="poly" title=" " alt="" coords="289,185,385,177,381,179,290,190"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a66dca565b3713687c8d34f97013ef83a" title="Définit la valeur de iNumPano." alt="" coords="399,213,614,258"/>
+<area shape="poly" title=" " alt="" coords="289,212,386,223,380,225,290,217"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#ad9195089981021670fbc734ad202a8dc" title=" " alt="" coords="395,283,618,327"/>
+<area shape="poly" title=" " alt="" coords="204,221,268,245,337,268,382,281,377,282,336,273,266,250,204,227"/>
+<area shape="rect" href="classediteurpanovisu_1_1PanoramiqueCellule.html#a9399b6003010f4a490aba9b6dbbde7e2" title=" " alt="" coords="373,352,640,397"/>
+<area shape="poly" title=" " alt="" coords="172,221,244,280,289,311,338,337,361,348,356,348,336,342,286,316,240,284,171,226"/>
 <area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1" title="Calcule la hauteur du cadre de la liste pour un nombre d&#39;éléments donné." alt="" coords="724,5,1029,50"/>
-<area shape="poly" title=" " alt="" coords="676,25,711,27,705,28,677,30"/>
+<area shape="poly" title=" " alt="" coords="676,25,711,27,706,28,677,30"/>
 </map>
 </div>
 
@@ -333,7 +339,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00034">HAUTEUR_LIGNE</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00056">hauteurListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00040">LARGEUR_LISTE</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00229">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00093">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00118">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00200">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00148">supprimerElement()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00239">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00210">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00158">supprimerElement()</a>.</p>
 <div class="dynheader">
 Voici le graphe d'appel pour cette fonction :</div>
 <div class="dyncontent">
@@ -383,7 +389,7 @@ Voici le graphe des appelants de cette fonction :</div>
 <p>Retourne la valeur de apListePanoramiques. </p>
 <dl class="section return"><dt>Renvoie</dt><dd>the apListePanoramiques </dd></dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00287">287</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00297">297</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>.</p>
 
@@ -407,7 +413,7 @@ Voici le graphe des appelants de cette fonction :</div>
 <p>Retourne la valeur de cellulesPanoramiques. </p>
 <dl class="section return"><dt>Renvoie</dt><dd>the cellulesPanoramiques </dd></dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00278">278</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00288">288</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>.</p>
 
@@ -431,7 +437,7 @@ Voici le graphe des appelants de cette fonction :</div>
 <p>Retourne la valeur de strPanos. </p>
 <dl class="section return"><dt>Renvoie</dt><dd>the strPanos </dd></dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00269">269</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00279">279</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 
@@ -532,7 +538,7 @@ Mettant à jour l'affichage de la ListView </li>
 <dd>
 <a class="el" href="#a215cd4f2c6cf18951670d1c4f6bd33e0">cellulesPanoramiques</a> </dd></dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00200">200</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00210">210</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 <div class="dynheader">
@@ -555,6 +561,52 @@ Voici le graphe d'appel pour cette fonction :</div>
 <area shape="poly" title=" " alt="" coords="190,202,268,261,317,292,369,319,392,329,387,329,367,323,314,297,265,266,189,207"/>
 <area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a1487475cbf516f0b3c50a2398d19dcf1" title="Calcule la hauteur du cadre de la liste pour un nombre d&#39;éléments donné." alt="" coords="755,5,1060,50"/>
 <area shape="poly" title=" " alt="" coords="707,25,742,27,736,28,708,30"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a3f2b7e18f3dfee44ee27f99ef11bb8d7" name="a3f2b7e18f3dfee44ee27f99ef11bb8d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f2b7e18f3dfee44ee27f99ef11bb8d7">&#9670;&#160;</a></span>retireListePrecedente()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void editeurpanovisu.OrdrePanoramique.retireListePrecedente </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Retire la liste du projet précédent avant d'en construire une autre. </p>
+<p>La nouvelle liste reçoit ses propres éléments : vider ceux de l'ancienne, encore affichée, redessinerait ses cellules sans données et provoquerait une erreur.</p>
+
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00094">94</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+
+<p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>.</p>
+<div class="dynheader">
+Voici le graphe des appelants de cette fonction :</div>
+<div class="dyncontent">
+<div class="center"><img src="classediteurpanovisu_1_1OrdrePanoramique_a3f2b7e18f3dfee44ee27f99ef11bb8d7_icgraph.png" border="0" usemap="#aclassediteurpanovisu_1_1OrdrePanoramique_a3f2b7e18f3dfee44ee27f99ef11bb8d7_icgraph" loading="lazy" alt=""/></div>
+<map name="aclassediteurpanovisu_1_1OrdrePanoramique_a3f2b7e18f3dfee44ee27f99ef11bb8d7_icgraph" id="aclassediteurpanovisu_1_1OrdrePanoramique_a3f2b7e18f3dfee44ee27f99ef11bb8d7_icgraph">
+<area shape="rect" title="Retire la liste du projet précédent avant d&#39;en construire une autre." alt="" coords="337,40,627,85"/>
+<area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#a66eaf606657e7014da6dbc0f6b018b11" title="Crée et initialise la liste ordonnée des panoramiques." alt="" coords="5,5,289,50"/>
+<area shape="poly" title=" " alt="" coords="319,46,289,45,289,40,324,45"/>
+<area shape="rect" href="classediteurpanovisu_1_1OrdrePanoramique.html#ab88daca005dd5867f68bffc3f7ceefdb" title="Crée et initialise la liste ordonnée des panoramiques avec ordre spécifique." alt="" coords="5,75,289,119"/>
+<area shape="poly" title=" " alt="" coords="319,79,290,85,289,80,324,79"/>
 </map>
 </div>
 
@@ -583,7 +635,7 @@ Voici le graphe d'appel pour cette fonction :</div>
   </dd>
 </dl>
 
-<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00148">148</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
+<p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00158">158</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
 <p class="reference">Références <a class="el" href="OrdrePanoramique_8java_source.html#l00064">apListePanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00063">cellulesPanoramiques</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="leaflet_8js_source.html#l00005">i()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00065">lstStrPanos</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00028">editeurpanovisu.PanoramiqueCellule.setImgPanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00074">editeurpanovisu.PanoramiqueCellule.setiNumPano()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00042">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramique()</a>, <a class="el" href="PanoramiqueCellule_8java_source.html#l00056">editeurpanovisu.PanoramiqueCellule.setStrTitrePanoramiqueLigne2()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00062">strPanos</a>.</p>
 <div class="dynheader">
@@ -634,7 +686,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00064">64</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00229">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00093">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00118">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00287">getApListePanoramiques()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00200">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00148">supprimerElement()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00239">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00077">dimensionneListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00297">getApListePanoramiques()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00210">rafraichitListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00094">retireListePrecedente()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00158">supprimerElement()</a>.</p>
 
 </div>
 </div>
@@ -660,7 +712,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00063">63</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00229">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00093">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00118">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00278">getCellulesPanoramiques()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00200">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00148">supprimerElement()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00239">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00288">getCellulesPanoramiques()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00210">rafraichitListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00094">retireListePrecedente()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00158">supprimerElement()</a>.</p>
 
 </div>
 </div>
@@ -744,7 +796,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00065">65</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00229">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00093">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00118">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00200">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00148">supprimerElement()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00239">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00210">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00158">supprimerElement()</a>.</p>
 
 </div>
 </div>
@@ -826,7 +878,7 @@ Voici le graphe d'appel pour cette fonction :</div>
 
 <p class="definition">Définition à la ligne <a class="el" href="OrdrePanoramique_8java_source.html#l00062">62</a> du fichier <a class="el" href="OrdrePanoramique_8java_source.html">OrdrePanoramique.java</a>.</p>
 
-<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00229">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00093">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00118">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00269">getStrPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00200">rafraichitListe()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00148">supprimerElement()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="OrdrePanoramique_8java_source.html#l00239">ajouteNouveauxPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00105">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00129">creeListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00279">getStrPanos()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00210">rafraichitListe()</a>, <a class="el" href="OrdrePanoramique_8java_source.html#l00094">retireListePrecedente()</a>, et <a class="el" href="OrdrePanoramique_8java_source.html#l00158">supprimerElement()</a>.</p>
 
 </div>
 </div>
