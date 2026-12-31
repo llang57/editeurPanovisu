@@ -1,5 +1,11 @@
 var NAVTREEINDEX26 =
 {
+"classediteurpanovisu_1_1Panoramique.html#af3ae5c4b0f337ef7ece14aac6ecd7a47":[2,0,0,52,115],
+"classediteurpanovisu_1_1Panoramique.html#af3b61aa9c265dd679e879e412d673ca6":[1,0,0,52,23],
+"classediteurpanovisu_1_1Panoramique.html#af3b61aa9c265dd679e879e412d673ca6":[2,0,0,52,23],
+"classediteurpanovisu_1_1Panoramique.html#af5e95cb58e3d11b2764f260c504eb8b4":[1,0,0,52,66],
+"classediteurpanovisu_1_1Panoramique.html#af5e95cb58e3d11b2764f260c504eb8b4":[2,0,0,52,66],
+"classediteurpanovisu_1_1Panoramique.html#af8ae5f9738e0f27033053833be62616e":[1,0,0,52,17],
 "classediteurpanovisu_1_1Panoramique.html#af8ae5f9738e0f27033053833be62616e":[2,0,0,52,17],
 "classediteurpanovisu_1_1Panoramique.html#aff66eb061fbf2b9527d052b796095d47":[1,0,0,52,95],
 "classediteurpanovisu_1_1Panoramique.html#aff66eb061fbf2b9527d052b796095d47":[2,0,0,52,95],
@@ -243,11 +249,5 @@ var NAVTREEINDEX26 =
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a108b5cc9d51fbb31cc28ed3620a4b473":[2,0,0,59,30],
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a182869c52f51180d4809f7e0f1e2fcec":[1,0,0,59,1],
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a182869c52f51180d4809f7e0f1e2fcec":[2,0,0,59,1],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a1fcefc9a1ac0d4b12d401f4a5c25c5c0":[1,0,0,59,15],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a1fcefc9a1ac0d4b12d401f4a5c25c5c0":[2,0,0,59,15],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a296d1a36971c72175f03caafe9b6e3bf":[1,0,0,59,14],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a296d1a36971c72175f03caafe9b6e3bf":[2,0,0,59,14],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b6d3b1b58001071a6ac189f45425b48":[1,0,0,59,34],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b6d3b1b58001071a6ac189f45425b48":[2,0,0,59,34],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b9aee1b3f08a69334efd1cefa0e79f7":[1,0,0,59,6]
+"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a1fcefc9a1ac0d4b12d401f4a5c25c5c0":[1,0,0,59,15]
 };

@@ -1,0 +1,5 @@
+<map id="editeurpanovisu.EditeurPanovisu.getBasVisible" name="editeurpanovisu.EditeurPanovisu.getBasVisible">
+<area shape="rect" id="Node000001" title="Bas de la zone visible, en coordonnées de la scène." alt="" coords="5,5,265,50"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab06447aa93b79a9f40b52f86d4b209d9" title="Retourne la valeur de scnPrincipale." alt="" coords="313,5,572,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="265,25,300,28,294,28,265,30"/>
+</map>

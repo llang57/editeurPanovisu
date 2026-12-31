@@ -41,6 +41,7 @@ var classediteurpanovisu_1_1GestionnaireInterfaceController =
     [ "choisitIconePDF", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#abe0fe320a56f26dcb748c8833d70b3ee", null ],
     [ "choisitIconePhoto", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#a8c51219a7a74a6fec9a76cdde84802ba", null ],
     [ "choixBarrePersonnalisee", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#af830b49c8951d0b3c694aeba5f49d518", null ],
+    [ "cochePosition", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#adffbb015015ddbef2d1a6ac33118267e", null ],
     [ "creeBoutonImport", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#a471b6ab6f8d950fbd6e4a925e243ec38", null ],
     [ "creeComboModeSouris", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#ad037f671c705afd8cf2e978b320138e0", null ],
     [ "creeGrille", "classediteurpanovisu_1_1GestionnaireInterfaceController.html#a668ec2a89b925f31c0a51ceaf7973681", null ],
