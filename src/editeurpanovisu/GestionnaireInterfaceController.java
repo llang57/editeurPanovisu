@@ -471,6 +471,9 @@ public class GestionnaireInterfaceController {
      * Réglage unique, partagé par les deux barres de navigation.
      */
     private ModeSourisDemarrage modeSourisDemarrage = ModeSourisDemarrage.CLASSIQUE;
+    /** Bandes au-dessus et au-dessous du panorama. */
+    private BandePage bandeEntete = BandePage.ENTETE;
+    private BandePage bandePied = BandePage.PIED;
 
     /**
      * Sélecteurs du mode souris au démarrage, un dans chaque panneau de barre,
@@ -6654,6 +6657,8 @@ public class GestionnaireInterfaceController {
                 .append("calqueBarreClassique=").append(getiCalqueBarreClassique()).append("\n")
                 .append("calqueBarrePersonnalisee=").append(getiCalqueBarrePersonnalisee()).append("\n")
                 .append("calqueMasquage=").append(getiCalqueMasquage()).append("\n");
+        sb.append("bandeEntete=").append(bandeEntete.ecrit()).append("\n");
+        sb.append("bandePied=").append(bandePied.ecrit()).append("\n");
         sb.append("calquePartage=").append(getiCalquePartage()).append("\n")
                 .append("calqueVisiteAuto=").append(getiCalqueVisiteAuto()).append("\n")
                 .append("calquePlan=").append(getiCalquePlan()).append("\n")
@@ -6707,6 +6712,8 @@ public class GestionnaireInterfaceController {
      * @see #afficheTemplate()
      */
     public void setTemplate(List<String> strTemplate) {
+        bandeEntete = BandePage.ENTETE;
+        bandePied = BandePage.PIED;
         setModeSourisDemarrage(ModeSourisDemarrage.CLASSIQUE);
         setbAfficheBoussole(false);
         // Absents des projets et modèles antérieurs aux hotspots PDF
@@ -6957,6 +6964,12 @@ public class GestionnaireInterfaceController {
                         break;
                     case "souris":
                         setStrSourisBarreClassique(strValeur);
+                        break;
+                    case "bandeEntete":
+                        bandeEntete = BandePage.lit(strValeur, BandePage.ENTETE);
+                        break;
+                    case "bandePied":
+                        bandePied = BandePage.lit(strValeur, BandePage.PIED);
                         break;
                     case "modeSourisDemarrage":
                         setModeSourisDemarrage(ModeSourisDemarrage.depuisValeur(strValeur));
@@ -14126,6 +14139,22 @@ public class GestionnaireInterfaceController {
      */
     public void setModeSourisDemarrage(ModeSourisDemarrage modeSourisDemarrage) {
         this.modeSourisDemarrage = modeSourisDemarrage != null ? modeSourisDemarrage : ModeSourisDemarrage.CLASSIQUE;
+    }
+
+    BandePage getBandeEntete() {
+        return bandeEntete;
+    }
+
+    void setBandeEntete(BandePage bandeEntete) {
+        this.bandeEntete = bandeEntete;
+    }
+
+    BandePage getBandePied() {
+        return bandePied;
+    }
+
+    void setBandePied(BandePage bandePied) {
+        this.bandePied = bandePied;
     }
 
     /**
