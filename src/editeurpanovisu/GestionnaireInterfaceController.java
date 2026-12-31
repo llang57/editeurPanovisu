@@ -474,6 +474,8 @@ public class GestionnaireInterfaceController {
     /** Bandes au-dessus et au-dessous du panorama. */
     private BandePage bandeEntete = BandePage.ENTETE;
     private BandePage bandePied = BandePage.PIED;
+    private RubriqueBandePage rubriqueEntete;
+    private RubriqueBandePage rubriquePied;
 
     /**
      * Sélecteurs du mode souris au démarrage, un dans chaque panneau de barre,
@@ -7960,6 +7962,7 @@ public class GestionnaireInterfaceController {
         afficheComboMenu();
         afficheBoutonVisiteAuto();
         poImageFond.setbValide(getiNombreImagesFond() > 0);
+        afficheBandes();
         ivHotSpotPanoramique.setFitWidth(iTailleHotspotsPanoramique);
         ivHotSpotImage.setFitWidth(iTailleHotspotsImage);
         ivHotSpotHTML.setFitWidth(iTailleHotspotsHTML);
@@ -9131,6 +9134,17 @@ public class GestionnaireInterfaceController {
         poDescription.setbValide(isbAfficheDescription());
         
         apDescription.getChildren().addAll(cbAfficheDescription);
+
+        rubriqueEntete = new RubriqueBandePage(rbLocalisation.getString("interface.bandeEntete"), largeur,
+                rbLocalisation, bandeEntete, b -> {
+            bandeEntete = b;
+            signaleModification();
+        });
+        rubriquePied = new RubriqueBandePage(rbLocalisation.getString("interface.bandePied"), largeur,
+                rbLocalisation, bandePied, b -> {
+            bandePied = b;
+            signaleModification();
+        });
         
         /*
          * *****************************************
@@ -11661,6 +11675,8 @@ public class GestionnaireInterfaceController {
                 apHS4,
                 apTIT,
                 apDESC,
+                rubriqueEntete.getPanneau(),
+                rubriquePied.getPanneau(),
                 getApBtnVA(),
                 apECR1,
                 apECR2,
@@ -14139,6 +14155,21 @@ public class GestionnaireInterfaceController {
      */
     public void setModeSourisDemarrage(ModeSourisDemarrage modeSourisDemarrage) {
         this.modeSourisDemarrage = modeSourisDemarrage != null ? modeSourisDemarrage : ModeSourisDemarrage.CLASSIQUE;
+    }
+
+    /** Remplit les rubriques En-tête et Pied de page d'après le projet. */
+    void afficheBandes() {
+        if (rubriqueEntete != null) {
+            rubriqueEntete.affiche(bandeEntete);
+            rubriquePied.affiche(bandePied);
+        }
+    }
+
+    private static void signaleModification() {
+        if (getiNombrePanoramiques() != 0) {
+            setbDejaSauve(false);
+            getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+        }
     }
 
     BandePage getBandeEntete() {

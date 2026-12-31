@@ -5447,6 +5447,7 @@ public class EditeurPanovisu extends Application {
             getGestionnaireInterface().setiNombreImagesFond(0);
             getGestionnaireInterface().setBandeEntete(BandePage.ENTETE);
             getGestionnaireInterface().setBandePied(BandePage.PIED);
+            getGestionnaireInterface().afficheBandes();
             getGestionnairePlan().setiPlanActuel(-1);
             // ivImagePanoramique.setImage(null) et
             // cbListeChoixPanoramique.getItems().clear() déjà faits dans
