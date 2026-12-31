@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **v3.4.22 is released** (tag on `fafd9915`, build 3755; Windows, macOS and Linux files published). It contains #15
 (PDF hotspot) and saves the default hotspot animation and hover zoom with the project.
-In progress: #14 on branch `feat/entete-pied`, waiting for the maintainer's test. It includes `fix/ouverture-projet`
-(opening a second project, title asterisk, full screen button of the published tours, broken in current browsers).
+On master, not released yet: #14, and fixes for opening a second project, the title asterisk and the full screen button
+of the published tours, broken in current browsers.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -16,7 +16,7 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
 | 15 | PDF hotspot | Released in 3.4.22. Reply posted on 2026-12-30 |
-| **14** | **Custom page header and footer** | Done on `feat/entete-pied`, not merged |
+| **14** | **Custom page header and footer** | On master since 2026-12-31, to release. Then reply in the discussion |
 
 **#14.** `BandePage` holds a band, writes it in the interface template (Base64: that parser breaks on `=`, `;`, `]` and
 `image=`) and inserts it in `index.html`; `RubriqueBandePage` is its panel. In the tour each band is an `iframe`, and
