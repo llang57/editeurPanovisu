@@ -6568,6 +6568,11 @@ public class EditeurPanovisu extends Application {
                 }
                 rafraichitListePano();
                 creeVignettesHS();
+
+                // Remplir l'interface déclenche les écouteurs qui signalent une modification :
+                // le projet vient d'être lu, il est identique au fichier
+                setbDejaSauve(true);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", ""));
             }
 
         };

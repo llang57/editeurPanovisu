@@ -86,13 +86,24 @@ public class OrdrePanoramique {
     }
 
     /**
+     * Retire la liste du projet précédent avant d'en construire une autre.
+     *
+     * <p>La nouvelle liste reçoit ses propres éléments : vider ceux de l'ancienne, encore
+     * affichée, redessinerait ses cellules sans données et provoquerait une erreur.</p>
+     */
+    private void retireListePrecedente() {
+        apListePanoramiques.getChildren().clear();
+        strPanos = FXCollections.observableArrayList();
+        cellulesPanoramiques.clear();
+    }
+
+    /**
      * Crée et initialise la liste ordonnée des panoramiques
      * 
      * <p>Génère l'interface permettant de réorganiser les panoramiques par glisser-déposer.</p>
      */
     public void creeListe() {
-        cellulesPanoramiques.clear();
-        strPanos.clear();
+        retireListePrecedente();
         for (int i = 0; i < getiNombrePanoramiques(); i++) {
             PanoramiqueCellule cellPano = new PanoramiqueCellule();
             cellPano.setImgPanoramique(getPanoramiquesProjet()[i].getImgPanoRectListe());
@@ -117,8 +128,7 @@ public class OrdrePanoramique {
      */
     public void creeListe(String strOrdre) {
         String[] strOrd1 = strOrdre.split(",");
-        cellulesPanoramiques.clear();
-        strPanos.clear();
+        retireListePrecedente();
         for (String strOrd11 : strOrd1) {
             int iPano = Integer.parseInt(strOrd11);
             PanoramiqueCellule cellPano = new PanoramiqueCellule();
