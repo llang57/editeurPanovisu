@@ -71,6 +71,7 @@ import javafx.scene.control.ScrollPane;
 import javafx.scene.control.Separator;
 import javafx.scene.control.Slider;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Toggle;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.control.Tooltip;
 import javafx.scene.image.Image;
@@ -1332,8 +1333,9 @@ public class GestionnaireInterfaceController {
     
     /**
      * Décalage vertical du bouton de masquage en pixels.
+     * Valeur par défaut : sous la barre de titre, haute de 43 pixels avec les réglages d'origine.
      */
-    private double dYMasque = 20;
+    private double dYMasque = 50;
     
     /**
      * Taille du bouton de masquage en pixels.
@@ -1521,13 +1523,15 @@ public class GestionnaireInterfaceController {
     
     /**
      * Décalage horizontal des boutons de réseaux sociaux en pixels.
+     * Valeur par défaut : à gauche du bouton de masquage, placé dans le même coin.
      */
-    private double dXReseauxSociaux = 20;
+    private double dXReseauxSociaux = 55;
     
     /**
      * Décalage vertical des boutons de réseaux sociaux en pixels.
+     * Valeur par défaut : sous la barre de titre, comme le bouton de masquage.
      */
-    private double dYReseauxSociaux = 20;
+    private double dYReseauxSociaux = 50;
     
     /**
      * Taille des boutons de réseaux sociaux en pixels.
@@ -10674,19 +10678,17 @@ public class GestionnaireInterfaceController {
         Label lblMasqueDYSpinner = new Label("dY :");
         lblMasqueDYSpinner.setLayoutX(175);
         lblMasqueDYSpinner.setLayoutY(128 + iBasImages);
-        bdfOffsetXMasque = new BigDecimalField(new BigDecimal(getOffsetXBarreClassique()));
+        bdfOffsetXMasque = new BigDecimalField(new BigDecimal(getdXMasque()));
         bdfOffsetXMasque.setLayoutX(50);
         bdfOffsetXMasque.setLayoutY(123 + iBasImages);
         bdfOffsetXMasque.setMaxValue(new BigDecimal(2000));
         bdfOffsetXMasque.setMinValue(new BigDecimal(0));
-        bdfOffsetXMasque.setNumber(new BigDecimal(20));
         bdfOffsetXMasque.setMaxWidth(100);
-        bdfOffsetYMasque = new BigDecimalField(new BigDecimal(getOffsetYBarreClassique()));
+        bdfOffsetYMasque = new BigDecimalField(new BigDecimal(getdYMasque()));
         bdfOffsetYMasque.setLayoutX(200);
         bdfOffsetYMasque.setLayoutY(123 + iBasImages);
         bdfOffsetYMasque.setMaxValue(new BigDecimal(2000));
         bdfOffsetYMasque.setMinValue(new BigDecimal(0));
-        bdfOffsetYMasque.setNumber(new BigDecimal(20));
         bdfOffsetYMasque.setMaxWidth(100);
         apMasq1.getChildren().addAll(
                 lblMasqueDXSpinner, bdfOffsetXMasque,
@@ -10839,19 +10841,17 @@ public class GestionnaireInterfaceController {
         Label lblReseauxSociauxDYSpinner = new Label("dY :");
         lblReseauxSociauxDYSpinner.setLayoutX(175);
         lblReseauxSociauxDYSpinner.setLayoutY(128 + iBasImages);
-        bdfOffsetXReseauxSociaux = new BigDecimalField(new BigDecimal(getOffsetXBarreClassique()));
+        bdfOffsetXReseauxSociaux = new BigDecimalField(new BigDecimal(getdXReseauxSociaux()));
         bdfOffsetXReseauxSociaux.setLayoutX(50);
         bdfOffsetXReseauxSociaux.setLayoutY(123 + iBasImages);
         bdfOffsetXReseauxSociaux.setMaxValue(new BigDecimal(2000));
         bdfOffsetXReseauxSociaux.setMinValue(new BigDecimal(0));
-        bdfOffsetXReseauxSociaux.setNumber(new BigDecimal(20));
         bdfOffsetXReseauxSociaux.setMaxWidth(100);
-        bdfOffsetYreseauxSociaux = new BigDecimalField(new BigDecimal(getOffsetYBarreClassique()));
+        bdfOffsetYreseauxSociaux = new BigDecimalField(new BigDecimal(getdYReseauxSociaux()));
         bdfOffsetYreseauxSociaux.setLayoutX(200);
         bdfOffsetYreseauxSociaux.setLayoutY(123 + iBasImages);
         bdfOffsetYreseauxSociaux.setMaxValue(new BigDecimal(2000));
         bdfOffsetYreseauxSociaux.setMinValue(new BigDecimal(0));
-        bdfOffsetYreseauxSociaux.setNumber(new BigDecimal(20));
         bdfOffsetYreseauxSociaux.setMaxWidth(100);
         apReseau.getChildren().addAll(
                 lblReseauxSociauxDXSpinner, bdfOffsetXReseauxSociaux,
@@ -11688,6 +11688,14 @@ public class GestionnaireInterfaceController {
                 apMC,
                 apIF
         );
+
+        // Sans modèle chargé, rien d'autre ne coche les positions par défaut
+        cochePosition(tgPosBouss, getStrPositionBoussole());
+        cochePosition(tgPosMasque, getStrPositionMasque());
+        cochePosition(tgPosReseauxSociaux, getStrPositionReseauxSociaux());
+        cochePosition(tgPosVignettes, getStrPositionVignettes());
+        cochePosition(tgPosComboMenu, getStrPositionYComboMenu() + ":" + getStrPositionXComboMenu());
+        cochePosition(tgPosPlan, getStrPositionPlan());
 
         /*
          * *******************************************************
@@ -15928,6 +15936,15 @@ public class GestionnaireInterfaceController {
      */
     public void setStrCouleurTexteVignettes(String strCouleurTexteVignettes) {
         this.strCouleurTexteVignettes = strCouleurTexteVignettes;
+    }
+
+    /** Coche le bouton de la position donnée, sans effet si aucun ne correspond. */
+    private static void cochePosition(ToggleGroup groupe, String strPosition) {
+        for (Toggle bouton : groupe.getToggles()) {
+            if (strPosition.equals(bouton.getUserData())) {
+                groupe.selectToggle(bouton);
+            }
+        }
     }
 
     /**
