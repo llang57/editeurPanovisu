@@ -9,7 +9,8 @@ repaired full screen button of the published tours and the fixes for lost work w
 project. Discussion 24 tells users to generate their older tours again.
 Not released yet: the share buttons of the tours (clickable again, X instead of Twitter, Google+ removed), and new default
 positions, so that they no longer cover the hide button or the title bar (new projects only). Also the numeric fields
-(`BigDecimalField`): in French they stayed empty, and leaving one reset its value to 0.
+(`BigDecimalField`): in French they stayed empty, and leaving one reset its value to 0. And the right-hand panels, whose
+bottom was hidden under the Windows taskbar (`ajusteHauteurPanneaux()`).
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 

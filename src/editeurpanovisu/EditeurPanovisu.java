@@ -65,6 +65,7 @@ import javafx.application.Platform;
 import javafx.beans.binding.Bindings;
 import javafx.beans.property.DoubleProperty;
 import javafx.beans.property.SimpleDoubleProperty;
+import javafx.beans.value.ChangeListener;
 import javafx.beans.value.ObservableValue;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -8976,7 +8977,7 @@ public class EditeurPanovisu extends Application {
         legende.setMaxWidth(largeur);
         legende.applyCss();
         double haut = apPanneauPrincipal.localToScene(0, 0).getY();
-        double visible = Math.min(spVuePanoramique.getHeight(), getScnPrincipale().getHeight() - haut);
+        double visible = Math.min(spVuePanoramique.getHeight(), getBasVisible() - haut);
         double basImage = ivImagePanoramique.localToScene(ivImagePanoramique.getBoundsInLocal()).getMaxY() - haut;
         legende.setLayoutX((spVuePanoramique.getWidth() - largeur) / 2);
         legende.setLayoutY(Math.max(visible - legende.prefHeight(largeur) - 15, basImage + 10));
@@ -10653,6 +10654,38 @@ public class EditeurPanovisu extends Application {
     }
 
     /**
+     * Bas de la zone visible, en coordonnées de la scène. Sous Windows, la fenêtre agrandie passe sous la
+     * barre des tâches : la hauteur de la scène ne suffit pas.
+     */
+    private static double getBasVisible() {
+        Scene scene = getScnPrincipale();
+        if (!(scene.getWindow() instanceof Stage fenetre) || !fenetre.isMaximized()) {
+            return scene.getHeight();
+        }
+        Screen ecran = Screen.getScreensForRectangle(fenetre.getX() + fenetre.getWidth() / 2,
+                fenetre.getY() + fenetre.getHeight() / 2, 1, 1).stream().findFirst().orElse(Screen.getPrimary());
+        return Math.min(scene.getHeight(), ecran.getVisualBounds().getMaxY() - fenetre.getY() - scene.getY());
+    }
+
+    /**
+     * Arrête les panneaux de droite des trois onglets au bas de la zone visible : au-delà, la dernière
+     * rubrique et la fin de la barre de défilement seraient inaccessibles.
+     */
+    private static void ajusteHauteurPanneaux() {
+        double bas = getBasVisible();
+        for (ScrollPane panneau : new ScrollPane[]{spPanneauOutils, gestionnaireInterface.getSpOutils(),
+            gestionnairePlan.getSpOutils()}) {
+            if (panneau == null || panneau.getScene() == null) {
+                continue;
+            }
+            double hauteur = Math.max(200, bas - panneau.localToScene(0, 0).getY() - 5);
+            panneau.setMinHeight(hauteur);
+            panneau.setPrefHeight(hauteur);
+            panneau.setMaxHeight(hauteur);
+        }
+    }
+
+    /**
      *
      */
     private static void installeEvenements() {
@@ -10682,22 +10715,7 @@ public class EditeurPanovisu extends Application {
         getScnPrincipale().heightProperty().addListener(
                 (ObservableValue<? extends Number> observableValue, Number oldSceneHeight, Number newSceneHeight) -> {
                     spVuePanoramique.setPrefHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
-                    spPanneauOutils.setPrefHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
-
-                    if ((double) newSceneHeight - 130.0d - getiDecalageMac() < gestionnaireInterface.getSpOutils()
-                            .getMaxHeight()) {
-                        gestionnaireInterface.getSpOutils()
-                                .setMinHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
-                    }
-
-                    gestionnaireInterface.getSpOutils()
-                            .setPrefHeight((double) newSceneHeight - 130.0d - getiDecalageMac());
-                    gestionnairePlan.getSpOutils().setPrefHeight((double) newSceneHeight - 130 - getiDecalageMac());
-
-                    if ((double) newSceneHeight - 130 - getiDecalageMac() < gestionnairePlan.getSpOutils()
-                            .getMaxHeight()) {
-                        gestionnairePlan.getSpOutils().setMinHeight((double) newSceneHeight - 130 - getiDecalageMac());
-                    }
+                    Platform.runLater(EditeurPanovisu::ajusteHauteurPanneaux);
                 });
 
         getScnPrincipale().setOnKeyPressed((clavierEvt) -> {
@@ -14127,6 +14145,8 @@ public class EditeurPanovisu extends Application {
                         // NavigateurCarte se charge automatiquement
                     }
                     getGestionnaireInterface().rafraichit();
+                    // L'onglet vient d'entrer dans la scène : sa position n'est connue qu'après la mise en page.
+                    Platform.runLater(EditeurPanovisu::ajusteHauteurPanneaux);
                 });
         tabInterface.disableProperty().addListener((ov, av, nv) -> {
             if (!nv && getGestionnaireInterface().navigateurCarteOL == null && isbInternet()) {
@@ -15304,6 +15324,13 @@ public class EditeurPanovisu extends Application {
         fileRepertTempFile = new File(getStrRepertTemp());
         fileRepertTempFile.mkdirs();
         installeEvenements();
+        // Première mise en page, agrandissement ou changement d'écran : la zone visible change
+        ChangeListener<Object> suiviFenetre
+                = (ov, ancien, nouveau) -> Platform.runLater(EditeurPanovisu::ajusteHauteurPanneaux);
+        spPanneauOutils.localToSceneTransformProperty().addListener(suiviFenetre);
+        gestionnaireInterface.getSpOutils().localToSceneTransformProperty().addListener(suiviFenetre);
+        stPrimaryStage.maximizedProperty().addListener(suiviFenetre);
+        stPrimaryStage.yProperty().addListener(suiviFenetre);
         projetsNouveau();
         stPrimaryStage.setOnCloseRequest((WindowEvent event) -> {
             try {

@@ -71,6 +71,7 @@ import javafx.scene.control.ScrollPane;
 import javafx.scene.control.Separator;
 import javafx.scene.control.Slider;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Toggle;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.control.Tooltip;
 import javafx.scene.image.Image;
@@ -11688,6 +11689,14 @@ public class GestionnaireInterfaceController {
                 apIF
         );
 
+        // Sans modèle chargé, rien d'autre ne coche les positions par défaut
+        cochePosition(tgPosBouss, getStrPositionBoussole());
+        cochePosition(tgPosMasque, getStrPositionMasque());
+        cochePosition(tgPosReseauxSociaux, getStrPositionReseauxSociaux());
+        cochePosition(tgPosVignettes, getStrPositionVignettes());
+        cochePosition(tgPosComboMenu, getStrPositionYComboMenu() + ":" + getStrPositionXComboMenu());
+        cochePosition(tgPosPlan, getStrPositionPlan());
+
         /*
          * *******************************************************
          *     Ajout des ecouteurs sur les différents éléments
@@ -15927,6 +15936,15 @@ public class GestionnaireInterfaceController {
      */
     public void setStrCouleurTexteVignettes(String strCouleurTexteVignettes) {
         this.strCouleurTexteVignettes = strCouleurTexteVignettes;
+    }
+
+    /** Coche le bouton de la position donnée, sans effet si aucun ne correspond. */
+    private static void cochePosition(ToggleGroup groupe, String strPosition) {
+        for (Toggle bouton : groupe.getToggles()) {
+            if (strPosition.equals(bouton.getUserData())) {
+                groupe.selectToggle(bouton);
+            }
+        }
     }
 
     /**
