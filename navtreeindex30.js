@@ -1,5 +1,9 @@
 var NAVTREEINDEX30 =
 {
+"classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a70a13e24789d5c6150c606cd077b5137":[2,0,0,1,2,4],
+"classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a7c547706225ec6e55e7901e153e73ae2":[1,0,0,1,2,12],
+"classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a7c547706225ec6e55e7901e153e73ae2":[2,0,0,1,2,12],
+"classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a8938ddd095bf1e545f06dfbc9ecfee09":[1,0,0,1,2,7],
 "classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a8938ddd095bf1e545f06dfbc9ecfee09":[2,0,0,1,2,7],
 "classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a8bbeeffdcbd43218a7dabe5fcc64bdc9":[1,0,0,1,2,10],
 "classediteurpanovisu_1_1gpu_1_1ImageResizeGPU.html#a8bbeeffdcbd43218a7dabe5fcc64bdc9":[2,0,0,1,2,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX30 =
 "enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a1a199d7a04491ac2ae6ffefcb0b17a4a":[1,0,0,63,1,34],
 "enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a1a199d7a04491ac2ae6ffefcb0b17a4a":[2,0,0,63,1,34],
 "enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a1a39a09219114b01c9805add508a067b":[1,0,0,63,1,33],
-"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a1a39a09219114b01c9805add508a067b":[2,0,0,63,1,33],
-"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a205a85e29a2e4376b1f742b0f4229d9e":[1,0,0,63,1,16],
-"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a205a85e29a2e4376b1f742b0f4229d9e":[2,0,0,63,1,16],
-"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a21999aee90e5e82a35807b2048adfba2":[1,0,0,63,1,4],
-"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a21999aee90e5e82a35807b2048adfba2":[2,0,0,63,1,4]
+"enumediteurpanovisu_1_1ThemeManager_1_1Theme.html#a1a39a09219114b01c9805add508a067b":[2,0,0,63,1,33]
 };

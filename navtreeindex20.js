@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"classediteurpanovisu_1_1HotspotImage.html#a087b8d0222f804d90599671932b8ff8e":[2,0,0,30,27],
+"classediteurpanovisu_1_1HotspotImage.html#a115e9160f02c9ec0aa4a14e064efa8e2":[1,0,0,30,8],
+"classediteurpanovisu_1_1HotspotImage.html#a115e9160f02c9ec0aa4a14e064efa8e2":[2,0,0,30,8],
+"classediteurpanovisu_1_1HotspotImage.html#a1767a9ece175cb150de75015f148a4b5":[1,0,0,30,41],
 "classediteurpanovisu_1_1HotspotImage.html#a1767a9ece175cb150de75015f148a4b5":[2,0,0,30,41],
 "classediteurpanovisu_1_1HotspotImage.html#a182973cc6d740cd63b554d231f2085ec":[1,0,0,30,25],
 "classediteurpanovisu_1_1HotspotImage.html#a182973cc6d740cd63b554d231f2085ec":[2,0,0,30,25],
@@ -245,9 +249,5 @@ var NAVTREEINDEX20 =
 "classediteurpanovisu_1_1MapMarkerWithHtml.html#a494895338ef91b7e516aef2064d04360":[2,0,0,41,4],
 "classediteurpanovisu_1_1MapMarkerWithHtml.html#a4db744494d49534150bcb2a848209b41":[1,0,0,41,0],
 "classediteurpanovisu_1_1MapMarkerWithHtml.html#a4db744494d49534150bcb2a848209b41":[2,0,0,41,0],
-"classediteurpanovisu_1_1MapMarkerWithHtml.html#a6c3aa733be52ec4473d8aa43651939be":[1,0,0,41,2],
-"classediteurpanovisu_1_1MapMarkerWithHtml.html#a6c3aa733be52ec4473d8aa43651939be":[2,0,0,41,2],
-"classediteurpanovisu_1_1MapMarkerWithHtml.html#aa234fa23c949952b45e93ae057a9c078":[1,0,0,41,3],
-"classediteurpanovisu_1_1MapMarkerWithHtml.html#aa234fa23c949952b45e93ae057a9c078":[2,0,0,41,3],
-"classediteurpanovisu_1_1MarkdownViewer.html":[1,0,0,36]
+"classediteurpanovisu_1_1MapMarkerWithHtml.html#a6c3aa733be52ec4473d8aa43651939be":[1,0,0,41,2]
 };

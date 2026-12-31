@@ -1,5 +1,9 @@
 var NAVTREEINDEX26 =
 {
+"classediteurpanovisu_1_1Panoramique.html#af8ae5f9738e0f27033053833be62616e":[2,0,0,52,17],
+"classediteurpanovisu_1_1Panoramique.html#aff66eb061fbf2b9527d052b796095d47":[1,0,0,52,95],
+"classediteurpanovisu_1_1Panoramique.html#aff66eb061fbf2b9527d052b796095d47":[2,0,0,52,95],
+"classediteurpanovisu_1_1PanoramiqueCellule.html":[1,0,0,53],
 "classediteurpanovisu_1_1PanoramiqueCellule.html":[2,0,0,53],
 "classediteurpanovisu_1_1PanoramiqueCellule.html#a2d41fccba6054be99a7efca81291ef2c":[1,0,0,53,8],
 "classediteurpanovisu_1_1PanoramiqueCellule.html#a2d41fccba6054be99a7efca81291ef2c":[2,0,0,53,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX26 =
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a296d1a36971c72175f03caafe9b6e3bf":[2,0,0,59,14],
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b6d3b1b58001071a6ac189f45425b48":[1,0,0,59,34],
 "classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b6d3b1b58001071a6ac189f45425b48":[2,0,0,59,34],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b9aee1b3f08a69334efd1cefa0e79f7":[1,0,0,59,6],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b9aee1b3f08a69334efd1cefa0e79f7":[2,0,0,59,6],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2bc747149709aaa1113a7c77c1225f77":[1,0,0,59,58],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2bc747149709aaa1113a7c77c1225f77":[2,0,0,59,58],
-"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a3537215c3ae75ac08746b31652a789d4":[1,0,0,59,7]
+"classediteurpanovisu_1_1RedimensionnementImagesDialogController.html#a2b9aee1b3f08a69334efd1cefa0e79f7":[1,0,0,59,6]
 };

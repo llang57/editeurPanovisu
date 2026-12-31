@@ -1,145 +1,148 @@
 <map id="editeurpanovisu.ImageEditeurHTML.setStrImagePath" name="editeurpanovisu.ImageEditeurHTML.setStrImagePath">
-<area shape="rect" id="Node000001" title="Définit la valeur de strImagePath." alt="" coords="5367,839,5584,883"/>
-<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurHTML.html#af81d6205915e559653682cbc97bc81aa" title=" " alt="" coords="5057,880,5319,925"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="5349,879,5320,886,5319,881,5354,878"/>
-<area shape="rect" id="Node000036" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="2084,431,2342,475"/>
-<area shape="poly" id="edge98_Node000001_Node000036" title=" " alt="" coords="5448,825,5367,723,5308,658,5238,592,5159,531,5072,480,5026,461,4978,446,4930,436,4880,433,2893,433,2597,438,2343,449,2342,443,2597,433,2893,428,4880,428,4930,431,4980,440,5027,456,5074,475,5162,526,5241,588,5312,654,5371,720,5453,827"/>
-<area shape="poly" id="edge97_Node000002_Node000002" title=" " alt="" coords="5233,864,5217,861,5188,859,5161,860,5144,865,5137,871,5139,881,5134,878,5132,870,5141,861,5160,855,5188,853,5219,856,5239,865"/>
-<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurHTML.html#a5fd87ae35829a5dfe94103eef0d9c502" title="Affiche l&#39;éditeur HTML dans une fenêtre modale." alt="" coords="4748,1278,5009,1305"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="5162,935,4893,1280,4890,1275,5157,938"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="4931,1263,4914,1259,4879,1256,4846,1258,4828,1263,4823,1269,4831,1278,4826,1276,4818,1269,4825,1259,4845,1253,4879,1251,4915,1254,4936,1263"/>
-<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a6b471ba1f7df70ec57a72289a27c7319" title="Ouvre la boîte qui correspond au type du hotspot, page HTML ou PDF." alt="" coords="4429,1388,4700,1433"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="4828,1311,4626,1390,4625,1385,4823,1312"/>
-<area shape="rect" id="Node000029" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a0c311b1531bef1cd3ce3f6f93b409725" title=" " alt="" coords="2760,1293,3030,1338"/>
-<area shape="poly" id="edge96_Node000003_Node000029" title=" " alt="" coords="4730,1292,4241,1294,3581,1294,3286,1300,3031,1311,3030,1305,3285,1295,3580,1289,4241,1289,4735,1291"/>
-<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af547ee151b4414810d40de22a2aa7122" title=" " alt="" coords="4098,1420,4381,1465"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="4416,1425,4381,1431,4381,1426,4411,1425"/>
-<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af8ac40ce828ffd060918eda02341e205" title=" " alt="" coords="3107,1353,3377,1398"/>
-<area shape="poly" id="edge95_Node000004_Node000009" title=" " alt="" coords="4411,1406,3378,1382,3378,1376,4416,1406"/>
-<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a0d91f83b59bdba4a5cda5259afc732c3" title=" " alt="" coords="3771,1420,4050,1465"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="4080,1442,4051,1445,4050,1440,4085,1442"/>
-<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abbfba9b403a76c61f1339e5be3dad32b" title=" " alt="" coords="3441,851,3723,895"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="3886,1406,3595,898,3598,893,3891,1407"/>
-<area shape="rect" id="Node000045" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abbb07e5903b49c2a1d6c009dd42d69eb" title="Les points portent leur numéro : on les refait tous, sinon ils désigneraient un autre hotspot." alt="" coords="3091,1423,3393,1467"/>
-<area shape="poly" id="edge92_Node000006_Node000045" title=" " alt="" coords="3753,1443,3393,1447,3393,1442,3758,1443"/>
-<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="3634,835,3616,832,3582,829,3551,831,3531,836,3523,842,3525,851,3520,849,3518,840,3529,831,3550,826,3582,824,3617,826,3640,835"/>
-<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="14,680,280,725"/>
-<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="3423,864,2889,840,2553,829,2214,825,851,825,705,821,592,809,479,788,336,758,221,728,219,723,337,753,480,783,593,804,706,816,851,820,2214,820,2553,824,2890,835,3428,863"/>
-<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="3559,907,3260,1355,3257,1351,3554,910"/>
-<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1087,584,1346,629"/>
-<area shape="poly" id="edge91_Node000007_Node000023" title=" " alt="" coords="3550,838,3483,768,3439,730,3391,696,3262,621,3208,593,3156,571,3102,554,3043,543,2976,536,2896,534,1886,534,1753,536,1650,541,1547,551,1415,569,1319,586,1317,581,1414,564,1546,546,1649,535,1753,530,1886,529,2896,529,2976,531,3044,538,3103,549,3158,566,3210,588,3265,616,3394,692,3442,726,3487,764,3556,840"/>
-<area shape="rect" id="Node000033" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a76ed7eef8e6bac2af7f4b8ccf8e17934" title="Rafraîchit la liste des panoramiques dans l&#39;interface utilisateur." alt="" coords="2401,637,2698,682"/>
-<area shape="poly" id="edge59_Node000007_Node000033" title=" " alt="" coords="3541,840,3475,793,3435,769,3392,750,3302,722,3210,700,3116,683,3023,671,2847,659,2699,657,2698,651,2847,653,3023,666,3117,678,3211,695,3304,717,3394,745,3437,764,3478,789,3547,841"/>
-<area shape="rect" id="Node000035" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a271a81346c81fd5a9879db58130cd0cb" title=" " alt="" coords="2076,740,2350,785"/>
-<area shape="poly" id="edge89_Node000007_Node000035" title=" " alt="" coords="3515,844,3457,824,3392,806,3250,783,3104,766,2958,755,2815,749,2554,748,2351,756,2350,751,2554,743,2815,744,2958,750,3104,761,3251,777,3393,801,3459,819,3520,844"/>
-<area shape="poly" id="edge90_Node000007_Node000036" title=" " alt="" coords="3571,834,3552,764,3518,675,3494,629,3466,586,3431,547,3391,515,3369,506,3334,497,3232,483,3098,472,2943,464,2616,457,2343,455,2342,450,2616,451,2943,459,3098,467,3233,477,3335,492,3371,501,3394,511,3435,543,3470,582,3499,626,3523,672,3557,762,3576,837"/>
-<area shape="poly" id="edge47_Node000009_Node000009" title=" " alt="" coords="3296,1338,3277,1334,3242,1332,3210,1334,3190,1339,3181,1345,3183,1354,3179,1351,3176,1343,3187,1334,3209,1329,3242,1327,3278,1329,3302,1338"/>
-<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a64a33d6be1ce4088cb77629cee46cbfa" title=" " alt="" coords="2408,1012,2690,1057"/>
-<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="3212,1340,3141,1262,3094,1219,3042,1182,2956,1138,2864,1103,2773,1077,2691,1058,2691,1053,2775,1072,2866,1098,2958,1133,3045,1177,3097,1215,3145,1258,3217,1342"/>
-<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a8e7964d830450b8c7fdc2ba968263698" title=" " alt="" coords="2755,1192,3034,1237"/>
-<area shape="poly" id="edge14_Node000009_Node000012" title=" " alt="" coords="3177,1346,3042,1283,2947,1240,2948,1234,3044,1278,3183,1346"/>
-<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a90f22e4d96cb983e9d610ed760d72706" title=" " alt="" coords="1081,1305,1352,1350"/>
-<area shape="poly" id="edge52_Node000009_Node000018" title=" " alt="" coords="3120,1402,3092,1413,3068,1423,3044,1433,2921,1464,2816,1486,2722,1500,2634,1507,2450,1510,2214,1508,1886,1508,1795,1503,1704,1490,1614,1471,1528,1448,1376,1397,1267,1353,1268,1348,1378,1392,1529,1443,1615,1466,1705,1485,1796,1498,1886,1502,2214,1502,2450,1504,2634,1502,2722,1494,2815,1481,2920,1459,3043,1428,3066,1418,3090,1408,3115,1403"/>
-<area shape="rect" id="Node000027" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a1943b9489de5cbaed191ac509ac67257" title=" " alt="" coords="2414,1353,2684,1398"/>
-<area shape="poly" id="edge48_Node000009_Node000027" title=" " alt="" coords="3089,1376,2685,1378,2685,1373,3094,1375"/>
-<area shape="rect" id="Node000028" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aed41104f8900c7172a8c93791da3098e" title=" " alt="" coords="2414,1423,2684,1467"/>
-<area shape="poly" id="edge51_Node000009_Node000028" title=" " alt="" coords="3094,1390,2685,1434,2685,1429,3089,1391"/>
-<area shape="poly" id="edge49_Node000009_Node000029" title=" " alt="" coords="3091,1350,3028,1341,3028,1336,3096,1350"/>
-<area shape="rect" id="Node000030" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af831c3a2ec519c23d8294f3f46805556" title="Rafraîchit l&#39;affichage des hotspots dans le panneau de visite Utilisé notamment après l&#39;application d..." alt="" coords="2746,1515,3043,1559"/>
-<area shape="poly" id="edge53_Node000009_Node000030" title=" " alt="" coords="3100,1405,3093,1412,3076,1432,3070,1453,3063,1476,3045,1498,3013,1517,3011,1511,3042,1494,3058,1473,3065,1452,3072,1430,3090,1408,3095,1407"/>
-<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a4454aaef80846a17dee47a21109d5b33" title=" " alt="" coords="2073,961,2353,1006"/>
-<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="2390,1011,2353,1007,2353,1002,2396,1010"/>
-<area shape="poly" id="edge13_Node000011_Node000007" title=" " alt="" coords="2368,957,2400,953,2679,928,2896,917,3114,907,3392,889,3443,887,3437,888,3393,894,3114,913,2896,922,2679,933,2401,958,2369,962"/>
-<area shape="poly" id="edge22_Node000012_Node000007" title=" " alt="" coords="2968,1183,3162,1102,3278,1048,3391,991,3476,940,3546,897,3551,895,3479,945,3394,995,3280,1053,3164,1106,2970,1188"/>
-<area shape="poly" id="edge21_Node000012_Node000010" title=" " alt="" coords="2842,1183,2744,1115,2721,1091,2711,1081,2697,1071,2671,1060,2671,1054,2699,1067,2715,1077,2725,1087,2748,1111,2847,1184"/>
-<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aaa7ca759d14267ee75421966b4034ac8" title=" " alt="" coords="1066,1144,1367,1172"/>
-<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="2737,1205,2698,1205,1950,1178,1367,1164,1367,1158,1950,1173,2698,1200,2742,1204"/>
-<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abd89dbb7c9694b08093bdbd9c48a4813" title=" " alt="" coords="2408,1081,2690,1126"/>
-<area shape="poly" id="edge18_Node000012_Node000015" title=" " alt="" coords="2816,1186,2697,1147,2636,1129,2636,1124,2699,1142,2821,1186"/>
-<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a52a705708a1d3c8de862be8d60d1e3f7" title=" " alt="" coords="1431,1220,1685,1265"/>
-<area shape="poly" id="edge23_Node000012_Node000017" title=" " alt="" coords="2737,1218,1685,1242,1685,1237,2742,1217"/>
-<area shape="poly" id="edge46_Node000012_Node000018" title=" " alt="" coords="2737,1227,2698,1233,1352,1322,1352,1316,2698,1228,2742,1227"/>
-<area shape="poly" id="edge42_Node000012_Node000027" title=" " alt="" coords="2830,1243,2747,1283,2598,1355,2596,1350,2745,1278,2825,1244"/>
-<area shape="poly" id="edge44_Node000012_Node000028" title=" " alt="" coords="2802,1242,2772,1262,2748,1283,2736,1299,2730,1315,2726,1348,2722,1380,2714,1396,2700,1412,2683,1424,2681,1419,2696,1408,2709,1393,2716,1378,2721,1347,2725,1314,2731,1296,2744,1279,2769,1258,2797,1244"/>
-<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a515557ec3e9560b09bb206d906708291" title=" " alt="" coords="713,996,992,1041"/>
-<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1161,1139,913,1044,913,1038,1166,1138"/>
-<area shape="poly" id="edge17_Node000014_Node000007" title=" " alt="" coords="933,988,1052,952,1207,913,1380,883,1469,874,1556,870,2214,870,3443,872,3438,874,2214,876,1557,876,1469,879,1381,888,1208,919,1054,957,935,993"/>
-<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a02fcb3dfb0817e0710ffff5712efa2b8" title=" " alt="" coords="2073,1031,2353,1075"/>
-<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="2390,1080,2353,1077,2353,1071,2396,1080"/>
-<area shape="poly" id="edge20_Node000016_Node000007" title=" " alt="" coords="2326,1023,2352,1016,2376,1006,2400,997,2496,980,2616,968,2895,950,3176,935,3296,926,3392,914,3497,895,3492,896,3393,920,3296,931,3176,940,2896,955,2616,973,2497,986,2401,1002,2377,1011,2354,1021,2328,1028"/>
-<area shape="poly" id="edge24_Node000017_Node000013" title=" " alt="" coords="1447,1216,1276,1175,1276,1170,1452,1215"/>
-<area shape="poly" id="edge25_Node000017_Node000017" title=" " alt="" coords="1610,1205,1592,1201,1558,1199,1527,1200,1507,1205,1499,1211,1501,1221,1496,1218,1494,1210,1505,1201,1526,1195,1558,1193,1593,1196,1616,1205"/>
-<area shape="poly" id="edge26_Node000017_Node000018" title=" " alt="" coords="1448,1270,1309,1307,1308,1302,1453,1268"/>
-<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab14a2c616d288d0cfe9b9687fb060076" title=" " alt="" coords="1754,1331,2021,1375"/>
-<area shape="poly" id="edge27_Node000018_Node000019" title=" " alt="" coords="1367,1331,1756,1347,1750,1348,1368,1336"/>
-<area shape="poly" id="edge28_Node000019_Node000017" title=" " alt="" coords="1801,1325,1627,1268,1627,1262,1807,1325"/>
-<area shape="poly" id="edge29_Node000019_Node000019" title=" " alt="" coords="1939,1315,1921,1312,1887,1309,1856,1311,1837,1316,1829,1322,1831,1331,1826,1329,1824,1320,1835,1311,1856,1306,1887,1304,1922,1306,1945,1316"/>
-<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac1d46d9722513b0aa795855d9c077a2b" title=" " alt="" coords="1415,620,1701,665"/>
-<area shape="poly" id="edge30_Node000019_Node000020" title=" " alt="" coords="1866,1316,1568,667,1571,663,1872,1317"/>
-<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a2b3125ffe2e6291efacf19df6cb30a8d" title="Méthode de démarrage de l&#39;application JavaFX." alt="" coords="354,96,622,124"/>
-<area shape="poly" id="edge31_Node000020_Node000021" title=" " alt="" coords="1515,610,1462,558,1435,524,1412,489,1400,461,1394,436,1392,391,1388,347,1380,324,1364,300,1326,252,1289,214,1253,184,1216,161,1175,142,1130,126,1018,94,955,81,891,73,827,71,763,72,646,83,555,98,552,94,646,78,763,67,827,65,892,68,956,76,1019,89,1132,121,1177,137,1218,156,1256,180,1293,210,1330,248,1369,297,1384,322,1393,346,1397,390,1400,435,1405,460,1417,486,1439,521,1466,554,1520,610"/>
-<area shape="poly" id="edge34_Node000020_Node000023" title=" " alt="" coords="1397,626,1347,622,1345,617,1402,625"/>
-<area shape="poly" id="edge32_Node000021_Node000008" title=" " alt="" coords="471,140,164,681,159,679,471,135"/>
-<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,37,289,82"/>
-<area shape="poly" id="edge33_Node000021_Node000022" title=" " alt="" coords="373,95,291,83,288,78,377,92"/>
-<area shape="poly" id="edge41_Node000023_Node000023" title=" " alt="" coords="1271,569,1252,565,1216,563,1184,564,1164,569,1156,575,1158,584,1153,583,1151,574,1161,565,1183,559,1217,557,1253,560,1276,568"/>
-<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="687,620,1018,665"/>
-<area shape="poly" id="edge35_Node000023_Node000024" title=" " alt="" coords="1069,622,1020,628,1017,623,1074,619"/>
-<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="711,500,994,545"/>
-<area shape="poly" id="edge38_Node000023_Node000026" title=" " alt="" coords="1099,581,953,548,952,543,1104,579"/>
-<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="337,439,639,467"/>
-<area shape="poly" id="edge36_Node000024_Node000025" title=" " alt="" coords="719,616,686,603,629,571,577,534,504,470,503,464,580,529,632,567,688,598,724,614"/>
-<area shape="poly" id="edge37_Node000025_Node000008" title=" " alt="" coords="454,479,181,681,177,678,456,474"/>
-<area shape="poly" id="edge40_Node000026_Node000021" title=" " alt="" coords="695,495,685,490,668,469,645,431,588,322,496,127,496,122,593,320,650,428,673,466,689,486,700,494"/>
-<area shape="poly" id="edge39_Node000026_Node000025" title=" " alt="" coords="714,498,566,470,564,465,719,495"/>
-<area shape="poly" id="edge43_Node000027_Node000019" title=" " alt="" coords="2396,1371,2022,1360,2021,1355,2401,1370"/>
-<area shape="poly" id="edge45_Node000028_Node000019" title=" " alt="" coords="2396,1424,2021,1374,2022,1369,2401,1424"/>
-<area shape="poly" id="edge50_Node000029_Node000019" title=" " alt="" coords="2741,1321,2073,1348,2022,1350,2021,1344,2073,1342,2747,1320"/>
-<area shape="rect" id="Node000031" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a7b789f04445baa566782ecf8b66ff49e" title="Après un ajout, un changement ou une suppression : projet à enregistrer, points et panneau à refaire." alt="" coords="2402,1575,2696,1619"/>
-<area shape="poly" id="edge54_Node000030_Node000031" title=" " alt="" coords="2750,1562,2682,1577,2681,1571,2745,1563"/>
-<area shape="poly" id="edge56_Node000031_Node000004" title=" " alt="" coords="2645,1621,2747,1644,2884,1668,2992,1684,3101,1693,3241,1696,3912,1696,3961,1693,4010,1687,4107,1664,4200,1630,4288,1589,4368,1544,4437,1501,4533,1434,4538,1432,4440,1505,4370,1549,4291,1593,4202,1635,4108,1669,4011,1692,3961,1699,3912,1701,3241,1701,3101,1698,2992,1689,2884,1673,2745,1649,2645,1626"/>
-<area shape="poly" id="edge55_Node000031_Node000005" title=" " alt="" coords="2712,1613,2961,1634,3101,1642,3241,1645,3583,1645,3674,1639,3766,1624,3856,1601,3941,1574,4090,1514,4194,1466,4199,1465,4093,1519,3943,1579,3857,1607,3767,1629,3675,1645,3583,1650,3241,1650,3101,1647,2961,1640,2712,1618"/>
-<area shape="rect" id="Node000032" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a054db65e3bc9372195481f49ccfdf550" title="Ajoute un hotspot PDF au point cliqué, si la boîte de dialogue est validée." alt="" coords="2078,1559,2348,1603"/>
-<area shape="poly" id="edge57_Node000031_Node000032" title=" " alt="" coords="2384,1589,2348,1590,2348,1585,2389,1589"/>
-<area shape="poly" id="edge58_Node000032_Node000019" title=" " alt="" coords="2164,1549,1920,1378,1922,1373,2170,1550"/>
-<area shape="poly" id="edge60_Node000033_Node000008" title=" " alt="" coords="2382,677,2151,696,2019,702,1889,705,851,705,281,705,280,700,851,700,1888,700,2019,697,2150,691,2388,675"/>
-<area shape="poly" id="edge88_Node000033_Node000023" title=" " alt="" coords="2462,633,2409,621,2352,610,2214,595,2072,586,1931,582,1793,581,1542,587,1347,598,1345,593,1541,582,1793,575,1931,576,2072,581,2214,590,2353,605,2411,615,2468,632"/>
-<area shape="rect" id="Node000034" href="$classediteurpanovisu_1_1ListePanoramiqueCellule.html#aba8f5f0f9c72cf81533898ba87cd12fd" title=" " alt="" coords="2090,620,2336,665"/>
-<area shape="poly" id="edge61_Node000033_Node000034" title=" " alt="" coords="2383,652,2337,651,2336,646,2388,651"/>
-<area shape="poly" id="edge62_Node000033_Node000035" title=" " alt="" coords="2459,688,2353,723,2293,742,2291,737,2352,718,2464,686"/>
-<area shape="poly" id="edge64_Node000033_Node000036" title=" " alt="" coords="2496,629,2251,478,2251,473,2501,629"/>
-<area shape="poly" id="edge63_Node000035_Node000008" title=" " alt="" coords="2059,761,1559,760,851,760,698,756,544,746,281,721,279,716,544,741,698,751,851,754,1559,754,2064,759"/>
-<area shape="poly" id="edge87_Node000036_Node000036" title=" " alt="" coords="2265,416,2247,412,2213,409,2182,411,2163,416,2155,422,2157,431,2152,429,2150,420,2160,411,2181,406,2213,404,2248,406,2270,415"/>
-<area shape="rect" id="Node000037" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="714,431,991,475"/>
-<area shape="poly" id="edge65_Node000036_Node000037" title=" " alt="" coords="2090,428,2025,421,1880,409,1756,403,1648,401,1546,404,1336,417,1067,437,992,442,990,438,1066,432,1336,412,1546,398,1647,396,1756,398,1880,404,2026,416,2095,427"/>
-<area shape="rect" id="Node000038" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="1749,431,2025,475"/>
-<area shape="poly" id="edge67_Node000036_Node000038" title=" " alt="" coords="2066,454,2026,455,2025,450,2071,452"/>
-<area shape="poly" id="edge66_Node000037_Node000025" title=" " alt="" coords="697,454,641,455,638,451,701,451"/>
-<area shape="poly" id="edge86_Node000038_Node000025" title=" " alt="" coords="1825,424,1687,360,1490,277,1377,235,1259,196,1138,163,1018,138,923,118,846,102,810,100,773,105,733,117,688,138,645,168,608,206,577,249,551,294,514,380,495,439,490,438,509,378,546,292,573,246,604,203,642,164,686,133,731,112,772,99,810,95,847,97,924,112,1019,133,1140,158,1261,191,1379,230,1492,272,1689,355,1830,423"/>
-<area shape="rect" id="Node000039" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="1418,431,1698,475"/>
-<area shape="poly" id="edge68_Node000038_Node000039" title=" " alt="" coords="1731,463,1699,464,1697,459,1736,461"/>
-<area shape="poly" id="edge69_Node000039_Node000037" title=" " alt="" coords="1400,454,992,455,991,450,1405,451"/>
-<area shape="poly" id="edge70_Node000039_Node000038" title=" " alt="" coords="1712,441,1751,443,1746,445,1714,446"/>
-<area shape="rect" id="Node000040" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="1078,311,1355,355"/>
-<area shape="poly" id="edge71_Node000039_Node000040" title=" " alt="" coords="1475,426,1283,358,1282,353,1480,424"/>
-<area shape="rect" id="Node000044" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="1078,491,1355,535"/>
-<area shape="poly" id="edge84_Node000039_Node000044" title=" " alt="" coords="1410,480,1348,492,1346,488,1415,477"/>
-<area shape="poly" id="edge83_Node000040_Node000021" title=" " alt="" coords="1190,298,1161,259,1121,214,1073,171,1017,138,962,118,903,103,844,94,785,89,672,90,579,98,576,94,672,85,785,84,845,89,905,98,963,112,1019,133,1076,167,1125,210,1165,256,1195,298"/>
-<area shape="poly" id="edge75_Node000040_Node000022" title=" " alt="" coords="1196,296,1168,249,1129,191,1078,136,1049,113,1017,94,970,73,920,55,817,29,712,14,608,9,507,10,412,17,257,39,254,35,412,12,506,5,608,3,713,9,818,24,922,50,972,68,1020,89,1052,109,1082,132,1133,188,1173,246,1201,297"/>
-<area shape="poly" id="edge72_Node000040_Node000025" title=" " alt="" coords="1070,360,1019,370,687,421,571,441,568,436,687,416,1018,365,1074,357"/>
-<area shape="poly" id="edge81_Node000040_Node000026" title=" " alt="" coords="1181,368,1113,431,1068,463,1019,490,990,501,987,497,1017,485,1065,459,1110,427,1185,364"/>
-<area shape="poly" id="edge76_Node000040_Node000037" title=" " alt="" coords="1096,362,1068,377,1054,386,1044,395,1034,405,1020,414,972,432,969,428,1017,409,1031,400,1041,391,1050,381,1065,372,1100,359"/>
-<area shape="poly" id="edge77_Node000040_Node000038" title=" " alt="" coords="1365,356,1701,416,1767,429,1762,431,1701,421,1366,361"/>
-<area shape="rect" id="Node000041" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="717,217,988,262"/>
-<area shape="poly" id="edge73_Node000040_Node000041" title=" " alt="" coords="1127,307,1018,277,970,265,968,260,1019,272,1132,305"/>
-<area shape="rect" id="Node000042" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="711,311,994,355"/>
-<area shape="poly" id="edge78_Node000040_Node000042" title=" " alt="" coords="1061,334,996,335,993,330,1066,332"/>
-<area shape="rect" id="Node000043" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="714,148,991,193"/>
-<area shape="poly" id="edge82_Node000040_Node000043" title=" " alt="" coords="1173,301,1103,253,1061,228,1017,207,986,196,984,191,1019,202,1064,224,1106,249,1178,300"/>
-<area shape="poly" id="edge74_Node000041_Node000025" title=" " alt="" coords="700,269,688,277,628,315,574,361,531,406,503,440,498,437,527,403,571,358,625,311,686,272,704,265"/>
-<area shape="poly" id="edge79_Node000042_Node000025" title=" " alt="" coords="735,361,688,377,598,410,523,440,520,437,596,405,686,372,739,358"/>
-<area shape="poly" id="edge80_Node000042_Node000042" title=" " alt="" coords="911,296,891,292,853,289,818,291,796,296,788,302,790,310,785,310,783,300,794,291,817,286,853,284,891,286,916,294"/>
-<area shape="poly" id="edge85_Node000044_Node000025" title=" " alt="" coords="1100,541,1019,560,925,571,851,579,778,577,686,559,633,541,583,517,509,470,508,465,585,512,635,536,688,554,779,571,851,574,925,566,1018,554,1104,538"/>
-<area shape="poly" id="edge94_Node000045_Node000029" title=" " alt="" coords="3112,1418,3090,1413,3006,1377,2936,1341,2937,1336,3009,1372,3092,1408,3118,1418"/>
-<area shape="poly" id="edge93_Node000045_Node000031" title=" " alt="" coords="3206,1477,3134,1531,3090,1555,3044,1574,2956,1596,2866,1608,2778,1612,2697,1611,2697,1606,2777,1607,2865,1602,2955,1590,3043,1569,3088,1550,3131,1526,3201,1479"/>
+<area shape="rect" id="Node000001" title="Définit la valeur de strImagePath." alt="" coords="5367,1161,5584,1206"/>
+<area shape="rect" id="Node000002" href="$classediteurpanovisu_1_1EditeurHTML.html#af81d6205915e559653682cbc97bc81aa" title=" " alt="" coords="5057,653,5319,698"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="5452,1147,5201,701,5203,696,5457,1149"/>
+<area shape="rect" id="Node000036" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a87b29dc258cfc67370b1f27809e91b8e" title=" " alt="" coords="2766,1181,3024,1226"/>
+<area shape="poly" id="edge99_Node000001_Node000036" title=" " alt="" coords="5349,1193,5132,1209,4880,1216,3580,1216,3024,1209,3024,1204,3581,1210,4880,1210,5132,1204,5354,1193"/>
+<area shape="poly" id="edge98_Node000002_Node000002" title=" " alt="" coords="5233,638,5217,634,5188,632,5161,634,5144,639,5137,645,5139,654,5134,651,5132,643,5141,634,5160,629,5188,627,5219,629,5239,638"/>
+<area shape="rect" id="Node000003" href="$classediteurpanovisu_1_1EditeurHTML.html#a5fd87ae35829a5dfe94103eef0d9c502" title="Affiche l&#39;éditeur HTML dans une fenêtre modale." alt="" coords="4748,175,5009,203"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="5162,639,4888,206,4890,201,5167,641"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="4931,160,4914,156,4879,154,4846,156,4828,161,4823,166,4831,175,4826,174,4818,166,4825,156,4845,151,4879,149,4915,151,4936,160"/>
+<area shape="rect" id="Node000004" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a6b471ba1f7df70ec57a72289a27c7319" title="Ouvre la boîte qui correspond au type du hotspot, page HTML ou PDF." alt="" coords="4429,167,4700,211"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="4730,189,4701,192,4700,186,4735,189"/>
+<area shape="rect" id="Node000029" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a0c311b1531bef1cd3ce3f6f93b409725" title=" " alt="" coords="2760,5,3030,50"/>
+<area shape="poly" id="edge97_Node000003_Node000029" title=" " alt="" coords="4830,168,4729,128,4584,79,4502,56,4415,38,4328,26,4241,21,3581,21,3031,27,3030,22,3580,16,4241,16,4328,20,4416,33,4503,51,4586,74,4731,123,4836,169"/>
+<area shape="rect" id="Node000005" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af547ee151b4414810d40de22a2aa7122" title=" " alt="" coords="4098,107,4381,151"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="4422,164,4364,155,4364,149,4428,163"/>
+<area shape="rect" id="Node000009" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af8ac40ce828ffd060918eda02341e205" title=" " alt="" coords="3107,337,3377,382"/>
+<area shape="poly" id="edge96_Node000004_Node000009" title=" " alt="" coords="4411,209,3378,345,3377,340,4416,208"/>
+<area shape="rect" id="Node000006" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a0d91f83b59bdba4a5cda5259afc732c3" title=" " alt="" coords="3771,56,4050,101"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="4080,105,4051,103,4050,97,4085,105"/>
+<area shape="rect" id="Node000007" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abbfba9b403a76c61f1339e5be3dad32b" title=" " alt="" coords="3441,799,3723,843"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="3896,113,3595,800,3591,796,3891,116"/>
+<area shape="rect" id="Node000047" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abbb07e5903b49c2a1d6c009dd42d69eb" title="Les points portent leur numéro : on les refait tous, sinon ils désigneraient un autre hotspot." alt="" coords="3091,56,3393,101"/>
+<area shape="poly" id="edge93_Node000006_Node000047" title=" " alt="" coords="3753,79,3393,81,3392,76,3758,78"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="3634,783,3616,780,3582,777,3551,779,3531,784,3523,790,3525,800,3520,797,3518,788,3529,779,3550,774,3582,772,3617,774,3640,784"/>
+<area shape="rect" id="Node000008" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a86c393eee88f54c694db994ddd85b90d" title=" " alt="" coords="14,1204,280,1249"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="3572,856,3546,937,3503,1045,3445,1171,3409,1236,3370,1301,3326,1365,3277,1425,3225,1480,3168,1528,3107,1569,3041,1600,2971,1619,2896,1626,851,1626,698,1623,635,1616,578,1604,522,1586,465,1560,404,1526,335,1480,303,1455,273,1425,221,1361,182,1298,159,1252,159,1246,187,1296,225,1358,276,1422,306,1451,338,1476,407,1521,468,1555,524,1581,579,1599,636,1611,698,1617,851,1621,2896,1621,2970,1614,3039,1595,3104,1564,3165,1524,3221,1476,3273,1421,3321,1362,3365,1298,3405,1234,3440,1168,3498,1043,3541,935,3568,860"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="3553,785,3391,557,3260,385,3262,380,3395,554,3559,786"/>
+<area shape="rect" id="Node000023" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a53cccf6a6b2693c872947460b66ae8ee" title=" " alt="" coords="1087,1129,1346,1174"/>
+<area shape="poly" id="edge92_Node000007_Node000023" title=" " alt="" coords="3560,854,3531,896,3492,940,3446,982,3394,1018,3325,1053,3264,1078,3209,1096,3155,1107,3100,1112,3041,1114,2896,1114,2215,1114,2136,1116,2070,1122,1958,1139,1846,1158,1701,1173,1558,1178,1415,1173,1346,1168,1345,1163,1415,1168,1558,1173,1701,1168,1845,1153,1957,1133,2069,1116,2136,1111,2215,1109,2896,1109,3041,1109,3100,1107,3154,1101,3207,1091,3262,1073,3323,1048,3391,1013,3443,978,3488,936,3527,892,3555,857"/>
+<area shape="rect" id="Node000033" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a76ed7eef8e6bac2af7f4b8ccf8e17934" title="Rafraîchit la liste des panoramiques dans l&#39;interface utilisateur." alt="" coords="3093,959,3391,1003"/>
+<area shape="poly" id="edge59_Node000007_Node000033" title=" " alt="" coords="3521,850,3292,961,3291,956,3516,851"/>
+<area shape="rect" id="Node000035" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a271a81346c81fd5a9879db58130cd0cb" title=" " alt="" coords="2758,859,3031,903"/>
+<area shape="poly" id="edge90_Node000007_Node000035" title=" " alt="" coords="3422,837,3393,842,3032,873,3031,868,3392,837,3428,836"/>
+<area shape="poly" id="edge91_Node000007_Node000036" title=" " alt="" coords="3572,856,3549,921,3513,996,3489,1034,3461,1071,3430,1104,3394,1133,3366,1147,3329,1159,3234,1178,3127,1191,3024,1200,3024,1194,3126,1186,3233,1172,3327,1153,3364,1142,3391,1128,3426,1100,3457,1068,3485,1031,3508,993,3544,918,3568,860"/>
+<area shape="poly" id="edge47_Node000009_Node000009" title=" " alt="" coords="3296,322,3277,318,3242,316,3210,318,3190,323,3181,329,3183,338,3179,336,3176,327,3187,318,3209,313,3242,311,3278,313,3302,322"/>
+<area shape="rect" id="Node000010" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a64a33d6be1ce4088cb77629cee46cbfa" title=" " alt="" coords="2410,637,2692,682"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="3209,391,3136,456,3092,488,3045,517,2953,559,2857,593,2764,620,2680,639,2678,634,2762,614,2855,588,2951,554,3042,512,3089,484,3133,452,3204,394"/>
+<area shape="rect" id="Node000012" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a8e7964d830450b8c7fdc2ba968263698" title=" " alt="" coords="2755,457,3034,502"/>
+<area shape="poly" id="edge14_Node000009_Node000012" title=" " alt="" coords="3159,389,3044,432,2964,459,2962,454,3042,426,3164,387"/>
+<area shape="rect" id="Node000018" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a90f22e4d96cb983e9d610ed760d72706" title=" " alt="" coords="1081,345,1352,390"/>
+<area shape="poly" id="edge52_Node000009_Node000018" title=" " alt="" coords="3089,336,3043,330,2959,320,2893,313,2828,305,2745,286,2721,276,2697,268,2564,245,2459,238,2217,242,1887,242,1803,245,1718,254,1551,281,1404,315,1291,347,1288,342,1402,310,1550,276,1717,248,1803,240,1887,237,2217,237,2460,233,2565,239,2699,262,2723,271,2747,281,2829,299,2894,308,2960,314,3044,325,3094,335"/>
+<area shape="rect" id="Node000027" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a1943b9489de5cbaed191ac509ac67257" title=" " alt="" coords="2416,347,2686,391"/>
+<area shape="poly" id="edge48_Node000009_Node000027" title=" " alt="" coords="3089,376,3043,381,2895,385,2746,381,2687,379,2686,374,2746,376,2895,379,3043,376,3094,375"/>
+<area shape="rect" id="Node000028" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aed41104f8900c7172a8c93791da3098e" title=" " alt="" coords="2416,277,2686,322"/>
+<area shape="poly" id="edge51_Node000009_Node000028" title=" " alt="" coords="3089,354,2925,346,2746,330,2687,323,2686,318,2746,325,2926,340,3094,353"/>
+<area shape="poly" id="edge49_Node000009_Node000029" title=" " alt="" coords="3203,326,2919,53,2920,48,3209,327"/>
+<area shape="rect" id="Node000030" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af831c3a2ec519c23d8294f3f46805556" title="Rafraîchit l&#39;affichage des hotspots dans le panneau de visite Utilisé notamment après l&#39;application d..." alt="" coords="2746,227,3043,271"/>
+<area shape="poly" id="edge53_Node000009_Node000030" title=" " alt="" coords="3162,332,3043,293,2981,275,2981,269,3044,288,3167,332"/>
+<area shape="rect" id="Node000011" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a4454aaef80846a17dee47a21109d5b33" title=" " alt="" coords="2076,717,2356,762"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="2437,687,2313,719,2312,714,2442,685"/>
+<area shape="poly" id="edge13_Node000011_Node000007" title=" " alt="" coords="2371,743,2829,764,3393,800,3443,806,3437,807,3392,805,2829,770,2372,748"/>
+<area shape="poly" id="edge22_Node000012_Node000007" title=" " alt="" coords="2969,506,3164,587,3280,641,3394,699,3479,749,3551,799,3546,798,3476,754,3391,703,3278,646,3162,592,2969,511"/>
+<area shape="poly" id="edge21_Node000012_Node000010" title=" " alt="" coords="2847,510,2748,583,2725,607,2715,617,2699,627,2672,639,2670,634,2697,623,2711,613,2721,603,2744,579,2842,512"/>
+<area shape="rect" id="Node000013" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aaa7ca759d14267ee75421966b4034ac8" title=" " alt="" coords="1066,523,1367,551"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="2738,487,1368,535,1367,529,2741,483"/>
+<area shape="rect" id="Node000015" href="$classediteurpanovisu_1_1EditeurPanovisu.html#abd89dbb7c9694b08093bdbd9c48a4813" title=" " alt="" coords="2410,568,2692,613"/>
+<area shape="poly" id="edge18_Node000012_Node000015" title=" " alt="" coords="2816,509,2699,552,2637,570,2636,565,2697,546,2821,507"/>
+<area shape="rect" id="Node000017" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a52a705708a1d3c8de862be8d60d1e3f7" title=" " alt="" coords="1431,455,1685,499"/>
+<area shape="poly" id="edge23_Node000012_Node000017" title=" " alt="" coords="2737,481,1686,480,1685,475,2742,478"/>
+<area shape="poly" id="edge46_Node000012_Node000018" title=" " alt="" coords="2737,464,2698,462,2315,434,1937,409,1353,377,1352,372,1937,404,2315,428,2698,457,2742,463"/>
+<area shape="poly" id="edge42_Node000012_Node000027" title=" " alt="" coords="2808,452,2745,431,2697,413,2638,395,2638,389,2699,408,2747,427,2813,452"/>
+<area shape="poly" id="edge44_Node000012_Node000028" title=" " alt="" coords="2842,448,2744,380,2721,357,2711,346,2697,337,2672,325,2671,320,2699,332,2715,342,2725,353,2748,376,2847,449"/>
+<area shape="rect" id="Node000014" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a515557ec3e9560b09bb206d906708291" title=" " alt="" coords="713,657,992,702"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1162,559,913,659,911,654,1166,555"/>
+<area shape="poly" id="edge17_Node000014_Node000007" title=" " alt="" coords="935,705,1056,740,1210,777,1382,806,1470,815,1557,818,2896,818,3443,821,3438,821,2896,824,1556,824,1469,820,1381,812,1209,782,1055,745,936,710"/>
+<area shape="rect" id="Node000016" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a02fcb3dfb0817e0710ffff5712efa2b8" title=" " alt="" coords="2076,597,2356,642"/>
+<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="2391,605,2357,610,2355,605,2396,603"/>
+<area shape="poly" id="edge20_Node000016_Node000007" title=" " alt="" coords="2277,646,2338,671,2404,692,2499,708,2618,720,2897,737,3177,751,3297,760,3393,772,3503,798,3498,798,3392,777,3296,765,3176,757,2897,743,2618,726,2498,713,2403,697,2336,676,2277,652"/>
+<area shape="poly" id="edge24_Node000017_Node000013" title=" " alt="" coords="1413,503,1300,525,1298,520,1418,501"/>
+<area shape="poly" id="edge25_Node000017_Node000017" title=" " alt="" coords="1611,440,1592,436,1558,433,1527,435,1507,440,1499,446,1501,455,1496,453,1494,444,1504,435,1526,430,1558,428,1593,430,1616,439"/>
+<area shape="poly" id="edge26_Node000017_Node000018" title=" " alt="" coords="1469,450,1289,393,1288,388,1474,449"/>
+<area shape="rect" id="Node000019" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab14a2c616d288d0cfe9b9687fb060076" title=" " alt="" coords="1755,320,2022,365"/>
+<area shape="poly" id="edge27_Node000018_Node000019" title=" " alt="" coords="1366,359,1757,346,1752,349,1368,365"/>
+<area shape="poly" id="edge28_Node000019_Node000017" title=" " alt="" coords="1815,372,1616,456,1614,452,1820,370"/>
+<area shape="poly" id="edge29_Node000019_Node000019" title=" " alt="" coords="1941,305,1923,301,1889,299,1858,301,1838,306,1830,311,1832,320,1827,319,1825,310,1836,301,1857,295,1889,293,1924,296,1946,304"/>
+<area shape="rect" id="Node000020" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac1d46d9722513b0aa795855d9c077a2b" title=" " alt="" coords="1415,1069,1701,1114"/>
+<area shape="poly" id="edge30_Node000019_Node000020" title=" " alt="" coords="1874,378,1571,1071,1567,1067,1869,380"/>
+<area shape="rect" id="Node000021" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a2b3125ffe2e6291efacf19df6cb30a8d" title="Méthode de démarrage de l&#39;application JavaFX." alt="" coords="354,1439,622,1467"/>
+<area shape="poly" id="edge31_Node000020_Node000021" title=" " alt="" coords="1535,1125,1465,1216,1419,1265,1368,1310,1280,1375,1205,1419,1125,1451,1019,1480,956,1491,892,1497,764,1496,648,1485,556,1470,556,1465,649,1480,764,1491,892,1491,956,1485,1018,1474,1123,1446,1203,1415,1277,1370,1365,1306,1416,1262,1461,1213,1530,1128"/>
+<area shape="poly" id="edge34_Node000020_Node000023" title=" " alt="" coords="1409,1118,1347,1131,1345,1126,1415,1116"/>
+<area shape="poly" id="edge32_Node000021_Node000008" title=" " alt="" coords="451,1432,182,1252,183,1247,455,1429"/>
+<area shape="rect" id="Node000022" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ad4c8e1684c8b8d0e96cfc28dc0d93404" title=" " alt="" coords="5,1541,289,1586"/>
+<area shape="poly" id="edge33_Node000021_Node000022" title=" " alt="" coords="426,1474,219,1543,217,1538,429,1470"/>
+<area shape="poly" id="edge41_Node000023_Node000023" title=" " alt="" coords="1271,1114,1252,1110,1216,1108,1184,1110,1164,1115,1156,1121,1158,1130,1153,1128,1151,1119,1161,1110,1183,1105,1217,1103,1253,1105,1276,1114"/>
+<area shape="rect" id="Node000024" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a924d3ccff3e4f402d2309cd2eade3237" title=" " alt="" coords="687,1019,1018,1063"/>
+<area shape="poly" id="edge35_Node000023_Node000024" title=" " alt="" coords="1146,1123,1085,1101,1018,1078,974,1067,974,1061,1019,1073,1087,1096,1151,1123"/>
+<area shape="rect" id="Node000026" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac9d449399ccd38843fa12e716f0c9611" title=" " alt="" coords="711,1157,994,1202"/>
+<area shape="poly" id="edge38_Node000023_Node000026" title=" " alt="" coords="1069,1164,996,1171,994,1166,1074,1162"/>
+<area shape="rect" id="Node000025" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ac912b80c1f2ac97def60ff005c5c480b" title=" " alt="" coords="337,1212,639,1240"/>
+<area shape="poly" id="edge36_Node000024_Node000025" title=" " alt="" coords="701,1070,688,1078,631,1110,579,1148,505,1214,501,1210,576,1144,628,1106,686,1073,706,1067"/>
+<area shape="poly" id="edge37_Node000025_Node000008" title=" " alt="" coords="319,1228,282,1229,279,1224,323,1225"/>
+<area shape="poly" id="edge40_Node000026_Node000021" title=" " alt="" coords="694,1210,688,1217,668,1233,643,1257,589,1322,501,1441,497,1437,585,1319,639,1254,664,1229,686,1212,699,1208"/>
+<area shape="poly" id="edge39_Node000026_Node000025" title=" " alt="" coords="693,1201,603,1214,601,1209,698,1199"/>
+<area shape="poly" id="edge43_Node000027_Node000019" title=" " alt="" coords="2398,364,2023,350,2022,345,2403,362"/>
+<area shape="poly" id="edge45_Node000028_Node000019" title=" " alt="" coords="2398,310,2024,336,2022,331,2403,308"/>
+<area shape="poly" id="edge50_Node000029_Node000019" title=" " alt="" coords="2741,21,2597,26,2514,33,2426,43,2337,59,2247,81,2160,110,2078,147,2048,165,2021,186,1972,234,1933,282,1906,322,1902,318,1929,279,1968,231,2017,182,2045,161,2075,143,2158,105,2246,76,2335,54,2425,38,2513,27,2597,21,2746,20"/>
+<area shape="rect" id="Node000031" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a7b789f04445baa566782ecf8b66ff49e" title="Après un ajout, un changement ou une suppression : projet à enregistrer, points et panneau à refaire." alt="" coords="2404,157,2698,202"/>
+<area shape="poly" id="edge54_Node000030_Node000031" title=" " alt="" coords="2763,223,2665,205,2665,200,2768,223"/>
+<area shape="poly" id="edge56_Node000031_Node000004" title=" " alt="" coords="2713,180,3241,186,3912,186,4431,188,4426,190,3912,192,3241,192,2714,186"/>
+<area shape="poly" id="edge55_Node000031_Node000005" title=" " alt="" coords="2713,162,2961,144,3102,138,3241,136,3583,136,4101,132,4096,133,3583,141,3241,141,3102,143,2962,150,2714,167"/>
+<area shape="rect" id="Node000032" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a054db65e3bc9372195481f49ccfdf550" title="Ajoute un hotspot PDF au point cliqué, si la boîte de dialogue est validée." alt="" coords="2081,157,2351,202"/>
+<area shape="poly" id="edge57_Node000031_Node000032" title=" " alt="" coords="2386,180,2352,182,2351,177,2391,179"/>
+<area shape="poly" id="edge58_Node000032_Node000019" title=" " alt="" coords="2153,211,1937,322,1934,317,2158,208"/>
+<area shape="poly" id="edge60_Node000033_Node000008" title=" " alt="" coords="3075,985,3043,988,2746,988,2316,974,1982,956,1648,940,1451,935,1218,933,851,933,799,935,746,942,641,966,540,1001,445,1043,359,1089,284,1134,180,1205,176,1202,282,1129,357,1084,443,1039,538,996,640,961,745,937,798,930,851,928,1218,928,1451,930,1648,935,1982,950,2316,969,2746,982,3043,982,3080,984"/>
+<area shape="poly" id="edge89_Node000033_Node000023" title=" " alt="" coords="3143,1008,3044,1032,2906,1051,2799,1060,2691,1063,2552,1064,2215,1064,2082,1059,1977,1054,1928,1055,1876,1062,1817,1074,1750,1095,1736,1103,1727,1112,1717,1121,1702,1129,1611,1152,1518,1164,1427,1168,1346,1166,1346,1161,1427,1163,1517,1159,1610,1147,1700,1124,1714,1117,1723,1108,1733,1098,1748,1091,1816,1069,1875,1056,1927,1050,1977,1049,2082,1054,2215,1058,2552,1058,2691,1058,2799,1055,2906,1045,3043,1026,3148,1007"/>
+<area shape="rect" id="Node000034" href="$classediteurpanovisu_1_1ListePanoramiqueCellule.html#aba8f5f0f9c72cf81533898ba87cd12fd" title=" " alt="" coords="2772,928,3018,973"/>
+<area shape="poly" id="edge61_Node000033_Node000034" title=" " alt="" coords="3075,967,3019,964,3018,959,3080,966"/>
+<area shape="poly" id="edge62_Node000033_Node000035" title=" " alt="" coords="3159,953,3043,918,2999,907,2999,901,3044,913,3164,953"/>
+<area shape="poly" id="edge64_Node000033_Node000036" title=" " alt="" coords="3195,1011,2932,1183,2930,1178,3190,1013"/>
+<area shape="poly" id="edge63_Node000035_Node000008" title=" " alt="" coords="2740,881,2217,882,851,882,771,879,701,871,581,854,525,852,468,859,407,879,338,914,299,943,265,979,236,1020,212,1062,176,1143,157,1204,151,1203,171,1141,207,1060,231,1017,261,976,295,939,335,909,405,874,467,854,525,847,582,848,702,865,772,873,851,877,2217,877,2745,880"/>
+<area shape="poly" id="edge88_Node000036_Node000036" title=" " alt="" coords="2950,1166,2930,1162,2895,1160,2862,1162,2842,1167,2833,1173,2835,1182,2831,1179,2828,1171,2839,1162,2861,1157,2895,1155,2931,1157,2955,1166"/>
+<area shape="rect" id="Node000037" href="$classediteurpanovisu_1_1EditeurPanovisu.html#afb984fdc17a0a0458d8b21a85706b4af" title="Remplace le projet en cours par celui du fichier." alt="" coords="2413,1220,2688,1265"/>
+<area shape="poly" id="edge65_Node000036_Node000037" title=" " alt="" coords="2747,1220,2689,1229,2689,1224,2752,1220"/>
+<area shape="rect" id="Node000038" href="$classediteurpanovisu_1_1EditeurPanovisu.html#ab4beb1597b660a4a253befc6e76f1c54" title=" " alt="" coords="714,1088,991,1133"/>
+<area shape="poly" id="edge66_Node000037_Node000038" title=" " alt="" coords="2454,1215,2312,1179,2125,1134,1915,1091,1701,1060,1621,1053,1558,1052,1415,1060,1191,1076,992,1096,991,1091,1191,1070,1415,1054,1558,1047,1621,1048,1701,1054,1916,1086,2126,1128,2314,1174,2460,1215"/>
+<area shape="rect" id="Node000039" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a6d19b4d885ee6fcec827b91956295732" title=" " alt="" coords="2078,1251,2354,1295"/>
+<area shape="poly" id="edge68_Node000037_Node000039" title=" " alt="" coords="2395,1257,2355,1263,2354,1258,2401,1256"/>
+<area shape="poly" id="edge67_Node000038_Node000025" title=" " alt="" coords="713,1138,688,1148,596,1181,521,1214,518,1210,594,1176,686,1142,718,1136"/>
+<area shape="poly" id="edge87_Node000039_Node000025" title=" " alt="" coords="2155,1243,2071,1203,1958,1152,1831,1102,1700,1060,1603,1037,1479,1014,1338,993,1189,978,1041,969,902,970,781,982,731,994,688,1009,653,1028,620,1053,565,1112,523,1171,498,1214,494,1211,519,1168,561,1109,617,1049,650,1024,686,1004,729,989,780,977,902,965,1041,964,1190,972,1339,988,1480,1009,1604,1032,1702,1054,1833,1097,1960,1147,2073,1198,2161,1243"/>
+<area shape="rect" id="Node000040" href="$classediteurpanovisu_1_1EditeurPanovisu.html#af0d1c32bb78acbff561c822a0d15f760" title=" " alt="" coords="1749,1311,2028,1355"/>
+<area shape="poly" id="edge69_Node000039_Node000040" title=" " alt="" coords="2073,1299,2015,1313,2014,1307,2078,1298"/>
+<area shape="poly" id="edge70_Node000040_Node000037" title=" " alt="" coords="2043,1332,2195,1326,2276,1317,2355,1305,2428,1286,2492,1266,2497,1265,2430,1291,2356,1310,2277,1323,2196,1331,2044,1338"/>
+<area shape="rect" id="Node000041" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a9f3ea25b35d4884524508dab3dc4fd6a" title=" " alt="" coords="1420,1431,1696,1475"/>
+<area shape="poly" id="edge71_Node000040_Node000041" title=" " alt="" coords="1813,1361,1623,1433,1621,1428,1808,1362"/>
+<area shape="rect" id="Node000046" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a7b2e25dc717eb52b62e23d54ec4c124a" title=" " alt="" coords="1420,1311,1696,1355"/>
+<area shape="poly" id="edge85_Node000040_Node000046" title=" " alt="" coords="1731,1333,1697,1336,1696,1330,1736,1333"/>
+<area shape="poly" id="edge75_Node000041_Node000022" title=" " alt="" coords="1528,1485,1459,1549,1415,1578,1368,1601,1218,1652,1088,1688,971,1709,859,1717,747,1713,626,1699,492,1675,336,1645,296,1634,256,1620,190,1589,190,1584,258,1615,297,1629,337,1640,493,1670,627,1693,747,1708,859,1711,970,1704,1087,1683,1217,1647,1366,1596,1412,1573,1455,1544,1523,1487"/>
+<area shape="poly" id="edge72_Node000041_Node000025" title=" " alt="" coords="1424,1479,1271,1500,1179,1506,1082,1506,981,1501,880,1487,781,1464,686,1430,652,1412,620,1389,564,1335,522,1282,497,1243,498,1238,526,1279,568,1331,623,1385,654,1407,688,1425,782,1459,881,1482,982,1496,1082,1501,1179,1500,1271,1495,1429,1478"/>
+<area shape="rect" id="Node000042" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aa7a63625ea0406427eb7ae612cd72d4e" title="Crée un fichier ZIP contenant la visite virtuelle." alt="" coords="717,1371,988,1415"/>
+<area shape="poly" id="edge73_Node000041_Node000042" title=" " alt="" coords="1402,1441,989,1407,989,1402,1407,1439"/>
+<area shape="rect" id="Node000043" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a99927192a97237ccafe55027d98fe9a0" title="Propose d&#39;enregistrer les modifications avant de quitter le projet." alt="" coords="1083,1251,1350,1295"/>
+<area shape="poly" id="edge76_Node000041_Node000043" title=" " alt="" coords="1497,1423,1260,1298,1261,1293,1503,1423"/>
+<area shape="rect" id="Node000045" href="$classediteurpanovisu_1_1EditeurPanovisu.html#aef8c9b28c3e88d6e27e3f62b9a901134" title=" " alt="" coords="1078,1541,1355,1586"/>
+<area shape="poly" id="edge84_Node000041_Node000045" title=" " alt="" coords="1486,1481,1367,1525,1306,1543,1305,1538,1366,1520,1481,1482"/>
+<area shape="poly" id="edge74_Node000042_Node000025" title=" " alt="" coords="723,1366,686,1354,632,1327,581,1297,507,1243,507,1238,584,1292,635,1323,688,1349,728,1366"/>
+<area shape="poly" id="edge83_Node000043_Node000021" title=" " alt="" coords="1188,1305,1156,1340,1116,1374,1070,1406,1019,1430,968,1447,914,1459,805,1472,700,1475,609,1470,608,1465,700,1469,804,1467,913,1454,966,1441,1017,1425,1067,1401,1113,1369,1152,1336,1183,1308"/>
+<area shape="poly" id="edge82_Node000043_Node000026" title=" " alt="" coords="1127,1246,1018,1217,969,1205,968,1200,1019,1212,1132,1245"/>
+<area shape="poly" id="edge77_Node000043_Node000038" title=" " alt="" coords="1155,1243,1065,1188,1041,1166,1032,1157,1017,1147,990,1136,990,1131,1020,1143,1035,1152,1045,1162,1068,1184,1161,1243"/>
+<area shape="poly" id="edge78_Node000043_Node000039" title=" " alt="" coords="1366,1270,2080,1272,2075,1274,1366,1276"/>
+<area shape="rect" id="Node000044" href="$classediteurpanovisu_1_1EditeurPanovisu.html#a9b46b222714af12c06ec33d410400773" title=" " alt="" coords="711,1251,994,1295"/>
+<area shape="poly" id="edge79_Node000043_Node000044" title=" " alt="" coords="1064,1274,995,1276,994,1270,1070,1272"/>
+<area shape="poly" id="edge80_Node000044_Node000025" title=" " alt="" coords="693,1254,602,1243,601,1238,698,1252"/>
+<area shape="poly" id="edge81_Node000044_Node000044" title=" " alt="" coords="911,1236,891,1232,853,1229,818,1231,796,1236,788,1242,790,1251,785,1249,783,1240,794,1231,817,1226,853,1224,891,1226,916,1235"/>
+<area shape="poly" id="edge86_Node000046_Node000025" title=" " alt="" coords="1402,1345,1253,1353,1072,1352,878,1340,781,1327,686,1310,637,1297,590,1279,515,1243,515,1238,592,1274,639,1292,688,1305,782,1322,879,1334,1073,1347,1253,1348,1407,1344"/>
+<area shape="poly" id="edge95_Node000047_Node000029" title=" " alt="" coords="3073,55,3031,50,3030,45,3078,54"/>
+<area shape="poly" id="edge94_Node000047_Node000031" title=" " alt="" coords="3073,84,2915,98,2830,108,2747,122,2678,139,2615,159,2613,154,2677,134,2745,117,2829,103,2915,93,3078,82"/>
 </map>
