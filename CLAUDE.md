@@ -2,10 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Current State (2026-12-30)
+## Current State (2026-12-31)
 
 **v3.4.22 is released** (tag on `fafd9915`, build 3755; Windows, macOS and Linux files published). It contains #15
-(PDF hotspot) and saves the default hotspot animation and hover zoom with the project. Nothing is in progress.
+(PDF hotspot) and saves the default hotspot animation and hover zoom with the project.
+In progress: #14 on branch `feat/entete-pied`, waiting for the maintainer's test. It includes `fix/ouverture-projet`
+(opening a second project, title asterisk, full screen button of the published tours, broken in current browsers).
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -14,12 +16,11 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
 | 15 | PDF hotspot | Released in 3.4.22. Reply posted on 2026-12-30 |
-| **14** | **Custom page header and footer** | Next |
+| **14** | **Custom page header and footer** | Done on `feat/entete-pied`, not merged |
 
-**#14, first analysis.** Two new sections in *Modèle d'Interface* with a height and either HTML code or a page URL.
-Larger and riskier: the panorama fills the page today, so full screen, phones and the placement of the bars,
-compass and thumbnails all need checking. Open decision: keep or hide the bands in full screen and on phones.
-Some sites refuse to be framed.
+**#14.** `BandePage` holds a band, writes it in the interface template (Base64: that parser breaks on `=`, `;`, `]` and
+`image=`) and inserts it in `index.html`; `RubriqueBandePage` is its panel. In the tour each band is an `iframe`, and
+the panorama takes the remaining height (`hauteurPano()`). Without a band, `index.html` must stay unchanged.
 
 **How we work.** The maintainer writes in French; answer in French. For a feature: a short design to approve, saved
 in `docs/superpowers/specs/`, a plan in `docs/superpowers/plans/`, a `feat/...` branch, then the maintainer tests the

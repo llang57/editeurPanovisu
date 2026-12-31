@@ -101,6 +101,8 @@ class BandePageTest {
                 && index.indexOf("</article>") < index.indexOf("bandePied\""), index);
         assertTrue(index.contains("class=\"bandePage masqueTelephone\" id=\"bandeEntete\""), index);
         assertTrue(index.contains("class=\"bandePage\" id=\"bandePied\""), index);
+        // sans cela, une souris relâchée sur une bande laisse tourner le panorama
+        assertTrue(index.contains("addEventListener(\"mousedown\"") && index.contains("addEventListener(\"mouseup\""), index);
     }
 
     @Test

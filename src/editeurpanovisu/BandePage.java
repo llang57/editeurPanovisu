@@ -145,5 +145,8 @@ record BandePage(boolean active, int hauteur, boolean page, String html, String 
                             $(".bandePage:visible").each(function () { hauteur -= $(this).outerHeight(); });
                             return Math.max(hauteur, 100);
                         }
+                        // Relâcher la souris sur un cadre ne préviendrait pas la visite : le panorama tournerait sans fin.
+                        window.addEventListener("mousedown", function () { $(".bandePage").css("pointer-events", "none"); }, true);
+                        window.addEventListener("mouseup", function () { $(".bandePage").css("pointer-events", ""); }, true);
             """;
 }

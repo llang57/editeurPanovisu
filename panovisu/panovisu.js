@@ -51,14 +51,19 @@ function panovisu(iNumPano) {
         bPremierChargement = true;
 
     afficheInfobulle = function (evenement) {
-        var haut = evenement.pageY + decalageY;
-        var gauche = evenement.pageX + decalageX;
+        // La souris est repérée dans la page, l'infobulle est placée dans la visite :
+        // un en-tête les sépare de sa hauteur.
+        var infoBulle = $("#" + idInfoBulle).show();
+        var origine = infoBulle.offsetParent().offset() || { top: 0, left: 0 };
+        var pageY = evenement.pageY - origine.top;
+        var haut = pageY + decalageY;
+        var gauche = evenement.pageX - origine.left + decalageX;
 
         if (gauche + $("#" + idInfoBulle).width() + 40 > $("#container-" + iNumPano).width()) {
             gauche = $("#container-" + iNumPano).width() - $("#" + idInfoBulle).width() - decalageX - 40;
         }
         if (haut + $("#" + idInfoBulle).height() + 20 > $("#container-" + iNumPano).height()) {
-            haut = evenement.pageY - decalageY - $("#" + idInfoBulle).height() - 20;
+            haut = pageY - decalageY - $("#" + idInfoBulle).height() - 20;
         }
         $("#" + idInfoBulle).html($(evenement.target).data(donnees)).css({
             position: "absolute", top: haut, left: gauche

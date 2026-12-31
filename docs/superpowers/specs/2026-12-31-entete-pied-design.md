@@ -22,11 +22,13 @@ Chaque bande est un cadre isolé (`iframe`), quel que soit son contenu : le code
 
 L'infobulle est placée d'après sa position dans la page ; elle serait décalée de la hauteur de l'en-tête. Le calcul est corrigé pour toutes les visites. Sans bande, l'infobulle se rapproche du pointeur de quelques pixels ; c'est le seul changement.
 
+Quand on fait glisser le panorama, les bandes ignorent la souris jusqu'au relâchement : sinon, relâcher sur une bande laisserait tourner le panorama.
+
 ## Dans l'éditeur
 
 Deux rubriques dans *Modèle d'Interface*, après « Description » : **En-tête** et **Pied de page**. Elles ont les mêmes réglages :
 
-- **Afficher** : la rubrique devient rouge, comme les autres rubriques actives ;
+- **Afficher** : la rubrique change de couleur, comme les autres rubriques actives ;
 - **Hauteur**, de 20 à 400 pixels (80 pour l'en-tête, 50 pour le pied de page par défaut) ;
 - **Code HTML** ou **Page web**, avec la zone de saisie correspondante. Passer de l'un à l'autre ne perd pas la saisie ;
 - **Afficher sur téléphone**, décoché par défaut ;
