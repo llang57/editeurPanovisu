@@ -7,8 +7,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **v3.4.23 is released** (tag on `8a7694f0`, build 3756; Windows, macOS and Linux files published). It contains #14, the
 repaired full screen button of the published tours and the fixes for lost work when opening, closing or creating a
 project. Discussion 24 tells users to generate their older tours again.
-On master, not released yet: the share buttons of the tours (clickable again, X instead of Twitter, Google+ removed).
-Some help screenshots (`editeurInterface.jpg`...) still show the old Twitter bird.
+Not released yet: the share buttons of the tours (clickable again, X instead of Twitter, Google+ removed), and new default
+positions, so that they no longer cover the hide button or the title bar (new projects only).
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -313,11 +313,11 @@ mvn test -Dtest=OrdrePanoramiqueDimensionTest   # one class
 classes into the shipped JAR. The `default-compile` execution therefore excludes `test/**`. Change
 one without the other and tests either fail to compile or get shipped.
 
-100 tests at v3.4.23. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
+102 tests. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
 `ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
 These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `RubriqueBandePageTest`, `BandesModeleInterfaceTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
-`IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
+`IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `PositionsIconesTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
 `xvfb-run -a`, so they **execute** in CI; without a display they degrade to skipped (via `assumeTrue`) rather than fail.
 
 Keep that fallback: `linux-ci.yml` treats a test failure as fatal, so a UI-dependent test must
