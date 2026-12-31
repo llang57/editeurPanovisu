@@ -82,6 +82,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Alert.AlertType;
 import javafx.scene.control.Button;
+import javafx.scene.control.ButtonBar;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.ChoiceDialog;
@@ -4475,121 +4476,16 @@ public class EditeurPanovisu extends Application {
      * @throws InterruptedException Exception interruption
      */
     private static void projetCharge() throws IOException, InterruptedException {
-        if (!bRepertSauveChoisi) {
-            setStrRepertoireProjet(getStrCurrentDir());
+        if (!peutQuitterProjet("main.dialog.chargeProjet")) {
+            return;
         }
-        ButtonType reponse = null;
-        ButtonType buttonTypeOui = new ButtonType(rbLocalisation.getString("main.oui"));
-        ButtonType buttonTypeNon = new ButtonType(rbLocalisation.getString("main.non"));
-        ButtonType buttonTypeAnnule = new ButtonType(rbLocalisation.getString("main.annuler"));
-        if (!isbDejaSauve()) {
-            Alert alert = new Alert(AlertType.CONFIRMATION);
-            alert.setHeaderText(null);
-            alert.setTitle(rbLocalisation.getString("main.dialog.chargeProjet"));
-            alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
-            alert.getButtonTypes().clear();
-            alert.getButtonTypes().setAll(buttonTypeOui, buttonTypeNon, buttonTypeAnnule);
-            Optional<ButtonType> actReponse = alert.showAndWait();
-            reponse = actReponse.get();
-        }
-        if (reponse == buttonTypeOui) {
-            try {
-                projetSauve();
-
-            } catch (IOException ex) {
-                Logger.getLogger(EditeurPanovisu.class
-                        .getName()).log(Level.SEVERE, null, ex);
-            }
-        }
-        if ((reponse == buttonTypeOui) || (reponse == buttonTypeNon) || (reponse == null)) {
-            panePanoramique.getChildren().clear();
-            panePanoramique.getChildren().add(ivImagePanoramique);
-            getApAttends().setVisible(true);
-            mbarPrincipal.setDisable(true);
-            bbarPrincipal.setDisable(true);
-            hbBarreBouton.setDisable(true);
-            tpEnvironnement.setDisable(true);
-            setbDejaSauve(true);
-            FileChooser fcRepertChoix = new FileChooser();
-            FileChooser.ExtensionFilter extFilter = new FileChooser.ExtensionFilter("fichier panoVisu (*.pvu)",
-                    "*.pvu");
-            fcRepertChoix.getExtensionFilters().add(extFilter);
-            File fileRepert = new File(getStrRepertoireProjet() + File.separator);
-            fcRepertChoix.setInitialDirectory(fileRepert);
-            fileProjet = null;
-            fileProjet = fcRepertChoix.showOpenDialog(getStPrincipal());
-            if (fileProjet != null) {
-                // 🔄 RÉINITIALISATION COMPLÈTE : Nettoyer toutes les données du projet
-                // précédent
-                reinitialiserProjet();
-
-                getStPrincipal()
-                        .setTitle("Panovisu v" + strNumVersion.split("-")[0] + " : " + fileProjet.getAbsolutePath());
-                lblDragDrop.setVisible(false);
-                setStrRepertoireProjet(fileProjet.getParent());
-                ajouteFichierHisto(fileProjet.getAbsolutePath());
-                bRepertSauveChoisi = true;
-                deleteDirectory(getStrRepertTemp());
-                String strRepertPanovisu = getStrRepertTemp() + File.separator + "panovisu";
-                File fileRptPanovisu = new File(strRepertPanovisu);
-                fileRptPanovisu.mkdirs();
-                copieRepertoire(getStrRepertAppli() + File.separator + "panovisu", strRepertPanovisu);
-                mnuPanoramique.setDisable(false);
-                btnMnuPanoramique.setDisable(false);
-                ivAjouterPano.setDisable(false);
-                ivAjouterPano.setOpacity(1.0);
-                ivSauveProjet.setDisable(false);
-                ivSauveProjet.setOpacity(1.0);
-                ivVisiteGenere.setDisable(false);
-                ivVisiteGenere.setOpacity(1.0);
-                ivGenereZip.setDisable(false);
-                ivGenereZip.setOpacity(1.0);
-
-                getVbChoixPanoramique().setVisible(false);
-
-                mniSauveProjet.setDisable(false);
-                mniSauveSousProjet.setDisable(false);
-                mniExporteProjet.setDisable(false);
-                mniVisiteGenere.setDisable(false);
-                mniCreerZipVisite.setDisable(false);
-
-                // Les réinitialisations sont maintenant faites dans reinitialiserProjet()
-                try {
-                    String strTexte;
-                    try (BufferedReader brFichierPVU = new BufferedReader(new InputStreamReader(
-                            new FileInputStream(fileProjet), "UTF-8"))) {
-                        strTexte = "";
-                        String strLigneTexte;
-                        setiNombrePanoramiquesFichier(0);
-                        while ((strLigneTexte = brFichierPVU.readLine()) != null) {
-                            if (strLigneTexte.contains("Panoramique=>")) {
-                                setiNombrePanoramiquesFichier(getiNombrePanoramiquesFichier() + 1);
-                            }
-                            strTexte += strLigneTexte + "\n";
-                        }
-                    }
-                    @SuppressWarnings("rawtypes")
-                    Task taskAnalysePVU;
-                    recupereIconesProjet();
-                    taskAnalysePVU = tskAnalyseFichierPVU(rendCheminsAbsolus(strTexte));
-                    Thread thrAnalysePVU = new Thread(taskAnalysePVU);
-                    thrAnalysePVU.setDaemon(true);
-                    thrAnalysePVU.start();
-
-                } catch (FileNotFoundException ex) {
-                    Logger.getLogger(EditeurPanovisu.class
-                            .getName()).log(Level.SEVERE, null, ex);
-                }
-
-            } else {
-                // L'utilisateur a annulé le FileChooser - fermer la modale et réactiver
-                // l'interface
-                getApAttends().setVisible(false);
-                mbarPrincipal.setDisable(false);
-                bbarPrincipal.setDisable(false);
-                hbBarreBouton.setDisable(false);
-                tpEnvironnement.setDisable(false);
-            }
+        FileChooser fcRepertChoix = new FileChooser();
+        fcRepertChoix.getExtensionFilters().add(new FileChooser.ExtensionFilter("fichier panoVisu (*.pvu)", "*.pvu"));
+        fcRepertChoix.setInitialDirectory(dossierDeDepart());
+        File fichier = fcRepertChoix.showOpenDialog(getStPrincipal());
+        // Sans fichier choisi, le projet en cours reste ouvert tel quel
+        if (fichier != null) {
+            ouvreProjet(fichier);
         }
     }
 
@@ -4661,105 +4557,115 @@ public class EditeurPanovisu extends Application {
      * @throws InterruptedException Exception interruption
      */
     private static void projetChargeNom(String strNomFich) throws IOException, InterruptedException {
-        File fileProjet1 = new File(strNomFich);
-        if (fileProjet1.exists()) {
-            ButtonType reponse = null;
-            ButtonType buttonTypeOui = new ButtonType(rbLocalisation.getString("main.oui"));
-            ButtonType buttonTypeNon = new ButtonType(rbLocalisation.getString("main.non"));
-            ButtonType buttonTypeAnnule = new ButtonType(rbLocalisation.getString("main.annuler"));
-            if (!isbDejaSauve()) {
-                Alert alert = new Alert(AlertType.CONFIRMATION);
-                alert.setTitle(rbLocalisation.getString("main.dialog.chargeProjet"));
-                alert.setHeaderText(null);
-                alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
-                alert.getButtonTypes().clear();
-                alert.getButtonTypes().setAll(buttonTypeOui, buttonTypeNon, buttonTypeAnnule);
-                Optional<ButtonType> actReponse = alert.showAndWait();
-                reponse = actReponse.get();
-            }
-            if (reponse == buttonTypeOui) {
-                try {
-                    projetSauve();
-
-                } catch (IOException ex) {
-                    Logger.getLogger(EditeurPanovisu.class
-                            .getName()).log(Level.SEVERE, null, ex);
-                }
-            }
-            if ((reponse == buttonTypeOui) || (reponse == buttonTypeNon) || (reponse == null)) {
-                panePanoramique.getChildren().clear();
-                panePanoramique.getChildren().add(ivImagePanoramique);
-                getApAttends().setVisible(true);
-                mbarPrincipal.setDisable(true);
-                bbarPrincipal.setDisable(true);
-                hbBarreBouton.setDisable(true);
-                tpEnvironnement.setDisable(true);
-                lblDragDrop.setVisible(false);
-                setbDejaSauve(true);
-
-                // 🔄 RÉINITIALISATION COMPLÈTE : Nettoyer toutes les données du projet
-                // précédent
-                reinitialiserProjet();
-
-                fileProjet = fileProjet1;
-                ajouteFichierHisto(fileProjet.getAbsolutePath());
-                getStPrincipal()
-                        .setTitle("Panovisu  v" + strNumVersion.split("-")[0] + " : " + fileProjet.getAbsolutePath());
-                setStrRepertoireProjet(fileProjet.getParent());
-                bRepertSauveChoisi = true;
-                deleteDirectory(getStrRepertTemp());
-                String strRepertPanovisu = getStrRepertTemp() + File.separator + "panovisu";
-                File fileRptPanovisu = new File(strRepertPanovisu);
-                fileRptPanovisu.mkdirs();
-                copieRepertoire(getStrRepertAppli() + File.separator + "panovisu", strRepertPanovisu);
-                mnuPanoramique.setDisable(false);
-                btnMnuPanoramique.setDisable(false);
-                ivAjouterPano.setDisable(false);
-                ivAjouterPano.setOpacity(1.0);
-                ivSauveProjet.setDisable(false);
-                ivSauveProjet.setOpacity(1.0);
-                ivVisiteGenere.setDisable(false);
-                ivVisiteGenere.setOpacity(1.0);
-                ivGenereZip.setDisable(false);
-                ivGenereZip.setOpacity(1.0);
-
-                getVbChoixPanoramique().setVisible(false);
-
-                mniSauveProjet.setDisable(false);
-                mniSauveSousProjet.setDisable(false);
-                mniExporteProjet.setDisable(false);
-                mniVisiteGenere.setDisable(false);
-                mniCreerZipVisite.setDisable(false);
-
-                // Les réinitialisations sont maintenant faites dans reinitialiserProjet()
-                try {
-                    String strTexte;
-                    try (BufferedReader br = new BufferedReader(new InputStreamReader(
-                            new FileInputStream(fileProjet), "UTF-8"))) {
-                        strTexte = "";
-                        String strLigneTexte;
-                        setiNombrePanoramiquesFichier(0);
-                        while ((strLigneTexte = br.readLine()) != null) {
-                            if (strLigneTexte.contains("Panoramique=>")) {
-                                setiNombrePanoramiquesFichier(getiNombrePanoramiquesFichier() + 1);
-                            }
-                            strTexte += strLigneTexte + "\n";
-                        }
-                    }
-                    @SuppressWarnings("rawtypes")
-                    Task taskAnalysePVU;
-                    recupereIconesProjet();
-                    taskAnalysePVU = tskAnalyseFichierPVU(rendCheminsAbsolus(strTexte));
-                    Thread thrAnalysePVU = new Thread(taskAnalysePVU);
-                    thrAnalysePVU.setDaemon(true);
-                    thrAnalysePVU.start();
-
-                } catch (FileNotFoundException ex) {
-                    Logger.getLogger(EditeurPanovisu.class
-                            .getName()).log(Level.SEVERE, null, ex);
-                }
-            }
+        File fichier = new File(strNomFich);
+        if (fichier.exists() && peutQuitterProjet("main.dialog.chargeProjet")) {
+            ouvreProjet(fichier);
         }
+    }
+
+    /** Remplace le projet en cours par celui du fichier. */
+    private static void ouvreProjet(File fichier) throws IOException, InterruptedException {
+        panePanoramique.getChildren().clear();
+        panePanoramique.getChildren().add(ivImagePanoramique);
+        getApAttends().setVisible(true);
+        mbarPrincipal.setDisable(true);
+        bbarPrincipal.setDisable(true);
+        hbBarreBouton.setDisable(true);
+        tpEnvironnement.setDisable(true);
+        lblDragDrop.setVisible(false);
+        setbDejaSauve(true);
+
+        // 🔄 RÉINITIALISATION COMPLÈTE : Nettoyer toutes les données du projet
+        // précédent
+        reinitialiserProjet();
+
+        fileProjet = fichier;
+        ajouteFichierHisto(fileProjet.getAbsolutePath());
+        getStPrincipal()
+                .setTitle("Panovisu v" + strNumVersion.split("-")[0] + " : " + fileProjet.getAbsolutePath());
+        setStrRepertoireProjet(fileProjet.getParent());
+        bRepertSauveChoisi = true;
+        deleteDirectory(getStrRepertTemp());
+        String strRepertPanovisu = getStrRepertTemp() + File.separator + "panovisu";
+        File fileRptPanovisu = new File(strRepertPanovisu);
+        fileRptPanovisu.mkdirs();
+        copieRepertoire(getStrRepertAppli() + File.separator + "panovisu", strRepertPanovisu);
+        mnuPanoramique.setDisable(false);
+        btnMnuPanoramique.setDisable(false);
+        ivAjouterPano.setDisable(false);
+        ivAjouterPano.setOpacity(1.0);
+        ivSauveProjet.setDisable(false);
+        ivSauveProjet.setOpacity(1.0);
+        ivVisiteGenere.setDisable(false);
+        ivVisiteGenere.setOpacity(1.0);
+        ivGenereZip.setDisable(false);
+        ivGenereZip.setOpacity(1.0);
+
+        getVbChoixPanoramique().setVisible(false);
+
+        mniSauveProjet.setDisable(false);
+        mniSauveSousProjet.setDisable(false);
+        mniExporteProjet.setDisable(false);
+        mniVisiteGenere.setDisable(false);
+        mniCreerZipVisite.setDisable(false);
+
+        // Les réinitialisations sont maintenant faites dans reinitialiserProjet()
+        try {
+            String strTexte;
+            try (BufferedReader br = new BufferedReader(new InputStreamReader(
+                    new FileInputStream(fileProjet), "UTF-8"))) {
+                strTexte = "";
+                String strLigneTexte;
+                setiNombrePanoramiquesFichier(0);
+                while ((strLigneTexte = br.readLine()) != null) {
+                    if (strLigneTexte.contains("Panoramique=>")) {
+                        setiNombrePanoramiquesFichier(getiNombrePanoramiquesFichier() + 1);
+                    }
+                    strTexte += strLigneTexte + "\n";
+                }
+            }
+            @SuppressWarnings("rawtypes")
+            Task taskAnalysePVU;
+            recupereIconesProjet();
+            taskAnalysePVU = tskAnalyseFichierPVU(rendCheminsAbsolus(strTexte));
+            Thread thrAnalysePVU = new Thread(taskAnalysePVU);
+            thrAnalysePVU.setDaemon(true);
+            thrAnalysePVU.start();
+
+        } catch (FileNotFoundException ex) {
+            Logger.getLogger(EditeurPanovisu.class
+                    .getName()).log(Level.SEVERE, null, ex);
+        }
+    }
+
+    /**
+     * Propose d'enregistrer les modifications avant de quitter le projet.
+     *
+     * @param cleTitre clé du titre de la question
+     * @return {@code false} si l'utilisateur annule, ou si l'enregistrement demandé n'a pas eu lieu
+     */
+    private static boolean peutQuitterProjet(String cleTitre) {
+        if (isbDejaSauve()) {
+            return true;
+        }
+        ButtonType oui = new ButtonType(rbLocalisation.getString("main.oui"));
+        ButtonType non = new ButtonType(rbLocalisation.getString("main.non"));
+        ButtonType annuler = new ButtonType(rbLocalisation.getString("main.annuler"), ButtonBar.ButtonData.CANCEL_CLOSE);
+        Alert alert = new Alert(AlertType.CONFIRMATION);
+        alert.setTitle(rbLocalisation.getString(cleTitre));
+        alert.setHeaderText(null);
+        alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
+        alert.getButtonTypes().setAll(oui, non, annuler);
+        ButtonType reponse = alert.showAndWait().orElse(annuler);
+        if (reponse != oui) {
+            return reponse == non;
+        }
+        try {
+            projetSauve();
+        } catch (IOException ex) {
+            Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.SEVERE, null, ex);
+        }
+        return isbDejaSauve();
     }
 
     /** Noms des icônes dont dépend le projet : modèle d'interface et hotspots personnalisés. */
@@ -5158,11 +5064,11 @@ public class EditeurPanovisu extends Application {
         fcRepertChoix.getExtensionFilters().add(extFilter);
         File fileRepert = new File(getStrRepertoireProjet() + File.separator);
         fcRepertChoix.setInitialDirectory(fileRepert);
-        fileProjet = fcRepertChoix.showSaveDialog(null);
-        if (fileProjet != null) {
+        File fichier = fcRepertChoix.showSaveDialog(null);
+        if (fichier != null) {
+            fileProjet = fichier;
             sauveFichierProjet();
             ajouteFichierHisto(fileProjet.getAbsolutePath());
-
         }
 
     }
@@ -5343,30 +5249,7 @@ public class EditeurPanovisu extends Application {
             Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.SEVERE, null, ex);
         }
 
-        ButtonType reponse = null;
-        ButtonType buttonTypeOui = new ButtonType(rbLocalisation.getString("main.oui"));
-        ButtonType buttonTypeNon = new ButtonType(rbLocalisation.getString("main.non"));
-        ButtonType buttonTypeAnnule = new ButtonType(rbLocalisation.getString("main.annuler"));
-        if (!isbDejaSauve()) {
-            Alert alert = new Alert(AlertType.CONFIRMATION);
-            alert.setTitle(rbLocalisation.getString("main.dialog.quitterApplication"));
-            alert.setHeaderText(null);
-            alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
-            alert.getButtonTypes().clear();
-            alert.getButtonTypes().setAll(buttonTypeOui, buttonTypeNon, buttonTypeAnnule);
-            @SuppressWarnings("unused")
-            Optional<ButtonType> actReponse = alert.showAndWait();
-        }
-        if (reponse == buttonTypeOui) {
-            try {
-                projetSauve();
-
-            } catch (IOException ex) {
-                Logger.getLogger(EditeurPanovisu.class
-                        .getName()).log(Level.SEVERE, null, ex);
-            }
-        }
-        if ((reponse == buttonTypeOui) || (reponse == buttonTypeNon) || (reponse == null)) {
+        if (peutQuitterProjet("main.dialog.quitterApplication")) {
             sauveHistoFichiers();
 
             // Arrêter le serveur HTTP pour libérer le port
@@ -5388,30 +5271,7 @@ public class EditeurPanovisu extends Application {
      *
      */
     private static void projetsNouveau() {
-        ButtonType reponse = null;
-        ButtonType buttonTypeOui = new ButtonType(rbLocalisation.getString("main.oui"));
-        ButtonType buttonTypeNon = new ButtonType(rbLocalisation.getString("main.non"));
-        ButtonType buttonTypeAnnule = new ButtonType(rbLocalisation.getString("main.annuler"));
-        if (!isbDejaSauve()) {
-            Alert alert = new Alert(AlertType.CONFIRMATION);
-            alert.setTitle(rbLocalisation.getString("main.dialog.nouveauProjet"));
-            alert.setHeaderText(null);
-            alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
-            alert.getButtonTypes().clear();
-            alert.getButtonTypes().setAll(buttonTypeOui, buttonTypeNon, buttonTypeAnnule);
-            Optional<ButtonType> actReponse = alert.showAndWait();
-            reponse = actReponse.get();
-        }
-        if (reponse == buttonTypeOui) {
-            try {
-                projetSauve();
-
-            } catch (IOException ex) {
-                Logger.getLogger(EditeurPanovisu.class
-                        .getName()).log(Level.SEVERE, null, ex);
-            }
-        }
-        if ((reponse == buttonTypeOui) || (reponse == buttonTypeNon) || (reponse == null)) {
+        if (peutQuitterProjet("main.dialog.nouveauProjet")) {
             // 🔄 RÉINITIALISATION COMPLÈTE : Nettoyer toutes les données du projet
             // précédent
             reinitialiserProjet();
@@ -5517,6 +5377,9 @@ public class EditeurPanovisu extends Application {
             });
             apVignettesPano.getChildren().add(rectVignettePano);
             rectVignettePano.setVisible(false);
+            ((TextField) getVbChoixPanoramique().lookup("#titreVisite")).setText("");
+            setbDejaSauve(true);
+            getStPrincipal().setTitle("PanoVisu v" + strNumVersion.split("-")[0]);
         }
     }
 
@@ -14362,6 +14225,12 @@ public class EditeurPanovisu extends Application {
         tfTitreVisite.setMaxSize(250, 25);
         tfTitreVisite.setLayoutX(60);
         tfTitreVisite.setLayoutY(25);
+        tfTitreVisite.textProperty().addListener((ov, avant, apres) -> {
+            if (getiNombrePanoramiques() != 0) {
+                setbDejaSauve(false);
+                getStPrincipal().setTitle(getStPrincipal().getTitle().replace(" *", "") + " *");
+            }
+        });
         cbIntroPetitePlanete = new CheckBox(rbLocalisation.getString("main.introPetitePlanete"));
         cbIntroPetitePlanete.setSelected(false);
         cbIntroPetitePlanete.setLayoutX(10);
@@ -15448,30 +15317,7 @@ public class EditeurPanovisu extends Application {
             } catch (IOException ex) {
                 Logger.getLogger(EditeurPanovisu.class.getName()).log(Level.SEVERE, null, ex);
             }
-            ButtonType reponse = null;
-            ButtonType buttonTypeOui = new ButtonType(rbLocalisation.getString("main.oui"));
-            ButtonType buttonTypeNon = new ButtonType(rbLocalisation.getString("main.non"));
-            ButtonType buttonTypeAnnule = new ButtonType(rbLocalisation.getString("main.annuler"));
-            if (!isbDejaSauve()) {
-                Alert alert = new Alert(AlertType.CONFIRMATION);
-                alert.setTitle(rbLocalisation.getString("main.dialog.quitterApplication"));
-                alert.setHeaderText(null);
-                alert.setContentText(rbLocalisation.getString("main.dialog.chargeProjetMessage"));
-                alert.getButtonTypes().clear();
-                alert.getButtonTypes().setAll(buttonTypeOui, buttonTypeNon, buttonTypeAnnule);
-                Optional<ButtonType> actReponse = alert.showAndWait();
-                reponse = actReponse.get();
-            }
-            if (reponse == buttonTypeOui) {
-                try {
-                    projetSauve();
-
-                } catch (IOException ex) {
-                    Logger.getLogger(EditeurPanovisu.class
-                            .getName()).log(Level.SEVERE, null, ex);
-                }
-            }
-            if ((reponse == buttonTypeOui) || (reponse == buttonTypeNon) || (reponse == null)) {
+            if (peutQuitterProjet("main.dialog.quitterApplication")) {
                 try {
                     sauveHistoFichiers();
 
