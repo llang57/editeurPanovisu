@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **v3.4.22 is released** (tag on `fafd9915`, build 3755; Windows, macOS and Linux files published). It contains #15
 (PDF hotspot) and saves the default hotspot animation and hover zoom with the project.
-On master, not released yet: #14, and fixes for opening a second project, the title asterisk and the full screen button
-of the published tours, broken in current browsers.
+Ready, not published yet: v3.4.23 (build 3756) with #14, the full screen button of the published tours (broken in
+current browsers) and the fixes for lost work when opening, closing or creating a project.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -16,7 +16,7 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
 | 15 | PDF hotspot | Released in 3.4.22. Reply posted on 2026-12-30 |
-| **14** | **Custom page header and footer** | On master since 2026-12-31, to release. Then reply in the discussion |
+| **14** | **Custom page header and footer** | In 3.4.23. Reply to the discussion once it is published |
 
 **#14.** `BandePage` holds a band, writes it in the interface template (Base64: that parser breaks on `=`, `;`, `]` and
 `image=`) and inserts it in `index.html`; `RubriqueBandePage` is its panel. In the tour each band is an `iframe`, and
@@ -89,7 +89,7 @@ fails on any current build.
 
 Maven's `initialize` phase runs `increment-build.ps1` (profile `windows`) or `increment-build.sh`
 (profile `unix`) — selected automatically by OS family. The script:
-- Reads / increments `build.num` (3755 at v3.4.22)
+- Reads / increments `build.num` (3756 at v3.4.23)
 - Rewrites `build.numero=` in `src/editeurpanovisu/i18n/PanoVisu.properties`
 - Rewrites `Application.buildnumber=` in `src/project.properties`
 
@@ -310,10 +310,10 @@ mvn test -Dtest=OrdrePanoramiqueDimensionTest   # one class
 classes into the shipped JAR. The `default-compile` execution therefore excludes `test/**`. Change
 one without the other and tests either fail to compile or get shipped.
 
-87 tests at v3.4.22. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
+100 tests at v3.4.23. Most are plain logic (`ReferencesProjetTest`, `ArchiveProjetTest`, `BibliothequeIconesTest`,
 `ModeSourisDemarrageTest`, `FragmentImageHTMLTest`, `OrdrePanoramiqueDimensionTest`...).
 
-These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
+These start the JavaFX toolkit and need a display: `DialoguePDFTest`, `RubriqueBandePageTest`, `BandesModeleInterfaceTest`, `OrdrePanoramiqueRenduTest`, `GrilleIconesTest`,
 `IconesModeleInterfaceTest`, `ModeSourisModeleInterfaceTest`, `SuppressionImageTest`. `linux-ci.yml` runs the suite under
 `xvfb-run -a`, so they **execute** in CI; without a display they degrade to skipped (via `assumeTrue`) rather than fail.
 
