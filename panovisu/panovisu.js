@@ -6394,7 +6394,7 @@ function panovisu(iNumPano) {
         $("<img>", { id: "MAImg-" + iNumPano, class: "MAImg", src: "", title: chainesTraduction[strLangage].afficheMasque }).appendTo("#marcheArret-" + iNumPano);
         $("#marcheArret-" + iNumPano).hide();
         $("<div>", { id: "reseauxSociaux-" + iNumPano, class: "reseauxSociaux" }).appendTo("#" + fenetrePanoramique);
-        $("<img>", { id: "RSTW-" + iNumPano, class: "RS reseauSocial-twitter", src: "", title: "twitter" }).appendTo("#reseauxSociaux-" + iNumPano);
+        $("<img>", { id: "RSTW-" + iNumPano, class: "RS reseauSocial-twitter", src: "", title: "X (Twitter)" }).appendTo("#reseauxSociaux-" + iNumPano);
         $("<img>", { id: "RSFB-" + iNumPano, class: "RS reseauSocial-fb", src: "", title: "facebook" }).appendTo("#reseauxSociaux-" + iNumPano);
         $("<a>", { id: "lienEmail" + iNumPano, class: "RS reseauSocial-email", href: "" }).appendTo("#reseauxSociaux-" + iNumPano);
         $("<img>", { id: "RSEM-" + iNumPano, src: "", title: "email" }).appendTo("#lienEmail" + iNumPano);

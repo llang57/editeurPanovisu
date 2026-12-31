@@ -513,7 +513,7 @@ Ce bouton laisse le visiteur cacher l'interface pour profiter de l'image. Choisi
 
 ![Rubrique Partage](images/reseauxSociaux.jpg)
 
-Ajoute des boutons de partage : **Twitter**, **Meta** et **Email**. La visite doit être en ligne pour que le lien partagé fonctionne.
+Ajoute des boutons de partage : **X** (anciennement Twitter), **Meta** et **Email**. La visite doit être en ligne pour que le lien partagé fonctionne.
 
 ### Vignettes
 

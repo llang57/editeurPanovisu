@@ -121,7 +121,6 @@ dXReseauxSociaux=10
 dYReseauxSociaux=52
 opaciteReseauxSociaux=0.8
 masqueTwitter=true
-masqueGoogle=true
 masqueFacebook=true
 masqueEmail=true
 afficheVignettes=true
