@@ -4,10 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Current State (2026-12-31)
 
-**v3.4.22 is released** (tag on `fafd9915`, build 3755; Windows, macOS and Linux files published). It contains #15
-(PDF hotspot) and saves the default hotspot animation and hover zoom with the project.
-Ready, not published yet: v3.4.23 (build 3756) with #14, the full screen button of the published tours (broken in
-current browsers) and the fixes for lost work when opening, closing or creating a project.
+**v3.4.23 is released** (tag on `8a7694f0`, build 3756; Windows, macOS and Linux files published). It contains #14, the
+repaired full screen button of the published tours and the fixes for lost work when opening, closing or creating a
+project. Discussion 24 tells users to generate their older tours again.
+On master, not released yet: the share buttons of the tours (clickable again, X instead of Twitter, Google+ removed).
+Some help screenshots (`editeurInterface.jpg`...) still show the old Twitter bird.
 
 Feature requests come from [GitHub Discussions](https://github.com/llang57/editeurPanovisu/discussions), not issues.
 
@@ -16,7 +17,9 @@ Feature requests come from [GitHub Discussions](https://github.com/llang57/edite
 | 13, 19 | Icon import, movable projects | Released in 3.4.21. Replies posted on 2026-12-30 |
 | 18, 20 | HTML image captions, start-up mouse mode | Released in 3.4.20 |
 | 15 | PDF hotspot | Released in 3.4.22. Reply posted on 2026-12-30 |
-| **14** | **Custom page header and footer** | In 3.4.23. Reply to the discussion once it is published |
+| 14 | Custom page header and footer | Released in 3.4.23. Reply posted on 2026-12-31 |
+
+No request is waiting.
 
 **#14.** `BandePage` holds a band, writes it in the interface template (Base64: that parser breaks on `=`, `;`, `]` and
 `image=`) and inserts it in `index.html`; `RubriqueBandePage` is its panel. In the tour each band is an `iframe`, and
